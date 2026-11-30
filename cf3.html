@@ -76,10 +76,22 @@ function renderPets(){
  const b=el('section','','entry');
  b.append(el('p','通常はLv1、進化後は進化時のレベルと強さを掲載します。合成は基本2体ですが、3体以上の可能性もあります。未確認の条件は順次調査します。'));
  const pets=d.pets||[];
+ const rank=p=>d.stages.findIndex(s=>petMonsters(p).some(m=>s.monsters.includes(m.id)));
+ const normal=pets.filter(p=>p.gachaExclusive!==true&&rank(p)>=0).sort((a,b)=>rank(a)-rank(b));
+ const unknown=pets.filter(p=>p.gachaExclusive!==true&&rank(p)<0);
+ const gacha=pets.filter(p=>p.gachaExclusive===true);
  b.append(el('h2','一覧（'+pets.length+'種類）'));
- const list=el('div','','pet-grid');
- pets.forEach(p=>{const a=el('a','','pet-card');a.href='#'+p.id;if(p.image)a.append(picture(p,''));const info=el('div');info.append(el('strong',p.name),el('small',(p.level==null?'性能未確認':'Lv'+p.level+'の強さ '+p.strength+'　／　制限Lv '+(p.limitLevel??'表示なし'))));a.append(info);list.append(a)});
- b.append(list);root.append(b);
+ const section=(title,rows,empty)=>{
+  b.append(el('h3',title+'（'+rows.length+'種類）'));
+  if(!rows.length){b.append(el('p',empty,'notice'));return;}
+  const list=el('div','','pet-grid');
+  rows.forEach(p=>{const a=el('a','','pet-card');a.href='#'+p.id;if(p.image)a.append(picture(p,''));const info=el('div');info.append(el('strong',p.name),el('small',(p.level==null?'性能未確認':'Lv'+p.level+'の強さ '+p.strength+'　／　制限Lv '+(p.limitLevel??'表示なし'))));if(rank(p)>=0&&p.gachaExclusive!==true)info.append(el('small','初出ステージ：'+d.stages[rank(p)].name));a.append(info);list.append(a)});
+  b.append(list);
+ };
+ section('ステージで入手できるペット',normal,'確認でき次第追加します。');
+ section('その他・出現ステージ未確認',unknown,'該当するペットはありません。');
+ section('ペットガチャ限定',gacha,'ガチャ限定と確認できたペットを順次追加します。');
+ root.append(b);
 }
 function renderPet(p){
  root.append(el('h1',p.name));
@@ -88,7 +100,7 @@ function renderPet(p){
  b.append(el('h2',p.level==null?'性能（未確認）':'Lv'+p.level+'の性能'));
  const table=el('table','','facility-table');
  const stages=petStages(p);
- [['ペットLv',p.level==null?'未確認':'Lv'+p.level],['強さ',p.strength==null?'未確認':String(p.strength)],['制限Lv',p.level==null?'未確認':p.limitLevel==null?'表示なし':'Lv'+p.limitLevel],['戦闘タイプ',p.battle||'未確認'],['特技',p.skill||'未確認'],['入手方法',null],['進化',p.evolutionLevel?'Lv'+p.evolutionLevel+'で進化':p.evolution?'あり（条件未確認）':p.evolution===false?'表示なし':'未確認'],['合成',p.fusion?'あり（相手未確認）':p.fusion===false?'表示なし':'未確認']].forEach(([k,v])=>{const tr=el('tr'),th=el('th',k);th.scope='row';const td=el('td');if(k==='入手方法'){if(stages.length){td.append(links(stages),el('small','魔物を倒すと一定確率で仲間になる'));}if(p.evolutionFrom){const from=(d.pets||[]).find(x=>x.id===p.evolutionFrom);td.append(el('p','進化で入手'));if(from)td.append(links([from]));}if(!stages.length&&!p.evolutionFrom)td.textContent='個別の入手先は未確認';}else td.textContent=v;tr.append(th,td);table.append(tr)});
+ [['ペットLv',p.level==null?'未確認':'Lv'+p.level],['強さ',p.strength==null?'未確認':String(p.strength)],['制限Lv',p.level==null?'未確認':p.limitLevel==null?'表示なし':'Lv'+p.limitLevel],['戦闘タイプ',p.battle||'未確認'],['特技',p.skill||'未確認'],['入手方法',null],['進化',p.evolutionLevel?'Lv'+p.evolutionLevel+'で進化':p.evolution?'あり（条件未確認）':p.evolution===false?'表示なし':'未確認'],['合成',p.fusion?'あり（相手未確認）':p.fusion===false?'表示なし':'未確認']].forEach(([k,v])=>{const tr=el('tr'),th=el('th',k);th.scope='row';const td=el('td');if(k==='入手方法'){if(p.gachaExclusive===true){td.append(el('p','ペットガチャ限定'));}else if(stages.length){td.append(links(stages),el('small','魔物を倒すと一定確率で仲間になる'));}if(p.evolutionFrom){const from=(d.pets||[]).find(x=>x.id===p.evolutionFrom);td.append(el('p','進化で入手'));if(from)td.append(links([from]));}if(!stages.length&&!p.evolutionFrom&&p.gachaExclusive!==true)td.textContent='個別の入手先は未確認';}else td.textContent=v;tr.append(th,td);table.append(tr)});
  b.append(table);const relatedPets=(d.pets||[]).filter(v=>v.id===p.evolutionTo||v.id===p.evolutionFrom);if(relatedPets.length)b.append(el('h2','進化ルート'),links(relatedPets));const monsters=d.monsters.filter(v=>v.name===p.name);if(monsters.length)b.append(el('h2','同じ魔物の情報'),links(monsters));b.append(links([{id:'pets',name:'ペット図鑑に戻る'}]));root.append(b);
 }
 
