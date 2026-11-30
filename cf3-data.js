@@ -32,39 +32,7 @@ window.CF3 = {
         "r9",
         "r10"
       ],
-      "runRecords": [
-        {
-          "rounds": 10,
-          "battles": 50,
-          "experience": 84,
-          "drops": [
-            {
-              "id": "r8",
-              "count": 10
-            },
-            {
-              "id": "r3",
-              "count": 16
-            },
-            {
-              "id": "r2",
-              "count": 9
-            },
-            {
-              "id": "r1",
-              "count": 13
-            },
-            {
-              "id": "r9",
-              "count": 4
-            },
-            {
-              "id": "r10",
-              "count": 2
-            }
-          ]
-        }
-      ]
+      "experiencePerRun": 8.4
     },
     {
       "id": "s2",
@@ -91,39 +59,7 @@ window.CF3 = {
         "r1",
         "r10"
       ],
-      "runRecords": [
-        {
-          "rounds": 10,
-          "battles": 50,
-          "experience": 422,
-          "drops": [
-            {
-              "id": "r2",
-              "count": 14
-            },
-            {
-              "id": "r9",
-              "count": 12
-            },
-            {
-              "id": "r11",
-              "count": 12
-            },
-            {
-              "id": "r8",
-              "count": 12
-            },
-            {
-              "id": "r1",
-              "count": 5
-            },
-            {
-              "id": "r10",
-              "count": 2
-            }
-          ]
-        }
-      ]
+      "experiencePerRun": 42.2
     },
     {
       "id": "s3",
@@ -157,43 +93,7 @@ window.CF3 = {
         "r2",
         "r12"
       ],
-      "runRecords": [
-        {
-          "rounds": 10,
-          "battles": 60,
-          "experience": 645,
-          "drops": [
-            {
-              "id": "r9",
-              "count": 9
-            },
-            {
-              "id": "r11",
-              "count": 4
-            },
-            {
-              "id": "r1",
-              "count": 3
-            },
-            {
-              "id": "r6",
-              "count": 18
-            },
-            {
-              "id": "r4",
-              "count": 12
-            },
-            {
-              "id": "r2",
-              "count": 12
-            },
-            {
-              "id": "r12",
-              "count": 2
-            }
-          ]
-        }
-      ]
+      "experiencePerRun": 64.5
     },
     {
       "id": "s4",
@@ -220,7 +120,17 @@ window.CF3 = {
         "i45",
         "i46",
         "i47"
-      ]
+      ],
+      "materials": [
+        "r5",
+        "r11",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r8"
+      ],
+      "experiencePerRun": 99.2
     },
     {
       "id": "s5",
@@ -2535,6 +2445,30 @@ window.CF3 = {
       "name": "牙",
       "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
       "image": "data:image/webp;base64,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"
+    },
+    {
+      "id": "r13",
+      "name": "こうもりの羽",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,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"
+    },
+    {
+      "id": "r14",
+      "name": "かたいこうら",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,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"
+    },
+    {
+      "id": "r15",
+      "name": "古い骨",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,UklGRrQDAABXRUJQVlA4TKcDAAAvL8ALAE0gattGcvMdf8J3ICL6H2jDjKp/t6dqoSBtAyb+be9oINK2TRUOXsLnv/8TgJMhJhx+QK61bYqkfH91T43POu7uEFlI5lcAt0PIXZASkbq7uzvrPdrTWvXF1UjMsG3bMFT2/8mrEbRtG+fnT3mNCSDgPxxTrLxSCFIcDMiZn0+vz+99XgGFYQDpkk3jmRx5fXl1KYgA/PAtnvo2mjpLEXWGFAOA6TXrLUVdylRCXmbJ2XkDFlIEY1+lS8NHnax+urdpnT2ZaqUIRejWwujHKCtL8O1Ty94mVY5EnQXcERCsSKZFbWjRmb0zs0Kjyzs9/bIr6wXOAOhstKTCdK/+N7H1q17YpIQuJd3QLIC4imRWypDBN9ia/43LooItyyKVmeMb7jQkI22YKVv2J5cEZjRsP9PrEvICzhMUstkqs3TVNxUrs6W3Rfuq2arMUnNEwMb4XS68F63AOnRrYN1Pp8LLoFdcNyYzBXEhALbyqm5j28jChCfcenRmnnl6Gdwi+8CMgFMBcGkq1bQxm6A2+RWeXhZtxn7V9ER46gIcx6Os5jTe6K1hrVHWZzrfbXqLss72MwVwyyAoLQ9AyeipbSSU0ipOzGmO2FKAWzsZnikDgGXLHIuxga12pziq1fgAxx65fLwAAAMkL4tdvloAQggQnBhgIn+AAAiWGCTHSgBAEIBLAnLMm0AAAQKMAyuthgmAAKdEAIItfxMIgMEAYycfTRkgANc9UFYUAYAQq7wQgwW4JAIA/QRPtwbjlTEbFgA2BmsqDSmA4AAGGYL5qkXPbqU03wz5YEcgjI2J2dg8AAEuA32f3qjlIZu6NCm5CGOKb9wq0gMc/573q67RUZZdGdwpwkpkxo6JxdIAEMEBEXrcXY1ZqfKOx6yoxQhh+pUUlpY2K0CASwI+Tp/lxB0RGJoJBeXbYILM1n4OGAFOBTCDodS4w32a7UyTKlvFdHkWJbUlA9wQAfTSpWKqBJvMZDVvjb/6VqMaz5IWBrgVLMDnl8ErozCbaaPX0l8uXdp5yGAJjgAA+ybNS1XxTdHwVu604iNYJQzjWQNXCrApJ7nAI6yWaKLqe2pg3GK6dEZlAiC4AQAcYp9Nc5XHTEwZL7KFFTBLm8kZpQBkGdvYxXvOW+YZ7PUrPzObXnZSggDnAiGKgLMs14rxMxypXI+IEEAhScwZRbZEPp3J+Km+ACkGIBd0jpJ5zONbz0BxYy7ygKYOMwooNBEmAX97oXDuAQA="
+    },
+    {
+      "id": "r16",
+      "name": "銅鉱石",
+      "detail": "炉で溶かして銅のかたまりを作るために使用する素材です。",
+      "image": "data:image/webp;base64,UklGRrIFAABXRUJQVlA4TKUFAAAvL8ALAAkFbdtIytLdz5/wkYjofxDQCFl1gaoHvASeXxeMIklSnMzF98bpYEZFkSQ1TeaZ8S8RCUojSYqD7e4FjaT/YfzzIan9wA/VCbwjaLqPDdD7aKb2B/Cbff+yQHNHEE217JwvNHRsa1MkOX9EMc2ImZlhBWBrbeMJd6Mjj5mZqZgrIOM3ijIF/jeQGaIc5klxee0JvT6S3EhyJMnMM6v+/8CZWXHUWmeHS7Nt65Ckc98X0bZt2zYm0IPsHoL903aXbUUkv/heTAADvo0JZ4kBEIIA/5VgPYbAsJRN8JExijMAM2ZVZy2NfVnBhSWWl7IEAOObaBiAKdNNfn3Z721+fcG3rp0TRp1tSV5n49nsvtCj53LgAo6e74GUIItgA0yOXpj77/K4lS/jDNqF3JRCLqSJLbrwkBvqs+38nnjqS1s9BMI3YWXg8vxXHnjd6O9fdHlpU1+LG246u3urXSeZL7B9gY0JQ939b8jIeGr6sOttz6Ovp1/9ChUChnAIR4u/7/F8uDr48p03569N57HtLLaWWV5ggdB87KnuiLa16Ux05nf7/K7dk+727mq+i3drCNWjT//HvjO7Wbo52+2Xc+wsNxZYyElEciJwFkKxQAySQARvpry483euqnTN6J0+KqMqhBgQBOU0LcpZWMv6BpsKLrY2yUTFpwQLM8LTTU41CA0praZLpk0yBsLXyeCMmYS888uzko06E4Fxk7LCimmmknSavCirvElaOYKtCZSuxghnua3IUgdUzxnsqitnrDWB7Ue6CgMs6S9tdFRSHOaaVzAqhFbD75dwLhh06xMnDHPGwljuxdqWyuhGtGirKdhm3NBzoOSyxK+Q4dnPEmf+rK2xIz/8aKhpip/W03DqlMG1UjJCs7PsS75bWgIxaVlG+Oi/dj359D9jxqeZ0dS0c9riv//W07J37w9Ks/gMn0w2s9Wio8YaUiRLCPfP+aB3/a1dRYP5AQSSIvRYkg8ZbtzDn+7Ga3hKsJh1QZgw+aYPaVONZKSMIDw8j4BYSdvt9KbRwFHCF8T4nN9f5ktxU9QtJIQIIoypVogXr+KTNNs1sLYA+IzPwzVeXAGnWCFSgWS9mHrPdlMg8LlYYD995tcgqUAeoFOIOFB5k13zPgT4uQSKok1nLiQGIWqLQSZ+iO3HfIwZs0078uKMOhaZTnCRXHEgvywAzow6IiWgEnpktnnQTOBG4iU/WdtwhfDIQEiIs8oRlmSi8wI4ShD9/67apsQFHgUW1bveFIfi6KiwKjPfkRYAFZefx15deORCdAKcOsfVyYIUJRadw65fnBJ4dA5zw7XZg4X+J6Eu47icYCblILoDRbjc3SDcA0CMSzneeKybTTpI9agIO3VR1xUj7Bcw53Fh9l/ck+pBAShExECDIdzEPmMLKRZmeKL+2lWVI8aPLgxtX+Uun/0688zHCEZYvNk3rD0WeLkMDs/mQ+MGRfb4u7nxgcoykPjXsebu2MpcmQ/LK/XJn+Z73+N2hhU9XllPjHWpOdzBgQMHQtowZkavf20gxar70y/a8S5vOcQHGLIsJJowwO5+7Ov+JSV8JcQYZFQ5J8HpGYuTMNIN1Ubq1v+b7+Gux/o5coesOJwqLsjWSXFsM2q45Wy+33vYWu8PGJpVVonBjG8xKV7nmKgpsLW7zoH7uAlHQohCcI6br/NccRZNR9Xl+YSYJV4mkPeGedMurx67YWgQIHSEShjOd9vN3LiE4x+ur3a1C4tCJFUiYC6RKDDpYkvpcNnMv/HkZwEOIOQ0wU3ryrN9/vJ6864fW+mzUU4OC6FCwrDblXztPHZfP5fv/ZddjyMROEInxDigbDTb/zldb/P5fb53M6KpO5MklLLknG652rPX9uxF7DkvOyoAxjyiFAoCA8DwP+GZEC8NAgFg2UbUCXAUS1lHmuLbFgA="
     }
   ]
 };
