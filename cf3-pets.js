@@ -173,7 +173,8 @@ window.CF3.pets = [
     "limitLevel": 9,
     "battle": "剣",
     "evolution": true,
-    "fusion": true
+    "fusion": true,
+    "image": "p22.webp"
   },
   {
     "id": "p23",
@@ -183,7 +184,8 @@ window.CF3.pets = [
     "limitLevel": 5,
     "battle": "弓",
     "evolution": true,
-    "fusion": false
+    "fusion": false,
+    "image": "p23.webp"
   },
   {
     "id": "p24",
@@ -193,7 +195,8 @@ window.CF3.pets = [
     "limitLevel": 3,
     "battle": "剣",
     "evolution": true,
-    "fusion": false
+    "fusion": false,
+    "image": "p24.webp"
   },
   {
     "id": "p25",
