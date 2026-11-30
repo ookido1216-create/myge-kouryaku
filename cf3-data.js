@@ -205,6 +205,14 @@ window.CF3 = {
         "i69",
         "i70",
         "i71"
+      ],
+      "experiencePerRun": 226.9,
+      "materials": [
+        "r17",
+        "r5",
+        "r16",
+        "r15",
+        "r13"
       ]
     },
     {
@@ -235,6 +243,15 @@ window.CF3 = {
         "i87",
         "i89",
         "i88"
+      ],
+      "experiencePerRun": 218.1,
+      "materials": [
+        "r18",
+        "r6",
+        "r12",
+        "r9",
+        "r4",
+        "r5"
       ]
     },
     {
@@ -264,7 +281,17 @@ window.CF3 = {
         "i101",
         "i102",
         "i103",
-        "i104"
+        "i238"
+      ],
+      "experiencePerRun": 294.1,
+      "materials": [
+        "r18",
+        "r8",
+        "r2",
+        "r4",
+        "r13",
+        "r11",
+        "r6"
       ]
     },
     {
@@ -290,6 +317,14 @@ window.CF3 = {
         "i113",
         "i114",
         "i115"
+      ],
+      "experiencePerRun": 287.8,
+      "materials": [
+        "r19",
+        "r13",
+        "r11",
+        "r9",
+        "r2"
       ]
     },
     {
@@ -318,6 +353,16 @@ window.CF3 = {
         "i127",
         "i128",
         "i129"
+      ],
+      "experiencePerRun": 410.8,
+      "materials": [
+        "r5",
+        "r4",
+        "r11",
+        "r13",
+        "r17",
+        "r9",
+        "r6"
       ]
     },
     {
@@ -348,6 +393,15 @@ window.CF3 = {
         "i143",
         "i144",
         "i145"
+      ],
+      "experiencePerRun": 571.4,
+      "materials": [
+        "r15",
+        "r16",
+        "r5",
+        "r17",
+        "r14",
+        "r11"
       ]
     },
     {
@@ -396,6 +450,17 @@ window.CF3 = {
         "i173",
         "i174",
         "i175"
+      ],
+      "experiencePerRun": 1271.9,
+      "materials": [
+        "r20",
+        "r21",
+        "r6",
+        "r8",
+        "r22",
+        "r11",
+        "r12",
+        "r18"
       ]
     },
     {
@@ -442,6 +507,16 @@ window.CF3 = {
         "i203",
         "i204",
         "i205"
+      ],
+      "experiencePerRun": 1951.5,
+      "materials": [
+        "r12",
+        "r17",
+        "r20",
+        "r6",
+        "r21",
+        "r22",
+        "r8"
       ]
     },
     {
@@ -1495,27 +1570,22 @@ window.CF3 = {
     {
       "id": "i100",
       "name": "未確認アイテム（霧の沼・1）",
-      "detail": "霧の沼の全15種のうち残り5種。名称・性能・入手条件は未確認。"
+      "detail": "霧の沼の全15種のうち残り4種。名称・性能・入手条件は未確認。"
     },
     {
       "id": "i101",
       "name": "未確認アイテム（霧の沼・2）",
-      "detail": "霧の沼の全15種のうち残り5種。名称・性能・入手条件は未確認。"
+      "detail": "霧の沼の全15種のうち残り4種。名称・性能・入手条件は未確認。"
     },
     {
       "id": "i102",
       "name": "未確認アイテム（霧の沼・3）",
-      "detail": "霧の沼の全15種のうち残り5種。名称・性能・入手条件は未確認。"
+      "detail": "霧の沼の全15種のうち残り4種。名称・性能・入手条件は未確認。"
     },
     {
       "id": "i103",
       "name": "未確認アイテム（霧の沼・4）",
-      "detail": "霧の沼の全15種のうち残り5種。名称・性能・入手条件は未確認。"
-    },
-    {
-      "id": "i104",
-      "name": "未確認アイテム（霧の沼・5）",
-      "detail": "霧の沼の全15種のうち残り5種。名称・性能・入手条件は未確認。"
+      "detail": "霧の沼の全15種のうち残り4種。名称・性能・入手条件は未確認。"
     },
     {
       "id": "i105",
@@ -2351,7 +2421,7 @@ window.CF3 = {
     {
       "id": "i238",
       "name": "ゲロッグローブ",
-      "detail": "入手先は未確認。",
+      "detail": "個別のドロップ条件は未確認。",
       "equipmentVariants": [
         {
           "variant": "通常",
@@ -3166,6 +3236,42 @@ window.CF3 = {
       "name": "銅鉱石",
       "detail": "炉で溶かして銅のかたまりを作るために使用する素材です。",
       "image": "data:image/webp;base64,UklGRrIFAABXRUJQVlA4TKUFAAAvL8ALAAkFbdtIytLdz5/wkYjofxDQCFl1gaoHvASeXxeMIklSnMzF98bpYEZFkSQ1TeaZ8S8RCUojSYqD7e4FjaT/YfzzIan9wA/VCbwjaLqPDdD7aKb2B/Cbff+yQHNHEE217JwvNHRsa1MkOX9EMc2ImZlhBWBrbeMJd6Mjj5mZqZgrIOM3ijIF/jeQGaIc5klxee0JvT6S3EhyJMnMM6v+/8CZWXHUWmeHS7Nt65Ckc98X0bZt2zYm0IPsHoL903aXbUUkv/heTAADvo0JZ4kBEIIA/5VgPYbAsJRN8JExijMAM2ZVZy2NfVnBhSWWl7IEAOObaBiAKdNNfn3Z721+fcG3rp0TRp1tSV5n49nsvtCj53LgAo6e74GUIItgA0yOXpj77/K4lS/jDNqF3JRCLqSJLbrwkBvqs+38nnjqS1s9BMI3YWXg8vxXHnjd6O9fdHlpU1+LG246u3urXSeZL7B9gY0JQ939b8jIeGr6sOttz6Ovp1/9ChUChnAIR4u/7/F8uDr48p03569N57HtLLaWWV5ggdB87KnuiLa16Ux05nf7/K7dk+727mq+i3drCNWjT//HvjO7Wbo52+2Xc+wsNxZYyElEciJwFkKxQAySQARvpry483euqnTN6J0+KqMqhBgQBOU0LcpZWMv6BpsKLrY2yUTFpwQLM8LTTU41CA0praZLpk0yBsLXyeCMmYS888uzko06E4Fxk7LCimmmknSavCirvElaOYKtCZSuxghnua3IUgdUzxnsqitnrDWB7Ue6CgMs6S9tdFRSHOaaVzAqhFbD75dwLhh06xMnDHPGwljuxdqWyuhGtGirKdhm3NBzoOSyxK+Q4dnPEmf+rK2xIz/8aKhpip/W03DqlMG1UjJCs7PsS75bWgIxaVlG+Oi/dj359D9jxqeZ0dS0c9riv//W07J37w9Ks/gMn0w2s9Wio8YaUiRLCPfP+aB3/a1dRYP5AQSSIvRYkg8ZbtzDn+7Ga3hKsJh1QZgw+aYPaVONZKSMIDw8j4BYSdvt9KbRwFHCF8T4nN9f5ktxU9QtJIQIIoypVogXr+KTNNs1sLYA+IzPwzVeXAGnWCFSgWS9mHrPdlMg8LlYYD995tcgqUAeoFOIOFB5k13zPgT4uQSKok1nLiQGIWqLQSZ+iO3HfIwZs0078uKMOhaZTnCRXHEgvywAzow6IiWgEnpktnnQTOBG4iU/WdtwhfDIQEiIs8oRlmSi8wI4ShD9/67apsQFHgUW1bveFIfi6KiwKjPfkRYAFZefx15deORCdAKcOsfVyYIUJRadw65fnBJ4dA5zw7XZg4X+J6Eu47icYCblILoDRbjc3SDcA0CMSzneeKybTTpI9agIO3VR1xUj7Bcw53Fh9l/ck+pBAShExECDIdzEPmMLKRZmeKL+2lWVI8aPLgxtX+Uun/0688zHCEZYvNk3rD0WeLkMDs/mQ+MGRfb4u7nxgcoykPjXsebu2MpcmQ/LK/XJn+Z73+N2hhU9XllPjHWpOdzBgQMHQtowZkavf20gxar70y/a8S5vOcQHGLIsJJowwO5+7Ov+JSV8JcQYZFQ5J8HpGYuTMNIN1Ubq1v+b7+Gux/o5coesOJwqLsjWSXFsM2q45Wy+33vYWu8PGJpVVonBjG8xKV7nmKgpsLW7zoH7uAlHQohCcI6br/NccRZNR9Xl+YSYJV4mkPeGedMurx67YWgQIHSEShjOd9vN3LiE4x+ur3a1C4tCJFUiYC6RKDDpYkvpcNnMv/HkZwEOIOQ0wU3ryrN9/vJ6864fW+mzUU4OC6FCwrDblXztPHZfP5fv/ZddjyMROEInxDigbDTb/zldb/P5fb53M6KpO5MklLLknG652rPX9uxF7DkvOyoAxjyiFAoCA8DwP+GZEC8NAgFg2UbUCXAUS1lHmuLbFgA="
+    },
+    {
+      "id": "r17",
+      "name": "鉄鉱石",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,UklGRo4BAABXRUJQVlA4IIIBAADwCACdASowADAAPi0QhkKhoQ1Wq1QMAWJYgDDK2HgA3gCDGP2mysBLM2QHzT7AH6of7feQHapXwS/OBl3xKpDZEDuk/YUcVpq0O5L/GYQIAAD+/3yAfP/ad/zH/dtez/Idq8E2ugPjQa6vHj/+NQaRU3di/p6v5/i9gXizv2vlifOQZuSLUX+11mw/6/6fzFmkD/Ymv3/9eFIaNR560KnJEtDGD6pZ619cW0QVJPtdAd7X+SjsGFaL+IN3/7c4TCEInwzs9iRppLN33jYtGpLX5/UvqvLH/T03gi1qN/KndVWx/4Ms98f3mQLnE2xVf6ky2Usqzeht/LN73jwbAijpz8mzV8S0tdnB8qIDpe5t1AbNcp+7753WrUj3M8aPH8/8ocRyDv9anQJnUHDdVBKx5Ud9ikdXBf11PdloLjmwePjeWN0E8Fm4/XHcolzl/DvVGbQaZMEOn3vetQXPKaWTid4WP1kofuT+DaB937lsE/ZNudyf0FaLmKTCnpa5hpeyAA=="
+    },
+    {
+      "id": "r18",
+      "name": "きのこ",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,UklGRu4CAABXRUJQVlA4IOICAABwDwCdASowADAAPjEUiEMiISEVWq6oIAMEtABdlFedVlyL+7dQDzAfq7vM39V6wD0APLA9if9r/RqpYv1r8jMohewbd/HZf5bRaePDL9Z1Pmn2AP1S301DFWJTL9q0DXnToQqNRsaDeWhy6WnP0Gf8C4kurFXvm1D5i6uMvs562XqhAAAA/v/+YgVEwWYkf8Pvb9hb/5V1S2lxSl7Gs9bQ8LUxc1BhtCLntRlI3gKddx1XW6/VfbkyDo/F10UJGdTRsPIe+Y57dMTX8wCsN+f3C89/VmmJxQln3muCMVO59BatVODausQjQBJsGmviLMj3nCPZuyQ+7LM1Uzg3+mA857cjxQSJO5CObgM+2aG7K7NveHBBC/9c33/0C3uX44fvuDXSS2qtDqQ6JVUDvc8zEYTInLZo1nOmBsm2R//3eEH4mKNf3nAJ/OqOKj2aAHQZz+aTH3T25u8Zuf4NTZRjhPeP62HvvWrVY355HqRkiOWzB7CbestPjmfFvOzxBguVwBkFfmDA0DWz7wXU8N+F4okuKWFH6JdVmBP7v9yVFTzjDYeayc/wLi6c5ewjJNijljcpPNnPvXnUNvpVmCTjX02umw7z05tKqG6ZuCy+68wZhJC6w9a6Wy4e7VdVOGmOxADgmkQBs/4R35/thU9qI+nurs8KnuW74WEZMYzYD5nJkmq8xzkMEG5s8wF/odm3cHff98uuPnkOPZOCRMpC12/Rn83b8lAtK4B2Ugz/qhbUBVSrAgf6Q/vPK3yyWzT99KxH/wWqTjmNmDDqX2F/sd1j+a5pl/8M/MgOguVDRtz2i2WTAQ92meq5GzVAXLixUc+aXkpm12B7mXUEe2F4h9X32zAhN+yx+73H5ndtDtFWlS15ePMWAEpGvxX4EPajV/3Z7E2NVgewrgDQO3aBt9UtASdk28YaGbuVZJ+N/zKaJfrjjT71dS16JRbLoC6NwAaDhuCooMSxxdDhLkcAAAA="
+    },
+    {
+      "id": "r19",
+      "name": "野菜",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,UklGRmICAABXRUJQVlA4IFYCAAAQDQCdASowADAAPjEWiUMiISERxnwgAwS1AGKDQDiktJu9OHE/SbcBugH7K9YB6AHlnewx+0H7He0a8QT1XOKYsBbAphXiv+dfRY/1PXj9F1qlC5woD9S7Dgbet/aYZX84dBazeVKGarwOO8NA/gJAAAD+/z1Yt3Bw55l+ScuqPDONvbW/l/0kD/2f62ixfuia4j3/jFpKcOwTZszzkKvOphhkccatxzSB9d/eSDN6LkQ2/iFvYpb2cKL5RiUzLNCGJH2JUmyjGTfNtGPfVQ37/M/HkJmlV+3udzn1tqrjlAeoYr0YtVfnEwf/B/eXJIZ9kd/6uT+n/ONCL4QScnlac6YVv7e9/bT3T/x4/3EPKRsP+RS2eX+FIT/MBPVyJE0UcWX+0XErw4lI8Vo3shL05WF/BCcM+Mh9VBRR3C21j0/8+m++qmW6XWxj7t8CJMuKcTa9p6rspHIj+/+20xsbNWEq9kBU35Mq+h+Nvtlo5cEEdN3m8f/RMnmLCNecHMGMAy3DHrENdbEy81ZID+Jf36KHhe3R66bFrn+anNUyzK1f+vhw93fxru9IPb8agJ944udg6Kh8Xcfxtpd/lbqYdXTJjWxokFhc0kAMyeLNZVnWC9y1uSfO3/1zzLt/1AFBLPg7n2Dj0fL8J5/GdjrCXsZlgL52lnmX2V3w1Dv/5+L48tvDeUnm2VOJ4hfha6unkIwiMTRU5BFeHpGY/lxFf3R//XngVDWe5dqicXWzO881RHa4CGL21dylHWZ7h0xrfruIsigpwj9nFrgbyFBy2kHhAAAA"
+    },
+    {
+      "id": "r20",
+      "name": "麦",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,UklGRjoDAABXRUJQVlA4IC4DAABwEACdASowADAAPjEYiUMiIaETlJAgAwS2AFiPf6cTx5uAbYDxOepL5un9V9ED2FvQA/W701f2q+Dn9wfSMpZ6yL98rgZYH08/xWuDRif6707s2j0r7BP63/8TgTf1uVROq1KickuE5sfmgXyTQ54fQ1l+r6tTpBWZtnKt8HXjazALEmtW2VSjvnDaZAD+//6UMbBmVWDjfxR6WrUsbUvz7HrOY3eHmN8MvpYtzXa8nOj/ymeh8Wb+gbardLE6u+hlHF14ujjgpSZroAfH9YWjUuZSkAgvmP8mx1U94qNrIyrwcqpX++JnbnaIFYHTSvfMpIaX9vSlxHuvrxzK5KWeU/Pq4V837pTxt6Wech8VbjtW/oKTbWC1XSj5n0hnMkCrs2w7xO5rMV6eBYKCHN3ytB9vC23yP3P4rYE/KtEddKMfZksknPWY0UDFsVGzpiED9L1ty3X17o2rulCZ0mEjdsSUk6cZac89295kIOYuEQKjEbkumTU/yXU/xyPtRG/iws9GHnCWqbSaFx7mnf8Yw90EdOPzTtSTf9StE4R3A6+WV1MT6TfW/w2i1dLvz9KViP04+EWzM8i7wA+ooR7/tm+08waurSudEh0wFVvz+tanzngNgPSowXRM9Uvonvm30fhecYy0N1kkvrHMtf6fzJ4MyJ39A0KaXSnP2lcJjhrr9v3rNgQEWuDzRiZoRrXNQAPpJfDKASh9Jf+VLuT3vYBX+gPtFoeQxj98lig2rHXgxPCZhXGv2i40v0WbGqkWvWXbCa6jPmOtOc5qSvTQrEDh4+3NplqO7TYF8e7Zt+9omJ4afamdINvU4Z+1zYTBAyB2FoAaxLef3hOvNkd0OCyPGoYXf+t5315SqUsd9o4UmSpjGi5yN3L0Oq6EHko1V1gC71Js/7yEe9m7ZnH5vxFEG72ru300Cft+D/1CciB6bKQfpyaH/g19Pfqjvi20j1/n39qXv/aKVBhnKGA6kdLPeLv4U/kxYo32zMVNPHZMDqFWJ55HN78zy/mgQItvReC+6vEK/Pslw61afcLf6MeltP7CEN65/Bud0TOFJU0WhSzWW3zWPkMAAAAA"
+    },
+    {
+      "id": "r21",
+      "name": "羽根",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,UklGRhwCAABXRUJQVlA4IBACAAAQCwCdASowADAAPjEWiEMiISERxvwgAwSxgGRcreRbbZrB89Yx6u8DeAPzrjvrUFMy8d30v7An6pdXb0K3ATJnR/yD9ovNyg+/w5zOVqL4mV2P1bSiEXMaZHyVpL5Qvo3gAP7/PVjvp1o7ztHh3fhc8HmnEaG2N/3/cP+20Lf5v9POGi3AB2nyFJFk6t8MVItZR+EE/vPVATzT5w749E425U54VayD8791yNSFeRBhNP2No0JSTqLNe5Mhu+w/Gv9bfR4RRTt7KFeeT/e8n7ZTZQGYkWdaI/kF4f+DXdHAMbot98AduFtEngFjy5OJLWQxLofFRNVpKNW9ApdmpVFBpxzRyxfrPzV3ZdOfUHtZ2/xyptmjI/58/uB37kfRlohe+QcjPhn3D5QbiusyviDTRgNwp/9j76UUQ5uXaSc3N4BLzuamBPc8E21fy2pyImn4HyBC7javUIESwkbryRxnLq2XMSO/9w22I+X8NP4NI2SW8AfwugQYI6I9NN88Gl27anK3CL7rL4JXk7gQ6ftL6MMw2K2hhmhPZBFCePOWUCusaqpTclWP82cLPh2JyGakryNLautAw7X6H4YPbFEiA3EP6ljbv9hlCy/V2JOcEkNJRhNdmf9ecT2hB0zb4E4XEnrZ8AFo1aZ7FoCK4l/IXkQu96cT1bX3Q6PsM/aklbIQr3AI4lB2w+ni/CYAAAA="
+    },
+    {
+      "id": "r22",
+      "name": "羊毛",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,UklGRhgCAABXRUJQVlA4IAwCAAAwDQCdASowADAAPjEShkKiIQ40kwAQAYJZwDOyaAWoBp1ul3J4Pc84h8M1AO/4DWEv7l5/uej6O/W74BP4t/Tf9HwKpo2La5j0i+cuJSfkWZDPziJ00Kyke9PncpCoeoByjpA5FruuAXIWG6wWm+wahQAA/v/iaVhcrsXcPO/qrbZ0V/Zm3na1ZtYjJd82c4i96DX9sPvzlZBvJ8pGFjHtdcooIW26OW753MQOvcc3hf9Mj9X1+DhQlSkJr+jVszJn8cg7jsGwd0GiCGM7F8DPzFeY50yPZ3mklWEPLWpt5A+bBa31YvFoQQz46c5FAwFRByKUJPJ7Ldza+rkUpYNK8UEjBlrO68w5RLA9TfPDW0LVl1hJtvIV4junHwcpQDwGH6C0nKNX6geKuB3jkBNc0W/KPYBBzhwqG2cnf+ai4EfjYAOFqYQUfOnOl/g6Ndvt72FrJnUoP575yZ/hD7H0k8T01Iek6jiQYSECObvAikPHjOrykJwEYJsAF0/58PaEjiM6aBUhngxcJuUR+FY0/1yZ/7tSCP2jyrYdu8hTnmgeXyfbjclu/6Tng3WG6SSj+cDWFv5fGd1Rf/Iqq37ip0+46PNeWBtaehf1whkqYTLQv/Yt2TxPSl5XY9eTb370ofkk/8yqf+8iBjw2OWz0g3/UTC8ESxQpv//OC8iM/bijJBcVTx3gJglgAA=="
     }
   ]
 };
