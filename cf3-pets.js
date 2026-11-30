@@ -1,12 +1,46 @@
-/* Lv1 in-game screenshot observations; unknown species names are provisional. */
+/* In-game observations; evolved forms retain observed level. */
 window.CF3.pets = [
+  {
+    "id": "p18",
+    "name": "ぽよ",
+    "level": 1,
+    "strength": 3,
+    "limitLevel": null,
+    "battle": "杖",
+    "evolution": true,
+    "evolutionLevel": 15,
+    "evolutionTo": "p19"
+  },
+  {
+    "id": "p19",
+    "name": "でかぽよ",
+    "level": 15,
+    "strength": 7,
+    "limitLevel": null,
+    "battle": "杖",
+    "skill": "ぬしに強い",
+    "fusion": true,
+    "evolutionFrom": "p18"
+  },
+  {
+    "id": "p20",
+    "name": "ビー",
+    "level": 1,
+    "strength": 30,
+    "limitLevel": 3,
+    "battle": "剣",
+    "evolution": true,
+    "fusion": true
+  },
   {
     "id": "p01",
     "name": "ももぽよ",
     "level": 1,
     "strength": 4,
     "limitLevel": 3,
-    "image": "data:image/webp;base64,UklGRhIFAABXRUJQVlA4IAYFAABQIQCdASpqAGoAPkkgjEQioiEW2k2QKASEoAx2R8FAjBPgByNwn5lf2Z9Wb0sbyL6FfS2krL8vM4VFp/wPjK1Ptr5ws6d2fuxnq/pWa6yc9SNwHkcCD4mEmQ+vgwq1nkthF2VdalSjHuT3Qhqep4eoEntpxNmL2ptqegmmAokMNs9KV2RZOrlEEk1f94Mf2RxEgVt52r8Vk7gOAeZqMSwMQDeVT9DmudwVCFNme/riSjYoXWEvWhUjm9cA3E4fagqaXm0+ogXBu0dKiIXNRNzPl+aRzV4FcvrD/4joZy3sU0C2bLoaW2VZmBdaLbJSzFGnYVpu1ulM+fnIm/3PC3RBVb13OHEWzeiIOlAeqSp9KpKZkAD+/lXRSsvLTiAusxIWPTcFepMMl58fXDgsSlsxC9JQ4KW20XigU0G/b4bAK6XwPflFwAc/JXrd3/q7A9AWE1/21M/WD/oPaS9tHdtiLlQqf3J9umpyTpG/nkjNh6HP6IxAvtgen8op//20EbW2eRzh3Wy2U7JwFe44CMe1CX9c65ZOn4kbFoqtiXiqYOIpYHjva+KJdE4Shd9pvtPBUiVvlGkJTOnbpc3rgv5waCTovWHa8aI3zF/bIVtnbzYxN/d7C50Wo3USLtRjvZhljJXUB5ZwGwuz4BLIuh73fESXsgakZtUSIJMwvYvfG9nwoUSLdYXXRqhihRXYJgE31djLaSKc7dFXUkdKSvyFJHbf2adlyYhZi9F/UrlKLPI/OEL2UYIwHxkVkJlfaiZEL/02qdIq0MjKgz469xig7gSkS1zkz+8u7KiY/zv52qjvI84AHPJRVtFDz9i4lPoHeVUdlH41SlgzmDYe0JG5K0lRJ75crboXFXf8Ljwis88hGvDYc0lwb1Vny0g0BfwSuJoWN2vf0qaWrVwEYAQ02anMMGilP1zTY/PNSygbPy8f12pNnSORqFoZOpFwjVgtEiiBkKepspAhDJ95o9f2ygHTHewEve1eZbjndsMRVxtOiykeh2+8eeqLGWb3F0aP9d//ivyl5nB6Jh//uIyp3w1pkAjjXJ99qnnH2+9r+CujLcnvrYmS+bHqXILTZNw7pdBVj2ca88i+q/IT+ep2v65+xgboaXElrUOZxN4GEw13mniPR0+dX2y75/m6F82Iy5DM6rLTOYFWTsJH+IcKKcNDThEbHjRL/Hje/tbrtrvF2jetOtSqO959s3UIuZAt4kelUferKF3zIVm/EclppbYDwj5sRSqN5i7mf0n2qoyScWZATjleJP0G+bfhmoNFk4Ym6MXTgtjrPL0HeXdiLkWTLMXpptrAut53Th+KnjbgDR6wlMh9nng3h8Ck5PphB5KhlQumzH5UOXe6qhVC7BLQ8K+LqLeXZ75GayBl254O9vvx1l5w1TwI7nmfsr25bTSoyB4Bpbmqg2jyy+p/xObhZsBNMPzByfEb8E8+DSEl9RsxnHHH+4H3UsIqxu6VGV/I4RTponrNncf7kU+t2IpLfKrq1dhMJdqTz1S6TiyHugbEe8pp5mr6eUuwN7hUMzUziCPtLruj5LAiF+ox+3Ry2CJgJoKnKisPhsAGX8nbbMzlpwms4unAl6t2nOm+O0LdFtRr+axuNosuki9HHdBlL78ur0qofK/ye1z71D7u+hIoZzHBMPacti7AMEwAmCCUkVV8W7o1RRXzen80Tp/DAAD/tlmyLlOOxJMuMjjQAAAAAA=="
+    "image": "data:image/webp;base64,UklGRhIFAABXRUJQVlA4IAYFAABQIQCdASpqAGoAPkkgjEQioiEW2k2QKASEoAx2R8FAjBPgByNwn5lf2Z9Wb0sbyL6FfS2krL8vM4VFp/wPjK1Ptr5ws6d2fuxnq/pWa6yc9SNwHkcCD4mEmQ+vgwq1nkthF2VdalSjHuT3Qhqep4eoEntpxNmL2ptqegmmAokMNs9KV2RZOrlEEk1f94Mf2RxEgVt52r8Vk7gOAeZqMSwMQDeVT9DmudwVCFNme/riSjYoXWEvWhUjm9cA3E4fagqaXm0+ogXBu0dKiIXNRNzPl+aRzV4FcvrD/4joZy3sU0C2bLoaW2VZmBdaLbJSzFGnYVpu1ulM+fnIm/3PC3RBVb13OHEWzeiIOlAeqSp9KpKZkAD+/lXRSsvLTiAusxIWPTcFepMMl58fXDgsSlsxC9JQ4KW20XigU0G/b4bAK6XwPflFwAc/JXrd3/q7A9AWE1/21M/WD/oPaS9tHdtiLlQqf3J9umpyTpG/nkjNh6HP6IxAvtgen8op//20EbW2eRzh3Wy2U7JwFe44CMe1CX9c65ZOn4kbFoqtiXiqYOIpYHjva+KJdE4Shd9pvtPBUiVvlGkJTOnbpc3rgv5waCTovWHa8aI3zF/bIVtnbzYxN/d7C50Wo3USLtRjvZhljJXUB5ZwGwuz4BLIuh73fESXsgakZtUSIJMwvYvfG9nwoUSLdYXXRqhihRXYJgE31djLaSKc7dFXUkdKSvyFJHbf2adlyYhZi9F/UrlKLPI/OEL2UYIwHxkVkJlfaiZEL/02qdIq0MjKgz469xig7gSkS1zkz+8u7KiY/zv52qjvI84AHPJRVtFDz9i4lPoHeVUdlH41SlgzmDYe0JG5K0lRJ75crboXFXf8Ljwis88hGvDYc0lwb1Vny0g0BfwSuJoWN2vf0qaWrVwEYAQ02anMMGilP1zTY/PNSygbPy8f12pNnSORqFoZOpFwjVgtEiiBkKepspAhDJ95o9f2ygHTHewEve1eZbjndsMRVxtOiykeh2+8eeqLGWb3F0aP9d//ivyl5nB6Jh//uIyp3w1pkAjjXJ99qnnH2+9r+CujLcnvrYmS+bHqXILTZNw7pdBVj2ca88i+q/IT+ep2v65+xgboaXElrUOZxN4GEw13mniPR0+dX2y75/m6F82Iy5DM6rLTOYFWTsJH+IcKKcNDThEbHjRL/Hje/tbrtrvF2jetOtSqO959s3UIuZAt4kelUferKF3zIVm/EclppbYDwj5sRSqN5i7mf0n2qoyScWZATjleJP0G+bfhmoNFk4Ym6MXTgtjrPL0HeXdiLkWTLMXpptrAut53Th+KnjbgDR6wlMh9nng3h8Ck5PphB5KhlQumzH5UOXe6qhVC7BLQ8K+LqLeXZ75GayBl254O9vvx1l5w1TwI7nmfsr25bTSoyB4Bpbmqg2jyy+p/xObhZsBNMPzByfEb8E8+DSEl9RsxnHHH+4H3UsIqxu6VGV/I4RTponrNncf7kU+t2IpLfKrq1dhMJdqTz1S6TiyHugbEe8pp5mr6eUuwN7hUMzUziCPtLruj5LAiF+ox+3Ry2CJgJoKnKisPhsAGX8nbbMzlpwms4unAl6t2nOm+O0LdFtRr+axuNosuki9HHdBlL78ur0qofK/ye1z71D7u+hIoZzHBMPacti7AMEwAmCCUkVV8W7o1RRXzen80Tp/DAAD/tlmyLlOOxJMuMjjQAAAAAA==",
+    "battle": "杖",
+    "evolution": true
   },
   {
     "id": "p14",
