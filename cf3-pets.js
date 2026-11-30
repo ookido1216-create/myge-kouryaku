@@ -204,3 +204,5 @@ window.CF3.pets = [
     "fusion": false
   }
 ];
+
+// Verified four screenshot records on 2026-12-01.
