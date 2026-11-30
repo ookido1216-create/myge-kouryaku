@@ -23,6 +23,47 @@ window.CF3 = {
         "i13",
         "i14",
         "i15"
+      ],
+      "materials": [
+        "r8",
+        "r3",
+        "r2",
+        "r1",
+        "r9",
+        "r10"
+      ],
+      "runRecords": [
+        {
+          "rounds": 10,
+          "battles": 50,
+          "experience": 84,
+          "drops": [
+            {
+              "id": "r8",
+              "count": 10
+            },
+            {
+              "id": "r3",
+              "count": 16
+            },
+            {
+              "id": "r2",
+              "count": 9
+            },
+            {
+              "id": "r1",
+              "count": 13
+            },
+            {
+              "id": "r9",
+              "count": 4
+            },
+            {
+              "id": "r10",
+              "count": 2
+            }
+          ]
+        }
       ]
     },
     {
@@ -2377,6 +2418,24 @@ window.CF3 = {
         "f4"
       ],
       "image": "data:image/webp;base64,UklGRlQBAABXRUJQVlA4TEgBAAAvI8AIAC/iKJJkqcoa8G8CZdxQwGn7iwmFbds2zPj/4dEyiCTJyc58Ahf4N4ChqIKb/zocc9368AqQAACkoAAAkAgAAiMikC4FgQQF+Zoo6UAwhmAxBWMAQboETQIkQLoE+gNRhpQIgGi1i4Zorvd7xR6nMz4KWLLtppGamYeZmZl5Zv+LakutDH/qPUX0fwJyP+3rwnuG8NTkR3vQN/Y2J1PvjeuXZ+O4xrvQuXt6NH6iS62Lh3tjP29JzdPbG2OwITWOri6NwxX13dPjE5IgCSrBs526YvNgbx/YA/aH97Cf3Ns/dEVtfXvLmFETpqtrG+vGziqEysraqjG9IsyUF5eXRl5eGl4mZoTS1PzsiHMkGaRPlaTi2AQ5DgKEmqCHlO/2zJGXCo2mOQqKWlQYIhkMpYZFc6qy/DeZzCZSbwszGeIt9YMC"
+    },
+    {
+      "id": "r8",
+      "name": "ねばねば",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,UklGRvYEAABXRUJQVlA4TOoEAAAvL8ALAE0gattGStLfjT/hIxHR/2DHZjB9gB5wG1y/FgKBJH/KXZYYEDaRJKsaIw8ijJ5/NUwfBFDQ/wQxmgwgaxQCID4mbwDw8k9ygUkBKpvaBRpK0/6nkZy/3G4Y5tndMOOdbvR9U/kOqVxzWmZmam6jDm3SVu39NyCHrPKGoRVYXoWZMyXZtm3TduZa+xrtObZt1FJSSd+RlFNTMV+QD8gXoGjXnm3b3O9w78k2tq0oB3BfS7F1O7ADu8DM0CFSYwI44PJLBJCIkZeA5IqRAcANLcHUVQD4iQsxmpPloZfV8Vpw3msmuu/5O5jRaDJ92vxVsxdMHjN1GBhIEVehTuccoe4HodWILMBSYCYCFYIHpZU1dtrcXfvIUVAyKynRs17/zH3rrhV3J5Yj86Fpq6GsDJZBFCQGG1rzWsu6MQeOTdu95RjAEGWjEXp7Or36zivPPbFjOTSdmMijgiCDvBEJKSnhbOuvaU47O2Z2ghVorjsauSiQcUhnJ/Um1SPT3n0Vm2tNFrAsjEZcSChD6gNy3MS9tRYLxgLWtnMT3gQHmYEf6+9yYvXIOMwbC7V+phQkAAMJGJiaM6+mxYTH6LvQIeAqjdZMKVTUJEyEaA3FYIgMYqWRtIqW2daUUxN/VJUllEwmUS+YaMCEZFSJ8S1BQBGkDQNBKLBoh+0EwAUvOEdGJoJaOCQocdUAHK8oBgKp79xxxIZLxYqX9Zp1BzKJaW6Y2K9X0qceFHeKIl0x3Ic2DdSFedtShhtxEtjewiloGhdgYzjdxnDRhQtUX7V7WxMY5TEc0NxyqFmz7AxcLzaKokhXRLpwEaYXtKzdgPcTHLDaa6asSfgsBKWRvQUzYjKw9bvmOqMjiJhaObiBpSbp8w0INQ0xmejMO9IP0RzUcTq7bWpBlRzQYlDWaSx2vB+YiPgTR2NOoGHpzyCWyIMK1GMXZ5QYliaAC4FKwiKfSDESA9fjZDuDdeRFcIW+OhepWczx4W8I/i2kr8OAjiCCR61UJRUqTzAQFggVOjIC4J7vIcixExC98u21q4glxbI0pDD8BPN+TLVofJ+/V6CEIbfVnxFMoFFr/oLimsyFKW0XRBmiasn8eUUIEJ+HYrzWh6Mh/InNd9xynKqSwoyvFg4ziDTy/nvmrurQOJAj7O8rD5xH06KYCp2xWvfe9xnzKkoK+smD8Yr7L6Nhmokh/Ckfe2b8oHPLaqAE8YwuPPPIh7REkYiQzFh546/BbK5JIP56ODMzsWrfuuMeriGWCxydtu/TvqLLAFZWVrJSK/6urVb5Zx4HpQ/9Ovqrty1Bl1rrrK71U/tDZ0FJJJTGC8rptrMCzKR3s8vdFCs4CTBIzAGt2dyZu5QuyzKbD1yPZ738FhghtWcfNyg+BP7LRjPlJDzx4itv/yTTwS509ZrVAt+9ocb3ZRoOTJSDVK3OCy9ZAj8hy1p5XL66sWJf1MEWqpQJFEnQX7twz03Pv0CC/uMesp2BR43ZqgudmFMD22CCkR4y73P1t1vmqHqtzbfddxuBVMhWAVvUto/2fXG2W3cJF1dsWAfyIMcv+N/2Zgseeezpx6b2AAyyNjnQ33Kq1+lep7qd7NSe5VshmYpRNxZhS8aS2gz33QQNseQxA/imv8G1QkcTMGFTA+oEYGQEQRPhKmJljqu4FGUuI8z7uAwD"
+    },
+    {
+      "id": "r9",
+      "name": "木の実",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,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"
+    },
+    {
+      "id": "r10",
+      "name": "きらめくねばねば",
+      "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+      "image": "data:image/webp;base64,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"
     }
   ]
 };
