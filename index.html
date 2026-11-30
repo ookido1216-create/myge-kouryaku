@@ -35,14 +35,15 @@ footer .site-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18
   <section class="hero">
     <div class="eyebrow">GAME攻略図鑑</div>
     <h1>ゲームの攻略情報を、見つけやすく。</h1>
-    <p>ステージ攻略、魔物図鑑、装備・素材、施設や初心者ガイドをまとめた非公式攻略サイトです。</p>
-    <div class="game"><div class="eyebrow" style="color:#cbd8ff">攻略情報 第1弾</div><h2>チビファンタジー3</h2><p>ステージ・魔物・装備・素材・施設の攻略情報を掲載中</p></div>
+    <p>ステージ攻略、魔物・ペット図鑑、装備・素材、施設や初心者ガイドをまとめた非公式攻略サイトです。</p>
+    <div class="game"><div class="eyebrow" style="color:#cbd8ff">攻略情報 第1弾</div><h2>チビファンタジー3</h2><p>ステージ・魔物・ペット・装備・素材・施設の攻略情報を掲載中</p></div>
     <div class="notice">実際のプレイで確認できた情報を中心に掲載し、随時更新しています。攻略情報や数値に未確認の部分がある場合は、その旨を明記しています。</div>
   </section>
   <h2 class="section-title">チビファンタジー3 攻略メニュー</h2>
   <section class="cards" id="cards">
 <a class="card" href="cf3.html#stages" data-terms="ステージ マップ そよ風の花野"><span class="emoji">🗺️</span><strong>ステージ攻略</strong><small>出現魔物・入手アイテム</small></a>
-    <a class="card" href="cf3.html#monsters" data-terms="ペット 仲間 図鑑"><span class="emoji">🐾</span><strong>モンスター・ペット図鑑</strong><small>仲間の情報・入手方法</small></a>
+    <a class="card" href="cf3.html#monsters" data-terms="魔物 モンスター 図鑑"><span class="emoji">👾</span><strong>魔物図鑑</strong><small>魔物の属性・弱点など</small></a>
+    <a class="card" href="cf3.html#pets" data-terms="ペット 仲間 図鑑 初期 強さ 制限Lv"><span class="emoji">🐾</span><strong>ペット図鑑</strong><small>Lv1の強さ・制限Lv</small></a>
     <a class="card" href="cf3.html#facility" data-terms="施設 建築 建設"><span class="emoji">🏠</span><strong>施設・建築攻略</strong><small>建設条件・施設の効果</small></a>
     <a class="card" href="cf3.html#items" data-terms="アイテム 道具"><span class="emoji">🎒</span><strong>アイテム図鑑</strong><small>用途・入手方法</small></a>
     <a class="card" href="cf3.html#items" data-terms="装備 武器 防具"><span class="emoji">⚔️</span><strong>装備・武器</strong><small>性能・入手方法</small></a>
@@ -54,9 +55,10 @@ footer .site-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18
 </main>
 <footer><nav class="site-links" aria-label="サイト案内"><a href="/">トップ</a><a href="/about">サイトについて</a><a href="/privacy">プライバシーポリシー</a><a href="/contact">お問い合わせ</a></nav><p>© マイゲ攻略（非公式攻略サイト）</p></footer>
 <script src="cf3-data.js"></script>
+<script src="cf3-pets.js"></script>
 <script>
 const form=document.getElementById('searchForm'),input=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],results=document.getElementById('results');
-form.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim().toLowerCase();let count=0;cards.forEach(c=>{const hay=(c.innerText+' '+c.dataset.terms).toLowerCase();const ok=!q||hay.includes(q);c.style.display=ok?'block':'none';if(ok)count++});if(q && window.CF3){const matches=Object.values(CF3).flat().filter(x=>x.name.includes(input.value.trim()));if(matches.length){results.replaceChildren(...matches.map(x=>{const a=document.createElement('a');a.className='card';a.href='cf3.html#'+x.id;a.textContent=x.name;return a}));return;}}results.innerHTML=q?`<div class="result"><b>検索結果：${count}件</b><span>項目名やカテゴリ名で検索できます。関連情報は各攻略ページをご確認ください。</span></div>`:'';});
+form.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim().toLowerCase();let count=0;cards.forEach(c=>{const hay=(c.innerText+' '+c.dataset.terms).toLowerCase();const ok=!q||hay.includes(q);c.style.display=ok?'block':'none';if(ok)count++});if(q && window.CF3){const matches=Object.values(CF3).flat().filter(x=>x.name.includes(input.value.trim())||(x.displayName||"").includes(input.value.trim()));if(matches.length){results.replaceChildren(...matches.map(x=>{const a=document.createElement('a');a.className='card';a.href='cf3.html#'+x.id;a.textContent=x.name;return a}));return;}}results.innerHTML=q?`<div class="result"><b>検索結果：${count}件</b><span>項目名やカテゴリ名で検索できます。関連情報は各攻略ページをご確認ください。</span></div>`:'';});
 </script>
 </body>
 </html>
