@@ -83,14 +83,6 @@ window.CF3.pets = [
     "image": "data:image/webp;base64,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"
   },
   {
-    "id": "p03",
-    "name": "ばくだんぶた",
-    "level": 1,
-    "strength": 133,
-    "limitLevel": 55,
-    "image": "data:image/webp;base64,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"
-  },
-  {
     "id": "p16",
     "name": "アカオニ",
     "level": 1,
@@ -202,7 +194,166 @@ window.CF3.pets = [
     "battle": "剣",
     "evolution": true,
     "fusion": false
+  },
+  {
+    "id": "p25",
+    "name": "しずくん",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p26",
+    "name": "はっぱねずみ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p27",
+    "name": "はっぱっぱ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p28",
+    "name": "かっぱっぱ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p29",
+    "name": "みどりうなぎ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p30",
+    "name": "みずへび",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p31",
+    "name": "もりふくろう",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p32",
+    "name": "おおがえる",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p33",
+    "name": "みどりじか",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p34",
+    "name": "みかんぼう",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p35",
+    "name": "かぼくま",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p03",
+    "name": "ばくだんぶた",
+    "level": 1,
+    "strength": 133,
+    "limitLevel": 55,
+    "image": "data:image/webp;base64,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",
+    "gachaExclusive": true
+  },
+  {
+    "id": "p36",
+    "name": "ゆめばく",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p37",
+    "name": "ねこおばけ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p38",
+    "name": "ねむりがめ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p39",
+    "name": "はなようせい",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p40",
+    "name": "こどもりゅう",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p41",
+    "name": "すなぎつね",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p42",
+    "name": "こおりおおかみ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+  },
+  {
+    "id": "p43",
+    "name": "はねくま",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
   }
 ];
-
-// Verified four screenshot records on 2026-12-01.
