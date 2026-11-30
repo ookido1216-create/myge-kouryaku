@@ -163,7 +163,7 @@ function renderPet(p){
 
 function renderContent(){root.replaceChildren();const key=location.hash.slice(1)||'stages';if(key==='beginner'){renderBeginner();return;}if(key==='pets'){renderPets();return;}if(key==='items'||key==='equipment'){
  root.append(el('h1',key==='items'?'アイテム図鑑':'装備図鑑'));
- const equip=x=>Boolean((x.equipmentVariants||[]).length||x.gachaLevel||x.costumeGachaLevel);
+ const equip=x=>Boolean((x.equipmentVariants||[]).length||x.gachaLevel||x.costumeGachaLevel)||(!['笹舟','ぷにぷに花畑の地図'].includes(x.name)&&!(d.materials||[]).some(m=>m.name===x.name)&&!(x.limited===true||x.category==='限定アイテム')&&!(x.observedRecipe||/回復|薬|ポーション/.test(x.category||'')||/回復薬|ポーション/.test(x.name)));
  const gacha=x=>Boolean(x.gachaLevel||x.costumeGachaLevel);
  const section=(name,items)=>{const b=el('section','','entry');b.append(el('h2',name),items.length?links(items):el('p','確認でき次第追加します。'));root.append(b);};
  if(key==='equipment'){section('通常装備',d.items.filter(x=>equip(x)&&!gacha(x)));const b=el('section','','entry');b.append(el('h2','ガチャ限定装備'));costumeGachaInfo(b);root.append(b);}
