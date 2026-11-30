@@ -171,7 +171,16 @@ window.CF3 = {
         "i56",
         "i57",
         "i58"
-      ]
+      ],
+      "materials": [
+        "r5",
+        "r14",
+        "r3",
+        "r16",
+        "r6",
+        "r12"
+      ],
+      "experiencePerRun": 119.8
     },
     {
       "id": "s6",
