@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#17233b">
 <title>マイゲ攻略｜ゲーム攻略図鑑</title>
+<meta name="description" content="チビファンタジー3のステージ攻略、魔物図鑑、アイテム・素材、施設、初心者ガイドを実際のプレイ情報からまとめる非公式攻略サイト。">
 <style>
 :root{--navy:#17233b;--blue:#4169e1;--bg:#f4f6fb;--ink:#20283a;--muted:#667085;--line:#e4e8f0}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.65}
@@ -18,6 +19,8 @@ main{max-width:980px;margin:22px auto;padding:0 15px}.hero{background:white;bord
 .results{margin-top:14px}.result{background:white;border:1px solid var(--line);padding:12px;border-radius:10px;margin:8px 0}.result b{display:block}.result span{font-size:13px;color:var(--muted)}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:30px 15px}
 @media(min-width:650px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}header{padding:28px 22px 32px}.brand{font-size:32px}}
+
+footer .site-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:0 0 12px}footer .site-links a{color:#3559c5;padding:5px 0;font-size:14px;text-decoration:underline;text-underline-offset:3px}footer p{margin:0}.policy{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;overflow-wrap:anywhere}.policy h1{font-size:24px;margin:0 0 12px}.policy h2{font-size:18px;margin:26px 0 8px}.policy p,.policy li{font-size:15px}.policy a{color:#3559c5}.policy ul,.policy ol{padding-left:1.5em}.policy .action{display:inline-block;background:#4169e1;color:#fff;border-radius:10px;padding:12px 16px;text-decoration:none;font-weight:700}.policy .muted{color:var(--muted);font-size:13px}.brand a{color:white;text-decoration:none}a:focus-visible{outline:3px solid #7190ff;outline-offset:3px}
 </style>
 </head>
 <body>
@@ -30,15 +33,14 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:30px 15px}
   <section class="hero">
     <div class="eyebrow">GAME攻略図鑑</div>
     <h1>ゲームの攻略情報を、見つけやすく。</h1>
-    <p>図鑑・進化条件・施設・アイテムなど、知りたい情報をまとめていく攻略サイトです。</p>
-    <div class="game"><div class="eyebrow" style="color:#cbd8ff">攻略情報 第1弾</div><h2>チビファンタジー3</h2><p>ペット・進化・施設・アイテムの情報を順次掲載予定</p></div>
-    <div class="notice">※現在はサイトの試作版です。ゲーム内で確認できていない情報は掲載せず、検証できた内容から追加していきます。</div>
+    <p>ステージ攻略、魔物図鑑、装備・素材、施設や初心者ガイドをまとめた非公式攻略サイトです。</p>
+    <div class="game"><div class="eyebrow" style="color:#cbd8ff">攻略情報 第1弾</div><h2>チビファンタジー3</h2><p>ステージ・魔物・装備・素材・施設の攻略情報を掲載中</p></div>
+    <div class="notice">実際のプレイで確認できた情報を中心に掲載し、随時更新しています。攻略情報や数値に未確認の部分がある場合は、その旨を明記しています。</div>
   </section>
   <h2 class="section-title">チビファンタジー3 攻略メニュー</h2>
   <section class="cards" id="cards">
 <a class="card" href="cf3.html#stages" data-terms="ステージ マップ そよ風の花野"><span class="emoji">🗺️</span><strong>ステージ攻略</strong><small>出現魔物・入手アイテム</small></a>
     <a class="card" href="cf3.html#monsters" data-terms="ペット 仲間 図鑑"><span class="emoji">🐾</span><strong>モンスター・ペット図鑑</strong><small>仲間の情報・入手方法</small></a>
-    <a class="card" href="cf3.html#evolve" data-terms="進化 レベル 条件"><span class="emoji">✨</span><strong>進化一覧</strong><small>進化条件・必要レベル</small></a>
     <a class="card" href="cf3.html#facility" data-terms="施設 建築 建設"><span class="emoji">🏠</span><strong>施設・建築攻略</strong><small>建設条件・施設の効果</small></a>
     <a class="card" href="cf3.html#items" data-terms="アイテム 道具"><span class="emoji">🎒</span><strong>アイテム図鑑</strong><small>用途・入手方法</small></a>
     <a class="card" href="cf3.html#items" data-terms="装備 武器 防具"><span class="emoji">⚔️</span><strong>装備・武器</strong><small>性能・入手方法</small></a>
@@ -48,11 +50,11 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:30px 15px}
   <h2 class="section-title">情報の追加について</h2>
   <p style="font-size:14px;color:#667085;padding:0 3px">攻略情報は、ゲーム内での確認や信頼できる情報源との照合を行い、条件・数値・例外もできるだけ正確に整理します。</p>
 </main>
-<footer>© マイゲ攻略（非公式攻略サイト）</footer>
+<footer><nav class="site-links" aria-label="サイト案内"><a href="/">トップ</a><a href="/about">サイトについて</a><a href="/privacy">プライバシーポリシー</a><a href="/contact">お問い合わせ</a></nav><p>© マイゲ攻略（非公式攻略サイト）</p></footer>
 <script src="cf3-data.js"></script>
 <script>
 const form=document.getElementById('searchForm'),input=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],results=document.getElementById('results');
-form.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim().toLowerCase();let count=0;cards.forEach(c=>{const hay=(c.innerText+' '+c.dataset.terms).toLowerCase();const ok=!q||hay.includes(q);c.style.display=ok?'block':'none';if(ok)count++});if(q && window.CF3){const matches=Object.values(CF3).flat().filter(x=>x.name.includes(input.value.trim()));if(matches.length){results.replaceChildren(...matches.map(x=>{const a=document.createElement('a');a.className='card';a.href='cf3.html#'+x.id;a.textContent=x.name;return a}));return;}}results.innerHTML=q?`<div class="result"><b>検索結果：${count}件</b><span>項目名やカテゴリ名で検索できます。詳細データは順次追加予定です。</span></div>`:'';});
+form.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim().toLowerCase();let count=0;cards.forEach(c=>{const hay=(c.innerText+' '+c.dataset.terms).toLowerCase();const ok=!q||hay.includes(q);c.style.display=ok?'block':'none';if(ok)count++});if(q && window.CF3){const matches=Object.values(CF3).flat().filter(x=>x.name.includes(input.value.trim()));if(matches.length){results.replaceChildren(...matches.map(x=>{const a=document.createElement('a');a.className='card';a.href='cf3.html#'+x.id;a.textContent=x.name;return a}));return;}}results.innerHTML=q?`<div class="result"><b>検索結果：${count}件</b><span>項目名やカテゴリ名で検索できます。関連情報は各攻略ページをご確認ください。</span></div>`:'';});
 </script>
 </body>
 </html>
