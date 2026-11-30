@@ -59,7 +59,25 @@ window.CF3 = {
         "r1",
         "r10"
       ],
-      "experiencePerRun": 42.2
+      "experiencePerRun": 42.2,
+      "unlock": {
+        "facilityName": "作業台",
+        "itemName": "ぷにぷに花畑の地図",
+        "materials": [
+          {
+            "id": "r10",
+            "count": 1
+          },
+          {
+            "id": "r9",
+            "count": 5
+          },
+          {
+            "id": "r2",
+            "count": 3
+          }
+        ]
+      }
     },
     {
       "id": "s3",
