@@ -310,7 +310,9 @@ const fishingBait=[
 function renderFishingTackle(parent){
  parent.append(el('h2','道具'));
  const rods=el('details','','stage-item-list');
- rods.append(el('summary','竿'),el('p','竿は作ると使えるようになります。'));
+ rods.append(el('summary','竿'),el('p','竿は作ると使えるようになります。'),
+  el('p','霧の湖では、キンブナとギンブナは枝の竿で釣れます。マゴイとニジマスには竹の竿以上が必要です。'),
+  el('p','湖と名前の付くほかの釣り場にも竹の竿以上が必要な魚がいる可能性があります。氷穴の湖の魚ごとの条件は未確認です。'));
  for(const [name,description] of fishingRods){
   rods.append(el('h3',name),el('p',description));
  }
@@ -346,7 +348,7 @@ const fishingSpots=[
   ['ドロブナ','朝昼夕夜'],['ヌマエビ','朝昼夕夜'],['タナゴ','朝昼夕夜'],['アサモヤメダカ','朝']
  ]],
  ['霧の湖',[
-  ['キンブナ','朝昼夕夜'],['ギンブナ','朝昼夕夜'],['マゴイ','朝昼夕'],['ニジマス','朝']
+  ['キンブナ','朝昼夕夜'],['ギンブナ','朝昼夕夜'],['マゴイ','朝昼夕',false,'竹の竿以上'],['ニジマス','朝',false,'竹の竿以上']
  ]],
  ['氷穴の湖',[
   ['コオリハゼ','朝昼夕'],['ユキワカサギ','朝昼夕夜'],['シロマス','朝昼夜']
@@ -392,7 +394,7 @@ function renderFishingGuide(parent){
   const group=el('details','','stage-item-list');
   group.append(el('summary',spot+'（'+fish.length+'種類）'));
   const table=el('table','','facility-table');
-  for(const [name,times,rare] of fish){
+  for(const [name,times,rare,requiredRod] of fish){
    const row=el('tr');
    const title=el('th');
    title.scope='row';
@@ -406,6 +408,7 @@ function renderFishingGuide(parent){
    const amount=cooked.fishRecovery;
    recovery.append(link(cooked,cooked.name+(amount?'（体力＋'+amount+'）':'（回復量未確認）')));
    title.append(recovery);
+   if(requiredRod)title.append(el('small','必要な竿：'+requiredRod));
    const icons=el('td');
    icons.setAttribute('aria-label',Array.from(times).join('・'));
    for(const [time,emoji] of fishingTimes){
