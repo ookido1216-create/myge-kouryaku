@@ -165,6 +165,11 @@ function renderBeginner(){
  const farm=card('3. 序盤の3ステージを周回する',['休み小屋の建設に必要な枝・つる草・毛皮を集めるには、基本的に序盤の3ステージを周回します。','素材集めと同時にペットのレベル上げもできるので、コツコツ周回を頑張りましょう。']);farm.append(guideLinks(['s1','s2','s3']));
  const pet=card('4. 無課金ならペット枠を1つ空けておく',['ペットを1体育成する枠と、依頼に必要なペットを確保するための空き枠1つを用意しておくのがおすすめです。','依頼に対応しやすくするため、序盤は育成枠と依頼用の枠を分けて使いましょう。']);
  const slots=el('div','','guide-slots');[['育成枠','ペット1体を育てる'],['依頼用の枠','空けておく']].forEach(([title,desc])=>{const b=el('div','','guide-slot');b.append(el('strong',title),el('small',desc));slots.append(b)});pet.append(slots);
+ const fieldNotes=el('a','チビファンタジー3「発言の履歴」');
+ fieldNotes.href='https://chibicon.net/games/cf3/#page-chat';
+ card('5. 敵を見破る',['敵の弱点属性で攻撃すると「見破った」が登録されたというプレイヤー報告があります。物理攻撃で何度倒しても登録されないときは、属性付きの武器を試してみてください。']);
+ const stats=card('6. 運・魅力の効果',['チャットでは、運がアイテムのドロップ率に、魅力がペットの勧誘率に関わる可能性が話題に上がっています。効果の大きさや、隊の中で誰の数値が使われるかは未確認です。']);
+ const source=el('p','出典（プレイヤー報告） ');source.append(fieldNotes);stats.append(source);
 }
 
 function renderPets(){
