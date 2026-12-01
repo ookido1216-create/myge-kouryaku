@@ -1,0 +1,8876 @@
+{
+ "schemaVersion": 1,
+ "sourceBlobs": {
+  "cf3.html": "4d85a9b7f1ce4b113783387769878bab593d7742",
+  "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
+  "cf3-pets.js": "43eb4b47b151018314536e1f8c3cfd25c0b962cc",
+  "cf3-observed-equipment.js": "1225bb803cf0e875e5aab5cbd130380d6a53b009",
+  "cf3-equipment-images.js": "d752ee73108955a4f90408ae7cd83887b119c80d",
+  "cf3-monster-images.js": "8d21daafc9a8f56dbb3233342e084915812617d0"
+ },
+ "notes": "初期化処理から抽出。画像本体は true に置換。補助画像ファイル未読のため画像なしは未確認。表示時に生成される情報は別途確認。",
+ "failedSources": [],
+ "d": {
+  "stages": [
+   {
+    "id": "s1",
+    "name": "そよ風の花野",
+    "monsters": [
+     "m1",
+     "m2"
+    ],
+    "items": [
+     "i1",
+     "i2",
+     "i3",
+     "i4",
+     "i5",
+     "i6",
+     "i7",
+     "i8",
+     "i9",
+     "i10",
+     "i11",
+     "i12",
+     "i13",
+     "i14",
+     "i15"
+    ],
+    "materials": [
+     "r8",
+     "r3",
+     "r2",
+     "r1",
+     "r9",
+     "r10"
+    ],
+    "experiencePerRun": 8.4
+   },
+   {
+    "id": "s2",
+    "name": "ぷにぷに花畑",
+    "monsters": [
+     "m3",
+     "m4",
+     "m5"
+    ],
+    "items": [
+     "i16",
+     "i17",
+     "i18",
+     "i19",
+     "i20",
+     "i21",
+     "i22"
+    ],
+    "materials": [
+     "r2",
+     "r9",
+     "r11",
+     "r8",
+     "r1",
+     "r10"
+    ],
+    "experiencePerRun": 42.2,
+    "unlock": {
+     "facilityName": "作業台",
+     "itemName": "ぷにぷに花畑の地図",
+     "materials": [
+      {
+       "id": "r10",
+       "count": 1
+      },
+      {
+       "id": "r9",
+       "count": 5
+      },
+      {
+       "id": "r2",
+       "count": 3
+      }
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "name": "こもれび草原",
+    "monsters": [
+     "m6",
+     "m4",
+     "m7",
+     "m8"
+    ],
+    "items": [
+     "i23",
+     "i24",
+     "i25",
+     "i26",
+     "i27",
+     "i28",
+     "i29",
+     "i30",
+     "i31",
+     "i32",
+     "i33",
+     "i34"
+    ],
+    "materials": [
+     "r9",
+     "r11",
+     "r1",
+     "r6",
+     "r4",
+     "r2",
+     "r12",
+     "material-confirmed-金の牙"
+    ],
+    "experiencePerRun": 64.5
+   },
+   {
+    "id": "s4",
+    "name": "ゴブリンの洞窟",
+    "monsters": [
+     "m9",
+     "m10",
+     "m11",
+     "m12",
+     "m13",
+     "m14"
+    ],
+    "items": [
+     "i35",
+     "i36",
+     "i37",
+     "i38",
+     "i39",
+     "i40",
+     "i41",
+     "i42",
+     "i43",
+     "i44",
+     "i45",
+     "i46",
+     "i47"
+    ],
+    "materials": [
+     "r5",
+     "r11",
+     "r13",
+     "r14",
+     "r15",
+     "r16",
+     "r8"
+    ],
+    "experiencePerRun": 99.2
+   },
+   {
+    "id": "s5",
+    "name": "ドワーフの石切り場",
+    "monsters": [
+     "m12",
+     "m15",
+     "m16",
+     "m17"
+    ],
+    "items": [
+     "i48",
+     "i49",
+     "i50",
+     "i51",
+     "i52",
+     "i53",
+     "i54",
+     "i55",
+     "i56",
+     "i57",
+     "i58"
+    ],
+    "materials": [
+     "r5",
+     "r14",
+     "r3",
+     "r16",
+     "r6",
+     "r12",
+     "material-confirmed-人形の心石"
+    ],
+    "experiencePerRun": 119.8
+   },
+   {
+    "id": "s6",
+    "name": "古い坑道",
+    "monsters": [
+     "m11",
+     "m10",
+     "m18",
+     "m19"
+    ],
+    "items": [
+     "i59",
+     "i60",
+     "i61",
+     "i62",
+     "i63",
+     "i64",
+     "i65",
+     "i66",
+     "i67",
+     "i68",
+     "i69",
+     "i70",
+     "i71"
+    ],
+    "experiencePerRun": 226.9,
+    "materials": [
+     "r17",
+     "r5",
+     "r16",
+     "r15",
+     "r13"
+    ]
+   },
+   {
+    "id": "s7",
+    "name": "きのこの森",
+    "monsters": [
+     "m20",
+     "m21",
+     "m22",
+     "m23"
+    ],
+    "items": [
+     "i72",
+     "i73",
+     "i74",
+     "i75",
+     "i76",
+     "i77",
+     "i78",
+     "i79",
+     "i80",
+     "i81",
+     "i82",
+     "i83",
+     "i84",
+     "i85",
+     "i86",
+     "i87",
+     "i89",
+     "i88"
+    ],
+    "experiencePerRun": 218.1,
+    "materials": [
+     "r18",
+     "r6",
+     "r12",
+     "r9",
+     "r4",
+     "r5"
+    ]
+   },
+   {
+    "id": "s8",
+    "name": "霧の沼",
+    "monsters": [
+     "m24",
+     "m25",
+     "m26",
+     "m27",
+     "m28",
+     "m29",
+     "m30"
+    ],
+    "items": [
+     "i90",
+     "i91",
+     "i92",
+     "i93",
+     "i94",
+     "i95",
+     "i96",
+     "i97",
+     "i98",
+     "i99",
+     "i100",
+     "i101",
+     "i102",
+     "i103",
+     "i238"
+    ],
+    "experiencePerRun": 294.1,
+    "materials": [
+     "r18",
+     "r8",
+     "r2",
+     "r4",
+     "r13",
+     "r11",
+     "r6"
+    ]
+   },
+   {
+    "id": "s9",
+    "name": "かぼちゃ畑",
+    "monsters": [
+     "m31",
+     "m32",
+     "m33",
+     "m34",
+     "m35",
+     "m36"
+    ],
+    "items": [
+     "i105",
+     "i106",
+     "i107",
+     "i108",
+     "i109",
+     "i110",
+     "i111",
+     "i112",
+     "i113",
+     "i114",
+     "i115"
+    ],
+    "experiencePerRun": 287.8,
+    "materials": [
+     "r19",
+     "r13",
+     "r11",
+     "r9",
+     "r2"
+    ]
+   },
+   {
+    "id": "s10",
+    "name": "雪の村",
+    "monsters": [
+     "m37",
+     "m38",
+     "m39",
+     "m40",
+     "m41",
+     "m42"
+    ],
+    "items": [
+     "i116",
+     "i117",
+     "i118",
+     "i119",
+     "i120",
+     "i121",
+     "i122",
+     "i123",
+     "i124",
+     "i125",
+     "i126",
+     "i127",
+     "i128",
+     "i129"
+    ],
+    "experiencePerRun": 410.8,
+    "materials": [
+     "r5",
+     "r4",
+     "r11",
+     "r13",
+     "r17",
+     "r9",
+     "r6"
+    ]
+   },
+   {
+    "id": "s11",
+    "name": "古い遺跡",
+    "monsters": [
+     "m43",
+     "m44",
+     "m45",
+     "m46",
+     "m47",
+     "m48"
+    ],
+    "items": [
+     "i130",
+     "i131",
+     "i132",
+     "i133",
+     "i134",
+     "i135",
+     "i136",
+     "i137",
+     "i138",
+     "i139",
+     "i140",
+     "i141",
+     "i142",
+     "i143",
+     "i144",
+     "i145"
+    ],
+    "experiencePerRun": 571.4,
+    "materials": [
+     "r15",
+     "r16",
+     "r5",
+     "r17",
+     "r14",
+     "r11"
+    ]
+   },
+   {
+    "id": "s12",
+    "name": "麦畑の小道",
+    "monsters": [
+     "m49",
+     "m50",
+     "m51",
+     "m52",
+     "m53",
+     "m54",
+     "m55",
+     "m56",
+     "m57",
+     "m58"
+    ],
+    "items": [
+     "i146",
+     "i147",
+     "i148",
+     "i149",
+     "i150",
+     "i151",
+     "i152",
+     "i153",
+     "i154",
+     "i155",
+     "i156",
+     "i157",
+     "i158",
+     "i159",
+     "i160",
+     "i161",
+     "i162",
+     "i163",
+     "i164",
+     "i165",
+     "i166",
+     "i167",
+     "i168",
+     "i169",
+     "i170",
+     "i171",
+     "i172",
+     "i173",
+     "i174",
+     "i175"
+    ],
+    "experiencePerRun": 1271.9,
+    "materials": [
+     "r20",
+     "r21",
+     "r6",
+     "r8",
+     "r22",
+     "r11",
+     "r12",
+     "r18"
+    ]
+   },
+   {
+    "id": "s13",
+    "name": "風車の丘",
+    "monsters": [
+     "m59",
+     "m60",
+     "m61",
+     "m62",
+     "m63",
+     "m64",
+     "m65",
+     "m66"
+    ],
+    "items": [
+     "i176",
+     "i177",
+     "i178",
+     "i179",
+     "i180",
+     "i181",
+     "i182",
+     "i183",
+     "i184",
+     "i185",
+     "i186",
+     "i187",
+     "i188",
+     "i189",
+     "i190",
+     "i191",
+     "i192",
+     "i193",
+     "i194",
+     "i195",
+     "i196",
+     "i197",
+     "i198",
+     "i199",
+     "i200",
+     "i201",
+     "i202",
+     "i203",
+     "i204",
+     "i205"
+    ],
+    "experiencePerRun": 1951.5,
+    "materials": [
+     "r12",
+     "r17",
+     "r20",
+     "r6",
+     "r21",
+     "r22",
+     "r8",
+     "material-confirmed-金の麦穂"
+    ]
+   },
+   {
+    "id": "s14",
+    "name": "ヒツジの牧場",
+    "monsters": [
+     "m67",
+     "m68",
+     "m69",
+     "m70",
+     "m71",
+     "m72",
+     "m73"
+    ],
+    "items": [
+     "i206",
+     "i207",
+     "i208",
+     "i209",
+     "i210",
+     "i211",
+     "i212",
+     "i213",
+     "i214",
+     "i215",
+     "i216",
+     "i217",
+     "i218",
+     "i219",
+     "i220",
+     "i221",
+     "i222",
+     "i223",
+     "i224",
+     "i225",
+     "i226",
+     "i227",
+     "i228",
+     "i229",
+     "i230",
+     "i231",
+     "i232",
+     "i233",
+     "i234",
+     "i235"
+    ],
+    "materials": [
+     "r6",
+     "r8",
+     "r12",
+     "r14",
+     "r18",
+     "r20",
+     "r21",
+     "r22"
+    ]
+   },
+   {
+    "id": "stage-confirmed-3",
+    "name": "迷いヒツジの林",
+    "monsters": [
+     "mayoi-monster-0",
+     "mayoi-monster-1",
+     "mayoi-monster-2",
+     "mayoi-monster-3",
+     "mayoi-monster-4"
+    ],
+    "items": [
+     "i241"
+    ],
+    "materials": [
+     "r5",
+     "r6",
+     "r8",
+     "r11",
+     "r20",
+     "r22"
+    ],
+    "pending": true,
+    "experiencePerRun": 2622
+   },
+   {
+    "id": "stage-confirmed-4",
+    "name": "粉ひきの谷",
+    "monsters": [
+     "confirmed-extra-m-0-0",
+     "confirmed-extra-m-0-1",
+     "confirmed-extra-m-0-2",
+     "confirmed-extra-m-0-3",
+     "confirmed-extra-m-0-4",
+     "confirmed-extra-m-0-5",
+     "confirmed-extra-m-0-6"
+    ],
+    "items": [
+     "confirmed-extra-e-0-0",
+     "confirmed-extra-e-0-1",
+     "i237",
+     "confirmed-extra-e-0-3",
+     "confirmed-extra-e-0-4",
+     "confirmed-extra-e-0-5",
+     "confirmed-extra-e-0-6",
+     "confirmed-extra-e-0-7",
+     "confirmed-extra-e-0-8",
+     "confirmed-extra-e-0-9",
+     "confirmed-extra-e-0-10"
+    ],
+    "materials": [
+     "r6",
+     "r8",
+     "r11",
+     "r12",
+     "r14",
+     "r15",
+     "r17",
+     "r20",
+     "r22"
+    ],
+    "pending": true,
+    "experiencePerRun": 3941
+   },
+   {
+    "id": "stage-confirmed-5",
+    "name": "羊飼いの峠",
+    "monsters": [
+     "confirmed-extra-m-1-0",
+     "confirmed-extra-m-1-1",
+     "confirmed-extra-m-1-2",
+     "confirmed-extra-m-1-3",
+     "confirmed-extra-m-1-4",
+     "confirmed-extra-m-1-5",
+     "confirmed-extra-m-1-6"
+    ],
+    "items": [
+     "confirmed-extra-e-1-0",
+     "confirmed-extra-e-1-1",
+     "confirmed-extra-e-1-2",
+     "confirmed-extra-e-1-3",
+     "confirmed-extra-e-1-4",
+     "confirmed-extra-e-1-5",
+     "confirmed-extra-e-1-6",
+     "confirmed-extra-e-1-7",
+     "confirmed-extra-e-1-8"
+    ],
+    "materials": [],
+    "pending": true
+   },
+   {
+    "id": "stage-confirmed-6",
+    "name": "花蜜の小道",
+    "monsters": [
+     "confirmed-extra-m-2-0",
+     "confirmed-extra-m-2-1",
+     "confirmed-extra-m-2-2",
+     "confirmed-extra-m-2-3",
+     "confirmed-extra-m-2-4",
+     "confirmed-extra-m-2-5",
+     "confirmed-extra-m-2-6",
+     "confirmed-extra-m-2-7",
+     "confirmed-extra-m-2-8",
+     "confirmed-extra-m-2-9",
+     "confirmed-extra-m-2-10",
+     "confirmed-extra-m-2-11",
+     "confirmed-extra-m-2-12",
+     "confirmed-extra-m-2-13",
+     "confirmed-extra-m-2-14",
+     "confirmed-extra-m-2-15"
+    ],
+    "items": [
+     "i253",
+     "confirmed-extra-e-2-1",
+     "i264",
+     "confirmed-extra-e-2-3",
+     "confirmed-extra-e-2-4",
+     "confirmed-extra-e-2-5",
+     "confirmed-extra-e-2-6"
+    ],
+    "materials": [
+     "r6",
+     "r8",
+     "r11",
+     "r18",
+     "material-confirmed-はちみつ",
+     "material-confirmed-蜜ろう"
+    ],
+    "pending": true,
+    "experiencePerRun": 6753
+   },
+   {
+    "id": "stage-confirmed-7",
+    "name": "ミツバチの巣箱",
+    "monsters": [
+     "confirmed-extra-m-3-0",
+     "confirmed-extra-m-3-1",
+     "confirmed-extra-m-3-2",
+     "confirmed-extra-m-3-3",
+     "confirmed-extra-m-3-4",
+     "confirmed-extra-m-3-5",
+     "confirmed-extra-m-3-6",
+     "confirmed-extra-m-3-7",
+     "confirmed-extra-m-3-8",
+     "confirmed-extra-m-3-9",
+     "confirmed-extra-m-3-10",
+     "confirmed-extra-m-3-11",
+     "confirmed-extra-m-3-12",
+     "confirmed-extra-m-3-13",
+     "confirmed-extra-m-3-14",
+     "confirmed-extra-m-3-15",
+     "confirmed-extra-m-3-16"
+    ],
+    "items": [
+     "confirmed-extra-e-3-0",
+     "confirmed-extra-e-3-1",
+     "i254",
+     "i240",
+     "i252",
+     "confirmed-extra-e-3-5",
+     "i251",
+     "confirmed-extra-e-3-7",
+     "confirmed-extra-e-3-8",
+     "confirmed-extra-e-3-9",
+     "confirmed-extra-e-3-10",
+     "confirmed-extra-e-3-11",
+     "i256",
+     "confirmed-extra-e-3-13",
+     "confirmed-extra-e-3-14",
+     "confirmed-extra-e-3-15",
+     "confirmed-extra-e-3-16",
+     "confirmed-extra-e-3-17",
+     "confirmed-extra-e-3-18"
+    ],
+    "materials": [],
+    "pending": true
+   },
+   {
+    "id": "stage-confirmed-8",
+    "name": "女王蜂の花園",
+    "monsters": [
+     "honey-m-0-0",
+     "honey-m-0-1",
+     "honey-m-0-2",
+     "honey-m-0-3",
+     "honey-m-0-4"
+    ],
+    "items": [
+     "honey-e-0-0",
+     "honey-e-0-1",
+     "honey-e-0-2",
+     "honey-e-0-3",
+     "honey-e-0-4",
+     "honey-e-0-5",
+     "honey-e-0-6",
+     "honey-e-0-7"
+    ],
+    "materials": [],
+    "pending": true
+   },
+   {
+    "id": "stage-confirmed-9",
+    "name": "琥珀の木立",
+    "monsters": [
+     "honey-m-1-0",
+     "honey-m-1-1",
+     "honey-m-1-2",
+     "honey-m-1-3",
+     "honey-m-1-4",
+     "honey-m-1-5",
+     "honey-m-1-6",
+     "honey-m-1-7",
+     "honey-m-1-8",
+     "honey-m-1-9",
+     "honey-m-1-10"
+    ],
+    "items": [
+     "honey-e-1-0",
+     "i261",
+     "honey-e-1-2",
+     "honey-e-1-3",
+     "honey-e-1-4",
+     "honey-e-1-5",
+     "honey-e-1-6"
+    ],
+    "materials": [
+     "material-confirmed-琥珀"
+    ],
+    "pending": true
+   },
+   {
+    "id": "stage-confirmed-10",
+    "name": "蜜ろうのほら穴",
+    "monsters": [
+     "honey-m-2-0",
+     "honey-m-2-1",
+     "honey-m-2-2",
+     "honey-m-2-3",
+     "honey-m-2-4",
+     "honey-m-2-5",
+     "honey-m-2-6",
+     "honey-m-2-7",
+     "honey-m-2-8",
+     "honey-m-2-9",
+     "honey-m-2-10",
+     "honey-m-2-11",
+     "honey-m-2-12",
+     "honey-m-2-13",
+     "honey-m-2-14"
+    ],
+    "items": [
+     "i262",
+     "honey-e-2-1"
+    ],
+    "materials": [],
+    "pending": true
+   },
+   {
+    "id": "stage-confirmed-11",
+    "name": "クマの昼寝場",
+    "monsters": [
+     "honey-m-3-0",
+     "honey-m-3-1",
+     "honey-m-3-2",
+     "honey-m-3-3",
+     "honey-m-3-4",
+     "honey-m-3-5",
+     "honey-m-3-6"
+    ],
+    "items": [
+     "i243",
+     "i244",
+     "i263",
+     "i257",
+     "honey-e-3-4",
+     "honey-e-3-5"
+    ],
+    "materials": [
+     "r6",
+     "r9",
+     "r11",
+     "r12",
+     "r15",
+     "material-confirmed-はちみつ",
+     "material-confirmed-蜜ろう"
+    ],
+    "pending": true,
+    "experiencePerRun": 18968
+   },
+   {
+    "id": "stage-confirmed-12",
+    "name": "竹やぶの小道",
+    "monsters": [
+     "bamboo-m-0-0",
+     "bamboo-m-0-1",
+     "bamboo-m-0-2",
+     "bamboo-m-0-3",
+     "bamboo-m-0-4",
+     "bamboo-m-0-5"
+    ],
+    "items": [
+     "i242",
+     "i236",
+     "bamboo-e-0-2",
+     "bamboo-e-0-3",
+     "bamboo-e-0-4",
+     "bamboo-e-0-5",
+     "bamboo-e-0-6",
+     "bamboo-e-0-7",
+     "bamboo-e-0-8",
+     "bamboo-e-0-9",
+     "bamboo-e-0-10",
+     "bamboo-e-0-11",
+     "bamboo-e-0-12"
+    ],
+    "materials": [
+     "r6",
+     "r9",
+     "r12",
+     "r15",
+     "material-confirmed-竹",
+     "material-confirmed-笹の葉"
+    ],
+    "pending": true,
+    "experiencePerRun": 24968
+   },
+   {
+    "id": "stage-confirmed-13",
+    "name": "笹の谷",
+    "monsters": [
+     "bamboo-m-1-0",
+     "bamboo-m-1-1",
+     "bamboo-m-1-2",
+     "bamboo-m-1-3",
+     "bamboo-m-1-4",
+     "bamboo-m-1-5",
+     "bamboo-m-1-6"
+    ],
+    "items": [
+     "i247",
+     "bamboo-e-1-1",
+     "bamboo-dew-remedy"
+    ],
+    "materials": [],
+    "pending": true
+   },
+   {
+    "id": "stage-confirmed-14",
+    "name": "たけのこ畑",
+    "monsters": [
+     "bamboo-m-2-0",
+     "bamboo-m-2-1",
+     "bamboo-m-2-2",
+     "bamboo-m-2-3",
+     "bamboo-m-2-4",
+     "bamboo-m-2-5",
+     "bamboo-m-2-6"
+    ],
+    "items": [
+     "bamboo-e-2-0",
+     "bamboo-e-2-1"
+    ],
+    "materials": [
+     "material-confirmed-竹",
+     "r17",
+     "r12"
+    ],
+    "pending": true,
+    "experiencePerRun": 37219
+   },
+   {
+    "id": "stage-confirmed-15",
+    "name": "月夜の竹林",
+    "monsters": [
+     "bamboo-m-3-0",
+     "bamboo-m-3-1",
+     "bamboo-m-3-2",
+     "bamboo-m-3-3",
+     "bamboo-m-3-4",
+     "bamboo-m-3-5",
+     "bamboo-m-3-6"
+    ],
+    "items": [
+     "bamboo-e-3-0",
+     "bamboo-e-3-1",
+     "bamboo-e-3-2"
+    ],
+    "materials": [
+     "r6",
+     "r8",
+     "r18"
+    ],
+    "pending": true,
+    "experiencePerRun": 44527
+   },
+   {
+    "id": "stage-confirmed-16",
+    "name": "笹舟の小川",
+    "monsters": [
+     "sasabune-m-0",
+     "sasabune-m-1",
+     "sasabune-m-2",
+     "sasabune-m-3",
+     "sasabune-m-4"
+    ],
+    "items": [],
+    "materials": [
+     "r12",
+     "material-confirmed-笹の葉",
+     "material-confirmed-竹",
+     "r6"
+    ],
+    "pending": true,
+    "experiencePerRun": 33803
+   },
+   {
+    "id": "stage-confirmed-17",
+    "name": "竹細工の古屋",
+    "monsters": [
+     "reed-m-0-0",
+     "reed-m-0-1",
+     "reed-m-0-2",
+     "reed-m-0-3",
+     "reed-m-0-4",
+     "reed-m-0-5",
+     "reed-m-0-6"
+    ],
+    "items": [
+     "reed-e-0-0",
+     "reed-e-0-1",
+     "reed-e-0-2",
+     "reed-e-0-3"
+    ],
+    "materials": [
+     "material-confirmed-笹の葉",
+     "material-confirmed-竹",
+     "r12",
+     "r17",
+     "r11"
+    ],
+    "pending": true,
+    "experiencePerRun": 51516
+   },
+   {
+    "id": "stage-confirmed-18",
+    "name": "葦の浜",
+    "monsters": [
+     "reed-m-1-0",
+     "reed-m-1-1",
+     "reed-m-1-2",
+     "reed-m-1-3",
+     "reed-m-1-4",
+     "reed-m-1-5"
+    ],
+    "items": [
+     "reed-e-1-0"
+    ],
+    "materials": [
+     "r2",
+     "r14",
+     "material-confirmed-葦",
+     "material-confirmed-川魚"
+    ],
+    "pending": true,
+    "experiencePerRun": 52688
+   },
+   {
+    "id": "stage-confirmed-19",
+    "name": "小船の入江",
+    "monsters": [],
+    "items": [],
+    "materials": [],
+    "pending": true
+   }
+  ],
+  "monsters": [
+   {
+    "id": "m1",
+    "name": "ぽよ",
+    "detail": "種族：精／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、精への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m2",
+    "name": "でかぽよ",
+    "detail": "種族：精／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、精への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m3",
+    "name": "ももぽよ",
+    "detail": "種族：精／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、精への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m4",
+    "name": "ビー",
+    "detail": "種族：虫／属性：風。弱点：火属性の武器。風属性の防具で被ダメージを少し軽減でき、虫への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m5",
+    "name": "ももぽよ母",
+    "detail": "種族：精／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、精への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m6",
+    "name": "スピードウルフ",
+    "detail": "種族：獣／属性：風。弱点：火属性の武器。風属性の防具で被ダメージを少し軽減でき、獣への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m7",
+    "name": "ファウン",
+    "detail": "種族：獣／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、獣への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m8",
+    "name": "女王ビー",
+    "detail": "種族：虫／属性：風。弱点：火属性の武器。風属性の防具で被ダメージを少し軽減でき、虫への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m9",
+    "name": "ケイブスラッグ",
+    "detail": "種族：虫／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、虫への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m10",
+    "name": "ピカバット",
+    "detail": "種族：鳥／属性：風。弱点：火属性の武器。風属性の防具で被ダメージを少し軽減でき、鳥への耐性を持つ防具でも被ダメージを軽減できます。特性：空を飛ぶ。剣や斧による攻撃は外れることがあるため注意。",
+    "image": true
+   },
+   {
+    "id": "m11",
+    "name": "ゴブリン",
+    "detail": "種族：鬼／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、鬼への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m12",
+    "name": "ケイブビートル",
+    "detail": "種族：虫／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、虫への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。",
+    "image": true
+   },
+   {
+    "id": "m13",
+    "name": "ナイフゴブリン",
+    "detail": "種族：鬼／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、鬼への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m14",
+    "name": "よろいゴブリン",
+    "detail": "種族：鬼／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、鬼への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。",
+    "image": true
+   },
+   {
+    "id": "m15",
+    "name": "グリーンファウン",
+    "detail": "種族：獣／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、獣への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m16",
+    "name": "切り裂きドワーフ",
+    "detail": "種族：鬼／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、鬼への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。",
+    "image": true
+   },
+   {
+    "id": "m17",
+    "name": "ドワーフの親方",
+    "detail": "種族：鬼／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、鬼への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。",
+    "image": true
+   },
+   {
+    "id": "m18",
+    "name": "鉄モグラ",
+    "detail": "種族：獣／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、獣への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。"
+   },
+   {
+    "id": "m19",
+    "name": "鉄の番人",
+    "detail": "種族：機／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、機への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。",
+    "image": true
+   },
+   {
+    "id": "m20",
+    "name": "ぴのこ",
+    "detail": "種族：茸／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、茸への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m21",
+    "name": "土ぴのこ",
+    "detail": "種族：茸／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、茸への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。",
+    "image": true
+   },
+   {
+    "id": "m22",
+    "name": "たぬ戦士",
+    "detail": "種族：獣／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、獣への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m23",
+    "name": "スピードベア",
+    "detail": "種族：獣／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、獣への耐性を持つ防具でも被ダメージを軽減できます。"
+   },
+   {
+    "id": "m24",
+    "name": "ゲロッグ",
+    "detail": "種族：魚／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、魚への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m25",
+    "name": "槍ゲロッグ",
+    "detail": "種族：魚／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、魚への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m26",
+    "name": "弓ゲロッグ",
+    "detail": "種族：魚／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、魚への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m27",
+    "name": "ブルースラッグ",
+    "detail": "種族：虫／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、虫への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。",
+    "image": true
+   },
+   {
+    "id": "m28",
+    "name": "みどへび",
+    "detail": "種族：獣／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、獣への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m29",
+    "name": "オニヤンマ",
+    "detail": "種族：虫／属性：風。弱点：火属性の武器。風属性の防具で被ダメージを少し軽減でき、虫への耐性を持つ防具でも被ダメージを軽減できます。特性：空を飛ぶ。剣や斧による攻撃は外れることがあるため注意。",
+    "image": true
+   },
+   {
+    "id": "m30",
+    "name": "クィーンゲロッグ",
+    "detail": "種族：魚／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、魚への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m31",
+    "name": "パンプン",
+    "detail": "種族：霊／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、霊への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m32",
+    "name": "パンプンP",
+    "detail": "種族：霊／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、霊への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m33",
+    "name": "パンプンR",
+    "detail": "種族：霊／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、霊への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m34",
+    "name": "かぼちゃおばけ",
+    "detail": "種族：霊／属性：未確認。弱点・特性は未確認。霊への耐性を持つ防具で被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m35",
+    "name": "ハロバット",
+    "detail": "種族：鳥／属性：風。弱点：火属性の武器。風属性の防具で被ダメージを少し軽減でき、鳥への耐性を持つ防具でも被ダメージを軽減できます。特性：空を飛ぶ。剣や斧による攻撃は外れることがあるため注意。",
+    "image": true
+   },
+   {
+    "id": "m36",
+    "name": "ステッキ魔女",
+    "detail": "種族：魔／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、魔への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m37",
+    "name": "ゆきたるま",
+    "detail": "種族：精／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、精への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。",
+    "image": true
+   },
+   {
+    "id": "m38",
+    "name": "リトルすのーる",
+    "detail": "種族：精／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、精への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m39",
+    "name": "トナカイ",
+    "detail": "種族：獣／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、獣への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m40",
+    "name": "雪んこ",
+    "detail": "種族：霊／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、霊への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m41",
+    "name": "雷鳥",
+    "detail": "種族：鳥／属性：風。弱点：火属性の武器。風属性の防具で被ダメージを少し軽減でき、鳥への耐性を持つ防具でも被ダメージを軽減できます。特性：空を飛ぶ。剣や斧による攻撃は外れることがあるため注意。",
+    "image": true
+   },
+   {
+    "id": "m42",
+    "name": "雪女",
+    "detail": "種族：霊／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、霊への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m43",
+    "name": "ミイラ",
+    "detail": "種族：死／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、死への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m44",
+    "name": "スカルヘッド",
+    "detail": "種族：死／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、死への耐性を持つ防具でも被ダメージを軽減できます。特性：空を飛ぶ。剣や斧による攻撃は外れることがあるため注意。",
+    "image": true
+   },
+   {
+    "id": "m45",
+    "name": "カブトスカル",
+    "detail": "種族：死／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、死への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。",
+    "image": true
+   },
+   {
+    "id": "m46",
+    "name": "おばけ戦士",
+    "detail": "種族：霊／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、霊への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m47",
+    "name": "おばけナイト",
+    "detail": "種族：霊／属性：土。弱点：風属性の武器。土属性の防具で被ダメージを少し軽減でき、霊への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。",
+    "image": true
+   },
+   {
+    "id": "m48",
+    "name": "薔薇の棺桶",
+    "detail": "種族：死／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、死への耐性を持つ防具でも被ダメージを軽減できます。特性：かたい。斧以外の武器は攻撃がはね返されやすいため、斧を推奨。",
+    "image": true
+   },
+   {
+    "id": "m49",
+    "name": "浮き輪ぶーぶー",
+    "detail": "種族：獣／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、獣への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m50",
+    "name": "モーミルク",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m51",
+    "name": "スワン",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m52",
+    "name": "カワセミ",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m53",
+    "name": "幸運鳩",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m54",
+    "name": "フォレストウルフ",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m55",
+    "name": "メーメー",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m56",
+    "name": "レイサカッター",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m57",
+    "name": "ポチ",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m58",
+    "name": "海船長",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m59",
+    "name": "チッキン",
+    "detail": "種族：鳥／属性：火。弱点：水属性の武器。火属性の防具で被ダメージを少し軽減でき、鳥への耐性を持つ防具でも被ダメージを軽減できます。特性：空を飛ぶ。剣や斧による攻撃は外れることがあるため注意。",
+    "image": true
+   },
+   {
+    "id": "m60",
+    "name": "黒メーメー",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m61",
+    "name": "ＤＸチッキン",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m62",
+    "name": "雲ウルフ",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m63",
+    "name": "オトメコイセヨ",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m64",
+    "name": "だるまぶた",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m65",
+    "name": "ぶぅもり",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m66",
+    "name": "メリクリにわとり",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m67",
+    "name": "グレイウルフ",
+    "detail": "種族：獣／属性：水。弱点：土属性の武器。水属性の防具で被ダメージを少し軽減でき、獣への耐性を持つ防具でも被ダメージを軽減できます。",
+    "image": true
+   },
+   {
+    "id": "m68",
+    "name": "ウルフ",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m69",
+    "name": "こぼれミルク",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m70",
+    "name": "レッドウルフ",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m71",
+    "name": "迷い祭りぶた",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m72",
+    "name": "サーバー",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "m73",
+    "name": "デリバリコウノトリ",
+    "detail": "種族・属性・弱点・特性は未確認。",
+    "image": true
+   },
+   {
+    "id": "mayoi-monster-0",
+    "name": "アロハぶーぶー",
+    "image": true
+   },
+   {
+    "id": "mayoi-monster-1",
+    "name": "くちなし妖精",
+    "image": true
+   },
+   {
+    "id": "mayoi-monster-2",
+    "name": "戦士の霊",
+    "image": true
+   },
+   {
+    "id": "mayoi-monster-3",
+    "name": "おいわんこ",
+    "image": true
+   },
+   {
+    "id": "mayoi-monster-4",
+    "name": "マンドラゴラ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-0-0",
+    "name": "線香ぶた",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-0-1",
+    "name": "アフロスカル",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-0-2",
+    "name": "チュン",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-0-3",
+    "name": "きとうしくま",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-0-4",
+    "name": "きとうしちゃる",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-0-5",
+    "name": "魔ボチャ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-0-6",
+    "name": "数々の数の子沢山",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-1-0",
+    "name": "ミドボウミウシ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-1-1",
+    "name": "じゃんがりん",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-1-2",
+    "name": "ライバル鬼",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-1-3",
+    "name": "芸猫",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-1-4",
+    "name": "カメラマンぽよ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-1-5",
+    "name": "将門ねこ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-1-6",
+    "name": "北コーン・海マヨ道",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-0",
+    "name": "マウントビートル",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-1",
+    "name": "ポイズンワーム",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-2",
+    "name": "はなぎん",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-3",
+    "name": "大クワガタ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-4",
+    "name": "バナナムシ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-5",
+    "name": "クマさん",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-6",
+    "name": "マシュルワーム",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-7",
+    "name": "ピンククマさん",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-8",
+    "name": "こたつん",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-9",
+    "name": "くまゼミ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-10",
+    "name": "黄ハチっこ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-11",
+    "name": "ベビーコアラ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-12",
+    "name": "九尾弟",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-13",
+    "name": "うさ戦士",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-14",
+    "name": "グレーファウン",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-2-15",
+    "name": "ペアやどかり",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-0",
+    "name": "のんばけ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-1",
+    "name": "ぽつぽっつん",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-2",
+    "name": "のんばけにゃ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-3",
+    "name": "プリおにいえろー",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-4",
+    "name": "蜜柑犬",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-5",
+    "name": "トホホひまわり",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-6",
+    "name": "ムバタフィーリー",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-7",
+    "name": "エビット海老朗",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-8",
+    "name": "サンフラワー",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-9",
+    "name": "はなぎんちゃん",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-10",
+    "name": "緑ハチっこ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-11",
+    "name": "テンスィＢＴ(堕)",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-12",
+    "name": "テンスィＷＳ(堕)",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-13",
+    "name": "ハジョーツイ",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-14",
+    "name": "光るマウントスカル",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-15",
+    "name": "クラーゲン",
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-m-3-16",
+    "name": "爆弾丸",
+    "image": true
+   },
+   {
+    "id": "honey-m-0-0",
+    "name": "浴衣蜜柑犬",
+    "image": true
+   },
+   {
+    "id": "honey-m-0-1",
+    "name": "チキンのせ",
+    "image": true
+   },
+   {
+    "id": "honey-m-0-2",
+    "name": "兵隊エビ",
+    "image": true
+   },
+   {
+    "id": "honey-m-0-3",
+    "name": "突き突きはむ仮面",
+    "image": true
+   },
+   {
+    "id": "honey-m-0-4",
+    "name": "猫の京介",
+    "image": true
+   },
+   {
+    "id": "honey-m-1-0",
+    "name": "はなぽよ",
+    "image": true
+   },
+   {
+    "id": "honey-m-1-1",
+    "name": "将門ひつじ",
+    "image": true
+   },
+   {
+    "id": "honey-m-1-2",
+    "name": "うさぶ",
+    "image": true
+   },
+   {
+    "id": "honey-m-1-3",
+    "name": "うさほ",
+    "image": true
+   },
+   {
+    "id": "honey-m-1-4",
+    "name": "チビゲロ",
+    "image": true
+   },
+   {
+    "id": "honey-m-1-5",
+    "name": "チビとらみ",
+    "image": true
+   },
+   {
+    "id": "honey-m-1-6",
+    "name": "お面ぶた",
+    "image": true
+   },
+   {
+    "id": "honey-m-1-7",
+    "name": "おかまめ",
+    "image": true
+   },
+   {
+    "id": "honey-m-1-8",
+    "name": "たまごくん",
+    "image": true
+   },
+   {
+    "id": "honey-m-1-9",
+    "name": "緑ひとで",
+    "image": true
+   },
+   {
+    "id": "honey-m-1-10",
+    "name": "かぽよ",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-0",
+    "name": "犬の権兵衛",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-1",
+    "name": "くされニン星人",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-2",
+    "name": "ラムネコ",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-3",
+    "name": "討死殿ちゃる",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-4",
+    "name": "仲居ねずさん",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-5",
+    "name": "風鈴虫",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-6",
+    "name": "シャチ之助",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-7",
+    "name": "おいわほん",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-8",
+    "name": "ジャンボヒドーα",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-9",
+    "name": "アカオニ",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-10",
+    "name": "ぶよこ(寝)",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-11",
+    "name": "殴りはむ仮面",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-12",
+    "name": "ステッキィ",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-13",
+    "name": "ブルーチビどら",
+    "image": true
+   },
+   {
+    "id": "honey-m-2-14",
+    "name": "チビとら",
+    "image": true
+   },
+   {
+    "id": "honey-m-3-0",
+    "name": "プリおにぶるー",
+    "image": true
+   },
+   {
+    "id": "honey-m-3-1",
+    "name": "小結くま",
+    "image": true
+   },
+   {
+    "id": "honey-m-3-2",
+    "name": "みみーみゃ",
+    "image": true
+   },
+   {
+    "id": "honey-m-3-3",
+    "name": "落ち武者くま",
+    "image": true
+   },
+   {
+    "id": "honey-m-3-4",
+    "name": "スカイクマさん",
+    "image": true
+   },
+   {
+    "id": "honey-m-3-5",
+    "name": "魔法くま(火)",
+    "image": true
+   },
+   {
+    "id": "honey-m-3-6",
+    "name": "熊明神",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-0-0",
+    "name": "小結パンダ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-0-1",
+    "name": "ミズグモタヌキ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-0-2",
+    "name": "ユーカリコアラ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-0-3",
+    "name": "刀チビ鬼",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-0-4",
+    "name": "迷彩ココアラ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-0-5",
+    "name": "笹ココアラ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-1-0",
+    "name": "てん子忍者",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-1-1",
+    "name": "ママコアラ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-1-2",
+    "name": "タヌミ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-1-3",
+    "name": "うさぶ親子",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-1-4",
+    "name": "天使ルンララ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-1-5",
+    "name": "レイサ青鬼",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-1-6",
+    "name": "竹槍すいか坊",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-2-0",
+    "name": "爆竹ぶどう",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-2-1",
+    "name": "忍々うさ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-2-2",
+    "name": "ジャンコアラ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-2-3",
+    "name": "竹槍すいかくん",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-2-4",
+    "name": "のびっちん",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-2-5",
+    "name": "てん子兵士",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-2-6",
+    "name": "たっちキューイ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-3-0",
+    "name": "ジョージョコアラ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-3-1",
+    "name": "浜クモ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-3-2",
+    "name": "お立ち台ミラーさん",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-3-3",
+    "name": "こかしわ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-3-4",
+    "name": "もぐ",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-3-5",
+    "name": "吉ネズー",
+    "image": true
+   },
+   {
+    "id": "bamboo-m-3-6",
+    "name": "イエローヤドカリ",
+    "image": true
+   },
+   {
+    "id": "sasabune-m-0",
+    "name": "ちらほらりん",
+    "image": true
+   },
+   {
+    "id": "sasabune-m-1",
+    "name": "ペロペロブルー",
+    "image": true
+   },
+   {
+    "id": "sasabune-m-2",
+    "name": "三色ポヨ",
+    "image": true
+   },
+   {
+    "id": "sasabune-m-3",
+    "name": "ノリノリオヤコアラ",
+    "image": true
+   },
+   {
+    "id": "sasabune-m-4",
+    "name": "木登りココアラ",
+    "image": true
+   },
+   {
+    "id": "reed-m-0-0",
+    "name": "箒魔女"
+   },
+   {
+    "id": "reed-m-0-1",
+    "name": "緑はっぱーマン"
+   },
+   {
+    "id": "reed-m-0-2",
+    "name": "ミニうさくん"
+   },
+   {
+    "id": "reed-m-0-3",
+    "name": "レッドファウン"
+   },
+   {
+    "id": "reed-m-0-4",
+    "name": "マウントスラッグ"
+   },
+   {
+    "id": "reed-m-0-5",
+    "name": "ちびうさっち"
+   },
+   {
+    "id": "reed-m-0-6",
+    "name": "砂かけ姉うさ"
+   },
+   {
+    "id": "reed-m-1-0",
+    "name": "かっぱす"
+   },
+   {
+    "id": "reed-m-1-1",
+    "name": "ギャルゲロッグ"
+   },
+   {
+    "id": "reed-m-1-2",
+    "name": "おやこじゃくし"
+   },
+   {
+    "id": "reed-m-1-3",
+    "name": "勇者ゲロッグ"
+   },
+   {
+    "id": "reed-m-1-4",
+    "name": "うきふぇあ"
+   },
+   {
+    "id": "reed-m-1-5",
+    "name": "ココナッツカエル"
+   }
+  ],
+  "items": [
+   {
+    "id": "i1",
+    "name": "木の枝",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i2",
+    "name": "短剣",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i3",
+    "name": "こん棒",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i4",
+    "name": "ブリキの斧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i5",
+    "name": "木の小弓",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i6",
+    "name": "清めの杖",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i7",
+    "name": "青い帽子",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i8",
+    "name": "赤い帽子",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i9",
+    "name": "かしわの葉",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i10",
+    "name": "Ｔシャツ麻",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i11",
+    "name": "革の服",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i12",
+    "name": "旅人の靴",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i13",
+    "name": "わら１",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i14",
+    "name": "木の盾",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i15",
+    "name": "木の十字架",
+    "detail": "個別のドロップ条件は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +1",
+      "effects": [
+       "根性"
+      ]
+     },
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +1",
+      "level": null,
+      "element": null,
+      "effects": [
+       "根性"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i16",
+    "name": "紫陽花",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i17",
+    "name": "花束",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i18",
+    "name": "花バスケット",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i19",
+    "name": "花コキリコ踊り",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +1",
+      "level": 2,
+      "element": null,
+      "effects": []
+     },
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +2",
+      "level": 2,
+      "element": null,
+      "effects": [],
+      "observedRaces": [
+       "獣人"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i20",
+    "name": "花浴衣上",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i21",
+    "name": "花浴衣下",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i22",
+    "name": "サブ花束",
+    "detail": "個別のドロップ条件は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +1",
+      "level": 2,
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i23",
+    "name": "むー木の剣",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i24",
+    "name": "手斧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i25",
+    "name": "狩人の弓",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i26",
+    "name": "魔法使いの杖",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i27",
+    "name": "狩人の帽子",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i28",
+    "name": "革の胸鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i29",
+    "name": "むー木の鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i30",
+    "name": "革の靴",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +2",
+      "level": 3,
+      "element": null,
+      "effects": [
+       "革の一式",
+       "精から守る"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i31",
+    "name": "冒険者の靴",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "足",
+      "stat": "守り +4",
+      "level": 6,
+      "element": null,
+      "effects": [],
+      "observedRaces": [
+       "雪の民"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i32",
+    "name": "むー木の盾",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i33",
+    "name": "カシワ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i34",
+    "name": "そよ風の羽根",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i35",
+    "name": "錆びた斧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i36",
+    "name": "石斧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i37",
+    "name": "鉄の剣",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i38",
+    "name": "木の弓",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i39",
+    "name": "青光の杖",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i40",
+    "name": "鉄の兜",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i41",
+    "name": "小骨サークレット",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i42",
+    "name": "青銅の胸鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i43",
+    "name": "青銅の足鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +4",
+      "level": 6,
+      "element": null,
+      "effects": [],
+      "observedRaces": [
+       "狐族"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i44",
+    "name": "鉄の盾",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i45",
+    "name": "青銅の盾",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i46",
+    "name": "星砂の指輪",
+    "detail": "個別のドロップ条件は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +5",
+      "level": 5,
+      "effects": [
+       "根性",
+       "運 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i47",
+    "name": "鬼の指輪",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i48",
+    "name": "鉄の槍",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i49",
+    "name": "両刃の斧（青銅）",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "武器（斧）",
+      "stat": "強さ 11",
+      "level": 8,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "i50",
+    "name": "フォースロッド",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i51",
+    "name": "ブロンズヘルム",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i52",
+    "name": "ヘルメット",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i53",
+    "name": "ブロンズシールド",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i54",
+    "name": "ブロンズレグス",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i55",
+    "name": "探検さんジャケット",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i56",
+    "name": "探検さんズボン",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i57",
+    "name": "探検さん帽",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i58",
+    "name": "石帯",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i59",
+    "name": "鋼の剣",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i60",
+    "name": "餅つきハンマー",
+    "detail": "個別のドロップ条件は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 13",
+      "level": 12
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i61",
+    "name": "黄金ジャンビーヤ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 16",
+      "level": 15,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "i62",
+    "name": "布鉄の鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i63",
+    "name": "布鉄の盾",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i64",
+    "name": "カボ・ランタンα",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 12",
+      "level": 10,
+      "element": null,
+      "effects": [
+       "魅力 +1",
+       "運 +1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i65",
+    "name": "鉄の扇",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 13",
+      "level": 13,
+      "element": null,
+      "effects": [
+       "魅力 +1"
+      ],
+      "observedRaces": [
+       "カエル族"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i66",
+    "name": "特攻ヘルメット",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +5",
+      "level": 15,
+      "element": "火",
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "i67",
+    "name": "金の鎖帷子",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +12",
+      "level": 15,
+      "element": null,
+      "effects": [
+       "魅力 +1",
+       "運 +2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i68",
+    "name": "布鉄の足鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +3",
+      "level": 10,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "i69",
+    "name": "カボ・ランタンβ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i70",
+    "name": "ゴールドクロス",
+    "detail": "個別のドロップ条件は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +21",
+      "level": 15,
+      "effects": [
+       "根性"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i71",
+    "name": "未確認アイテム（古い坑道）",
+    "detail": "古い坑道の全13種のうち残り1種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i72",
+    "name": "茸籠盛",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i73",
+    "name": "枯れ葉剣",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 11",
+      "level": 10,
+      "element": "土",
+      "effects": [
+       "魅力 +1",
+       "運 +1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i74",
+    "name": "ススキ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i75",
+    "name": "エルフの弓",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i76",
+    "name": "大くまかぶり",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +4",
+      "level": 10,
+      "element": null,
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i77",
+    "name": "もみじの帽子",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i78",
+    "name": "エルフの鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i79",
+    "name": "エルフのブーツ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i80",
+    "name": "いっぱい花かごβ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i81",
+    "name": "霊感の腕輪",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i82",
+    "name": "夏の島の赤い実",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i83",
+    "name": "うさぎの杖",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i84",
+    "name": "頭乗りこけぎん",
+    "detail": "個別のドロップ条件は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +5",
+      "level": 14,
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i85",
+    "name": "胞子の服",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i86",
+    "name": "胞子のズボン",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i87",
+    "name": "サブ切り裂く熊爪",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +5",
+      "level": 14,
+      "element": "土",
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "i88",
+    "name": "未確認アイテム（きのこの森）",
+    "detail": "きのこの森の全18種のうち残り1種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i89",
+    "name": "かしわ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i90",
+    "name": "原始魚焼き",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i91",
+    "name": "まさかり",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i92",
+    "name": "水風船緑α",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i93",
+    "name": "ピクニック水筒",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "武器（杖）",
+      "stat": "強さ 17",
+      "level": 15,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "i94",
+    "name": "ゲコゲコかぶり",
+    "detail": "個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +6",
+      "level": 15,
+      "element": "水"
+     },
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +5",
+      "level": 15,
+      "element": "水",
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "i95",
+    "name": "こもり傘",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i96",
+    "name": "蓮の葉スーツ",
+    "detail": "個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +9",
+      "level": 13,
+      "element": "水"
+     },
+     {
+      "variant": "＋",
+      "slot": "体",
+      "stat": "守り +10",
+      "level": 13,
+      "element": "水",
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "i97",
+    "name": "蓮の葉池",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i98",
+    "name": "蒼水裾避け",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i99",
+    "name": "水風船緑β",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i100",
+    "name": "未確認アイテム（霧の沼・1）",
+    "detail": "霧の沼の全15種のうち残り4種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i101",
+    "name": "未確認アイテム（霧の沼・2）",
+    "detail": "霧の沼の全15種のうち残り4種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i102",
+    "name": "未確認アイテム（霧の沼・3）",
+    "detail": "霧の沼の全15種のうち残り4種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i103",
+    "name": "未確認アイテム（霧の沼・4）",
+    "detail": "霧の沼の全15種のうち残り4種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i105",
+    "name": "ハロウィンソード",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i106",
+    "name": "金太郎キャンディー",
+    "detail": "個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 16",
+      "level": 17,
+      "element": "火",
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i107",
+    "name": "ラブアロー",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i108",
+    "name": "パンプロッドα",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 17",
+      "level": 17,
+      "element": "土",
+      "effects": [
+       "運 +1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i109",
+    "name": "魔法使いほうきα",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i110",
+    "name": "ティングの羽帽子",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i111",
+    "name": "ハロウィンアーマー",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i112",
+    "name": "ハロウィンレッグ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i113",
+    "name": "ハロウィンシールド",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i114",
+    "name": "ハロウィンボウル",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i115",
+    "name": "パンプリング",
+    "detail": "個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +14",
+      "level": 15,
+      "element": "土",
+      "effects": [
+       "根性",
+       "運 +1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i116",
+    "name": "アイスソード",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i117",
+    "name": "紅クリスタルダガー",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i118",
+    "name": "マスコットトナカイ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 17",
+      "level": 18,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "i119",
+    "name": "氷牙弓",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i120",
+    "name": "サンタのベルα",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i121",
+    "name": "ニット帽子",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i122",
+    "name": "ペンギンかぶり",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i123",
+    "name": "アイスメイル",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +11",
+      "level": 18,
+      "element": "水",
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "i124",
+    "name": "アイスレグス",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i125",
+    "name": "ホワイトもふズボン",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i126",
+    "name": "アイスシールド",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i127",
+    "name": "氷像ぽよ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i128",
+    "name": "未確認アイテム（雪の村・1）",
+    "detail": "雪の村の全14種のうち残り2種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i129",
+    "name": "未確認アイテム（雪の村・2）",
+    "detail": "雪の村の全14種のうち残り2種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i130",
+    "name": "原始の石斧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i131",
+    "name": "原始の弓",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i132",
+    "name": "死神の杖",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i133",
+    "name": "月灯りのロッド",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i134",
+    "name": "古代のティアラ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i135",
+    "name": "白骨飾り１",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i136",
+    "name": "熱砂のターバン",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i137",
+    "name": "魔導師のローブ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i138",
+    "name": "熱砂のファティーグ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i139",
+    "name": "スカルレッグ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i140",
+    "name": "熱砂のブーツ",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i141",
+    "name": "金銀財宝ザックザク",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i142",
+    "name": "太古のお金β",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i143",
+    "name": "雷神のお守り",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i144",
+    "name": "未確認アイテム（古い遺跡・1）",
+    "detail": "古い遺跡の全16種のうち残り2種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i145",
+    "name": "未確認アイテム（古い遺跡・2）",
+    "detail": "古い遺跡の全16種のうち残り2種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i146",
+    "name": "ふか羽根飾り",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i147",
+    "name": "牧人の絹外套",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i148",
+    "name": "光の王妃スカート",
+    "detail": "個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +8",
+      "level": 28,
+      "effects": [
+       "虫から守る",
+       "魅力 +3",
+       "運 +3"
+      ],
+      "observedRaces": [
+       "うさぎ族"
+      ]
+     },
+     {
+      "variant": "＋",
+      "slot": "足",
+      "stat": "守り +9",
+      "level": 28,
+      "effects": [
+       "虫から守る",
+       "魅力 +3",
+       "運 +3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i149",
+    "name": "カラフル羽根",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i150",
+    "name": "ミラクル羽根",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i151",
+    "name": "牧人の鋼耳飾り",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i152",
+    "name": "光の王妃冠",
+    "detail": "個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +8",
+      "level": 25,
+      "element": "火",
+      "effects": [
+       "茸から守る",
+       "魅力 +3"
+      ],
+      "observedRaces": [
+       "花の民"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i153",
+    "name": "呪い槌",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i154",
+    "name": "カインの足鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i155",
+    "name": "鋼鉄の盾",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i156",
+    "name": "手乗りサツマイモ",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i157",
+    "name": "六白黒豚ボディ",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i158",
+    "name": "小鎌",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i159",
+    "name": "ヨツクロα",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i160",
+    "name": "なすびカンテラα",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i161",
+    "name": "ロマンスヘッド黒",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i162",
+    "name": "カンガルーズボン",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i163",
+    "name": "未確認アイテム（麦畑の小道・1）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i164",
+    "name": "未確認アイテム（麦畑の小道・2）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i165",
+    "name": "未確認アイテム（麦畑の小道・3）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i166",
+    "name": "未確認アイテム（麦畑の小道・4）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i167",
+    "name": "未確認アイテム（麦畑の小道・5）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i168",
+    "name": "未確認アイテム（麦畑の小道・6）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i169",
+    "name": "未確認アイテム（麦畑の小道・7）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i170",
+    "name": "未確認アイテム（麦畑の小道・8）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i171",
+    "name": "未確認アイテム（麦畑の小道・9）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i172",
+    "name": "未確認アイテム（麦畑の小道・10）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i173",
+    "name": "未確認アイテム（麦畑の小道・11）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i174",
+    "name": "未確認アイテム（麦畑の小道・12）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i175",
+    "name": "未確認アイテム（麦畑の小道・13）",
+    "detail": "麦畑の小道の全30種のうち残り13種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i176",
+    "name": "麦穂の銀戦斧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i177",
+    "name": "風車の白樺杖",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i178",
+    "name": "ほか羽根飾り",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i179",
+    "name": "牧人の鋼鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +16",
+      "level": 29,
+      "element": null,
+      "effects": [
+       "獣から守る"
+      ],
+      "observedRaces": [
+       "獣人"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i180",
+    "name": "タビヒトのズボン",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i181",
+    "name": "牧人の銀糸靴",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i182",
+    "name": "緑の羽根",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i183",
+    "name": "赤い羽根",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i184",
+    "name": "鋼の兜",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i185",
+    "name": "鋼の足鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i186",
+    "name": "鋼の盾",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i187",
+    "name": "鋼の鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +17",
+      "level": 32,
+      "element": null,
+      "effects": [
+       "鋼の一式"
+      ],
+      "observedRaces": [
+       "獣人"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i188",
+    "name": "鋼鉄の足鎧",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i189",
+    "name": "わら２",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i190",
+    "name": "モーミルク",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i191",
+    "name": "頭乗りかしわどり",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i192",
+    "name": "ファーマーキャップ",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i193",
+    "name": "抱きつきライオン",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i194",
+    "name": "フワクラワンピ青",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i195",
+    "name": "白銀飾り花",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i196",
+    "name": "未確認アイテム（風車の丘・1）",
+    "detail": "風車の丘の全30種のうち残り10種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i197",
+    "name": "未確認アイテム（風車の丘・2）",
+    "detail": "風車の丘の全30種のうち残り10種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i198",
+    "name": "未確認アイテム（風車の丘・3）",
+    "detail": "風車の丘の全30種のうち残り10種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i199",
+    "name": "未確認アイテム（風車の丘・4）",
+    "detail": "風車の丘の全30種のうち残り10種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i200",
+    "name": "未確認アイテム（風車の丘・5）",
+    "detail": "風車の丘の全30種のうち残り10種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i201",
+    "name": "未確認アイテム（風車の丘・6）",
+    "detail": "風車の丘の全30種のうち残り10種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i202",
+    "name": "未確認アイテム（風車の丘・7）",
+    "detail": "風車の丘の全30種のうち残り10種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i203",
+    "name": "未確認アイテム（風車の丘・8）",
+    "detail": "風車の丘の全30種のうち残り10種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i204",
+    "name": "未確認アイテム（風車の丘・9）",
+    "detail": "風車の丘の全30種のうち残り10種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i205",
+    "name": "未確認アイテム（風車の丘・10）",
+    "detail": "風車の丘の全30種のうち残り10種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i206",
+    "name": "麦穂の銀靴",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i207",
+    "name": "牧人の白樺小盾",
+    "detail": "性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i208",
+    "name": "モーモーヘッド",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i209",
+    "name": "ほうき",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i210",
+    "name": "モーミルクカフェ",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i211",
+    "name": "和牛スーツ(下)ＩＶ",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i212",
+    "name": "ぐっちゃりトマト",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i213",
+    "name": "クールマリエージ",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i214",
+    "name": "シンプルスカート",
+    "detail": "見た目用。性能・個別のドロップ条件は未確認。",
+    "image": true
+   },
+   {
+    "id": "i215",
+    "name": "未確認アイテム（ヒツジの牧場・1）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i216",
+    "name": "未確認アイテム（ヒツジの牧場・2）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i217",
+    "name": "未確認アイテム（ヒツジの牧場・3）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i218",
+    "name": "未確認アイテム（ヒツジの牧場・4）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i219",
+    "name": "未確認アイテム（ヒツジの牧場・5）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i220",
+    "name": "未確認アイテム（ヒツジの牧場・6）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i221",
+    "name": "未確認アイテム（ヒツジの牧場・7）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i222",
+    "name": "未確認アイテム（ヒツジの牧場・8）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i223",
+    "name": "未確認アイテム（ヒツジの牧場・9）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i224",
+    "name": "未確認アイテム（ヒツジの牧場・10）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i225",
+    "name": "未確認アイテム（ヒツジの牧場・11）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i226",
+    "name": "未確認アイテム（ヒツジの牧場・12）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i227",
+    "name": "未確認アイテム（ヒツジの牧場・13）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i228",
+    "name": "未確認アイテム（ヒツジの牧場・14）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i229",
+    "name": "未確認アイテム（ヒツジの牧場・15）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i230",
+    "name": "未確認アイテム（ヒツジの牧場・16）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i231",
+    "name": "未確認アイテム（ヒツジの牧場・17）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i232",
+    "name": "未確認アイテム（ヒツジの牧場・18）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i233",
+    "name": "未確認アイテム（ヒツジの牧場・19）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i234",
+    "name": "未確認アイテム（ヒツジの牧場・20）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i235",
+    "name": "未確認アイテム（ヒツジの牧場・21）",
+    "detail": "ヒツジの牧場の全30種のうち残り21種。名称・性能・入手条件は未確認。"
+   },
+   {
+    "id": "i236",
+    "name": "手裏剣ニャン忍",
+    "detail": "入手先は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "盾",
+      "stat": "守り +18",
+      "level": 69,
+      "effects": [],
+      "observedRaces": [
+       "雪の民"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i237",
+    "name": "牧人の銀ブーツ",
+    "detail": "入手先は未確認。",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "足",
+      "stat": "守り +11",
+      "level": 37,
+      "effects": [
+       "鳥から守る"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i238",
+    "name": "ゲロッグローブ",
+    "detail": "個別のドロップ条件は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +11",
+      "level": 17,
+      "effects": [
+       "運 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i239",
+    "name": "金の竹の剣",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "武器（剣）",
+      "stat": "強さ 71",
+      "level": 74,
+      "effects": [
+       "連撃"
+      ]
+     },
+     {
+      "variant": "＋",
+      "slot": "武器（剣）",
+      "stat": "強さ 78",
+      "level": 74,
+      "element": null,
+      "effects": [
+       "連撃"
+      ],
+      "observedRaces": [
+       "獣人"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i240",
+    "name": "くま指揮官服上",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +25",
+      "level": 49,
+      "element": "水",
+      "effects": [
+       "くま指揮官の一式",
+       "魔から守る"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i241",
+    "name": "豆ネックレス",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +49",
+      "level": 35,
+      "element": "土",
+      "effects": [
+       "根性",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i242",
+    "name": "月の宇宙服頭飾り",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +16",
+      "level": 69,
+      "effects": [
+       "魅力 +1"
+      ]
+     },
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +18",
+      "level": 69,
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i243",
+    "name": "蜜ろうの古桜弓",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 58",
+      "level": 70,
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i244",
+    "name": "はちみつの金靴",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +15",
+      "level": 64,
+      "effects": [
+       "獣から守る"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i245",
+    "name": "琥珀の金円盾",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +15",
+      "level": 59,
+      "effects": [
+       "精から守る"
+      ],
+      "observedRaces": [
+       "招き猫族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i246",
+    "name": "秋刀魚定食",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "盾",
+      "stat": "守り +20",
+      "level": 75,
+      "effects": [
+       "魅力 +1"
+      ],
+      "observedRaces": [
+       "招き猫族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i247",
+    "name": "弓飾り",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 64",
+      "level": 77,
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i248",
+    "name": "黒和服アイドル",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +41",
+      "level": 85,
+      "effects": [
+       "魅力 +2"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i249",
+    "name": "暗雲と月のズボン",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +20",
+      "level": 84,
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i250",
+    "name": "緋袴",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +19",
+      "level": 80,
+      "effects": [
+       "死から守る"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i251",
+    "name": "琥珀の黒檀盾",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "盾",
+      "stat": "守り +15",
+      "level": 49,
+      "effects": [],
+      "observedRaces": [
+       "妖精族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i252",
+    "name": "雪解花魁衣装",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +28",
+      "level": 55,
+      "element": "火",
+      "effects": [],
+      "observedRaces": [
+       "風の民"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i253",
+    "name": "花婿衣装上",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +23",
+      "level": 45,
+      "effects": [
+       "花婿衣装の一式",
+       "魅力 +2"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i254",
+    "name": "紫陽花帽子",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +14",
+      "level": 55,
+      "element": "水",
+      "effects": [
+       "紫陽花の一式"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i255",
+    "name": "ゴシクロシャツ",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "level": 50,
+      "stat": "守り +48",
+      "effects": [
+       "魅力 +2"
+      ]
+     }
+    ],
+    "image": true,
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50
+   },
+   {
+    "id": "i256",
+    "name": "シルフィントップα",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +8",
+      "level": 49,
+      "element": "風",
+      "effects": [
+       "見た目用",
+       "運 +5"
+      ],
+      "observedRaces": [
+       "狐族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i257",
+    "name": "金糸衣羽織",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +32",
+      "level": 64,
+      "element": "土",
+      "effects": [
+       "魅力 +5"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i258",
+    "name": "ゴシクロズボン",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": [
+       "魅力 +2",
+       "ゴシクロの一式",
+       "霊から守る"
+      ],
+      "observedRaces": [
+       "カエル族"
+      ]
+     }
+    ],
+    "image": true,
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50
+   },
+   {
+    "id": "i259",
+    "name": "うさ耳フード",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": []
+     }
+    ],
+    "image": true,
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50
+   },
+   {
+    "id": "i260",
+    "name": "にんじんアックス",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "level": 50,
+      "stat": "強さ 82",
+      "effects": [],
+      "observedRaces": [
+       "魔法族"
+      ]
+     }
+    ],
+    "image": true,
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50
+   },
+   {
+    "id": "i261",
+    "name": "紫陽花スカート",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +15",
+      "level": 60,
+      "element": "水",
+      "effects": [
+       "紫陽花の一式"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i262",
+    "name": "はちみつの金冠",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +15",
+      "level": 59,
+      "effects": [
+       "精から守る"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i263",
+    "name": "ボンボリ金ロッド",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 54",
+      "level": 64,
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i264",
+    "name": "サブフラワーソード",
+    "detail": "入手先は未確認。",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +12",
+      "level": 45,
+      "effects": [
+       "運 +1"
+      ],
+      "observedRaces": [
+       "南の島の民"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "i265",
+    "name": "笹舟",
+    "detail": "用途・入手先は未確認。",
+    "image": true
+   },
+   {
+    "id": "i266",
+    "name": "ぷにぷに花畑の地図",
+    "detail": "大事な物。作業台で作成すると、ぷにぷに花畑に行けるようになります。売買・倉庫への預け入れ・廃棄はできません。",
+    "image": true,
+    "relatedStages": [
+     "s2"
+    ]
+   },
+   {
+    "id": "observed-recipe-1",
+    "name": "羊毛の毛布",
+    "observedRecipe": {
+     "name": "羊毛の毛布",
+     "facility": "羊小屋",
+     "effect": "隊のみんな 体力 +1100",
+     "ingredients": [
+      [
+       "羊毛",
+       4
+      ],
+      [
+       "麦",
+       2
+      ]
+     ]
+    },
+    "detail": "隊のみんな 体力 +1100"
+   },
+   {
+    "id": "observed-recipe-2",
+    "name": "ロイヤルゼリー",
+    "observedRecipe": {
+     "name": "ロイヤルゼリー",
+     "facility": "養蜂の巣箱",
+     "effect": "隊のみんな 体力 +1887",
+     "ingredients": [
+      [
+       "はちみつ",
+       3
+      ],
+      [
+       "蜜ろう",
+       3
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-3",
+    "name": "栗ごはん",
+    "observedRecipe": {
+     "facility": "台所",
+     "name": "栗ごはん",
+     "effect": "体力 +9646",
+     "ingredients": [
+      [
+       "栗",
+       4
+      ],
+      [
+       "紅葉",
+       1
+      ]
+     ]
+    },
+    "limited": true
+   },
+   {
+    "id": "observed-recipe-4",
+    "name": "川魚の塩焼き",
+    "observedRecipe": {
+     "facility": "台所",
+     "name": "川魚の塩焼き",
+     "effect": "体力 +4982",
+     "ingredients": [
+      [
+       "葦",
+       4
+      ],
+      [
+       "川魚",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-5",
+    "name": "笹だんご",
+    "observedRecipe": {
+     "facility": "台所",
+     "name": "笹だんご",
+     "effect": "体力 +3657",
+     "ingredients": [
+      [
+       "竹",
+       4
+      ],
+      [
+       "笹の葉",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-6",
+    "name": "はちみつ団子",
+    "observedRecipe": {
+     "facility": "台所",
+     "name": "はちみつ団子",
+     "effect": "体力 +2385",
+     "ingredients": [
+      [
+       "はちみつ",
+       4
+      ],
+      [
+       "蜜ろう",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-7",
+    "name": "麦のパン",
+    "observedRecipe": {
+     "facility": "台所",
+     "name": "麦のパン",
+     "effect": "体力 +1600",
+     "ingredients": [
+      [
+       "麦",
+       4
+      ],
+      [
+       "木の実",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-8",
+    "name": "きのこのスープ",
+    "observedRecipe": {
+     "facility": "台所",
+     "name": "きのこのスープ",
+     "effect": "体力 +960",
+     "ingredients": [
+      [
+       "きのこ",
+       2
+      ],
+      [
+       "野菜",
+       3
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-9",
+    "name": "お弁当",
+    "observedRecipe": {
+     "facility": "台所",
+     "name": "お弁当",
+     "effect": "体力 +400",
+     "ingredients": [
+      [
+       "野菜",
+       3
+      ],
+      [
+       "木の実",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-10",
+    "name": "紅葉の守りの薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "紅葉の守りの薬",
+     "effect": "守り +42（10戦）",
+     "ingredients": [
+      [
+       "紅葉",
+       3
+      ],
+      [
+       "栗",
+       2
+      ]
+     ]
+    },
+    "limited": true
+   },
+   {
+    "id": "observed-recipe-11",
+    "name": "栗の力の薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "栗の力の薬",
+     "effect": "攻撃 +31（10戦）",
+     "ingredients": [
+      [
+       "栗",
+       3
+      ],
+      [
+       "紅葉",
+       2
+      ]
+     ]
+    },
+    "limited": true
+   },
+   {
+    "id": "observed-recipe-12",
+    "name": "川魚の守りの薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "川魚の守りの薬",
+     "effect": "守り +23（10戦）",
+     "ingredients": [
+      [
+       "川魚",
+       3
+      ],
+      [
+       "葦",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-13",
+    "name": "葦の力の薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "葦の力の薬",
+     "effect": "攻撃 +17（10戦）",
+     "ingredients": [
+      [
+       "葦",
+       3
+      ],
+      [
+       "川魚",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-14",
+    "name": "笹の葉の守りの薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "笹の葉の守りの薬",
+     "effect": "守り +18（10戦）",
+     "ingredients": [
+      [
+       "笹の葉",
+       3
+      ],
+      [
+       "竹",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-15",
+    "name": "竹の力の薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "竹の力の薬",
+     "effect": "攻撃 +13（10戦）",
+     "ingredients": [
+      [
+       "竹",
+       3
+      ],
+      [
+       "笹の葉",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-16",
+    "name": "蜜ろうの守りの薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "蜜ろうの守りの薬",
+     "effect": "守り +12（10戦）",
+     "ingredients": [
+      [
+       "蜜ろう",
+       3
+      ],
+      [
+       "はちみつ",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-17",
+    "name": "はちみつの力の薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "はちみつの力の薬",
+     "effect": "攻撃 +9（10戦）",
+     "ingredients": [
+      [
+       "はちみつ",
+       3
+      ],
+      [
+       "蜜ろう",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-18",
+    "name": "羊毛の守りの薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "羊毛の守りの薬",
+     "effect": "守り +9（10戦）",
+     "ingredients": [
+      [
+       "羊毛",
+       3
+      ],
+      [
+       "麦",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-19",
+    "name": "麦の力の薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "麦の力の薬",
+     "effect": "攻撃 +8（10戦）",
+     "ingredients": [
+      [
+       "麦",
+       3
+      ],
+      [
+       "羊毛",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-20",
+    "name": "守りの薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "守りの薬",
+     "effect": "守り +3（10戦）",
+     "ingredients": [
+      [
+       "かたいこうら",
+       2
+      ],
+      [
+       "ねばねば",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-21",
+    "name": "力の薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "力の薬",
+     "effect": "攻撃 +3（10戦）",
+     "ingredients": [
+      [
+       "牙",
+       2
+      ],
+      [
+       "木の実",
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-22",
+    "name": "よく効く薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "よく効く薬",
+     "effect": "体力 +640",
+     "ingredients": [
+      [
+       "木の実",
+       3
+      ],
+      [
+       "ねばねば",
+       2
+      ],
+      [
+       "ほそい糸",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "id": "observed-recipe-23",
+    "name": "薬草の薬",
+    "observedRecipe": {
+     "facility": "薬屋",
+     "name": "薬草の薬",
+     "effect": "体力 +240",
+     "ingredients": [
+      [
+       "木の実",
+       2
+      ],
+      [
+       "つる草",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "id": "costume50-1",
+    "name": "ハートマイクステッキ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "level": 50,
+      "stat": "強さ 98",
+      "effects": [
+       "魅力 +3",
+       "運 +3",
+       "魅惑"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "1.00%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-2",
+    "name": "フルーツヘッド",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-3",
+    "name": "フルーツボディ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "level": 50,
+      "stat": "守り +48",
+      "effects": [
+       "魅力 +2"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-4",
+    "name": "フルーツズボン",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-5",
+    "name": "ゴシクロ帽子",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": [
+       "魅力 +2"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-8",
+    "name": "ゴシクロコート",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": [
+       "魅力 +2"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-9",
+    "name": "パステルブーケα",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "level": 50,
+      "stat": "強さ 82",
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-10",
+    "name": "パステルブーケβ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-11",
+    "name": "鋼鉄のグローブα",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "level": 50,
+      "stat": "強さ 82",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-12",
+    "name": "鋼鉄のグローブβ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-13",
+    "name": "中華クローアームα",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "level": 50,
+      "stat": "強さ 82",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-14",
+    "name": "中華クローアームβ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-15",
+    "name": "ステージティアラ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": [
+       "魅力 +2"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-16",
+    "name": "アイドルのステージ衣装",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "level": 50,
+      "stat": "守り +48",
+      "effects": [
+       "魅力 +2"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-17",
+    "name": "リボンのショートブーツ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": [
+       "魅力 +2"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-18",
+    "name": "ハートのペンライト盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": [
+       "魅力 +2"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-19",
+    "name": "星のイヤリング",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "level": 50,
+      "stat": "体力 +47",
+      "effects": [
+       "魅力 +2"
+      ]
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-20",
+    "name": "船長の三角帽",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-21",
+    "name": "船長のコート",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "level": 50,
+      "stat": "守り +48",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-22",
+    "name": "船長の長ぐつ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-23",
+    "name": "海賊のサーベル",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "level": 50,
+      "stat": "強さ 82",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-24",
+    "name": "舵輪の盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-25",
+    "name": "金のコンパス",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "level": 50,
+      "stat": "体力 +47",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-27",
+    "name": "うさぎの着ぐるみ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "level": 50,
+      "stat": "守り +48",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-28",
+    "name": "うさ足スリッパ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-30",
+    "name": "にんじんの丸盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "level": 50,
+      "stat": "守り +24",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "costume50-31",
+    "name": "しっぽのポンポン",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "level": 50,
+      "stat": "体力 +47",
+      "effects": []
+     }
+    ],
+    "costumeGachaLevel": 50,
+    "gachaRate": "3.30%",
+    "gachaLevel": 50,
+    "image": true
+   },
+   {
+    "id": "confirmed-extra-e-0-0",
+    "name": "風車の白樺ロッド"
+   },
+   {
+    "id": "confirmed-extra-e-0-1",
+    "name": "麦穂の銀兜"
+   },
+   {
+    "id": "confirmed-extra-e-0-3",
+    "name": "麦穂の銀盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +10",
+      "level": 37,
+      "element": null,
+      "effects": [
+       "鳥から守る"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "confirmed-extra-e-0-4",
+    "name": "風車の白樺大盾"
+   },
+   {
+    "id": "confirmed-extra-e-0-5",
+    "name": "幸運のクローバーα"
+   },
+   {
+    "id": "confirmed-extra-e-0-6",
+    "name": "ヘッドターキー"
+   },
+   {
+    "id": "confirmed-extra-e-0-7",
+    "name": "いっぱい花かごα"
+   },
+   {
+    "id": "confirmed-extra-e-0-8",
+    "name": "オーバーオールG"
+   },
+   {
+    "id": "confirmed-extra-e-0-9",
+    "name": "ぞうさんゾウロα"
+   },
+   {
+    "id": "confirmed-extra-e-0-10",
+    "name": "リップヒール黄",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "足",
+      "stat": "守り +5",
+      "level": 37,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "confirmed-extra-e-1-0",
+    "name": "風車の銀短剣"
+   },
+   {
+    "id": "confirmed-extra-e-1-1",
+    "name": "風車の銀外套"
+   },
+   {
+    "id": "confirmed-extra-e-1-2",
+    "name": "茶テンガロン",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +4",
+      "level": 41,
+      "element": "火",
+      "effects": [
+       "見た目用",
+       "魅力 +1",
+       "運 +1"
+      ]
+     }
+    ],
+    "appearanceOnly": true
+   },
+   {
+    "id": "confirmed-extra-e-1-3",
+    "name": "ジドリマンゴー",
+    "appearanceOnly": true
+   },
+   {
+    "id": "confirmed-extra-e-1-4",
+    "name": "ホイホイ人参",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +4",
+      "level": 41,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "appearanceOnly": true
+   },
+   {
+    "id": "confirmed-extra-e-1-5",
+    "name": "コケッコレッグ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +4",
+      "level": 41,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ],
+      "observedRaces": [
+       "風の民"
+      ]
+     }
+    ],
+    "appearanceOnly": true
+   },
+   {
+    "id": "confirmed-extra-e-1-6",
+    "name": "グラスウィップ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 17",
+      "level": 41,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +5"
+      ]
+     }
+    ],
+    "appearanceOnly": true
+   },
+   {
+    "id": "confirmed-extra-e-1-7",
+    "name": "ピュアマリエージ",
+    "appearanceOnly": true
+   },
+   {
+    "id": "confirmed-extra-e-1-8",
+    "name": "くまのお面",
+    "appearanceOnly": true
+   },
+   {
+    "id": "confirmed-extra-e-2-1",
+    "name": "紫桃花袴"
+   },
+   {
+    "id": "confirmed-extra-e-2-3",
+    "name": "コルルン葉っぱ"
+   },
+   {
+    "id": "confirmed-extra-e-2-4",
+    "name": "フローラルキャップ"
+   },
+   {
+    "id": "confirmed-extra-e-2-5",
+    "name": "闇牡鹿の角"
+   },
+   {
+    "id": "confirmed-extra-e-2-6",
+    "name": "レッドヘッドドレス"
+   },
+   {
+    "id": "confirmed-extra-e-3-0",
+    "name": "フラワーソード"
+   },
+   {
+    "id": "confirmed-extra-e-3-1",
+    "name": "魔王の杖"
+   },
+   {
+    "id": "confirmed-extra-e-3-5",
+    "name": "黒桃花袴"
+   },
+   {
+    "id": "confirmed-extra-e-3-7",
+    "name": "蜂蜜"
+   },
+   {
+    "id": "confirmed-extra-e-3-8",
+    "name": "ぴこぴこ触覚"
+   },
+   {
+    "id": "confirmed-extra-e-3-9",
+    "name": "豪華な木の鎧",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "体",
+      "stat": "守り +9",
+      "level": 49,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ],
+      "observedRaces": [
+       "星の民"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "confirmed-extra-e-3-10",
+    "name": "エンゼルゼリー",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 21",
+      "level": 49,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "confirmed-extra-e-3-11",
+    "name": "おっとりフェアドール"
+   },
+   {
+    "id": "confirmed-extra-e-3-13",
+    "name": "フィロラフェザーα",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +8",
+      "level": 49,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +5"
+      ],
+      "observedRaces": [
+       "南の島の民"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "confirmed-extra-e-3-14",
+    "name": "フラワードレス"
+   },
+   {
+    "id": "confirmed-extra-e-3-15",
+    "name": "ベアヘッド"
+   },
+   {
+    "id": "confirmed-extra-e-3-16",
+    "name": "サブ革の手袋"
+   },
+   {
+    "id": "confirmed-extra-e-3-17",
+    "name": "レッドボンネット"
+   },
+   {
+    "id": "confirmed-extra-e-3-18",
+    "name": "ユリホワイト"
+   },
+   {
+    "id": "honey-e-0-0",
+    "name": "蜜ろうの金短剣",
+    "image": true
+   },
+   {
+    "id": "honey-e-0-1",
+    "name": "蜜ろうの金頭巾",
+    "image": true
+   },
+   {
+    "id": "honey-e-0-2",
+    "name": "琥珀の金ローブ",
+    "image": true
+   },
+   {
+    "id": "honey-e-0-3",
+    "name": "コルポ葉っぱ",
+    "image": true,
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +5",
+      "level": 51,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魔から守る"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "honey-e-0-4",
+    "name": "フラワーレッグ",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "honey-e-0-5",
+    "name": "ぽよだらけ",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "honey-e-0-6",
+    "name": "運命のマフラー右",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "honey-e-0-7",
+    "name": "うさワンピース",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "honey-e-1-0",
+    "name": "はちみつの金糸頭巾",
+    "image": true
+   },
+   {
+    "id": "honey-e-1-2",
+    "name": "美悪魔スカートB",
+    "image": true
+   },
+   {
+    "id": "honey-e-1-3",
+    "name": "りすだらけα",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "honey-e-1-4",
+    "name": "フェアライトウィング",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "honey-e-1-5",
+    "name": "桃リボンIV",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "honey-e-1-6",
+    "name": "うさワンピース赤",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "honey-e-2-1",
+    "name": "キャマットテイル",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "honey-e-3-4",
+    "name": "フラワーセシル",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "honey-e-3-5",
+    "name": "フラワークラウン",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-0-2",
+    "name": "竹の白金お守り",
+    "image": true
+   },
+   {
+    "id": "bamboo-e-0-3",
+    "name": "ヌンチャクα",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-0-4",
+    "name": "天の叢雲",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-0-5",
+    "name": "うすいのお面2",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-0-6",
+    "name": "赤鬼仮面",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-0-7",
+    "name": "しゅるる手裏剣",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-0-8",
+    "name": "金太郎フレーム",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-0-9",
+    "name": "豆豆蒔き蒔き",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-0-10",
+    "name": "かんざし紅白2",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-0-11",
+    "name": "桜の髪飾りIV",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-0-12",
+    "name": "蒔絵ミラーβ",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-1-1",
+    "name": "ポヨ縄",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-2-0",
+    "name": "五月雨",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-2-1",
+    "name": "斬鉄剣",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-3-0",
+    "name": "檜扇",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-3-1",
+    "name": "たいやきα",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "bamboo-e-3-2",
+    "name": "打出の小槌",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "reed-e-0-0",
+    "name": "お団子山1",
+    "appearanceOnly": true
+   },
+   {
+    "id": "reed-e-0-1",
+    "name": "男物下駄1",
+    "appearanceOnly": true
+   },
+   {
+    "id": "reed-e-0-2",
+    "name": "金時の槍",
+    "appearanceOnly": true
+   },
+   {
+    "id": "reed-e-0-3",
+    "name": "お壱の間着",
+    "appearanceOnly": true
+   },
+   {
+    "id": "reed-e-1-0",
+    "name": "水笛ピーコ",
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 39",
+      "level": 94,
+      "element": "水",
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ],
+      "observedRaces": [
+       "南の島の民"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-カグヤ山紫水明",
+    "name": "カグヤ山紫水明",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +7",
+      "level": 89,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-エルフのチュニック★",
+    "name": "エルフのチュニック",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +69",
+      "level": 100,
+      "effects": []
+     },
+     {
+      "variant": "★",
+      "slot": "体",
+      "stat": "守り +83",
+      "level": 100,
+      "element": null,
+      "effects": [
+       "売れない"
+      ]
+     }
+    ],
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "observed-equipment-毛皮のブーツ",
+    "name": "毛皮のブーツ",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +34",
+      "level": 100,
+      "element": null,
+      "effects": [],
+      "observedRaces": [
+       "星の民"
+      ]
+     }
+    ],
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "observed-equipment-オーバーオールY",
+    "name": "オーバーオールY",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +4",
+      "level": 41,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-蜜ろうの古桜小盾",
+    "name": "蜜ろうの古桜小盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +17",
+      "level": 70,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-金牙の弓",
+    "name": "金牙の弓",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "武器（弓）",
+      "stat": "強さ 8",
+      "level": 5,
+      "element": null,
+      "effects": [
+       "飛ぶ敵に強い"
+      ],
+      "observedRaces": [
+       "南の島の民"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-はちみつの白金ハンマー",
+    "name": "はちみつの白金ハンマー",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 58",
+      "level": 70,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-水車の精霊樹短弓",
+    "name": "水車の精霊樹短弓",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 82",
+      "level": 100,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-水車のミスリル盾",
+    "name": "水車のミスリル盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +26",
+      "level": 110,
+      "element": null,
+      "effects": [
+       "獣から守る"
+      ],
+      "observedRaces": [
+       "かぼちゃ族",
+       "うさぎ族"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-湖のミスリル戦斧",
+    "name": "湖のミスリル戦斧",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 94",
+      "level": 114,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-Gシャークナイフ",
+    "name": "Gシャークナイフ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 95",
+      "level": 116,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-竹盾",
+    "name": "竹盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +19",
+      "level": 79,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-湖の精霊樹弓",
+    "name": "湖の精霊樹弓",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 98",
+      "level": 120,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-ゲロッグレイピア",
+    "name": "ゲロッグレイピア",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 18",
+      "level": 17,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-つるの妖精糸具足",
+    "name": "つるの妖精糸具足",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +34",
+      "level": 148,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-葦の精霊樹盾",
+    "name": "葦の精霊樹盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +28",
+      "level": 123,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-ゲコトイソード",
+    "name": "ゲコトイソード",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 98",
+      "level": 120,
+      "element": "水",
+      "effects": [],
+      "observedRaces": [
+       "人間"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-もみじステッキα★",
+    "name": "もみじステッキα",
+    "equipmentVariants": [
+     {
+      "variant": "★",
+      "slot": "武器（杖）",
+      "stat": "強さ 16",
+      "level": 33,
+      "element": "土",
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-つるの水晶樹弩",
+    "name": "つるの水晶樹弩",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 129",
+      "level": 158,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-ぶどうのミスリル頭巾",
+    "name": "ぶどうのミスリル頭巾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +34",
+      "level": 150,
+      "element": null,
+      "effects": [
+       "獣から守る"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-ぶどうの水晶戦斧",
+    "name": "ぶどうの水晶戦斧",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 129",
+      "level": 158,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-つるのミスリルブーツ",
+    "name": "つるのミスリルブーツ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +34",
+      "level": 150,
+      "element": null,
+      "effects": [
+       "精から守る"
+      ],
+      "observedRaces": [
+       "竜人"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-つるの水晶小盾",
+    "name": "つるの水晶小盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +38",
+      "level": 170,
+      "element": null,
+      "effects": [
+       "鳥から守る"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-桃源新刀",
+    "name": "桃源新刀",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 62",
+      "level": 74,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-収穫の水晶樹弓",
+    "name": "収穫の水晶樹弓",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 135",
+      "level": 165,
+      "element": null,
+      "effects": [],
+      "observedRaces": [
+       "魔法族"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-ぶどうの水晶樹円盾",
+    "name": "ぶどうの水晶樹円盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +40",
+      "level": 178,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "royal-fantasy-1",
+    "name": "勇者の剣",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 135",
+      "level": 100,
+      "effects": [
+       "魅力 +3",
+       "運 +3"
+      ]
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "1.00%"
+   },
+   {
+    "id": "royal-fantasy-2",
+    "name": "勇者のはちがね",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-3",
+    "name": "勇者のマント服",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +69",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-4",
+    "name": "勇者の革ブーツ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-5",
+    "name": "竜紋の丸盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-6",
+    "name": "青い宝石のお守り",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +93",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-7",
+    "name": "お姫さまのティアラ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-8",
+    "name": "お姫さまのドレス",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +69",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-9",
+    "name": "ガラスの靴",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-10",
+    "name": "ハートの宝石の杖",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 120",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-11",
+    "name": "鏡の盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-12",
+    "name": "お姫さまの真珠ペンダント",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +93",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-13",
+    "name": "お姫さまのレイピア",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 120",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-14",
+    "name": "木の葉のかんむり",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-16",
+    "name": "エルフの革ブーツ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-17",
+    "name": "つる巻きの長弓",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 120",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-18",
+    "name": "木の葉の盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-19",
+    "name": "どんぐりのブローチ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +93",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-20",
+    "name": "バイキングのかぶと",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-21",
+    "name": "毛皮の赤い上着",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +69",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-23",
+    "name": "バイキングの片手斧",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 118",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-24",
+    "name": "赤白の丸い木盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-25",
+    "name": "銀の船のブローチ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +93",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-26",
+    "name": "三日月のカチューシャ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-27",
+    "name": "魔法少女のドレス",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +69",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-28",
+    "name": "羽かざりのブーツ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-29",
+    "name": "ハートの魔法ステッキ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 120",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-30",
+    "name": "三日月の小盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +34",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "royal-fantasy-31",
+    "name": "ハートの宝石ブローチ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +93",
+      "level": 100,
+      "effects": []
+     }
+    ],
+    "image": true,
+    "royalGachaRate": "3.30%"
+   },
+   {
+    "id": "cooked-fish-花びらメダカ",
+    "name": "焼き花びらメダカ",
+    "category": "回復アイテム",
+    "fishRecovery": 400,
+    "detail": "花びらメダカを焼いて作れる回復アイテム。体力＋400。 体力 +400"
+   },
+   {
+    "id": "cooked-fish-オイカワ",
+    "name": "焼きオイカワ",
+    "category": "回復アイテム",
+    "fishRecovery": 400,
+    "detail": "オイカワを焼いて作れる回復アイテム。体力＋400。 体力 +400"
+   },
+   {
+    "id": "cooked-fish-カワムツ",
+    "name": "焼きカワムツ",
+    "category": "回復アイテム",
+    "fishRecovery": 400,
+    "detail": "カワムツを焼いて作れる回復アイテム。体力＋400。"
+   },
+   {
+    "id": "cooked-fish-虹ヤマメ",
+    "name": "焼き虹ヤマメ",
+    "category": "回復アイテム",
+    "fishRecovery": 400,
+    "detail": "虹ヤマメを焼いて作れる回復アイテム。体力＋400。"
+   },
+   {
+    "id": "cooked-fish-ハナミドジョウ",
+    "name": "焼きハナミドジョウ",
+    "category": "回復アイテム",
+    "fishRecovery": 400,
+    "detail": "ハナミドジョウを焼いて作れる回復アイテム。体力＋400。"
+   },
+   {
+    "id": "cooked-fish-ドロブナ",
+    "name": "焼きドロブナ",
+    "category": "回復アイテム",
+    "fishRecovery": 400,
+    "detail": "ドロブナを焼いて作れる回復アイテム。体力＋400。"
+   },
+   {
+    "id": "cooked-fish-ヌマエビ",
+    "name": "焼きヌマエビ",
+    "category": "回復アイテム",
+    "fishRecovery": 400,
+    "detail": "ヌマエビを焼いて作れる回復アイテム。体力＋400。"
+   },
+   {
+    "id": "cooked-fish-タナゴ",
+    "name": "焼きタナゴ",
+    "category": "回復アイテム",
+    "fishRecovery": 400,
+    "detail": "タナゴを焼いて作れる回復アイテム。体力＋400。"
+   },
+   {
+    "id": "cooked-fish-アサモヤメダカ",
+    "name": "焼きアサモヤメダカ",
+    "category": "回復アイテム",
+    "fishRecovery": 400,
+    "detail": "アサモヤメダカを焼いて作れる回復アイテム。体力＋400。"
+   },
+   {
+    "id": "cooked-fish-キンブナ",
+    "name": "焼きキンブナ",
+    "category": "回復アイテム",
+    "fishRecovery": 960,
+    "detail": "キンブナを焼いて作れる回復アイテム。体力＋960。"
+   },
+   {
+    "id": "cooked-fish-ギンブナ",
+    "name": "焼きギンブナ",
+    "category": "回復アイテム",
+    "fishRecovery": 960,
+    "detail": "ギンブナを焼いて作れる回復アイテム。体力＋960。"
+   },
+   {
+    "id": "cooked-fish-マゴイ",
+    "name": "焼きマゴイ",
+    "category": "回復アイテム",
+    "fishRecovery": 960,
+    "detail": "マゴイを焼いて作れる回復アイテム。体力＋960。"
+   },
+   {
+    "id": "cooked-fish-ニジマス",
+    "name": "焼きニジマス",
+    "category": "回復アイテム",
+    "fishRecovery": 960,
+    "detail": "ニジマスを焼いて作れる回復アイテム。体力＋960。"
+   },
+   {
+    "id": "cooked-fish-ワカサギ",
+    "name": "焼きワカサギ",
+    "category": "回復アイテム",
+    "fishRecovery": 960,
+    "detail": "ワカサギを焼いて作れる回復アイテム。体力＋960。"
+   },
+   {
+    "id": "cooked-fish-コオリハゼ",
+    "name": "焼きコオリハゼ",
+    "category": "回復アイテム",
+    "fishRecovery": 960,
+    "detail": "コオリハゼを焼いて作れる回復アイテム。体力＋960。",
+    "recoveryIconInImage": true,
+    "image": true
+   },
+   {
+    "id": "cooked-fish-ユキワカサギ",
+    "name": "焼きユキワカサギ",
+    "category": "回復アイテム",
+    "fishRecovery": 960,
+    "detail": "ユキワカサギを焼いて作れる回復アイテム。体力＋960。"
+   },
+   {
+    "id": "cooked-fish-シロマス",
+    "name": "焼きシロマス",
+    "category": "回復アイテム",
+    "fishRecovery": 960,
+    "detail": "シロマスを焼いて作れる回復アイテム。体力＋960。",
+    "recoveryIconInImage": true,
+    "image": true
+   },
+   {
+    "id": "bamboo-dew-remedy",
+    "name": "笹露の秘薬",
+    "category": "回復アイテム",
+    "detail": "隊のみんなの体力＋2348。市場での購入はLv74から。入手済みならLv74未満でも使用できます。"
+   },
+   {
+    "id": "fishing-chestnut-bait",
+    "name": "栗だんご",
+    "limited": true,
+    "category": "限定アイテム",
+    "detail": "釣り餌。栗8個と木の実6個で、1回につき3個作れます。"
+   }
+  ],
+  "facility": [
+   {
+    "id": "f1",
+    "name": "薬屋",
+    "category": "作る台",
+    "detail": "木の実や草を使って、体力を回復する薬を作る施設です。",
+    "population": 2,
+    "materials": [
+     {
+      "name": "枝",
+      "count": 6,
+      "id": "r1"
+     },
+     {
+      "name": "つる草",
+      "count": 5,
+      "id": "r2"
+     },
+     {
+      "name": "小石",
+      "count": 4,
+      "id": "r3"
+     }
+    ],
+    "buildSeconds": 40,
+    "image": true
+   },
+   {
+    "id": "f2",
+    "name": "旅人の宿",
+    "category": "仲間",
+    "detail": "旅の人間が訪れ、1人雇うことができます。街にいる間は体力の回復が早くなります。",
+    "population": 4,
+    "conditions": [
+     "旅人の宿の設計図を入手"
+    ],
+    "blueprintStages": [
+     "s5"
+    ],
+    "materials": [
+     {
+      "id": "r4",
+      "name": "丸太",
+      "count": 8
+     },
+     {
+      "id": "r5",
+      "name": "石",
+      "count": 6
+     },
+     {
+      "id": "r6",
+      "name": "毛皮",
+      "count": 3
+     }
+    ],
+    "buildSeconds": 60,
+    "image": true,
+    "recruitMaterials": [
+     {
+      "id": "r9",
+      "name": "木の実",
+      "count": 5
+     },
+     {
+      "id": "r6",
+      "name": "毛皮",
+      "count": 1
+     }
+    ],
+    "recruitNote": "仲間の見た目は一度決めると、後から変更できません。見た目を重視する方は決定前によく確認しましょう。"
+   },
+   {
+    "id": "f3",
+    "name": "機織り小屋",
+    "category": "作る台",
+    "detail": "細い糸から布を織り、服やマントを作る施設です。",
+    "population": 4,
+    "materials": [
+     {
+      "id": "r4",
+      "name": "丸太",
+      "count": 6
+     },
+     {
+      "id": "r2",
+      "name": "つる草",
+      "count": 6
+     },
+     {
+      "id": "r1",
+      "name": "枝",
+      "count": 4
+     }
+    ],
+    "buildSeconds": 50,
+    "image": true,
+    "conditions": [
+     "機織り小屋の設計図を入手"
+    ],
+    "blueprintStages": [
+     "s2"
+    ]
+   },
+   {
+    "id": "f4",
+    "name": "炉",
+    "category": "作る台",
+    "detail": "銅のかたまりを作成できる。",
+    "population": 3,
+    "conditions": [
+     "炉の設計図を入手"
+    ],
+    "blueprintStages": [
+     "s4"
+    ],
+    "materials": [
+     {
+      "id": "r5",
+      "name": "石",
+      "count": 10
+     },
+     {
+      "id": "r4",
+      "name": "丸太",
+      "count": 4
+     },
+     {
+      "id": "r3",
+      "name": "小石",
+      "count": 6
+     }
+    ],
+    "buildSeconds": 40,
+    "image": true
+   },
+   {
+    "id": "f5",
+    "name": "休み小屋",
+    "detail": "街にいる間の体力回復が早くなります。村の人が増えると、さらに建てられるようになります。",
+    "materials": [
+     {
+      "id": "r1",
+      "name": "枝",
+      "count": 8,
+      "increasePerBuild": 8
+     },
+     {
+      "id": "r2",
+      "name": "つる草",
+      "count": 6,
+      "increasePerBuild": 6
+     },
+     {
+      "id": "r6",
+      "name": "毛皮",
+      "count": 2,
+      "increasePerBuild": 2
+     }
+    ],
+    "image": true,
+    "buildSeconds": 40,
+    "populationIncreasePerBuild": 2,
+    "population": 2
+   },
+   {
+    "id": "f6",
+    "name": "台所",
+    "category": "作る台",
+    "detail": "畑の野菜を使って、体力を回復するお弁当を作る施設です。",
+    "population": 3,
+    "materials": [
+     {
+      "id": "r1",
+      "name": "枝",
+      "count": 6
+     },
+     {
+      "id": "r5",
+      "name": "石",
+      "count": 4
+     },
+     {
+      "id": "r3",
+      "name": "小石",
+      "count": 4
+     }
+    ],
+    "buildSeconds": 40,
+    "image": true
+   },
+   {
+    "id": "f7",
+    "name": "鍛冶屋",
+    "category": "作る台",
+    "detail": "銅の武器とよろいを作る施設です。",
+    "population": 5,
+    "requiresFacilities": [
+     "f4"
+    ],
+    "materials": [
+     {
+      "id": "r4",
+      "name": "丸太",
+      "count": 8
+     },
+     {
+      "id": "r5",
+      "name": "石",
+      "count": 8
+     },
+     {
+      "id": "r7",
+      "name": "銅のかたまり",
+      "count": 2
+     }
+    ],
+    "buildSeconds": 60,
+    "image": true
+   },
+   {
+    "id": "f8",
+    "name": "依頼所",
+    "detail": "頼みごとを受け、達成すると金貨がもらえる施設です。",
+    "population": 2,
+    "materials": [
+     {
+      "id": "r1",
+      "name": "枝",
+      "count": 10
+     },
+     {
+      "id": "r3",
+      "name": "小石",
+      "count": 6
+     },
+     {
+      "id": "r2",
+      "name": "つる草",
+      "count": 4
+     }
+    ],
+    "buildSeconds": 40,
+    "image": true
+   },
+   {
+    "id": "facility-observed-1",
+    "name": "衣装の福引き館",
+    "detail": "衣装のガチャ施設。建設時の初回は1回無料で引ける。福引き館系はLv50以降、50レベルごとに建設可能になる。",
+    "conditions": [
+     "Lv50から建設可能"
+    ],
+    "image": true
+   },
+   {
+    "id": "facility-observed-2",
+    "name": "シール交換所",
+    "detail": "シールを交換する施設。",
+    "conditions": [],
+    "image": true
+   },
+   {
+    "id": "facility-observed-3",
+    "name": "鉄の炉",
+    "detail": "鉄のかたまりを作成できる。",
+    "conditions": []
+   },
+   {
+    "id": "facility-observed-4",
+    "name": "羊小屋",
+    "detail": "羊毛の毛布を作成できる。",
+    "conditions": []
+   },
+   {
+    "id": "facility-observed-5",
+    "name": "養蜂の巣箱",
+    "detail": "ロイヤルゼリーを作成できる。",
+    "conditions": []
+   },
+   {
+    "id": "facility-observed-6",
+    "name": "わが家",
+    "detail": "家具の作成・配置、CP家具、部屋のカスタマイズが可能。家具は回す・動かす・しまうことができる。建物の見た目も変更できる。",
+    "conditions": []
+   },
+   {
+    "id": "race-facility-鉱山小屋",
+    "name": "鉱山小屋",
+    "detail": "ドワーフを仲間にできる施設。",
+    "conditions": [
+     "鉱山小屋の設計図を入手",
+     "ドワーフの石切り場で設計図を入手可能"
+    ],
+    "blueprintStages": [
+     "s5"
+    ]
+   },
+   {
+    "id": "race-facility-森の庵",
+    "name": "森の庵",
+    "detail": "獣人を仲間にできる施設。",
+    "conditions": [
+     "森の庵の設計図を入手",
+     "きのこの森で設計図を入手可能"
+    ],
+    "blueprintStages": [
+     "s7"
+    ]
+   },
+   {
+    "id": "race-facility-気球の発着場",
+    "name": "気球の発着場",
+    "detail": "風の民を仲間にできる施設。",
+    "conditions": [
+     "気球の発着場の設計図を入手",
+     "風車の丘で設計図を入手可能"
+    ],
+    "blueprintStages": [
+     "s13"
+    ]
+   },
+   {
+    "id": "race-facility-妖精の花かご",
+    "name": "妖精の花かご",
+    "detail": "妖精族を仲間にできる施設。",
+    "conditions": [
+     "妖精の花かごの設計図を入手",
+     "花蜜の小道・ミツバチの巣箱・女王蜂の花園のいずれかで設計図を入手可能（詳細未確認）"
+    ],
+    "blueprintStages": []
+   },
+   {
+    "id": "race-facility-うさぎの家",
+    "name": "うさぎの家",
+    "detail": "うさぎ族を仲間にできる施設。",
+    "conditions": [
+     "うさぎの家の設計図を入手",
+     "月夜の竹林で設計図を入手可能"
+    ],
+    "blueprintStages": [
+     "stage-confirmed-15"
+    ]
+   },
+   {
+    "id": "facility-royal-gacha",
+    "name": "王道ファンタジーの福引き館",
+    "category": "特別な建物",
+    "detail": "王道ファンタジーの衣装や武器が当たる福引きの館。はじめの1回は無料。",
+    "conditions": [
+     "主人公Lv100（解放レベルは推定）"
+    ],
+    "materials": [
+     {
+      "name": "丸太",
+      "count": 30
+     },
+     {
+      "name": "竹",
+      "count": 30
+     },
+     {
+      "name": "笹の葉",
+      "count": 15
+     }
+    ],
+    "buildSeconds": 1800
+   },
+   {
+    "id": "facility-event-plaza",
+    "name": "催しの広場",
+    "detail": "建設すると大会を開催できる。",
+    "conditions": [
+     "解放条件未確認"
+    ]
+   },
+   {
+    "id": "facility-fishing-shop",
+    "name": "釣り具屋",
+    "detail": "釣りができる施設。",
+    "image": true
+   }
+  ],
+  "materials": [
+   {
+    "id": "r1",
+    "name": "枝",
+    "detail": "施設の建設に使用する素材です。",
+    "image": true
+   },
+   {
+    "id": "r2",
+    "name": "つる草",
+    "detail": "施設の建設に使用する素材です。",
+    "image": true
+   },
+   {
+    "id": "r3",
+    "name": "小石",
+    "detail": "施設の建設に使用する素材です。",
+    "image": true
+   },
+   {
+    "id": "r4",
+    "name": "丸太",
+    "detail": "施設の建設に使用する素材です。",
+    "image": true
+   },
+   {
+    "id": "r5",
+    "name": "石",
+    "detail": "施設の建設に使用する素材です。",
+    "image": true
+   },
+   {
+    "id": "r6",
+    "name": "毛皮",
+    "detail": "施設の建設に使用する素材です。",
+    "image": true
+   },
+   {
+    "id": "r7",
+    "name": "銅のかたまり",
+    "detail": "炉で銅鉱石を溶かして作る素材です。鍛冶屋の建設に使用します。",
+    "craftedAt": [
+     "f4"
+    ],
+    "image": true
+   },
+   {
+    "id": "r8",
+    "name": "ねばねば",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r9",
+    "name": "木の実",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r10",
+    "name": "きらめくねばねば",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r11",
+    "name": "ほそい糸",
+    "detail": "機織り小屋で布を織るために使用する素材です。",
+    "image": true
+   },
+   {
+    "id": "r12",
+    "name": "牙",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r13",
+    "name": "こうもりの羽",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r14",
+    "name": "かたいこうら",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r15",
+    "name": "古い骨",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r16",
+    "name": "銅鉱石",
+    "detail": "炉で溶かして銅のかたまりを作るために使用する素材です。",
+    "image": true
+   },
+   {
+    "id": "r17",
+    "name": "鉄鉱石",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r18",
+    "name": "きのこ",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r19",
+    "name": "野菜",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r20",
+    "name": "麦",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r21",
+    "name": "羽根",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "r22",
+    "name": "羊毛",
+    "detail": "冒険で入手できる素材です。詳しい使い道は確認でき次第追加します。",
+    "image": true
+   },
+   {
+    "id": "material-confirmed-はちみつ",
+    "name": "はちみつ"
+   },
+   {
+    "id": "material-confirmed-蜜ろう",
+    "name": "蜜ろう"
+   },
+   {
+    "id": "material-confirmed-竹",
+    "name": "竹"
+   },
+   {
+    "id": "material-confirmed-笹の葉",
+    "name": "笹の葉"
+   },
+   {
+    "id": "material-confirmed-葦",
+    "name": "葦"
+   },
+   {
+    "id": "material-confirmed-川魚",
+    "name": "川魚"
+   },
+   {
+    "id": "material-confirmed-金の牙",
+    "name": "金の牙"
+   },
+   {
+    "id": "material-confirmed-紅葉",
+    "name": "紅葉"
+   },
+   {
+    "id": "material-confirmed-栗",
+    "name": "栗"
+   },
+   {
+    "id": "material-confirmed-人形の心石",
+    "name": "人形の心石"
+   },
+   {
+    "id": "material-confirmed-布",
+    "name": "布"
+   },
+   {
+    "id": "material-confirmed-金の麦穂",
+    "name": "金の麦穂"
+   },
+   {
+    "id": "material-confirmed-日記の紙",
+    "name": "日記の紙"
+   },
+   {
+    "id": "material-confirmed-鉄のかたまり",
+    "name": "鉄のかたまり",
+    "craftedAt": [
+     "facility-observed-3"
+    ]
+   },
+   {
+    "id": "material-confirmed-琥珀",
+    "name": "琥珀"
+   }
+  ],
+  "pets": [
+   {
+    "id": "p18",
+    "name": "ぽよ",
+    "level": 1,
+    "strength": 3,
+    "limitLevel": null,
+    "battle": "杖",
+    "evolution": true,
+    "evolutionLevel": 15,
+    "evolutionTo": "p19",
+    "image": true
+   },
+   {
+    "id": "p19",
+    "name": "でかぽよ",
+    "level": 15,
+    "strength": 7,
+    "limitLevel": null,
+    "battle": "杖",
+    "skill": "ぬしに強い",
+    "fusion": true,
+    "evolutionFrom": "p18",
+    "image": true
+   },
+   {
+    "id": "p20",
+    "name": "ビー",
+    "level": 1,
+    "strength": 30,
+    "limitLevel": 3,
+    "battle": "剣",
+    "evolution": true,
+    "fusion": true,
+    "image": true
+   },
+   {
+    "id": "p01",
+    "name": "ももぽよ",
+    "level": 1,
+    "strength": 4,
+    "limitLevel": 3,
+    "image": true,
+    "battle": "杖",
+    "evolution": true,
+    "evolutionLevel": 14,
+    "evolutionTo": "pet-momopoyo-mother"
+   },
+   {
+    "id": "p14",
+    "name": "レッドウルフ",
+    "level": 1,
+    "strength": 88,
+    "limitLevel": 33,
+    "image": true
+   },
+   {
+    "id": "p02",
+    "name": "くちなし妖精",
+    "level": 1,
+    "strength": 28,
+    "limitLevel": 35,
+    "image": true
+   },
+   {
+    "id": "p09",
+    "name": "ムバタフィーリー",
+    "level": 1,
+    "strength": 38,
+    "limitLevel": 49,
+    "image": true
+   },
+   {
+    "id": "p10",
+    "name": "テンスィWS(堕)",
+    "level": 1,
+    "strength": 112,
+    "limitLevel": 50,
+    "image": true
+   },
+   {
+    "id": "p13",
+    "name": "テンスィBT(堕)",
+    "level": 1,
+    "strength": 144,
+    "limitLevel": 50,
+    "image": true
+   },
+   {
+    "id": "p16",
+    "name": "アカオニ",
+    "level": 1,
+    "strength": 106,
+    "limitLevel": 60,
+    "image": true
+   },
+   {
+    "id": "p15",
+    "name": "シャチ之助",
+    "level": 1,
+    "strength": 126,
+    "limitLevel": 60,
+    "image": true,
+    "fusion": true
+   },
+   {
+    "id": "p12",
+    "name": "ミズグモタヌキ",
+    "level": 1,
+    "strength": 175,
+    "limitLevel": 69,
+    "image": true
+   },
+   {
+    "id": "p17",
+    "name": "うさぶ親子",
+    "level": 1,
+    "strength": 129,
+    "limitLevel": 75,
+    "image": true
+   },
+   {
+    "id": "p07",
+    "name": "大関さる",
+    "level": 1,
+    "strength": 317,
+    "limitLevel": 82,
+    "image": true
+   },
+   {
+    "id": "p08",
+    "name": "浜クモ",
+    "level": 1,
+    "strength": 208,
+    "limitLevel": 84,
+    "image": true,
+    "fusion": true
+   },
+   {
+    "id": "p11",
+    "name": "ペロペロブルー",
+    "level": 1,
+    "strength": 96,
+    "limitLevel": 87,
+    "image": true,
+    "battle": "杖",
+    "evolution": false,
+    "fusion": false
+   },
+   {
+    "id": "p05",
+    "name": "緑はっぱーマン",
+    "level": 1,
+    "strength": 69,
+    "limitLevel": 89,
+    "image": true
+   },
+   {
+    "id": "p06",
+    "name": "レッドファウン",
+    "level": 1,
+    "strength": 215,
+    "limitLevel": 91,
+    "image": true,
+    "battle": "剣",
+    "fusion": true
+   },
+   {
+    "id": "p04",
+    "name": "かっぱす",
+    "level": 1,
+    "strength": 71,
+    "limitLevel": 94,
+    "image": true,
+    "fusion": true
+   },
+   {
+    "id": "p22",
+    "name": "ぴのこ",
+    "level": 1,
+    "strength": 34,
+    "limitLevel": 9,
+    "battle": "剣",
+    "evolution": true,
+    "fusion": true,
+    "image": true
+   },
+   {
+    "id": "p23",
+    "name": "ピカバット",
+    "level": 1,
+    "strength": 27,
+    "limitLevel": 5,
+    "battle": "弓",
+    "evolution": true,
+    "fusion": false,
+    "image": true
+   },
+   {
+    "id": "p24",
+    "name": "スピードウルフ",
+    "level": 1,
+    "strength": 18,
+    "limitLevel": 3,
+    "battle": "剣",
+    "evolution": true,
+    "fusion": false,
+    "image": true
+   },
+   {
+    "id": "p25",
+    "name": "しずくん",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p26",
+    "name": "はっぱねずみ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p27",
+    "name": "はっぱっぱ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p28",
+    "name": "かっぱっぱ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p29",
+    "name": "みどりうなぎ",
+    "level": 1,
+    "strength": 54,
+    "limitLevel": 20,
+    "gachaExclusive": true,
+    "battle": "剣",
+    "evolution": false,
+    "fusion": false,
+    "petImage": true,
+    "image": true
+   },
+   {
+    "id": "p30",
+    "name": "みずへび",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p31",
+    "name": "もりふくろう",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p32",
+    "name": "おおがえる",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p33",
+    "name": "みどりじか",
+    "level": 1,
+    "strength": 90,
+    "limitLevel": 40,
+    "gachaExclusive": true,
+    "battle": "剣",
+    "evolution": false,
+    "fusion": false,
+    "petImage": true,
+    "image": true
+   },
+   {
+    "id": "p34",
+    "name": "みかんぼう",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p35",
+    "name": "かぼくま",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p03",
+    "name": "ばくだんぶた",
+    "level": 1,
+    "strength": 133,
+    "limitLevel": 55,
+    "image": true,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p36",
+    "name": "ゆめばく",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p37",
+    "name": "ねこおばけ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p38",
+    "name": "ねむりがめ",
+    "level": 1,
+    "strength": 86,
+    "limitLevel": 70,
+    "gachaExclusive": true,
+    "battle": "斧",
+    "image": true
+   },
+   {
+    "id": "p39",
+    "name": "はなようせい",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p40",
+    "name": "こどもりゅう",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p41",
+    "name": "すなぎつね",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "p42",
+    "name": "こおりおおかみ",
+    "level": 1,
+    "strength": 222,
+    "limitLevel": 90,
+    "gachaExclusive": true,
+    "battle": "剣",
+    "image": true
+   },
+   {
+    "id": "p43",
+    "name": "はねくま",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "gachaExclusive": true
+   },
+   {
+    "id": "pet-stage-m11",
+    "name": "ゴブリン",
+    "level": 2,
+    "strength": 26,
+    "limitLevel": 5,
+    "battle": "剣",
+    "evolution": true,
+    "fusion": true,
+    "petImage": true,
+    "image": true
+   },
+   {
+    "id": "pet-stage-m16",
+    "name": "切り裂きドワーフ",
+    "level": 1,
+    "strength": 18,
+    "limitLevel": 7,
+    "battle": "斧",
+    "evolution": true,
+    "fusion": false,
+    "petImage": true,
+    "image": true
+   },
+   {
+    "id": "pet-stage-m12",
+    "name": "ケイブビートル",
+    "level": 1,
+    "strength": 14,
+    "limitLevel": 5,
+    "battle": "斧",
+    "evolution": true,
+    "fusion": true,
+    "petImage": true,
+    "image": true
+   },
+   {
+    "id": "pet-stage-m31",
+    "name": "パンプン",
+    "level": 1,
+    "strength": 42,
+    "limitLevel": 13,
+    "battle": "剣",
+    "evolution": true,
+    "fusion": true,
+    "petImage": true,
+    "image": true
+   },
+   {
+    "id": "pet-stage-m34",
+    "name": "かぼちゃおばけ",
+    "level": 1,
+    "strength": 22,
+    "limitLevel": 14,
+    "battle": "杖",
+    "evolution": false,
+    "fusion": true,
+    "petImage": true,
+    "image": true
+   },
+   {
+    "id": "pet-komusubi-panda",
+    "name": "小結パンダ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "evolution": true,
+    "evolutionLevel": 20,
+    "evolutionTo": "pet-ozeki-panda",
+    "image": true
+   },
+   {
+    "id": "pet-ozeki-panda",
+    "name": "大関パンダ",
+    "level": 20,
+    "strength": 304,
+    "limitLevel": 69,
+    "battle": "剣",
+    "evolutionFrom": "pet-komusubi-panda",
+    "fusion": true,
+    "image": true
+   },
+   {
+    "id": "pet-broom-witch",
+    "name": "箒魔女",
+    "level": 1,
+    "strength": 219,
+    "limitLevel": 89,
+    "battle": "剣",
+    "image": true
+   },
+   {
+    "id": "pet-mount-slug",
+    "name": "マウントスラッグ",
+    "level": 1,
+    "strength": 97,
+    "limitLevel": 91,
+    "battle": "杖",
+    "skill": "連撃",
+    "image": true
+   },
+   {
+    "id": "pet-komusubi-bear",
+    "name": "小結くま",
+    "level": 1,
+    "strength": 125,
+    "limitLevel": 64,
+    "battle": "剣",
+    "evolution": true,
+    "evolutionLevel": 20,
+    "evolutionTo": "pet-ozeki-bear",
+    "image": true
+   },
+   {
+    "id": "pet-afro-skull",
+    "name": "アフロスカル",
+    "level": 1,
+    "strength": 74,
+    "limitLevel": 37,
+    "battle": "剣",
+    "evolution": true,
+    "image": true
+   },
+   {
+    "id": "pet-ozeki-bear",
+    "name": "大関くま",
+    "evolutionFrom": "pet-komusubi-bear",
+    "image": true,
+    "fusion": true
+   },
+   {
+    "id": "pet-momopoyo-mother",
+    "name": "ももぽよ母",
+    "level": 14,
+    "strength": 11,
+    "limitLevel": 3,
+    "battle": "杖",
+    "skill": "会心",
+    "evolutionFrom": "p01",
+    "fusion": true,
+    "image": true
+   },
+   {
+    "id": "pet-stage-m9",
+    "name": "ケイブスラッグ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "image": true,
+    "fusion": true
+   },
+   {
+    "id": "pet-stage-confirmed-extra-m-2-3",
+    "name": "大クワガタ",
+    "level": 1,
+    "strength": 57,
+    "limitLevel": 45,
+    "image": true,
+    "battle": "斧",
+    "evolution": false,
+    "fusion": true
+   },
+   {
+    "id": "pet-stage-confirmed-extra-m-2-9",
+    "name": "くまゼミ",
+    "level": 1,
+    "strength": 115,
+    "limitLevel": 46,
+    "image": true,
+    "battle": "剣",
+    "evolution": false,
+    "fusion": true
+   },
+   {
+    "id": "pet-stage-bamboo-m-0-2",
+    "name": "ユーカリコアラ",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "image": true,
+    "fusion": true
+   },
+   {
+    "id": "pet-stage-bamboo-m-2-0",
+    "name": "爆竹ぶどう",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "image": true,
+    "fusion": true
+   },
+   {
+    "id": "pet-stage-bamboo-m-2-3",
+    "name": "竹槍すいかくん",
+    "level": null,
+    "strength": null,
+    "limitLevel": null,
+    "image": true,
+    "fusion": true
+   }
+  ],
+  "petFusionRecipes": [
+   {
+    "materials": [
+     "大関くま",
+     "大関パンダ"
+    ],
+    "result": "大関さる",
+    "minLevel": 25
+   },
+   {
+    "materials": [
+     "でかぽよ",
+     "ももぽよ母"
+    ],
+    "minLevel": 25
+   },
+   {
+    "materials": [
+     "ぴのこ",
+     null
+    ]
+   },
+   {
+    "materials": [
+     null,
+     "レッドファウン"
+    ]
+   },
+   {
+    "materials": [
+     "ゴブリン",
+     null
+    ]
+   },
+   {
+    "materials": [
+     "パンプン",
+     null
+    ]
+   },
+   {
+    "materials": [
+     null,
+     "大クワガタ"
+    ]
+   },
+   {
+    "materials": [
+     "ケイブスラッグ",
+     null,
+     "ケイブビートル"
+    ]
+   },
+   {
+    "materials": [
+     "爆竹ぶどう",
+     null
+    ]
+   },
+   {
+    "materials": [
+     "ビー",
+     null
+    ]
+   },
+   {
+    "materials": [
+     "浜クモ",
+     null
+    ]
+   },
+   {
+    "materials": [
+     "ケイブスラッグ",
+     null
+    ]
+   },
+   {
+    "materials": [
+     null,
+     "くまゼミ"
+    ]
+   },
+   {
+    "materials": [
+     "ケイブビートル",
+     null
+    ]
+   },
+   {
+    "materials": [
+     null,
+     "竹槍すいかくん"
+    ]
+   },
+   {
+    "materials": [
+     "かっぱす",
+     null
+    ]
+   },
+   {
+    "materials": [
+     "ユーカリコアラ",
+     null
+    ]
+   },
+   {
+    "materials": [
+     null,
+     "浜クモ"
+    ]
+   },
+   {
+    "materials": [
+     null,
+     "かぼちゃおばけ"
+    ]
+   },
+   {
+    "materials": [
+     "大関くま",
+     null
+    ]
+   },
+   {
+    "materials": [
+     "大関パンダ",
+     null
+    ]
+   },
+   {
+    "materials": [
+     null,
+     "シャチ之助"
+    ]
+   }
+  ]
+ },
+ "companionRaces": [
+  [
+   "人間",
+   "旅人の宿",
+   "剣",
+   "会心"
+  ],
+  [
+   "ドワーフ",
+   "鉱山小屋",
+   "斧",
+   "かたい敵にも効く"
+  ],
+  [
+   "獣人",
+   "森の庵",
+   "弓",
+   "飛ぶ敵に強い"
+  ],
+  [
+   "妖精族",
+   "妖精の花かご",
+   "杖",
+   "妖精の加護"
+  ],
+  [
+   "風の民",
+   "気球の発着場",
+   "弓",
+   "飛ぶ敵に強い"
+  ],
+  [
+   "うさぎ族",
+   "うさぎの家",
+   "斧",
+   "根性"
+  ]
+ ],
+ "observedRecipes": [
+  {
+   "name": "羊毛の毛布",
+   "facility": "羊小屋",
+   "effect": "隊のみんな 体力 +1100",
+   "ingredients": [
+    [
+     "羊毛",
+     4
+    ],
+    [
+     "麦",
+     2
+    ]
+   ]
+  },
+  {
+   "name": "ロイヤルゼリー",
+   "facility": "養蜂の巣箱",
+   "effect": "隊のみんな 体力 +1887",
+   "ingredients": [
+    [
+     "はちみつ",
+     3
+    ],
+    [
+     "蜜ろう",
+     3
+    ]
+   ]
+  },
+  {
+   "facility": "台所",
+   "name": "栗ごはん",
+   "effect": "体力 +9646",
+   "ingredients": [
+    [
+     "栗",
+     4
+    ],
+    [
+     "紅葉",
+     1
+    ]
+   ]
+  },
+  {
+   "facility": "台所",
+   "name": "川魚の塩焼き",
+   "effect": "体力 +4982",
+   "ingredients": [
+    [
+     "葦",
+     4
+    ],
+    [
+     "川魚",
+     1
+    ]
+   ]
+  },
+  {
+   "facility": "台所",
+   "name": "笹だんご",
+   "effect": "体力 +3657",
+   "ingredients": [
+    [
+     "竹",
+     4
+    ],
+    [
+     "笹の葉",
+     1
+    ]
+   ]
+  },
+  {
+   "facility": "台所",
+   "name": "はちみつ団子",
+   "effect": "体力 +2385",
+   "ingredients": [
+    [
+     "はちみつ",
+     4
+    ],
+    [
+     "蜜ろう",
+     1
+    ]
+   ]
+  },
+  {
+   "facility": "台所",
+   "name": "麦のパン",
+   "effect": "体力 +1600",
+   "ingredients": [
+    [
+     "麦",
+     4
+    ],
+    [
+     "木の実",
+     1
+    ]
+   ]
+  },
+  {
+   "facility": "台所",
+   "name": "きのこのスープ",
+   "effect": "体力 +960",
+   "ingredients": [
+    [
+     "きのこ",
+     2
+    ],
+    [
+     "野菜",
+     3
+    ]
+   ]
+  },
+  {
+   "facility": "台所",
+   "name": "お弁当",
+   "effect": "体力 +400",
+   "ingredients": [
+    [
+     "野菜",
+     3
+    ],
+    [
+     "木の実",
+     1
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "紅葉の守りの薬",
+   "effect": "守り +42（10戦）",
+   "ingredients": [
+    [
+     "紅葉",
+     3
+    ],
+    [
+     "栗",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "栗の力の薬",
+   "effect": "攻撃 +31（10戦）",
+   "ingredients": [
+    [
+     "栗",
+     3
+    ],
+    [
+     "紅葉",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "川魚の守りの薬",
+   "effect": "守り +23（10戦）",
+   "ingredients": [
+    [
+     "川魚",
+     3
+    ],
+    [
+     "葦",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "葦の力の薬",
+   "effect": "攻撃 +17（10戦）",
+   "ingredients": [
+    [
+     "葦",
+     3
+    ],
+    [
+     "川魚",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "笹の葉の守りの薬",
+   "effect": "守り +18（10戦）",
+   "ingredients": [
+    [
+     "笹の葉",
+     3
+    ],
+    [
+     "竹",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "竹の力の薬",
+   "effect": "攻撃 +13（10戦）",
+   "ingredients": [
+    [
+     "竹",
+     3
+    ],
+    [
+     "笹の葉",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "蜜ろうの守りの薬",
+   "effect": "守り +12（10戦）",
+   "ingredients": [
+    [
+     "蜜ろう",
+     3
+    ],
+    [
+     "はちみつ",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "はちみつの力の薬",
+   "effect": "攻撃 +9（10戦）",
+   "ingredients": [
+    [
+     "はちみつ",
+     3
+    ],
+    [
+     "蜜ろう",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "羊毛の守りの薬",
+   "effect": "守り +9（10戦）",
+   "ingredients": [
+    [
+     "羊毛",
+     3
+    ],
+    [
+     "麦",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "麦の力の薬",
+   "effect": "攻撃 +8（10戦）",
+   "ingredients": [
+    [
+     "麦",
+     3
+    ],
+    [
+     "羊毛",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "守りの薬",
+   "effect": "守り +3（10戦）",
+   "ingredients": [
+    [
+     "かたいこうら",
+     2
+    ],
+    [
+     "ねばねば",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "力の薬",
+   "effect": "攻撃 +3（10戦）",
+   "ingredients": [
+    [
+     "牙",
+     2
+    ],
+    [
+     "木の実",
+     2
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "よく効く薬",
+   "effect": "体力 +640",
+   "ingredients": [
+    [
+     "木の実",
+     3
+    ],
+    [
+     "ねばねば",
+     2
+    ],
+    [
+     "ほそい糸",
+     1
+    ]
+   ]
+  },
+  {
+   "facility": "薬屋",
+   "name": "薬草の薬",
+   "effect": "体力 +240",
+   "ingredients": [
+    [
+     "木の実",
+     2
+    ],
+    [
+     "つる草",
+     1
+    ]
+   ]
+  }
+ ],
+ "fishingRods": [
+  [
+   "枝の竿",
+   "小川や沼の小さな魚を釣れる。"
+  ],
+  [
+   "竹の竿",
+   "湖の大きな魚にも対応できる。"
+  ]
+ ],
+ "fishingBait": [
+  [
+   "木の実だんご",
+   [
+    [
+     "木の実",
+     12
+    ],
+    [
+     "ねばねば",
+     8
+    ]
+   ]
+  ],
+  [
+   "パン練り",
+   [
+    [
+     "麦",
+     10
+    ]
+   ]
+  ],
+  [
+   "蜜練り",
+   [
+    [
+     "はちみつ",
+     6
+    ],
+    [
+     "麦",
+     6
+    ]
+   ]
+  ],
+  [
+   "川エビ",
+   [
+    [
+     "川魚",
+     6
+    ],
+    [
+     "葦",
+     6
+    ]
+   ]
+  ],
+  [
+   "栗だんご",
+   [
+    [
+     "栗",
+     8
+    ],
+    [
+     "木の実",
+     6
+    ]
+   ]
+  ],
+  [
+   "切り身",
+   []
+  ]
+ ],
+ "fishingSpots": [
+  [
+   "花かげの小川",
+   [
+    [
+     "花びらメダカ",
+     "朝夕夜"
+    ],
+    [
+     "オイカワ",
+     "朝夕夜"
+    ],
+    [
+     "カワムツ",
+     "朝夕夜"
+    ],
+    [
+     "虹ヤマメ",
+     "夕",
+     true
+    ],
+    [
+     "ハナミドジョウ",
+     "朝"
+    ]
+   ]
+  ],
+  [
+   "蓮の沼",
+   [
+    [
+     "ドロブナ",
+     "朝昼夕夜"
+    ],
+    [
+     "ヌマエビ",
+     "朝昼夕夜"
+    ],
+    [
+     "タナゴ",
+     "朝昼夕夜"
+    ],
+    [
+     "アサモヤメダカ",
+     "朝"
+    ]
+   ]
+  ],
+  [
+   "霧の湖",
+   [
+    [
+     "キンブナ",
+     "朝昼夕夜"
+    ],
+    [
+     "ギンブナ",
+     "朝昼夕夜"
+    ],
+    [
+     "マゴイ",
+     "朝昼夕",
+     false,
+     "竹の竿以上"
+    ],
+    [
+     "ニジマス",
+     "朝",
+     false,
+     "竹の竿以上"
+    ],
+    [
+     "ワカサギ",
+     "朝"
+    ]
+   ]
+  ],
+  [
+   "氷穴の湖",
+   [
+    [
+     "コオリハゼ",
+     "朝昼夕"
+    ],
+    [
+     "ユキワカサギ",
+     "朝昼夕夜"
+    ],
+    [
+     "シロマス",
+     "朝昼夜"
+    ]
+   ]
+  ]
+ ],
+ "fishingTimes": [
+  [
+   "朝",
+   "🌅"
+  ],
+  [
+   "昼",
+   "☀️"
+  ],
+  [
+   "夕",
+   "🌇"
+  ],
+  [
+   "夜",
+   "🌙"
+  ]
+ ],
+ "visitors": [
+  [
+   "黄ハチっ子",
+   "ミツバチの巣箱",
+   [
+    "蜂蜜",
+    "フラワードレス"
+   ],
+   "蜜ろうのキャンドル台"
+  ],
+  [
+   "小結パンダ",
+   "竹やぶの小道",
+   [
+    "備前長船",
+    "笹露の秘薬"
+   ],
+   null
+  ],
+  [
+   "河童",
+   "小舟の入江",
+   [
+    "ゲロッグシールド",
+    "ケロンレインコート"
+   ],
+   null
+  ]
+ ]
+}
