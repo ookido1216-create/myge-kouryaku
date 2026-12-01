@@ -29,7 +29,7 @@ footer .site-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18
 <header><div class="wrap">
   <div class="brand">🎮 マイゲ攻略</div>
   <div class="tag">知りたい攻略情報が、ここにある。</div>
-  <form class="search" id="searchForm"><input id="q" type="search" placeholder="ゲーム名・仲間・アイテムを検索"><button>検索</button></form>
+  <form class="search" action="cf3.html"><input id="q" name="q" type="search" placeholder="攻略情報を検索" aria-label="攻略情報を検索" required><button type="submit">検索</button></form>
 </div></header>
 <main>
   <section class="hero">
@@ -51,16 +51,10 @@ footer .site-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18
     <a class="card" href="cf3.html#equipment" data-terms="装備 武器 防具"><span class="emoji">⚔️</span><strong>装備・武器</strong><small>性能・入手方法</small></a>
     <a class="card" href="cf3.html#beginner" data-terms="初心者 序盤 攻略"><span class="emoji">📖</span><strong>初心者ガイド</strong><small>序盤の進め方・基本情報</small></a>
   </section>
-  <div class="results" id="results" aria-live="polite"></div>
   <h2 class="section-title">情報の追加について</h2>
   <p style="font-size:14px;color:#667085;padding:0 3px">攻略情報は、ゲーム内での確認や信頼できる情報源との照合を行い、条件・数値・例外もできるだけ正確に整理します。</p>
 </main>
 <footer><nav class="site-links" aria-label="サイト案内"><a href="/">トップ</a><a href="/about">サイトについて</a><a href="/privacy">プライバシーポリシー</a><a href="/contact">お問い合わせ</a></nav><p>© マイゲ攻略（非公式攻略サイト）</p></footer>
-<script src="cf3-data.js"></script>
-<script src="cf3-pets.js"></script>
-<script>
-const form=document.getElementById('searchForm'),input=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],results=document.getElementById('results');
-form.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim().toLowerCase();let count=0;cards.forEach(c=>{const hay=(c.innerText+' '+c.dataset.terms).toLowerCase();const ok=!q||hay.includes(q);c.style.display=ok?'block':'none';if(ok)count++});if(q && window.CF3){const matches=Object.values(CF3).flat().filter(x=>x.name.includes(input.value.trim())||(x.displayName||"").includes(input.value.trim()));if(matches.length){results.replaceChildren(...matches.map(x=>{const a=document.createElement('a');a.className='card';a.href='cf3.html#'+x.id;a.textContent=x.name;return a}));return;}}results.innerHTML=q?`<div class="result"><b>検索結果：${count}件</b><span>項目名やカテゴリ名で検索できます。関連情報は各攻略ページをご確認ください。</span></div>`:'';});
-</script>
+
 </body>
 </html>
