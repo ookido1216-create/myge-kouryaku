@@ -692,6 +692,7 @@ function renderSearch(query){
  const hits=getSearchIndex()
   .filter(entry=>keywords.every(word=>entry.text.includes(word)))
   .filter(entry=>!equipmentStageIds.has(entry.item.id)||keywords.every(word=>entry.title.includes(word)))
+  .filter(entry=>entry.item.id!=='equipment'||keywords.every(word=>entry.title.includes(word)))
   .sort((a,b)=>{
    const rank=entry=>entry.title===phrase?0:entry.title.includes(phrase)?1:2;
    return rank(a)-rank(b);
