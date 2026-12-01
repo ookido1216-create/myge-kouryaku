@@ -74,6 +74,7 @@ for(const [i,recipe] of observedRecipes.entries()){
  let item=d.items.find(x=>x.name===recipe.name);
  if(!item){item={id:'observed-recipe-'+(i+1),name:recipe.name};d.items.push(item);}
  item.observedRecipe=recipe;
+ if(recipe.ingredients.some(([n])=>['栗','紅葉'].includes(n)))item.limited=true;
 }
 function showObservedRecipe(b,recipe,showFacility){
  b.append(el('h2',recipe.name+'の作成レシピ'),el('p',recipe.effect));if(recipe.ingredients.some(([n])=>['栗','紅葉'].includes(n)))b.append(el('p','季節限定素材を使用します。栗・紅葉は現在入手不可ですが、所持素材が足りれば作成できます。','notice'));
