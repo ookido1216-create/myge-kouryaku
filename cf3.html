@@ -165,7 +165,8 @@ for(const [name,strength,limitLevel,battle] of [
 const furnaceRecipes=[['炉','銅のかたまり','銅鉱石'],['鉄の炉','鉄のかたまり','鉄鉱石']];for(const [name,product,ore] of furnaceRecipes){let f=d.facility.find(x=>x.name===name);if(!f){f={id:'facility-furnace-'+name,name};d.facility.push(f);}f.detail=product+'を作成できる。';const m=d.materials.find(x=>x.name===product);if(m)m.craftedAt=[...new Set([...(m.craftedAt||[]),f.id])];}
 function showFurnaceRecipe(b,recipe){const [facility,product,ore]=recipe;b.append(el('h2','🔥 '+product+'の作成レシピ'));for(const [name,count] of [[ore,3],['丸太',1]]){const m=d.materials.find(x=>x.name===name);b.append(m?link(m,name+' × '+count):el('p',name+' × '+count));}}
 // Reuse the existing item record so stage drops and equipment share the same details.
-for(const [displayName,observedVariant,slot,stat,level,element,effects,race,image] of window.CF3ObservedEquipment||[]){
+const marketExtra=[["冒険者の靴","＋","足",4,6,null,[],"雪の民"],["蜜ろうの古桜小盾","通常","盾",17,70],["金牙の弓","＋","弓",8,5,null,["飛ぶ敵に強い"],"南の島の民"],["はちみつの白金ハンマー","通常","斧",58,70],["水車の精霊樹短弓","通常","弓",82,100],["パンプロッドα","通常","杖",17,17,"土",["運 +1"]],["両刃の斧（青銅）","＋","斧",11,8],["アイスメイル","通常","体",11,18,"水"],["エンゼルゼリー","通常","斧",21,49,null,["見た目用","魅力 +1"]],["水車のミスリル盾","通常","盾",26,110,null,["獣から守る"],"かぼちゃ族"],["湖のミスリル戦斧","通常","斧",94,114],["Gシャークナイフ","通常","剣",95,116],["竹盾","通常","盾",19,79],["鉄の扇","通常","弓",13,13,null,["魅力 +1"],"カエル族"],["布鉄の足鎧","通常","足",3,10],["湖の精霊樹弓","通常","弓",98,120],["ゲロッグレイピア","通常","剣",18,17],["蓮の葉スーツ","＋","体",10,13,"水"],["水車のミスリル盾","通常","盾",26,110,null,["獣から守る"],"うさぎ族"],["ピクニック水筒","＋","杖",17,15],["豪華な木の鎧","＋","体",9,49,null,["見た目用"],"星の民"],["つるの妖精糸具足","通常","足",34,148],["葦の精霊樹盾","通常","盾",28,123],["ゲコトイソード","通常","剣",98,120,"水",[],"人間"],["もみじステッキα★","★","杖",16,33,"土",["見た目用"]],["つるの水晶樹弩","通常","弓",129,158],["ぶどうのミスリル頭巾","通常","頭",34,150,null,["獣から守る"]],["ぶどうの水晶戦斧","通常","斧",129,158],["つるのミスリルブーツ","通常","足",34,150,null,["精から守る"],"竜人"],["つるの水晶小盾","通常","盾",38,170,null,["鳥から守る"]],["桃源新刀","通常","剣",62,74],["鋼の鎧","通常","体",17,32,null,["鋼の一式"],"獣人"],["牧人の鋼鎧","通常","体",16,29,null,["獣から守る"],"獣人"],["サブフラワーソード","通常","盾",12,45,null,["運 +1"]],["収穫の水晶樹弓","通常","弓",135,165,null,[],"魔法族"],["ぶどうの水晶樹円盾","通常","盾",40,178]].map(([n,v,s,a,l,e=null,f=[],r])=>[n,v,['剣','斧','弓','杖'].includes(s)?'武器（'+s+'）':s,(['剣','斧','弓','杖'].includes(s)?'強さ ':'守り +')+a,l,e,f,r,null]);
+for(const [displayName,observedVariant,slot,stat,level,element,effects,race,image] of [...(window.CF3ObservedEquipment||[]),...marketExtra]){
  const hasStar=displayName.endsWith('★');
  const name=hasStar?displayName.slice(0,-1):displayName;
  const variant=hasStar?'★':observedVariant;
@@ -480,7 +481,7 @@ function equipmentEffectDescriptions(v){
   }else lines.push(v.element+'の防具：'+v.element+'属性の魔物から受けるダメージが少し減ります。');
  }
  for(const effect of v.effects||[]){
-  if(effect==='魅惑')lines.push('魅惑：敵に攻撃を当てると、ときどき敵の次の攻撃が遅れる。');
+  if(effect.endsWith('の一式'))lines.push(effect+'：同じ一式シリーズの装備を2つ以上装備すると効果が発揮されます。具体的な効果は未確認です。');else if(effect==='魅惑')lines.push('魅惑：敵に攻撃を当てると、ときどき敵の次の攻撃が遅れる。');
   else if(effect==='魅惑')lines.push('魅惑：敵に攻撃を当てると、ときどき敵の次の攻撃が遅れる。');else if(effect==='根性')lines.push('根性：倒れるほどのダメージを受けても、1戦につき1回だけ体力1で耐えます。');
   else if(effect==='連撃')lines.push('連撃：ときどき、もう1回追い打ちします。');
   else if(effect.endsWith('から守る'))lines.push(effect+'：'+effect.slice(0,-4)+'の魔物から受けるダメージが減ります。同じ効果の武具を複数装備すると、さらに軽減されます。');
