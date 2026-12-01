@@ -430,7 +430,7 @@ if(!bambooDew){
  d.items.push(bambooDew);
 }
 bambooDew.category='回復アイテム';
-bambooDew.detail=[bambooDew.detail,'隊のみんなの体力＋2348。市場での購入はLv74から。'].filter(Boolean).join(' ');
+bambooDew.detail=[bambooDew.detail,'隊のみんなの体力＋2348。市場での購入はLv74から。入手済みならLv74未満でも使用できます。'].filter(Boolean).join(' ');
 function isRecoveryItem(item){
  return d.items.includes(item)&&(
   Boolean(item.observedRecipe)||/回復|薬|ポーション/.test(item.category||'')||
@@ -498,7 +498,8 @@ function renderTips(root){
  lottery.append(links(d.facility.filter(f=>f.name==='衣装の福引き館'||f.name===royalGachaName)));
  guideCard(root,'4. 市場で購入できるレベル',[
   'アイテム・装備品・ペットの購入条件にある「Lv○から」は、市場で購入できるようになるレベルです。',
-  '装備品は、市場で購入できるようになるレベルと同じレベルから装備できます。'
+  '装備品は、市場で購入できるようになるレベルと同じレベルから装備できます。',
+  'アイテムは入手済みなら市場の購入レベル未満でも使用でき、ペットも仲間にしていれば購入レベル未満で一緒に戦えます。'
  ]);
 }
 
