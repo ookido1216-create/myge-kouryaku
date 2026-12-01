@@ -1,0 +1,4645 @@
+{
+ "schemaVersion": 1,
+ "source": "main",
+ "sourceBlobs": {
+  "cf3.html": "4d85a9b7f1ce4b113783387769878bab593d7742",
+  "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
+  "cf3-observed-equipment.js": "1225bb803cf0e875e5aab5cbd130380d6a53b009"
+ },
+ "coverage": "静的抽出による初版。全実行時データとの照合は未完了。画像nullは未確認（未登録とは限らない）。装備以外の既存アイテムも含む。",
+ "unreadImageFiles": [],
+ "items": [
+  {
+   "name": "Gシャークナイフ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 95",
+     "level": 116,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "Ｔシャツ麻",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "アイスシールド",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "アイスソード",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "アイスメイル",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +11",
+     "level": 18,
+     "element": "水",
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "アイスレグス",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "アイドルのステージ衣装",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +48",
+     "level": 50,
+     "effects": [
+      "魅力 +2"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "いっぱい花かごα",
+   "stages": [
+    "粉ひきの谷"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "いっぱい花かごβ",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "うさぎの杖",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "うさぎの着ぐるみ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +48",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "うさワンピース",
+   "stages": [
+    "女王蜂の花園"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "うさワンピース赤",
+   "stages": [
+    "琥珀の木立"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "うさ耳フード",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "うさ足スリッパ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "うすいのお面2",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "エルフのチュニック",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +83",
+     "level": 100,
+     "element": null,
+     "effects": [
+      "売れない"
+     ],
+     "observedRaces": []
+    },
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +69",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "エルフのブーツ",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "エルフの鎧",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "エルフの革ブーツ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "エルフの弓",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "エンゼルゼリー",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 21",
+     "level": 49,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "オーバーオールG",
+   "stages": [
+    "粉ひきの谷"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "オーバーオールY",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +4",
+     "level": 41,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "おっとりフェアドール",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "お壱の間着",
+   "stages": [
+    "竹細工の古屋"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "お団子山1",
+   "stages": [
+    "竹細工の古屋"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "お姫さまのティアラ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "お姫さまのドレス",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +69",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "お姫さまのレイピア",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 120",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "お姫さまの真珠ペンダント",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +93",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "カインの足鎧",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "カグヤ山紫水明",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +7",
+     "level": 89,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "カシワ",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "かしわ",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "かしわの葉",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "カボ・ランタンα",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 12",
+     "level": 10,
+     "element": null,
+     "effects": [
+      "魅力 +1",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "カボ・ランタンβ",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ガラスの靴",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "カラフル羽根",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "カンガルーズボン",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "かんざし紅白2",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "キャマットテイル",
+   "stages": [
+    "蜜ろうのほら穴"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "クールマリエージ",
+   "stages": [
+    "ヒツジの牧場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ぐっちゃりトマト",
+   "stages": [
+    "ヒツジの牧場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "くまのお面",
+   "stages": [
+    "羊飼いの峠"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "くま指揮官服上",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +25",
+     "level": 49,
+     "element": "水",
+     "effects": [
+      "くま指揮官の一式",
+      "魔から守る"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "グラスウィップ",
+   "stages": [
+    "羊飼いの峠"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 17",
+     "level": 41,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +5"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ゲコゲコかぶり",
+   "stages": [
+    "霧の沼"
+   ],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +6",
+     "level": 15,
+     "element": "水"
+    },
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +5",
+     "level": 15,
+     "element": "水",
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ゲコトイソード",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 98",
+     "level": 120,
+     "element": "水",
+     "effects": [],
+     "observedRaces": [
+      "人間"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ゲロッグレイピア",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 18",
+     "level": 17,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ゲロッグローブ",
+   "stages": [
+    "霧の沼"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +11",
+     "level": 17,
+     "effects": [
+      "運 +1"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ゴージャススリッパ",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ゴールドクロス",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +21",
+     "level": 15,
+     "effects": [
+      "根性"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "コケッコレッグ",
+   "stages": [
+    "羊飼いの峠"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +4",
+     "level": 41,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": [
+      "風の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ゴシクロコート",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": [
+      "魅力 +2"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "ゴシクロシャツ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +48",
+     "level": 50,
+     "effects": [
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "ゴシクロズボン",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": [
+      "ゴシクロの一式",
+      "霊から守る",
+      "魅力 +2"
+     ],
+     "observedRaces": [
+      "カエル族"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "ゴシクロ帽子",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": [
+      "魅力 +2"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "こもり傘",
+   "stages": [
+    "霧の沼"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "コルポ葉っぱ",
+   "stages": [
+    "女王蜂の花園"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +5",
+     "level": 51,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魔から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "コルルン葉っぱ",
+   "stages": [
+    "花蜜の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "こん棒",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "サブフラワーソード",
+   "stages": [
+    "花蜜の小道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +12",
+     "level": 45,
+     "effects": [
+      "運 +1"
+     ],
+     "observedRaces": [
+      "南の島の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "サブ花束",
+   "stages": [
+    "ぷにぷに花畑"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +1",
+     "level": 2,
+     "effects": [
+      "魅力 +1"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "サブ革の手袋",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "サブ切り裂く熊爪",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +5",
+     "level": 14,
+     "element": "土",
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "サンタのベルα",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "しっぽのポンポン",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +47",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "ジドリマンゴー",
+   "stages": [
+    "羊飼いの峠"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "しゅるる手裏剣",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "シルフィントップα",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +8",
+     "level": 49,
+     "element": "風",
+     "effects": [
+      "見た目用",
+      "運 +5"
+     ],
+     "observedRaces": [
+      "狐族"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "シンプルスカート",
+   "stages": [
+    "ヒツジの牧場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "スカルレッグ",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ススキ",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ステージティアラ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": [
+      "魅力 +2"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "ぞうさんゾウロα",
+   "stages": [
+    "粉ひきの谷"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "そよ風の羽根",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "たいやきα",
+   "stages": [
+    "月夜の竹林"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "タビヒトのズボン",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "つるのミスリルブーツ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +34",
+     "level": 150,
+     "element": null,
+     "effects": [
+      "精から守る"
+     ],
+     "observedRaces": [
+      "竜人"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "つるの水晶樹弩",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 129",
+     "level": 158,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "つるの水晶小盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +38",
+     "level": 170,
+     "element": null,
+     "effects": [
+      "鳥から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "つるの妖精糸具足",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +34",
+     "level": 148,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "つる巻きの長弓",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 120",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "ティングの羽帽子",
+   "stages": [
+    "かぼちゃ畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "どんぐりのブローチ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +93",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "なすびカンテラα",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ニット帽子",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "にんじんアックス",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 82",
+     "level": 50,
+     "effects": [],
+     "observedRaces": [
+      "魔法族"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "にんじんの丸盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "ヌンチャクα",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "ハートのペンライト盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": [
+      "魅力 +2"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "ハートの宝石の杖",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 120",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "ハートの宝石ブローチ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +93",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "ハートの魔法ステッキ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 120",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "ハートマイクステッキ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 98",
+     "level": 50,
+     "effects": [
+      "魅力 +3",
+      "運 +3",
+      "魅惑"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "バイキングのかぶと",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "バイキングの片手斧",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 118",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "パステルブーケα",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 82",
+     "level": 50,
+     "effects": [
+      "魅力 +1"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "パステルブーケβ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": [
+      "魅力 +1"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "はずれモグラ",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "はちみつの金冠",
+   "stages": [
+    "蜜ろうのほら穴"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +15",
+     "level": 59,
+     "effects": [
+      "精から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "はちみつの金靴",
+   "stages": [
+    "クマの昼寝場"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +15",
+     "level": 64,
+     "effects": [
+      "獣から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "はちみつの金糸頭巾",
+   "stages": [
+    "琥珀の木立"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "はちみつの白金ハンマー",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 58",
+     "level": 70,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ハロウィンアーマー",
+   "stages": [
+    "かぼちゃ畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ハロウィンシールド",
+   "stages": [
+    "かぼちゃ畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ハロウィンソード",
+   "stages": [
+    "かぼちゃ畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ハロウィンボウル",
+   "stages": [
+    "かぼちゃ畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ハロウィンレッグ",
+   "stages": [
+    "かぼちゃ畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "パンプリング",
+   "stages": [
+    "かぼちゃ畑"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +14",
+     "level": 15,
+     "element": "土",
+     "effects": [
+      "根性",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "パンプロッドα",
+   "stages": [
+    "かぼちゃ畑"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 17",
+     "level": 17,
+     "element": "土",
+     "effects": [
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ピクニック水筒",
+   "stages": [
+    "霧の沼"
+   ],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "武器（杖）",
+     "stat": "強さ 17",
+     "level": 15,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ぴこぴこ触覚",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ピュアマリエージ",
+   "stages": [
+    "羊飼いの峠"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ファーマーキャップ",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "フィロラフェザーα",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +8",
+     "level": 49,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +5"
+     ],
+     "observedRaces": [
+      "南の島の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "フェアライトウィング",
+   "stages": [
+    "琥珀の木立"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "フォースロッド",
+   "stages": [
+    "ドワーフの石切り場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ふか羽根飾り",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ぶどうのミスリル頭巾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +34",
+     "level": 150,
+     "element": null,
+     "effects": [
+      "獣から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ぶどうの水晶樹円盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +40",
+     "level": 178,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ぶどうの水晶戦斧",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 129",
+     "level": 158,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ふとっちょズボン",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ぷにぷに花畑の地図",
+   "stages": [],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "フラワークラウン",
+   "stages": [
+    "クマの昼寝場"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "フラワーセシル",
+   "stages": [
+    "クマの昼寝場"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "フラワーソード",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "フラワードレス",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "フラワーレッグ",
+   "stages": [
+    "女王蜂の花園"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "ブリキの斧",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "フルーツズボン",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": [
+      "魅力 +1"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "フルーツヘッド",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": [
+      "魅力 +1"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "フルーツボディ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +48",
+     "level": 50,
+     "effects": [
+      "魅力 +2"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "フローラルキャップ",
+   "stages": [
+    "花蜜の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ブロンズシールド",
+   "stages": [
+    "ドワーフの石切り場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ブロンズヘルム",
+   "stages": [
+    "ドワーフの石切り場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ブロンズレグス",
+   "stages": [
+    "ドワーフの石切り場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "フワクラワンピ青",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ベアヘッド",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ヘッドターキー",
+   "stages": [
+    "粉ひきの谷"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ヘルメット",
+   "stages": [
+    "ドワーフの石切り場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ペンギンかぶり",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ホイホイ人参",
+   "stages": [
+    "羊飼いの峠"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +4",
+     "level": 41,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ほうき",
+   "stages": [
+    "ヒツジの牧場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ほか羽根飾り",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ぽよだらけ",
+   "stages": [
+    "女王蜂の花園"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "ポヨ縄",
+   "stages": [
+    "笹の谷"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "ホワイトもふズボン",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ボンボリ金ロッド",
+   "stages": [
+    "クマの昼寝場"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 54",
+     "level": 64,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "まさかり",
+   "stages": [
+    "霧の沼"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "マスコットトナカイ",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 17",
+     "level": 18,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ミラクル羽根",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "むー木の鎧",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "むー木の剣",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "むー木の盾",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "モーミルク",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "モーミルクカフェ",
+   "stages": [
+    "ヒツジの牧場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "モーモーヘッド",
+   "stages": [
+    "ヒツジの牧場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "もみじステッキα",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "★",
+     "slot": "武器（杖）",
+     "stat": "強さ 16",
+     "level": 33,
+     "element": "土",
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": null
+  },
+  {
+   "name": "もみじの帽子",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ユリホワイト",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ヨツクロα",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ラブアロー",
+   "stages": [
+    "かぼちゃ畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "りすだらけα",
+   "stages": [
+    "琥珀の木立"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "リップヒール黄",
+   "stages": [
+    "粉ひきの谷"
+   ],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "足",
+     "stat": "守り +5",
+     "level": 37,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "リボンのショートブーツ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": [
+      "魅力 +2"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "レッドヘッドドレス",
+   "stages": [
+    "花蜜の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "レッドボンネット",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ロマンスヘッド黒",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "わら１",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "わら２",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "葦の精霊樹盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +28",
+     "level": 123,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "暗雲と月のズボン",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +20",
+     "level": 84,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "闇牡鹿の角",
+   "stages": [
+    "花蜜の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "一撫鎌β",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": null
+  },
+  {
+   "name": "右豆",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "羽かざりのブーツ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "運命のマフラー右",
+   "stages": [
+    "女王蜂の花園"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "黄金ジャンビーヤ",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 16",
+     "level": 15,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "夏の島の赤い実",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "花コキリコ踊り",
+   "stages": [
+    "ぷにぷに花畑"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +1",
+     "level": 2,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    },
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +2",
+     "level": 2,
+     "element": null,
+     "effects": [],
+     "observedRaces": [
+      "獣人"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "花バスケット",
+   "stages": [
+    "ぷにぷに花畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "花束",
+   "stages": [
+    "ぷにぷに花畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "花婿衣装上",
+   "stages": [
+    "花蜜の小道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +23",
+     "level": 45,
+     "effects": [
+      "花婿衣装の一式",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "花浴衣下",
+   "stages": [
+    "ぷにぷに花畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "花浴衣上",
+   "stages": [
+    "ぷにぷに花畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "海賊のサーベル",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 82",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "革の胸鎧",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "革の靴",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +2",
+     "level": 3,
+     "element": null,
+     "effects": [
+      "革の一式",
+      "精から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "革の服",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "鬼の指輪",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "弓飾り",
+   "stages": [
+    "笹の谷"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 64",
+     "level": 77,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "鏡の盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "金のコンパス",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +47",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "金の鎖帷子",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +12",
+     "level": 15,
+     "element": null,
+     "effects": [
+      "魅力 +1",
+      "運 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "金の竹の剣",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "武器（剣）",
+     "stat": "強さ 71",
+     "level": 74,
+     "effects": [
+      "連撃"
+     ],
+     "observedRaces": []
+    },
+    {
+     "variant": "＋",
+     "slot": "武器（剣）",
+     "stat": "強さ 78",
+     "level": 74,
+     "element": null,
+     "effects": [
+      "連撃"
+     ],
+     "observedRaces": [
+      "獣人"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "金牙の弓",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "武器（弓）",
+     "stat": "強さ 8",
+     "level": 5,
+     "element": null,
+     "effects": [
+      "飛ぶ敵に強い"
+     ],
+     "observedRaces": [
+      "南の島の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "金銀財宝ザックザク",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "金糸衣羽織",
+   "stages": [
+    "クマの昼寝場"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +32",
+     "level": 64,
+     "element": "土",
+     "effects": [
+      "魅力 +5"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "金時の槍",
+   "stages": [
+    "竹細工の古屋"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "金太郎キャンディー",
+   "stages": [
+    "かぼちゃ畑"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 16",
+     "level": 17,
+     "element": "火",
+     "effects": [
+      "魅力 +1"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "金太郎フレーム",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "銀の船のブローチ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +93",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "月の宇宙服頭飾り",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +16",
+     "level": 69,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    },
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +18",
+     "level": 69,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "月灯りのロッド",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "原始の弓",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "原始の石斧",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "原始魚焼き",
+   "stages": [
+    "霧の沼"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "古代のティアラ",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "枯れ葉剣",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 11",
+     "level": 10,
+     "element": "土",
+     "effects": [
+      "魅力 +1",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "湖のミスリル戦斧",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 94",
+     "level": 114,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "湖の精霊樹弓",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 98",
+     "level": 120,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "五月雨",
+   "stages": [
+    "たけのこ畑"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "光の王妃スカート",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +8",
+     "level": 28,
+     "effects": [
+      "虫から守る",
+      "魅力 +3",
+      "運 +3"
+     ],
+     "observedRaces": [
+      "うさぎ族"
+     ]
+    },
+    {
+     "variant": "＋",
+     "slot": "足",
+     "stat": "守り +9",
+     "level": 28,
+     "effects": [
+      "虫から守る",
+      "魅力 +3",
+      "運 +3"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "光の王妃冠",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +8",
+     "level": 25,
+     "element": "火",
+     "effects": [
+      "茸から守る",
+      "魅力 +3"
+     ],
+     "observedRaces": [
+      "花の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "幸運のクローバーα",
+   "stages": [
+    "粉ひきの谷"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "紅クリスタルダガー",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "鋼の鎧",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +17",
+     "level": 32,
+     "element": null,
+     "effects": [
+      "鋼の一式"
+     ],
+     "observedRaces": [
+      "獣人"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "鋼の兜",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "鋼の剣",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "鋼の盾",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "鋼の足鎧",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "鋼鉄のグローブα",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 82",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "鋼鉄のグローブβ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "鋼鉄の盾",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "鋼鉄の足鎧",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "豪華な木の鎧",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "体",
+     "stat": "守り +9",
+     "level": 49,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": [
+      "星の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "黒テンガロン",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "黒桃花袴",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "黒和服アイドル",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +41",
+     "level": 85,
+     "effects": [
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "桜の髪飾りIV",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "笹舟",
+   "stages": [],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "錆びた斧",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "三日月のカチューシャ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "三日月の小盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "斬鉄剣",
+   "stages": [
+    "たけのこ畑"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "死神の杖",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "紫桃花袴",
+   "stages": [
+    "花蜜の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "紫陽花",
+   "stages": [
+    "ぷにぷに花畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "紫陽花スカート",
+   "stages": [
+    "琥珀の木立"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +15",
+     "level": 60,
+     "element": "水",
+     "effects": [
+      "紫陽花の一式"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "紫陽花帽子",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +14",
+     "level": 55,
+     "element": "水",
+     "effects": [
+      "紫陽花の一式"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "蒔絵ミラーβ",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "手乗りサツマイモ",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "手斧",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "手裏剣ニャン忍",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "盾",
+     "stat": "守り +18",
+     "level": 69,
+     "effects": [],
+     "observedRaces": [
+      "雪の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "狩人の弓",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "狩人の帽子",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "呪い槌",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "収穫の水晶樹弓",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 135",
+     "level": 165,
+     "element": null,
+     "effects": [],
+     "observedRaces": [
+      "魔法族"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "秋刀魚定食",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "盾",
+     "stat": "守り +20",
+     "level": 75,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": [
+      "招き猫族"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "小鎌",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "小骨サークレット",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "水車のミスリル盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +26",
+     "level": 110,
+     "element": null,
+     "effects": [
+      "獣から守る"
+     ],
+     "observedRaces": [
+      "かぼちゃ族",
+      "うさぎ族"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "水車の精霊樹短弓",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 82",
+     "level": 100,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "水笛ピーコ",
+   "stages": [
+    "葦の浜"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 39",
+     "level": 94,
+     "element": "水",
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": [
+      "南の島の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "水風船緑α",
+   "stages": [
+    "霧の沼"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "水風船緑β",
+   "stages": [
+    "霧の沼"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "星のイヤリング",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +47",
+     "level": 50,
+     "effects": [
+      "魅力 +2"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "星砂の指輪",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +5",
+     "level": 5,
+     "effects": [
+      "根性",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "清めの杖",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "青い宝石のお守り",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +93",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "青い帽子",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "青光の杖",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "青銅の胸鎧",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "青銅の盾",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "青銅の足鎧",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +4",
+     "level": 6,
+     "element": null,
+     "effects": [],
+     "observedRaces": [
+      "狐族"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "石帯",
+   "stages": [
+    "ドワーフの石切り場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "石斧",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "赤い羽根",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "赤い帽子",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "赤鬼仮面",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "赤白の丸い木盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "雪解花魁衣装",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +28",
+     "level": 55,
+     "element": "火",
+     "effects": [],
+     "observedRaces": [
+      "風の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "船長のコート",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +48",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "船長の三角帽",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "船長の長ぐつ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "蒼水裾避け",
+   "stages": [
+    "霧の沼"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "太古のお金β",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "打出の小槌",
+   "stages": [
+    "月夜の竹林"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "舵輪の盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "大くまかぶり",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +4",
+     "level": 10,
+     "element": null,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "茸籠盛",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "探検さんジャケット",
+   "stages": [
+    "ドワーフの石切り場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "探検さんズボン",
+   "stages": [
+    "ドワーフの石切り場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "探検さん帽",
+   "stages": [
+    "ドワーフの石切り場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "短剣",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "男物下駄1",
+   "stages": [
+    "竹細工の古屋"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "竹の白金お守り",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "竹盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +19",
+     "level": 79,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "茶テンガロン",
+   "stages": [
+    "羊飼いの峠"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +4",
+     "level": 41,
+     "element": "火",
+     "effects": [
+      "見た目用",
+      "魅力 +1",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "中華クローアームα",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 82",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "中華クローアームβ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +24",
+     "level": 50,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 50
+  },
+  {
+   "name": "鉄の兜",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "鉄の剣",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "鉄の盾",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "鉄の扇",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 13",
+     "level": 13,
+     "element": null,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": [
+      "カエル族"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "鉄の槍",
+   "stages": [
+    "ドワーフの石切り場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "天の叢雲",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "桃リボンIV",
+   "stages": [
+    "琥珀の木立"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "桃源新刀",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 62",
+     "level": 74,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "豆ネックレス",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +49",
+     "level": 35,
+     "element": "土",
+     "effects": [
+      "根性",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "豆豆蒔き蒔き",
+   "stages": [
+    "竹やぶの小道"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "頭乗りかしわどり",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "頭乗りこけぎん",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +5",
+     "level": 14,
+     "effects": [
+      "魅力 +1"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "特攻ヘルメット",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +5",
+     "level": 15,
+     "element": "火",
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "熱砂のターバン",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "熱砂のファティーグ",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "熱砂のブーツ",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "白銀飾り花",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "白骨飾り１",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "麦穂の銀額当て",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "麦穂の銀兜",
+   "stages": [
+    "粉ひきの谷"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "麦穂の銀靴",
+   "stages": [
+    "ヒツジの牧場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "麦穂の銀盾",
+   "stages": [
+    "粉ひきの谷"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +10",
+     "level": 37,
+     "element": null,
+     "effects": [
+      "鳥から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "麦穂の銀戦斧",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "麦穂の銀刀",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "緋袴",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +19",
+     "level": 80,
+     "effects": [
+      "死から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "美悪魔スカートB",
+   "stages": [
+    "琥珀の木立"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "氷牙弓",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "氷像ぽよ",
+   "stages": [
+    "雪の村"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "布鉄の鎧",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "布鉄の盾",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "布鉄の足鎧",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +3",
+     "level": 10,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "風車の銀外套",
+   "stages": [
+    "羊飼いの峠"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "風車の銀具足",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "風車の銀短剣",
+   "stages": [
+    "羊飼いの峠"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "風車の白樺ロッド",
+   "stages": [
+    "粉ひきの谷"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "風車の白樺杖",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "風車の白樺大盾",
+   "stages": [
+    "粉ひきの谷"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "抱きつきライオン",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "胞子のズボン",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "胞子の服",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "蜂蜜",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "冒険者の靴",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "足",
+     "stat": "守り +4",
+     "level": 6,
+     "element": null,
+     "effects": [],
+     "observedRaces": [
+      "雪の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "牧人の銀ブーツ",
+   "stages": [
+    "粉ひきの谷"
+   ],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "足",
+     "stat": "守り +11",
+     "level": 37,
+     "effects": [
+      "鳥から守る"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "牧人の銀鎧",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "牧人の銀糸靴",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "牧人の絹外套",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "牧人の鋼鎧",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +16",
+     "level": 29,
+     "element": null,
+     "effects": [
+      "獣から守る"
+     ],
+     "observedRaces": [
+      "獣人"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "牧人の鋼耳飾り",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "牧人の白樺小盾",
+   "stages": [
+    "ヒツジの牧場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "魔王の杖",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "魔導師のローブ",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "魔法使いの杖",
+   "stages": [
+    "こもれび草原"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "魔法使いほうきα",
+   "stages": [
+    "かぼちゃ畑"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "魔法少女のドレス",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +69",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "蜜ろうの金短剣",
+   "stages": [
+    "女王蜂の花園"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "蜜ろうの金頭巾",
+   "stages": [
+    "女王蜂の花園"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "蜜ろうの古桜弓",
+   "stages": [
+    "クマの昼寝場"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 58",
+     "level": 70,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "蜜ろうの古桜小盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +17",
+     "level": 70,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "毛皮のブーツ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +34",
+     "level": 100,
+     "element": null,
+     "effects": [],
+     "observedRaces": [
+      "星の民"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "毛皮の赤い上着",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +69",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "木の弓",
+   "stages": [
+    "ゴブリンの洞窟"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "木の枝",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "木の十字架",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +1",
+     "effects": [
+      "根性"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "木の盾",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "木の小弓",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "木の葉のかんむり",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "木の葉の盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "餅つきハンマー",
+   "stages": [
+    "古い坑道"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 13",
+     "level": 12
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "勇者のはちがね",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "勇者のマント服",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +69",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "勇者の革ブーツ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "勇者の剣",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 135",
+     "level": 100,
+     "effects": [
+      "魅力 +3",
+      "運 +3"
+     ]
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "雷神のお守り",
+   "stages": [
+    "古い遺跡"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "竜紋の丸盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +34",
+     "level": 100,
+     "effects": []
+    }
+   ],
+   "imageRegistered": true,
+   "gachaLevel": 100
+  },
+  {
+   "name": "旅人の靴",
+   "stages": [
+    "そよ風の花野"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "両刃の斧（青銅）",
+   "stages": [
+    "ドワーフの石切り場"
+   ],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "武器（斧）",
+     "stat": "強さ 11",
+     "level": 8,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "緑の羽根",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "霊感の腕輪",
+   "stages": [
+    "きのこの森"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "蓮の葉スーツ",
+   "stages": [
+    "霧の沼"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +9",
+     "level": 13,
+     "element": "水"
+    },
+    {
+     "variant": "＋",
+     "slot": "体",
+     "stat": "守り +10",
+     "level": 13,
+     "element": "水",
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "蓮の葉池",
+   "stages": [
+    "霧の沼"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "蓮華草フレーム",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "六白黒豚ボディ",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "和牛スーツ(下)ＩＶ",
+   "stages": [
+    "ヒツジの牧場"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "檜扇",
+   "stages": [
+    "月夜の竹林"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "琥珀の金ローブ",
+   "stages": [
+    "女王蜂の花園"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "琥珀の金円盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +15",
+     "level": 59,
+     "effects": [
+      "精から守る"
+     ],
+     "observedRaces": [
+      "招き猫族"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "琥珀の黒檀盾",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "盾",
+     "stat": "守り +15",
+     "level": 49,
+     "effects": [],
+     "observedRaces": [
+      "妖精族"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  }
+ ]
+}
