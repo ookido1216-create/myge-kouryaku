@@ -170,14 +170,14 @@ function renderPets(){
  const unknown=pets.filter(p=>p.gachaExclusive!==true&&rank(p)<0);
  const gacha=pets.filter(p=>p.gachaExclusive===true);
  b.append(el('h2','一覧（'+pets.length+'種類）'));
- const section=(title,rows,empty)=>{
-  b.append(el('h3',title+'（'+rows.length+'種類）'));
-  if(!rows.length){b.append(el('p',empty,'notice'));return;}
-  const list=el('div','','pet-grid');
+ const section=(title,rows,empty,stage)=>{
+  const box=el('details','','stage-item-list');box.append(el('summary',title+'（'+rows.length+'種類）'));b.append(box);
+  if(!rows.length){box.append(el('p',empty,'notice'));return;}
+  if(stage)box.append(links([{id:stage.id,name:'ステージ攻略を見る'}]));const list=el('div','','pet-grid');
   rows.forEach(p=>{const a=el('a','','pet-card');a.href='#'+p.id;if(p.image)a.append(picture(p,''));const info=el('div');info.append(el('strong',p.name),el('small',(p.level==null?'性能未確認':'Lv'+p.level+'の強さ '+p.strength+'　／　制限Lv '+(p.limitLevel??'表示なし'))));if(rank(p)>=0&&p.gachaExclusive!==true)info.append(el('small','初出ステージ：'+d.stages[rank(p)].name));a.append(info);list.append(a)});
-  b.append(list);
+  box.append(list);
  };
- section('ステージで入手できるペット',normal,'確認でき次第追加します。');
+ b.append(el('p','ステージ名を押すと対応するペットが表示されます。複数のステージに出現するペットはそれぞれに掲載しています。'));for(const stage of d.stages){const rows=normal.filter(p=>petStages(p).some(s=>s.id===stage.id));if(rows.length)section(stage.name,rows,'',stage);}
  section('その他・出現ステージ未確認',unknown,'該当するペットはありません。');
  section('ペットガチャ限定',gacha,'ガチャ限定と確認できたペットを順次追加します。');
  root.append(b);
