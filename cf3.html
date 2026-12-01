@@ -334,10 +334,10 @@ function renderTips(root){
  root.append(el('h1','お役立ち情報'));
  const fieldNotes=el('a','チビファンタジー3「発言の履歴」');
  fieldNotes.href='https://chibicon.net/games/cf3/#page-chat';
- guideCard(root,'敵を見破る',['敵の弱点属性で攻撃すると「見破った」が登録されたというプレイヤー報告があります。物理攻撃で何度倒しても登録されないときは、属性付きの武器を試してみてください。']);
- const stats=guideCard(root,'運・魅力の効果',['チャットでは、運がアイテムのドロップ率に、魅力がペットの勧誘率に関わる可能性が話題に上がっています。効果の大きさや、隊の中で誰の数値が使われるかは未確認です。']);
+ guideCard(root,'1. 敵を見破る',['敵の弱点属性で攻撃すると「見破った」が登録されたというプレイヤー報告があります。物理攻撃で何度倒しても登録されないときは、属性付きの武器を試してみてください。']);
+ const stats=guideCard(root,'2. 運・魅力の効果',['チャットでは、運がアイテムのドロップ率に、魅力がペットの勧誘率に関わる可能性が話題に上がっています。効果の大きさや、隊の中で誰の数値が使われるかは未確認です。']);
  const source=el('p','出典（プレイヤー報告） ');source.append(fieldNotes);stats.append(source);
- const lottery=guideCard(root,'ガチャ装備を引くタイミング',[
+ const lottery=guideCard(root,'3. ガチャ装備を引くタイミング',[
   'ガチャ装備を狙うなら、衣装の福引き館はLv50、王道ファンタジーの福引き館はLv100に到達した時点で引くとお得です。',
   '手に入れた装備はすぐに装備でき、それぞれのレベル帯の後半まで使えます。'
  ]);
