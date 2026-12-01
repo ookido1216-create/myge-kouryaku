@@ -686,8 +686,12 @@ function renderSearch(query){
  const keywords=normalizeSearch(query.trim()).split(/\s+/).filter(Boolean);
  if(!keywords.length){root.append(el('p','検索語を入力してください。'));return;}
  const phrase=keywords.join('');
+ const equip=x=>Boolean((x.equipmentVariants||[]).length||x.gachaLevel||x.costumeGachaLevel)||(!['笹舟','ぷにぷに花畑の地図'].includes(x.name)&&!(d.materials||[]).some(m=>m.name===x.name)&&!(x.limited===true||x.category==='限定アイテム')&&!isRecoveryItem(x));
+ const equipmentMatches=d.items.filter(x=>equip(x)&&keywords.every(word=>normalizeSearch(x.name).includes(word)));
+ const equipmentStageIds=new Set(d.stages.filter(s=>equipmentMatches.some(x=>(s.items||[]).includes(x.id))).map(s=>s.id));
  const hits=getSearchIndex()
   .filter(entry=>keywords.every(word=>entry.text.includes(word)))
+  .filter(entry=>!equipmentStageIds.has(entry.item.id)||keywords.every(word=>entry.title.includes(word)))
   .sort((a,b)=>{
    const rank=entry=>entry.title===phrase?0:entry.title.includes(phrase)?1:2;
    return rank(a)-rank(b);
