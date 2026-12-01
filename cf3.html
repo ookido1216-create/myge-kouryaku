@@ -463,7 +463,7 @@ if(!chestnutBait){
 chestnutBait.limited=true;
 chestnutBait.category='限定アイテム';
 chestnutBait.detail='釣り餌。栗8個と木の実6個で、1回につき3個作れます。';
-const all=[...d.stages,...d.monsters,...d.items,...(d.facility||[]),...(d.materials||[]),...(d.pets||[])];const names={stages:'ステージ攻略',monsters:'モンスター図鑑',pets:'ペット図鑑',items:'アイテム図鑑',equipment:'装備・武器',materials:'素材一覧',evolve:'進化一覧',facility:'施設一覧',beginner:'初心者ガイド',tips:'お役立ち情報',fishing:'釣り図鑑'};function el(tag,txt,cls){const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}function picture(x,cls){const img=el('img','',cls);img.src=x.image;img.alt=x.name;img.loading='lazy';img.decoding='async';return img}function link(x,label){const a=el('a','','pill');a.href='#'+x.id;if(x.image){a.classList.add('has-image');const pic=picture(x,'item-thumb');pic.alt='';a.append(pic)}else if(x.recipeIcon){a.append(el('span',x.recipeIcon,'recipe-icon'));}a.append(el('span',itemLabel(x,label||x.name)));return a}function links(xs){const b=el('div','','links');xs.forEach(x=>b.append(link(x)));return b}function stageSentence(stages,suffix){const p=el('span');stages.forEach((s,i)=>{if(i)p.append('、');const a=el('a',s.name);a.href='#'+s.id;a.style.textDecoration='underline';p.append(a)});p.append(suffix);return p}function materialFor(m){return (d.materials||[]).find(r=>r.id===m.id||r.name===m.name)}function equipmentDetailText(item,hasSourceStage){
+const all=[...d.stages,...d.monsters,...d.items,...(d.facility||[]),...(d.materials||[]),...(d.pets||[])];const names={stages:'ステージ攻略',monsters:'モンスター図鑑',pets:'ペット図鑑',items:'アイテム図鑑',equipment:'装備・武器',materials:'素材一覧',evolve:'進化一覧',facility:'施設一覧',beginner:'初心者ガイド',tips:'お役立ち情報',fishing:'釣り図鑑'};function el(tag,txt,cls){const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}function picture(x,cls){const img=el('img','',cls);img.src=x.image;img.alt=x.name;img.loading='lazy';img.decoding='async';return img}function link(x,label){const a=el('a','','pill');a.href='#'+x.id;if(x.image){a.classList.add('has-image');const pic=picture(x,'item-thumb');pic.alt='';a.append(pic)}else if(x.recipeIcon){a.append(el('span',x.recipeIcon,'recipe-icon'));}a.append(el('span',itemLabel(x,label||x.name)));return a}function links(xs){const b=el('div','','links');xs.forEach(x=>b.append(link(x)));return b}function inlineDetailLink(x){const raw=readPageKey();const current=raw==='stages'?d.stages[0]?.id:raw==='companions'?'companion-0':raw==='visitors'?'visitor-0':raw;if(current===x.id)return el('span',x.name);const a=el('a',x.name);a.href='#'+x.id;a.style.textDecoration='underline';return a}function stageSentence(stages,suffix){const p=el('span');stages.forEach((s,i)=>{if(i)p.append('、');p.append(inlineDetailLink(s))});p.append(suffix);return p}function materialFor(m){return (d.materials||[]).find(r=>r.id===m.id||r.name===m.name)}function equipmentDetailText(item,hasSourceStage){
  const unconfirmedStats=item.equipmentVariants?.length?'':'性能は未確認。';
  return (item.detail||'')
   .replace(/性能・(?:個別の)?ドロップ条件は未確認。?/g,unconfirmedStats)
@@ -575,7 +575,7 @@ function renderPetFusionRecipes(parent,recipes){
 }
 function petEvolutionText(from,to){
  const condition=from.evolutionLevel==null?'が進化（進化レベル未確認）':'がLv'+from.evolutionLevel+'で進化';
- const p=el('p');const petLink=pet=>{const a=el('a',pet.name);a.href='#'+pet.id;a.style.textDecoration='underline';return a};p.append(petLink(from),condition);if(to)p.append(' → ',petLink(to));else p.append('（進化先未確認）');return p;
+ const p=el('p');const petLink=inlineDetailLink;p.append(petLink(from),condition);if(to)p.append(' → ',petLink(to));else p.append('（進化先未確認）');return p;
 }
 function renderPet(p,root){
  root.append(el('h1',p.name));
@@ -622,7 +622,7 @@ function render(){
  if(page==='search'){renderSearch('');return;}
  renderContent(page);
  const rawKey=readPageKey();const key=rawKey==='stages'?(d.stages[0]?.id||rawKey):rawKey;
- const sections=Array.from(root.children).slice(1);
+ const currentId=key==='companions'?'companion-0':key==='visitors'?'visitor-0':key;for(const a of root.querySelectorAll('a[href^="#"]')){if(a.getAttribute('href')==='#'+currentId){a.removeAttribute('href');a.setAttribute('aria-current','page');a.style.cursor='default';}}const sections=Array.from(root.children).slice(1);
  if(!sections.length)return;
  const body=el('div','','guide-content');body.id='myge-guide-content';
  sections.forEach(section=>body.append(section));
