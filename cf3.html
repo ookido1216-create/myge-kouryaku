@@ -371,20 +371,21 @@ const fishingImages={
  "シロマス":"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"
 };
 const fishingTimes=[['朝','🌅'],['昼','☀️'],['夕','🌇'],['夜','🌙']];
-const cookedFishItems=['シロマス','コオリハゼ'].map(fish=>{
- const name='焼き'+fish;
+const cookedFishRecoveryBySpot={'霧の湖':960,'氷穴の湖':960};
+const cookedFishItems=fishingSpots.flatMap(([spot,fish])=>fish.map(([fishName])=>{
+ const name='焼き'+fishName;
+ const recovery=cookedFishRecoveryBySpot[spot];
  let item=d.items.find(x=>x.name===name);
  if(!item){
-  item={id:'cooked-fish-'+fish,name};
+  item={id:'cooked-fish-'+fishName,name};
   d.items.push(item);
  }
- Object.assign(item,{
-  category:'回復アイテム',
-  detail:fish+'を焼いて作れる回復アイテム。体力＋960。',
-  image:'data:image/webp;base64,UklGRiwEAABXRUJQVlA4ICAEAACwFACdASpQAFIAPkkkjUUioiETOq2AKASEoA05nAjJ/N/vpwmJm+uacB4j3Ta8wG6AdIfz7nsh/sz+ufs7Zox1gd8/ko9aySrgP4v+GYih2E4XVJzO/HF9VewB0m/RGMFLPvj0BAjfFFGP3VXxO6GJh1/M4MRrgVISBuJQm3LXQOl1SteSSHypq78FnAhTDLxkkh/hzqtB6llgroBv3lNJsDuJBn8VTNEwhCDHqgAA/v4UoHLo5ZcDc1YVi8N0ndfr+AAcxnfLDJV9Zys9F6ZMZzr3M+XH0mcVQ99XB3iZ/yb2RXbbhhg0RtFUS1EU6L6/1zvo8LKVslCC8MSAbXOsH8FFu8LXXWlvgcK5LKAxu18qS/VPmEU5rHCK7ScCJcz5a+b+3z+k7p0g9srTcm1YEleInh2msCb80j5gsjGVv8OvoYVyZcB3HiU+EwcEuKK5LUKlbVo4gaJDJ0wsHQL9VBANHHeDNat1OpalkmE8h6Dy0g45HsWUS9MRFV2/My513lfk4BEBA33GB/l/oddE6Kbv/5iqkfz449Xvji9TFPZUuBe8Za+hWr5BvRK5BfftCFafqe7RtFCnixmbdq/rHNWa/hnTHk+qouwdRjkG7Ku1zUvfxH6vTkdH2UwUfMC1hVa2wfXH2NlH9zgUpYZ14c+e2+SD7zYq/+6qnNFNGgpzoEJ35DHy2PM7bYd+wCYQhPucDQ0WLeYymJEajIf1NOARyzViWpLWCSIrpg97qTKmvCqorzsfCJGkHVSTACZybfm60itnf/UaSxv/tZHaPNz6uz6xcCWLB1gpkF4I95b5FYQ27rLOauC0Z1cTUghL9wyoTJG5UDwVOWZVUXp7S9GAF/w2lOhGj/W93/4TchkjcG048K686A1lj6xHy4Stcrvq1ZzJCnRtn4r0WHAF/r74jMcmZkex0d7jbT7H5zERE/yWR+jcxCnH+VgQhMxm9bdRlbW5jo3wmEQAA7eE6VR7Z1yAiPhuewUksrYBKWmUfDfayUyjyIRMedv104RpHJtcciBgqNIS7w7JxgcYuCQ2TOVNMKsxF82lfyEgkaEZR7N4K0mE59Hh3K36gCpvnRoqXd569FIyPxLkRuyx62Y2HHkj7PglarQsPiQHTZudjcfMVGYPTkB8AVH9f8ODW1fGC4Yw3V2Ao7xRxZDPQgjXMyOl8kBP0XoWsU5eK53Y8ag3e2GMeHxgIzQMjXyGHbA99vjory5igwbiufe7Es15MEJlzcPdoaqP7nMFU9VEm9Ij7ybfJUnksyayLKGb85bcH1xqZej17Xk7nlCKhnMCSaB+azKkuImWw4VwtLGHoxV+RiDwtFfDNaehVUXEGckKDsDqKzGJdZbPHzGW7grGxHRxT3blmGd4tqDhNfToXH8mLY5xjO6wAAAAAAA='
- });
+ item.category='回復アイテム';
+ item.fishRecovery=recovery;
+ item.detail=fishName+'を焼いて作れる回復アイテム。'+(recovery?'体力＋'+recovery+'。':'回復量は未確認。');
+ if(['シロマス','コオリハゼ'].includes(fishName))item.image='data:image/webp;base64,UklGRiwEAABXRUJQVlA4ICAEAACwFACdASpQAFIAPkkkjUUioiETOq2AKASEoA05nAjJ/N/vpwmJm+uacB4j3Ta8wG6AdIfz7nsh/sz+ufs7Zox1gd8/ko9aySrgP4v+GYih2E4XVJzO/HF9VewB0m/RGMFLPvj0BAjfFFGP3VXxO6GJh1/M4MRrgVISBuJQm3LXQOl1SteSSHypq78FnAhTDLxkkh/hzqtB6llgroBv3lNJsDuJBn8VTNEwhCDHqgAA/v4UoHLo5ZcDc1YVi8N0ndfr+AAcxnfLDJV9Zys9F6ZMZzr3M+XH0mcVQ99XB3iZ/yb2RXbbhhg0RtFUS1EU6L6/1zvo8LKVslCC8MSAbXOsH8FFu8LXXWlvgcK5LKAxu18qS/VPmEU5rHCK7ScCJcz5a+b+3z+k7p0g9srTcm1YEleInh2msCb80j5gsjGVv8OvoYVyZcB3HiU+EwcEuKK5LUKlbVo4gaJDJ0wsHQL9VBANHHeDNat1OpalkmE8h6Dy0g45HsWUS9MRFV2/My513lfk4BEBA33GB/l/oddE6Kbv/5iqkfz449Xvji9TFPZUuBe8Za+hWr5BvRK5BfftCFafqe7RtFCnixmbdq/rHNWa/hnTHk+qouwdRjkG7Ku1zUvfxH6vTkdH2UwUfMC1hVa2wfXH2NlH9zgUpYZ14c+e2+SD7zYq/+6qnNFNGgpzoEJ35DHy2PM7bYd+wCYQhPucDQ0WLeYymJEajIf1NOARyzViWpLWCSIrpg97qTKmvCqorzsfCJGkHVSTACZybfm60itnf/UaSxv/tZHaPNz6uz6xcCWLB1gpkF4I95b5FYQ27rLOauC0Z1cTUghL9wyoTJG5UDwVOWZVUXp7S9GAF/w2lOhGj/W93/4TchkjcG048K686A1lj6xHy4Stcrvq1ZzJCnRtn4r0WHAF/r74jMcmZkex0d7jbT7H5zERE/yWR+jcxCnH+VgQhMxm9bdRlbW5jo3wmEQAA7eE6VR7Z1yAiPhuewUksrYBKWmUfDfayUyjyIRMedv104RpHJtcciBgqNIS7w7JxgcYuCQ2TOVNMKsxF82lfyEgkaEZR7N4K0mE59Hh3K36gCpvnRoqXd569FIyPxLkRuyx62Y2HHkj7PglarQsPiQHTZudjcfMVGYPTkB8AVH9f8ODW1fGC4Yw3V2Ao7xRxZDPQgjXMyOl8kBP0XoWsU5eK53Y8ag3e2GMeHxgIzQMjXyGHbA99vjory5igwbiufe7Es15MEJlzcPdoaqP7nMFU9VEm9Ij7ybfJUnksyayLKGb85bcH1xqZej17Xk7nlCKhnMCSaB+azKkuImWw4VwtLGHoxV+RiDwtFfDNaehVUXEGckKDsDqKzGJdZbPHzGW7grGxHRxT3blmGd4tqDhNfToXH8mLY5xjO6wAAAAAAA=';
  return item;
-});
+}));
 function renderFishingGuide(parent){
  parent.append(el('h1','釣り図鑑'),el('p','🌅 朝 ／ ☀️ 昼 ／ 🌇 夕 ／ 🌙 夜'));
  for(const [spot,fish] of fishingSpots){
@@ -402,7 +403,8 @@ function renderFishingGuide(parent){
    title.append(fishName);
    const cooked=cookedFishItems.find(item=>item.name==='焼き'+name);
    const recovery=el('div');
-   recovery.append(cooked?link(cooked,cooked.name+'（体力＋960）'):el('small',spot==='氷穴の湖'?'焼くと体力＋960':'焼くと回復アイテムになる'));
+   const amount=cooked.fishRecovery;
+   recovery.append(link(cooked,cooked.name+(amount?'（体力＋'+amount+'）':'（回復量未確認）')));
    title.append(recovery);
    const icons=el('td');
    icons.setAttribute('aria-label',Array.from(times).join('・'));
@@ -418,7 +420,7 @@ function renderFishingGuide(parent){
   group.append(table);
   parent.append(group);
  }
- parent.append(el('p','焼いた魚は回復アイテムの代わりに使えます。氷穴の湖の魚は焼くと体力＋960です。回復量は釣り場ごとに固定で、👑付きのレア魚も同じ釣り場の魚と同じです。レア魚を取っておきたい場合は、同じ釣り場の別の魚を焼いて使えます。'));
+ parent.append(el('p','焼いた魚は回復アイテムの代わりに使えます。霧の湖と氷穴の湖の魚は焼くと体力＋960です。回復量は釣り場ごとに固定で、👑付きのレア魚も同じ釣り場の魚と同じです。レア魚を取っておきたい場合は、同じ釣り場の別の魚を焼いて使えます。'));
  renderFishingTackle(parent);
 }
 const all=[...d.stages,...d.monsters,...d.items,...(d.facility||[]),...(d.materials||[]),...(d.pets||[])];const names={stages:'ステージ攻略',monsters:'モンスター図鑑',pets:'ペット図鑑',items:'アイテム図鑑',equipment:'装備・武器',materials:'素材一覧',evolve:'進化一覧',facility:'施設一覧',beginner:'初心者ガイド',tips:'お役立ち情報',fishing:'釣り図鑑'};function el(tag,txt,cls){const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}function picture(x,cls){const img=el('img','',cls);img.src=x.image;img.alt=x.name;img.loading='lazy';img.decoding='async';return img}function link(x,label){const a=el('a','','pill');a.href='#'+x.id;if(x.image){a.classList.add('has-image');const pic=picture(x,'item-thumb');pic.alt='';a.append(pic)}else if(x.recipeIcon){a.append(el('span',x.recipeIcon,'recipe-icon'));}a.append(el('span',label||x.name));return a}function links(xs){const b=el('div','','links');xs.forEach(x=>b.append(link(x)));return b}function materialFor(m){return (d.materials||[]).find(r=>r.id===m.id||r.name===m.name)}function equipmentDetailText(item){
