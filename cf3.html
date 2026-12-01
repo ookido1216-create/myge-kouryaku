@@ -164,6 +164,8 @@ for(const [name,variant,slot,stat,level,element,effects,race,image] of window.CF
  observation.effects=[...new Set([...(observation.effects||[]),...effects])];
  if(race)observation.observedRaces=[...new Set([...(observation.observedRaces||[]),race])];
 }
+// Keep only pets with observed stats, evolution, fusion, or confirmed gacha availability.
+d.pets=(d.pets||[]).filter(p=>p.level!=null||p.evolution===true||p.fusion===true||p.evolutionFrom||p.gachaExclusive===true);
 const all=[...d.stages,...d.monsters,...d.items,...(d.facility||[]),...(d.materials||[]),...(d.pets||[])];const names={stages:'ステージ攻略',monsters:'モンスター図鑑',pets:'ペット図鑑',items:'アイテム図鑑',equipment:'装備・武器',materials:'素材一覧',evolve:'進化一覧',facility:'施設一覧',beginner:'初心者ガイド'};function el(tag,txt,cls){const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}function picture(x,cls){const img=el('img','',cls);img.src=x.image;img.alt=x.name;img.loading='lazy';img.decoding='async';return img}function link(x,label){const a=el('a','','pill');a.href='#'+x.id;if(x.image){a.classList.add('has-image');const pic=picture(x,'item-thumb');pic.alt='';a.append(pic)}else if(x.recipeIcon){a.append(el('span',x.recipeIcon,'recipe-icon'));}a.append(el('span',label||x.name));return a}function links(xs){const b=el('div','','links');xs.forEach(x=>b.append(link(x)));return b}function materialFor(m){return (d.materials||[]).find(r=>r.id===m.id||r.name===m.name)}function equipmentEffectDescriptions(v){
  const lines=[];
  if(v.element){
@@ -201,7 +203,7 @@ function renderBeginner(){
 function renderPets(){
  root.append(el('h1','ペット図鑑'));
  const b=el('section','','entry');
- b.append(el('p','ステージに出現する魔物をペット候補として掲載しています。性能は確認時のレベルと強さを掲載します。ゴブリンはLv2で確認しました。合成は基本2体ですが、3体以上の可能性もあります。未確認の条件は順次調査します。'));
+ b.append(el('p','ペットとして性能・進化・合成・ガチャでの入手のいずれかを確認できたものを掲載しています。性能は確認時のレベルと強さを掲載します。ゴブリンはLv2で確認しました。合成は基本2体ですが、3体以上の可能性もあります。未確認の条件は順次調査します。'));
  const pets=d.pets||[];
  const rank=p=>d.stages.findIndex(s=>petMonsters(p).some(m=>s.monsters.includes(m.id)));
  const normal=pets.filter(p=>p.gachaExclusive!==true&&rank(p)>=0).sort((a,b)=>rank(a)-rank(b));
