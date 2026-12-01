@@ -575,7 +575,7 @@ function renderPetFusionRecipes(parent,recipes){
 }
 function petEvolutionText(from,to){
  const condition=from.evolutionLevel==null?'が進化（進化レベル未確認）':'がLv'+from.evolutionLevel+'で進化';
- return from.name+condition+(to?' → '+to.name:'');
+ const p=el('p');const petLink=pet=>{const a=el('a',pet.name);a.href='#'+pet.id;a.style.textDecoration='underline';return a};p.append(petLink(from),condition);if(to)p.append(' → ',petLink(to));else p.append('（進化先未確認）');return p;
 }
 function renderPet(p,root){
  root.append(el('h1',p.name));
@@ -591,10 +591,10 @@ function renderPet(p,root){
  const evolutionNotes=[];
  if(evolutionFrom)evolutionNotes.push(petEvolutionText(evolutionFrom,p));
  if(p.evolution||p.evolutionLevel!=null||evolutionTo){
-  evolutionNotes.push(petEvolutionText(p,evolutionTo)+(evolutionTo?'':'（進化先未確認）'));
+  evolutionNotes.push(petEvolutionText(p,evolutionTo));
  }
 
- [['ペットLv',p.level==null?'未確認':'Lv'+p.level],['強さ',p.strength==null?'未確認':String(p.strength)],['制限Lv',p.level==null?'未確認':p.limitLevel==null?'表示なし':'Lv'+p.limitLevel],['戦闘タイプ',p.battle||'未確認'],['特技',p.skill||'未確認'],['入手方法',null],['進化',p.evolution===false?'表示なし':'未確認'],['合成',p.fusion?(recipes.some(recipe=>recipe.result&&recipe.materials.includes(p.name))?'あり':'あり（相手未確認）'):p.fusion===false?'表示なし':'未確認']].forEach(([k,v])=>{const tr=el('tr'),th=el('th',k);th.scope='row';const td=el('td');if(k==='入手方法'){if(p.gachaExclusive===true){td.append(el('p','ペットガチャ限定'));}else if(stages.length){td.append(stageSentence(stages,'で魔物を倒すと一定確率で仲間になる'));}if(fusionSource)td.append(el('p','合成で入手'));if(!stages.length&&!fusionSource&&p.gachaExclusive!==true)td.textContent=evolutionFrom?'進化欄を参照':'個別の入手先は未確認';}else if(k==='進化'&&evolutionNotes.length){td.append(...evolutionNotes.map(note=>el('p',note)));}else td.textContent=v;tr.append(th,td);table.append(tr)});
+ [['ペットLv',p.level==null?'未確認':'Lv'+p.level],['強さ',p.strength==null?'未確認':String(p.strength)],['制限Lv',p.level==null?'未確認':p.limitLevel==null?'表示なし':'Lv'+p.limitLevel],['戦闘タイプ',p.battle||'未確認'],['特技',p.skill||'未確認'],['入手方法',null],['進化',p.evolution===false?'表示なし':'未確認'],['合成',p.fusion?(recipes.some(recipe=>recipe.result&&recipe.materials.includes(p.name))?'あり':'あり（相手未確認）'):p.fusion===false?'表示なし':'未確認']].forEach(([k,v])=>{const tr=el('tr'),th=el('th',k);th.scope='row';const td=el('td');if(k==='入手方法'){if(p.gachaExclusive===true){td.append(el('p','ペットガチャ限定'));}else if(stages.length){td.append(stageSentence(stages,'で魔物を倒すと一定確率で仲間になる'));}if(fusionSource)td.append(el('p','合成で入手'));if(!stages.length&&!fusionSource&&p.gachaExclusive!==true)td.textContent=evolutionFrom?'進化欄を参照':'個別の入手先は未確認';}else if(k==='進化'&&evolutionNotes.length){td.append(...evolutionNotes);}else td.textContent=v;tr.append(th,td);table.append(tr)});
  b.append(table);renderPetFusionRecipes(b,recipes);const relatedPets=[evolutionFrom,evolutionTo].filter(Boolean);if(relatedPets.length)b.append(el('h2','進化ルート'),links(relatedPets));const monsters=petMonsters(p);if(monsters.length)b.append(el('h2','同じ魔物の情報'),links(monsters));b.append(links([{id:'pets',name:'ペット図鑑に戻る'}]));root.append(b);
 }
 
