@@ -297,7 +297,7 @@ d.facility.push({
 });
 const fishingSpots=[
  ['花かげの小川',[
-  ['花びらメダカ','朝夕夜'],['オイカワ','朝夕夜'],['カワムツ','朝夕夜'],['虹ヤマメ','夕'],['ハナミドジョウ','朝']
+  ['花びらメダカ','朝夕夜'],['オイカワ','朝夕夜'],['カワムツ','朝夕夜'],['虹ヤマメ','夕',true],['ハナミドジョウ','朝']
  ]],
  ['蓮の沼',[
   ['ドロブナ','朝昼夕夜'],['ヌマエビ','朝昼夕夜'],['タナゴ','朝昼夕夜'],['アサモヤメダカ','朝']
@@ -334,14 +334,14 @@ function renderFishingGuide(parent){
   const group=el('details','','stage-item-list');
   group.append(el('summary',spot+'（'+fish.length+'種類）'));
   const table=el('table','','facility-table');
-  for(const [name,times] of fish){
+  for(const [name,times,rare] of fish){
    const row=el('tr');
    const title=el('th');
    title.scope='row';
    const fishName=el('span','','fish-name');
    const image=picture({name,image:'data:image/webp;base64,'+fishingImages[name]},'fish-image');
    image.alt='';
-   fishName.append(image,el('span',name));
+   fishName.append(image,el('span',rare?name+' 👑':name));
    title.append(fishName);
    const icons=el('td');
    icons.setAttribute('aria-label',Array.from(times).join('・'));
