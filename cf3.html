@@ -135,6 +135,13 @@ for(const n of 'ねばねば,つる草,きらめくねばねば,小石,ほそい
 // Populate the pet encyclopedia from stage monsters without inventing pet stats.
 {const ids=new Set(d.stages.flatMap(s=>s.monsters||[]));const pets=d.pets||(d.pets=[]);for(const m of d.monsters){if(!ids.has(m.id)||!m.name||/^(不明|未確認|未判明|未知|[?？])/.test(m.name))continue;let p=pets.find(p=>p.name===m.name&&p.gachaExclusive!==true);if(!p){p={id:'pet-stage-'+m.id,name:m.name,level:null,strength:null,limitLevel:null};pets.push(p);}if(m.image)p.image=m.image;}}
 for(const p of d.pets||[]){if(p.petImage)p.image=p.petImage;}
+for(const [name,strength,limitLevel,battle] of [
+ ['大クワガタ',57,45,'斧'],
+ ['くまゼミ',115,46,'剣'],
+]){
+ const pet=(d.pets||[]).find(p=>p.name===name);
+ if(pet)Object.assign(pet,{level:1,strength,limitLevel,battle,evolution:false,fusion:true});
+}
 {for(const [name,stages] of [['きらめくねばねば',['そよ風の花野','ぷにぷに花畑']],['金の牙',['こもれび草原']],['人形の心石',['ドワーフの石切り場']],['金の麦穂',['風車の丘']],['琥珀',['琥珀の木立','琥珀の木立ち']]]){let m=d.materials.find(x=>x.name===name);if(!m){m={id:'material-confirmed-'+name,name};d.materials.push(m);}for(const s of d.stages.filter(x=>stages.includes(x.name))){s.materials=[...new Set([...(s.materials||[]),m.id])];}}}
 {const name='催しの広場';let f=d.facility.find(x=>x.name===name);if(!f){f={id:'facility-event-plaza',name};d.facility.push(f);}Object.assign(f,{detail:'建設すると大会を開催できる。',conditions:['解放条件未確認']});if(window.CF3EventPlazaImage)f.image=window.CF3EventPlazaImage;}
 const furnaceRecipes=[['炉','銅のかたまり','銅鉱石'],['鉄の炉','鉄のかたまり','鉄鉱石']];for(const [name,product,ore] of furnaceRecipes){let f=d.facility.find(x=>x.name===name);if(!f){f={id:'facility-furnace-'+name,name};d.facility.push(f);}f.detail=product+'を作成できる。';const m=d.materials.find(x=>x.name===product);if(m)m.craftedAt=[...new Set([...(m.craftedAt||[]),f.id])];}
