@@ -69,13 +69,14 @@ const observedRecipes=[
  {name:'羊毛の毛布',facility:'羊小屋',effect:'隊のみんな 体力 +1100',ingredients:[['羊毛',4],['麦',2]]},
  {name:'ロイヤルゼリー',facility:'養蜂の巣箱',effect:'隊のみんな 体力 +1887',ingredients:[['はちみつ',3],['蜜ろう',3]]}
 ];
+for(const recipe of [{"facility":"台所","name":"栗ごはん","effect":"体力 +9646","ingredients":[["栗",4],["紅葉",1]]},{"facility":"台所","name":"川魚の塩焼き","effect":"体力 +4982","ingredients":[["葦",4],["川魚",1]]},{"facility":"台所","name":"笹だんご","effect":"体力 +3657","ingredients":[["竹",4],["笹の葉",1]]},{"facility":"台所","name":"はちみつ団子","effect":"体力 +2385","ingredients":[["はちみつ",4],["蜜ろう",1]]},{"facility":"台所","name":"麦のパン","effect":"体力 +1600","ingredients":[["麦",4],["木の実",1]]},{"facility":"台所","name":"きのこのスープ","effect":"体力 +960","ingredients":[["きのこ",2],["野菜",3]]},{"facility":"台所","name":"お弁当","effect":"体力 +400","ingredients":[["野菜",3],["木の実",1]]},{"facility":"薬屋","name":"紅葉の守りの薬","effect":"守り +42（10戦）","ingredients":[["紅葉",3],["栗",2]]},{"facility":"薬屋","name":"栗の力の薬","effect":"攻撃 +31（10戦）","ingredients":[["栗",3],["紅葉",2]]},{"facility":"薬屋","name":"川魚の守りの薬","effect":"守り +23（10戦）","ingredients":[["川魚",3],["葦",2]]},{"facility":"薬屋","name":"葦の力の薬","effect":"攻撃 +17（10戦）","ingredients":[["葦",3],["川魚",2]]},{"facility":"薬屋","name":"笹の葉の守りの薬","effect":"守り +18（10戦）","ingredients":[["笹の葉",3],["竹",2]]},{"facility":"薬屋","name":"竹の力の薬","effect":"攻撃 +13（10戦）","ingredients":[["竹",3],["笹の葉",2]]},{"facility":"薬屋","name":"蜜ろうの守りの薬","effect":"守り +12（10戦）","ingredients":[["蜜ろう",3],["はちみつ",2]]},{"facility":"薬屋","name":"はちみつの力の薬","effect":"攻撃 +9（10戦）","ingredients":[["はちみつ",3],["蜜ろう",2]]},{"facility":"薬屋","name":"羊毛の守りの薬","effect":"守り +9（10戦）","ingredients":[["羊毛",3],["麦",2]]},{"facility":"薬屋","name":"麦の力の薬","effect":"攻撃 +8（10戦）","ingredients":[["麦",3],["羊毛",2]]},{"facility":"薬屋","name":"守りの薬","effect":"守り +3（10戦）","ingredients":[["かたいこうら",2],["ねばねば",2]]},{"facility":"薬屋","name":"力の薬","effect":"攻撃 +3（10戦）","ingredients":[["牙",2],["木の実",2]]},{"facility":"薬屋","name":"よく効く薬","effect":"体力 +640","ingredients":[["木の実",3],["ねばねば",2],["ほそい糸",1]]},{"facility":"薬屋","name":"薬草の薬","effect":"体力 +240","ingredients":[["木の実",2],["つる草",1]]}]){const i=observedRecipes.findIndex(x=>x.name===recipe.name);if(i>=0)observedRecipes[i]=recipe;else observedRecipes.push(recipe);}
 for(const [i,recipe] of observedRecipes.entries()){
  let item=d.items.find(x=>x.name===recipe.name);
  if(!item){item={id:'observed-recipe-'+(i+1),name:recipe.name};d.items.push(item);}
  item.observedRecipe=recipe;
 }
 function showObservedRecipe(b,recipe,showFacility){
- b.append(el('h2',recipe.name+'の作成レシピ'),el('p',recipe.effect));
+ b.append(el('h2',recipe.name+'の作成レシピ'),el('p',recipe.effect));if(recipe.ingredients.some(([n])=>['栗','紅葉'].includes(n)))b.append(el('p','季節限定素材を使用します。栗・紅葉は現在入手不可ですが、所持素材が足りれば作成できます。','notice'));
  if(showFacility){const f=d.facility.find(x=>x.name===recipe.facility);if(f)b.append(links([f]));}
  const list=el('div','','links');
  for(const [name,count] of recipe.ingredients){const m=(d.materials||[]).find(x=>x.name===name);list.append(m?link(m,name+' × '+count):el('span',name+' × '+count,'pill'));}
