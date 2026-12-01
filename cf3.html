@@ -402,7 +402,7 @@ function renderFishingGuide(parent){
    title.append(fishName);
    const cooked=cookedFishItems.find(item=>item.name==='焼き'+name);
    const recovery=el('div');
-   recovery.append(cooked?link(cooked,cooked.name+'（体力＋960）'):el('small','焼くと回復アイテムになる'));
+   recovery.append(cooked?link(cooked,cooked.name+'（体力＋960）'):el('small',spot==='氷穴の湖'?'焼くと体力＋960':'焼くと回復アイテムになる'));
    title.append(recovery);
    const icons=el('td');
    icons.setAttribute('aria-label',Array.from(times).join('・'));
@@ -418,7 +418,7 @@ function renderFishingGuide(parent){
   group.append(table);
   parent.append(group);
  }
- parent.append(el('p','焼いた魚は回復アイテムの代わりに使えます。氷穴の湖のシロマスとコオリハゼは、どちらも焼くと体力＋960です。回復量は釣り場ごとに共通とみられ、確認した範囲では👑付きのレア魚も同じです。レア魚を取っておきたい場合は、同じ釣り場の別の魚を焼いて使えます。'));
+ parent.append(el('p','焼いた魚は回復アイテムの代わりに使えます。氷穴の湖の魚は焼くと体力＋960です。回復量は釣り場ごとに固定で、👑付きのレア魚も同じ釣り場の魚と同じです。レア魚を取っておきたい場合は、同じ釣り場の別の魚を焼いて使えます。'));
  renderFishingTackle(parent);
 }
 const all=[...d.stages,...d.monsters,...d.items,...(d.facility||[]),...(d.materials||[]),...(d.pets||[])];const names={stages:'ステージ攻略',monsters:'モンスター図鑑',pets:'ペット図鑑',items:'アイテム図鑑',equipment:'装備・武器',materials:'素材一覧',evolve:'進化一覧',facility:'施設一覧',beginner:'初心者ガイド',tips:'お役立ち情報',fishing:'釣り図鑑'};function el(tag,txt,cls){const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}function picture(x,cls){const img=el('img','',cls);img.src=x.image;img.alt=x.name;img.loading='lazy';img.decoding='async';return img}function link(x,label){const a=el('a','','pill');a.href='#'+x.id;if(x.image){a.classList.add('has-image');const pic=picture(x,'item-thumb');pic.alt='';a.append(pic)}else if(x.recipeIcon){a.append(el('span',x.recipeIcon,'recipe-icon'));}a.append(el('span',label||x.name));return a}function links(xs){const b=el('div','','links');xs.forEach(x=>b.append(link(x)));return b}function materialFor(m){return (d.materials||[]).find(r=>r.id===m.id||r.name===m.name)}function equipmentDetailText(item){
