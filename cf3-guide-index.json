@@ -35,7 +35,8 @@
   "cf3-inventory-dec4-images.js": "5da2ee900474c1bf2f0ea68a3e1b8ceefd336b0e",
   "cf3-inventory-dec5-images.js": "0b59d77c1bd4c48f4e846ab76668bc81bd044096",
   "cf3-inventory-dec6-images.js": "974b7b7ac979090f165d10c7f9f227f80b32d8fe",
-  "cf3-guild-images.js": "a23dfbb2adfba4848977e9338eeca052099b54df"
+  "cf3-guild-images.js": "a23dfbb2adfba4848977e9338eeca052099b54df",
+  "cf3-inventory-dec9-images.js": "97e79da071c34cbc684c291fcf6896ec428f9baa"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -8748,7 +8749,8 @@
        "運 +1"
       ]
      }
-    ]
+    ],
+    "image": true
    },
    {
     "id": "observed-equipment-角隠し",
@@ -8768,7 +8770,8 @@
        "狐族"
       ]
      }
-    ]
+    ],
+    "image": true
    },
    {
     "id": "observed-equipment-十二単ドレス抹茶",
@@ -8785,7 +8788,8 @@
        "魅力 +2"
       ]
      }
-    ]
+    ],
+    "image": true
    }
   ],
   "facility": [
@@ -11250,11 +11254,6 @@
   "cf3-inventory-dec8-images.js": [
    "蜂と蜜",
    "カインの鎧"
-  ],
-  "cf3-inventory-dec9-images.js": [
-   "カッパのお面2",
-   "角隠し",
-   "十二単ドレス抹茶"
   ]
  }
 }

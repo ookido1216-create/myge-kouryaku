@@ -36,7 +36,8 @@
   "cf3-inventory-dec4-images.js": "5da2ee900474c1bf2f0ea68a3e1b8ceefd336b0e",
   "cf3-inventory-dec5-images.js": "0b59d77c1bd4c48f4e846ab76668bc81bd044096",
   "cf3-inventory-dec6-images.js": "974b7b7ac979090f165d10c7f9f227f80b32d8fe",
-  "cf3-guild-images.js": "a23dfbb2adfba4848977e9338eeca052099b54df"
+  "cf3-guild-images.js": "a23dfbb2adfba4848977e9338eeca052099b54df",
+  "cf3-inventory-dec9-images.js": "97e79da071c34cbc684c291fcf6896ec428f9baa"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -6389,7 +6390,7 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": false
+   "imageRegistered": true
   },
   {
    "name": "角隠し",
@@ -6410,7 +6411,7 @@
      ]
     }
    ],
-   "imageRegistered": false
+   "imageRegistered": true
   },
   {
    "name": "十二単ドレス抹茶",
@@ -6429,18 +6430,13 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": false
+   "imageRegistered": true
   }
  ],
  "pendingImageFiles": {
   "cf3-inventory-dec8-images.js": [
    "蜂と蜜",
    "カインの鎧"
-  ],
-  "cf3-inventory-dec9-images.js": [
-   "カッパのお面2",
-   "角隠し",
-   "十二単ドレス抹茶"
   ]
  }
 }
