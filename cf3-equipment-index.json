@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "source": "main",
  "sourceBlobs": {
-  "cf3.html": "db5f453c7633892500c6bc6bc4fcd33f031ee066",
+  "cf3.html": "22d6206ec8d8fce80646fea7f17c9d9a11088a32",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
   "cf3-equipment-archive-1.js": "0d5a063d8daaabc7b5ece74fca49d4518aaa81bb",
@@ -2833,6 +2833,14 @@
      "stat": "体力 +47",
      "effects": [],
      "observedRaces": []
+    },
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +24",
+     "level": 50,
+     "effects": [],
+     "observedRaces": []
     }
    ],
    "imageRegistered": true,
@@ -5602,6 +5610,26 @@
     }
    ],
    "imageRegistered": null
+  },
+  {
+   "name": "ピンクパンダ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +6",
+     "level": 74,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "苔から守る",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": false
   }
  ]
 }
