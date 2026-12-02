@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "0c05750a3f3e84866e08400741469d7ee1aacabd",
+  "cf3.html": "d71c2e6e898c19fcce9aa78d122d05d01b114acb",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -25,7 +25,7 @@
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
   "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
   "cf3-pets.js": "318402547d2697ee494fbfd6d4227d451451b9ae",
-  "cf3-observed-equipment.js": "261856d5f462e204fa1c36dd107e00e30c70016e",
+  "cf3-observed-equipment.js": "244d9c38529ccdef836b798a4949a74ed25e1289",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -47,7 +47,8 @@
   "cf3-inventory-dec16-images.js": "ce5c9bcc046381f9a9787e0da9fcd0a982ee64a8",
   "cf3-inventory-dec17-images.js": "f5ba8e80937e9de927561cba4e083b15625eb5ec",
   "cf3-material-dec-images.js": "979050674f2ff5b91880ce08ebd8443241c6b58f",
-  "cf3-inventory-dec18-images.js": "fb232f7f251978891f5abb49b4a48c7f6405ef76"
+  "cf3-inventory-dec18-images.js": "fb232f7f251978891f5abb49b4a48c7f6405ef76",
+  "cf3-inventory-dec19-images.js": "df3d1a36ea3b7733cbd5322ff90a90a0e99da665"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -2455,7 +2456,17 @@
     "id": "i2",
     "name": "短剣",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 5",
+      "level": 2,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i3",
@@ -2745,7 +2756,17 @@
     "id": "i37",
     "name": "鉄の剣",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 8",
+      "level": 7,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i38",
@@ -2769,13 +2790,33 @@
     "id": "i41",
     "name": "小骨サークレット",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +4",
+      "level": 5,
+      "element": "土",
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i42",
     "name": "青銅の胸鎧",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "体",
+      "stat": "守り +9",
+      "level": 6,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i43",
@@ -2840,13 +2881,35 @@
     "id": "i47",
     "name": "鬼の指輪",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +7",
+      "level": 8,
+      "element": "火",
+      "effects": [
+       "ぬしに強い"
+      ]
+     }
+    ]
    },
    {
     "id": "i48",
     "name": "鉄の槍",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 10",
+      "level": 9,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i49",
@@ -2861,6 +2924,17 @@
       "level": 8,
       "element": null,
       "effects": []
+     },
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 9",
+      "level": 8,
+      "element": null,
+      "effects": [],
+      "observedRaces": [
+       "風の民"
+      ]
      }
     ]
    },
@@ -2874,7 +2948,19 @@
     "id": "i51",
     "name": "ブロンズヘルム",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +4",
+      "level": 7,
+      "element": null,
+      "effects": [
+       "ブロンズの一式"
+      ]
+     }
+    ]
    },
    {
     "id": "i52",
@@ -2958,13 +3044,39 @@
     "id": "i62",
     "name": "布鉄の鎧",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +7",
+      "level": 10,
+      "element": null,
+      "effects": [
+       "布鉄の一式",
+       "虫から守る"
+      ]
+     }
+    ]
    },
    {
     "id": "i63",
     "name": "布鉄の盾",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +3",
+      "level": 10,
+      "element": null,
+      "effects": [
+       "布鉄の一式",
+       "魔から守る"
+      ]
+     }
+    ]
    },
    {
     "id": "i64",
@@ -2976,6 +3088,17 @@
       "variant": "通常",
       "slot": "武器（剣）",
       "stat": "強さ 12",
+      "level": 10,
+      "element": null,
+      "effects": [
+       "魅力 +1",
+       "運 +1"
+      ]
+     },
+     {
+      "variant": "＋",
+      "slot": "武器（剣）",
+      "stat": "強さ 13",
       "level": 10,
       "element": null,
       "effects": [
@@ -3018,7 +3141,10 @@
       "stat": "守り +5",
       "level": 15,
       "element": "火",
-      "effects": []
+      "effects": [],
+      "observedRaces": [
+       "ドワーフ"
+      ]
      }
     ]
    },
@@ -3053,7 +3179,10 @@
       "stat": "守り +3",
       "level": 10,
       "element": null,
-      "effects": []
+      "effects": [],
+      "observedRaces": [
+       "妖精族"
+      ]
      }
     ]
    },
@@ -3206,7 +3335,20 @@
     "id": "i81",
     "name": "霊感の腕輪",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +9",
+      "level": 10,
+      "element": null,
+      "effects": [
+       "会心",
+       "運 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "i82",
@@ -3959,7 +4101,17 @@
     "id": "i150",
     "name": "ミラクル羽根",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +8",
+      "level": 30,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i151",
@@ -3993,7 +4145,19 @@
     "id": "i153",
     "name": "呪い槌",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +7",
+      "level": 27,
+      "element": null,
+      "effects": [
+       "竜から守る"
+      ]
+     }
+    ]
    },
    {
     "id": "i154",
@@ -4363,7 +4527,19 @@
     "id": "i195",
     "name": "白銀飾り花",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +3",
+      "level": 29,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ]
    },
    {
     "id": "i196",
@@ -4940,6 +5116,14 @@
       "observedRaces": [
        "妖精族"
       ]
+     },
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +13",
+      "level": 49,
+      "element": null,
+      "effects": []
      }
     ],
     "image": true
@@ -7290,7 +7474,7 @@
       ]
      }
     ],
-    "image": false,
+    "image": true,
     "imagePendingFile": "cf3-inventory-dec8-images.js"
    },
    {
@@ -7310,9 +7494,20 @@
       "observedRaces": [
        "南の島の民"
       ]
+     },
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +16",
+      "level": 28,
+      "element": null,
+      "effects": [
+       "魅力 +1",
+       "運 +1"
+      ]
      }
     ],
-    "image": false,
+    "image": true,
     "imagePendingFile": "cf3-inventory-dec8-images.js"
    },
    {
@@ -9362,6 +9557,297 @@
       ]
      }
     ]
+   },
+   {
+    "id": "observed-equipment-布鉄の兜",
+    "name": "布鉄の兜",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +3",
+      "level": 10,
+      "element": null,
+      "effects": [
+       "布鉄の一式"
+      ],
+      "observedRaces": [
+       "桜の民"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-トロピカゼリー",
+    "name": "トロピカゼリー",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +5",
+      "level": 54,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-黒ニゲラ",
+    "name": "黒ニゲラ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +5",
+      "level": 25,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-はちみつの黒檀錫杖",
+    "name": "はちみつの黒檀錫杖",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 45",
+      "level": 51,
+      "element": null,
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-はちみつの金頭巾",
+    "name": "はちみつの金頭巾",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +17",
+      "level": 64,
+      "element": null,
+      "effects": [
+       "獣から守る"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-水車のミスリルハンマー",
+    "name": "水車のミスリルハンマー",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 98",
+      "level": 120,
+      "element": null,
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-水車のミスリル大盾",
+    "name": "水車のミスリル大盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +27",
+      "level": 116,
+      "element": null,
+      "effects": [
+       "獣から守る"
+      ],
+      "observedRaces": [
+       "ドワーフ"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-ポーネスリボン",
+    "name": "ポーネスリボン",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +10",
+      "level": 116,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "運 +2"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-岩竜の剣",
+    "name": "岩竜の剣",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 129",
+      "level": 158,
+      "element": "土",
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-ぶどうのミスリル具足",
+    "name": "ぶどうのミスリル具足",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +33",
+      "level": 143,
+      "element": null,
+      "effects": [
+       "鬼から守る"
+      ],
+      "observedRaces": [
+       "巨人族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-収穫の水晶ブーツ",
+    "name": "収穫の水晶ブーツ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +37",
+      "level": 160,
+      "element": null,
+      "effects": [
+       "霊から守る"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-つるの水晶盾",
+    "name": "つるの水晶盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +37",
+      "level": 160,
+      "element": null,
+      "effects": [
+       "獣から守る"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-ぶどうの水晶衣",
+    "name": "ぶどうの水晶衣",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +74",
+      "level": 160,
+      "element": null,
+      "effects": [
+       "死から守る"
+      ],
+      "observedRaces": [
+       "うさぎ族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-シルクハット",
+    "name": "シルクハット",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +13",
+      "level": 160,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-つるの水晶斧",
+    "name": "つるの水晶斧",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 142",
+      "level": 175,
+      "element": null,
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-つるの星糸靴",
+    "name": "つるの星糸靴",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +40",
+      "level": 178,
+      "element": null,
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-収穫の星糸鎧",
+    "name": "収穫の星糸鎧",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +82",
+      "level": 178,
+      "element": null,
+      "effects": []
+     }
+    ],
+    "image": true
    }
   ],
   "facility": [
@@ -10812,7 +11298,9 @@
     "limitLevel": 101,
     "evolution": false,
     "fusion": true,
-    "image": true
+    "image": true,
+    "battle": "弓",
+    "skill": "なし"
    },
    {
     "id": "pet-stage-m45",
@@ -10824,6 +11312,18 @@
     "skill": "かたい敵にも効く",
     "evolution": true,
     "fusion": true,
+    "image": true
+   },
+   {
+    "id": "pet-bamboo-m-3-3",
+    "name": "こかしわ",
+    "level": 1,
+    "strength": 62,
+    "limitLevel": 86,
+    "battle": "杖",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": false,
     "image": true
    }
   ],
@@ -11913,10 +12413,5 @@
   "stage2GuildLevel": 2
  },
  "guildSourceBlob": "070f7e70bac684ecbecf376f3b23d73153df9c5a",
- "pendingImageFiles": {
-  "cf3-inventory-dec8-images.js": [
-   "蜂と蜜",
-   "カインの鎧"
-  ]
- }
+ "pendingImageFiles": {}
 }
