@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://myge-kouryaku.pages.dev/sitemap.xml
