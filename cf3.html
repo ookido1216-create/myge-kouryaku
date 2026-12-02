@@ -457,8 +457,8 @@ function isRecoveryItem(item){
 function smithIcon(name){return name.endsWith('剣')?'⚔️':name.endsWith('斧')?'🪓':name.endsWith('弓')?'🏹':name.endsWith('杖')?'🪄':name.endsWith('胸当て')?'👕':'';}
 function itemLabel(item,label=item.name){
  label=label.replace(/^(?:🧪\s*)+/,'');
- if(item.observedRecipe?.facility==='鍛冶屋'){const icon=smithIcon(item.name);return dedupeEmoji(icon&&!emojiKey(label).startsWith(emojiKey(icon))?icon+' '+label:label);}
- return isRecoveryItem(item)&&!item.recoveryIconInImage?'🧪 '+label:label;
+ if(item.observedRecipe?.facility==='鍛冶屋'){const icon=smithIcon(item.name);if(icon){label=label.replace(/^(?:\p{Extended_Pictographic}[\uFE0E\uFE0F]?\s*)+/u,'');return item.image||item.recipeIcon?label:icon+' '+label;}return dedupeEmoji(label);}
+ return isRecoveryItem(item)&&!item.recoveryIconInImage&&!item.image?'🧪 '+label:dedupeEmoji(label);
 }
 const chestnutBaitName='栗だんご';
 let chestnutBait=d.items.find(item=>item.name===chestnutBaitName);
