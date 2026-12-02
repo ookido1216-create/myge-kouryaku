@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "00db69292fa99388bdd785c4885e84b14e342940",
+  "cf3.html": "3fcf1b43033cfe263014b6e8b0325554cb74b59a",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -25,7 +25,7 @@
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
   "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
   "cf3-pets.js": "eb1ea866d01172fb49c1429cfa018c4555d8a48f",
-  "cf3-observed-equipment.js": "1b7ff2299398e70dcada6a6e6091c63f8b7b6a42",
+  "cf3-observed-equipment.js": "0cff3ad60726b8d4a691d003e282262c911270bf",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -36,7 +36,8 @@
   "cf3-inventory-dec5-images.js": "0b59d77c1bd4c48f4e846ab76668bc81bd044096",
   "cf3-inventory-dec6-images.js": "974b7b7ac979090f165d10c7f9f227f80b32d8fe",
   "cf3-guild-images.js": "a23dfbb2adfba4848977e9338eeca052099b54df",
-  "cf3-inventory-dec9-images.js": "97e79da071c34cbc684c291fcf6896ec428f9baa"
+  "cf3-inventory-dec9-images.js": "97e79da071c34cbc684c291fcf6896ec428f9baa",
+  "cf3-inventory-dec10-images.js": "a06a46927365597c35ef0f923bc00d5a53bc1c08"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -1130,7 +1131,9 @@
      "inlet-m-5",
      "inlet-m-6"
     ],
-    "items": [],
+    "items": [
+     "observed-equipment-水のサークレット"
+    ],
     "materials": [
      "r5",
      "r6",
@@ -8790,6 +8793,23 @@
      }
     ],
     "image": true
+   },
+   {
+    "id": "observed-equipment-水のサークレット",
+    "name": "水のサークレット",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +24",
+      "level": 102,
+      "element": "水",
+      "effects": [
+       "鳥から守る"
+      ]
+     }
+    ]
    }
   ],
   "facility": [
@@ -10162,6 +10182,30 @@
     "skill": "なし",
     "evolution": true,
     "petImage": true
+   },
+   {
+    "id": "pet-stage-inlet-m-0",
+    "name": "黄昏カエル",
+    "level": 1,
+    "strength": 196,
+    "limitLevel": 99,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": true,
+    "fusion": false,
+    "image": true
+   },
+   {
+    "id": "pet-stage-inlet-m-2",
+    "name": "あわびガエル",
+    "level": 1,
+    "strength": 216,
+    "limitLevel": 100,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": false,
+    "image": true
    }
   ],
   "petFusionRecipes": [
