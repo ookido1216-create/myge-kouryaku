@@ -601,3 +601,7 @@ for(const data of [
  {id:'pet-stage-confirmed-extra-m-0-0',name:'線香ぶた',level:1,strength:96,limitLevel:37,battle:'剣',skill:'なし',evolution:false,fusion:false},
  {id:'pet-stage-m21',name:'土ぴのこ',level:16,strength:44,limitLevel:10,battle:'斧',skill:'かたい敵にも効く',evolution:true,fusion:true,evolutionFrom:'p22'},
 ]){const p=window.CF3.pets.find(x=>x.name===data.name);if(p)Object.assign(p,data);else window.CF3.pets.push(data);}
+
+// 2026-12-02 IMG_6160–6162
+{const p=window.CF3.pets.find(x=>x.name==='こおりおおかみ');if(p)Object.assign(p,{evolution:false,fusion:false});}
+{const data={"id":"pet-bihaku-poyo","name":"美白ぽよ","level":1,"strength":12,"limitLevel":6,"battle":"杖","skill":"なし","evolution":false,"fusion":false};let p=window.CF3.pets.find(x=>x.name===data.name);if(p)Object.assign(p,data);else{p=data;window.CF3.pets.push(p);}const img=window.CF3PetDecImages?.[p.name];if(img){p.image=img;p.petImage=img;}}
