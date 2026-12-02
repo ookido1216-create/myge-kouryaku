@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "d71c2e6e898c19fcce9aa78d122d05d01b114acb",
+  "cf3.html": "9cd9882cdb8fae59333aa09ed1acc44dc1f2f91e",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -25,7 +25,7 @@
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
   "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
   "cf3-pets.js": "318402547d2697ee494fbfd6d4227d451451b9ae",
-  "cf3-observed-equipment.js": "244d9c38529ccdef836b798a4949a74ed25e1289",
+  "cf3-observed-equipment.js": "a3ce56a051ab4bf7ec5e1fe22bec6c29ef50ff2a",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -48,7 +48,8 @@
   "cf3-inventory-dec17-images.js": "f5ba8e80937e9de927561cba4e083b15625eb5ec",
   "cf3-material-dec-images.js": "979050674f2ff5b91880ce08ebd8443241c6b58f",
   "cf3-inventory-dec18-images.js": "fb232f7f251978891f5abb49b4a48c7f6405ef76",
-  "cf3-inventory-dec19-images.js": "df3d1a36ea3b7733cbd5322ff90a90a0e99da665"
+  "cf3-inventory-dec19-images.js": "df3d1a36ea3b7733cbd5322ff90a90a0e99da665",
+  "cf3-inventory-dec20-images.js": "de41ae2a05ade92d9fbb55268823fd50cea91f25"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -2578,13 +2579,37 @@
     "id": "i17",
     "name": "花束",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 4",
+      "level": 2,
+      "element": null,
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "i18",
     "name": "花バスケット",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "武器（杖）",
+      "stat": "強さ 5",
+      "level": 2,
+      "element": null,
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "i19",
@@ -2617,13 +2642,39 @@
     "id": "i20",
     "name": "花浴衣上",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +3",
+      "level": 2,
+      "element": null,
+      "effects": [
+       "花浴衣の一式",
+       "霊から守る"
+      ]
+     }
+    ]
    },
    {
     "id": "i21",
     "name": "花浴衣下",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +1",
+      "level": 2,
+      "element": null,
+      "effects": [
+       "花浴衣の一式",
+       "機から守る"
+      ]
+     }
+    ]
    },
    {
     "id": "i22",
@@ -3328,6 +3379,16 @@
       "observedRaces": [
        "妖精族"
       ]
+     },
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +3",
+      "level": 10,
+      "element": "土",
+      "effects": [
+       "魅力 +1"
+      ]
      }
     ]
    },
@@ -3354,7 +3415,17 @@
     "id": "i82",
     "name": "夏の島の赤い実",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 12",
+      "level": 12,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i83",
@@ -4804,6 +4875,17 @@
       "observedRaces": [
        "雪の民"
       ]
+     },
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +16",
+      "level": 69,
+      "element": null,
+      "effects": [],
+      "observedRaces": [
+       "竜人"
+      ]
      }
     ]
    },
@@ -5033,6 +5115,16 @@
       ],
       "observedRaces": [
        "招き猫族"
+      ]
+     },
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +18",
+      "level": 75,
+      "element": null,
+      "effects": [
+       "魅力 +1"
       ]
      }
     ],
@@ -6988,13 +7080,41 @@
     "id": "honey-e-0-6",
     "name": "運命のマフラー右",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +5",
+      "level": 51,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ],
+      "observedRaces": [
+       "星の民"
+      ]
+     }
+    ]
    },
    {
     "id": "honey-e-0-7",
     "name": "うさワンピース",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +8",
+      "level": 51,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "honey-e-1-0",
@@ -7088,7 +7208,21 @@
     "id": "honey-e-3-5",
     "name": "フラワークラウン",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +5",
+      "level": 64,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1",
+       "運 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "bamboo-e-0-2",
@@ -7152,6 +7286,9 @@
       "effects": [
        "見た目用",
        "機から守る"
+      ],
+      "observedRaces": [
+       "招き猫族"
       ]
      }
     ]
@@ -7181,7 +7318,20 @@
     "id": "bamboo-e-0-8",
     "name": "金太郎フレーム",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +6",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +2"
+      ]
+     }
+    ]
    },
    {
     "id": "bamboo-e-0-9",
@@ -7204,7 +7354,20 @@
     "id": "bamboo-e-0-10",
     "name": "かんざし紅白2",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +6",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "bamboo-e-0-11",
@@ -9845,6 +10008,813 @@
       "level": 178,
       "element": null,
       "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-きらめきの剣",
+    "name": "きらめきの剣",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 4",
+      "level": 3,
+      "element": null,
+      "effects": [
+       "会心"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-きらめきの杖",
+    "name": "きらめきの杖",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 4",
+      "level": 3,
+      "element": null,
+      "effects": [
+       "根性"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-金牙の斧",
+    "name": "金牙の斧",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 6",
+      "level": 5,
+      "element": null,
+      "effects": [
+       "連撃"
+      ],
+      "observedRaces": [
+       "花の民"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-男物下駄2",
+    "name": "男物下駄2",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "足",
+      "stat": "守り +7",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ],
+      "observedRaces": [
+       "カエル族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-お壱の腰打ち掛け",
+    "name": "お壱の腰打ち掛け",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "足",
+      "stat": "守り +7",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-童子抱安綱",
+    "name": "童子抱安綱",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +6",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-業物一都β",
+    "name": "業物一都β",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +6",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-黒幟",
+    "name": "黒幟",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +6",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +2"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-おかめん",
+    "name": "おかめん",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +6",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "運 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-妻岩",
+    "name": "妻岩",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +7",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-月見うどん",
+    "name": "月見うどん",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +7",
+      "level": 84,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +2"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-チビケンパララα",
+    "name": "チビケンパララα",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 31",
+      "level": 74,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-お壱の丈長",
+    "name": "お壱の丈長",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +6",
+      "level": 74,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ],
+      "observedRaces": [
+       "翼人族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-たこせんα",
+    "name": "たこせんα",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 31",
+      "level": 74,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1",
+       "運 +2"
+      ],
+      "observedRaces": [
+       "竜人"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-座敷っ子人形",
+    "name": "座敷っ子人形",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +7",
+      "level": 86,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-パンダのお面",
+    "name": "パンダのお面",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +7",
+      "level": 86,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "運 +1"
+      ],
+      "observedRaces": [
+       "魔法族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-ぽよやきβ",
+    "name": "ぽよやきβ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +6",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-落語家の服桃",
+    "name": "落語家の服桃",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +11",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ],
+      "observedRaces": [
+       "カエル族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-お二人お茶β",
+    "name": "お二人お茶β",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +5",
+      "level": 51,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-秘刀地走り",
+    "name": "秘刀地走り",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 72",
+      "level": 86,
+      "element": null,
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-赤鬼ヘッド2本つの",
+    "name": "赤鬼ヘッド2本つの",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +7",
+      "level": 84,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ],
+      "observedRaces": [
+       "招き猫族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-助六の下駄",
+    "name": "助六の下駄",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +7",
+      "level": 84,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-兜フレーム",
+    "name": "兜フレーム",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +20",
+      "level": 84,
+      "element": null,
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-信仰の扇",
+    "name": "信仰の扇",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 33",
+      "level": 79,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-かんざし桃2",
+    "name": "かんざし桃2",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +7",
+      "level": 79,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-夫岩",
+    "name": "夫岩",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +7",
+      "level": 79,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "精から守る"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-金魚β",
+    "name": "金魚β",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "盾",
+      "stat": "守り +9",
+      "level": 107,
+      "element": "水",
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-たこせんβ",
+    "name": "たこせんβ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +14",
+      "level": 180,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "運 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-はなぽよステッキ",
+    "name": "はなぽよステッキ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 14",
+      "level": 14,
+      "element": "火",
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-フラワーアレンジ",
+    "name": "フラワーアレンジ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 21",
+      "level": 51,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +2"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-フラワーシールド",
+    "name": "フラワーシールド",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +13",
+      "level": 50,
+      "element": null,
+      "effects": [
+       "フラワーの一式",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-フラワーシューズ",
+    "name": "フラワーシューズ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +4",
+      "level": 45,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "フラワーの一式",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-レッドぽんぽんα",
+    "name": "レッドぽんぽんα",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 19",
+      "level": 45,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +2",
+       "運 +2"
+      ],
+      "observedRaces": [
+       "星の民"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-フラワーロッド",
+    "name": "フラワーロッド",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 43",
+      "level": 45,
+      "element": "火",
+      "effects": [
+       "魅力 +2"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-カッパイチゴ",
+    "name": "カッパイチゴ",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +9",
+      "level": 104,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "竜から守る"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-苺リボンハット",
+    "name": "苺リボンハット",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +8",
+      "level": 104,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +2"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-ピンクのカッパフード",
+    "name": "ピンクのカッパフード",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +29",
+      "level": 114,
+      "element": "水",
+      "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-けろっぱスーツ",
+    "name": "けろっぱスーツ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +16",
+      "level": 110,
+      "element": "水",
+      "effects": [
+       "見た目用"
+      ],
+      "observedRaces": [
+       "かぼちゃ族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-フワクラハット青",
+    "name": "フワクラハット青",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +3",
+      "level": 25,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-けろサマードレス赤",
+    "name": "けろサマードレス赤",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +17",
+      "level": 116,
+      "element": "水",
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-キュートキャミ",
+    "name": "キュートキャミ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +17",
+      "level": 116,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-赤ヘッドドレス",
+    "name": "赤ヘッドドレス",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +11",
+      "level": 130,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魔から守る",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-コサージュドレス",
+    "name": "コサージュドレス",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +22",
+      "level": 150,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-イチゴリボン",
+    "name": "イチゴリボン",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +11",
+      "level": 143,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-はなぽよフレーム",
+    "name": "はなぽよフレーム",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +13",
+      "level": 160,
+      "element": "火",
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
      }
     ],
     "image": true
