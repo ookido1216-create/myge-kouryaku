@@ -1,8 +1,13 @@
 /* In-game observations; evolved forms retain observed level. */
+/* 2026-12-02 特技再照合: 詳細画面で特技の表示がないペットは「なし」。
+ * 詳細画面を再取得できない10種（くちなし妖精、ムバタフィーリー、テンスィWS(堕)、アカオニ、シャチ之助、
+ * ミズグモタヌキ、大関さる、浜クモ、かっぱす、ばくだんぶた）は、利用者の指定により掲載済みの画像・性能から「なし」。
+ * 魔物図鑑・合成・進化の情報だけで性能未確認のペットは、特技も未確認のまま維持する。 */
 window.CF3.pets = [
   {
     "id": "p18",
     "name": "ぽよ",
+    "skill": "なし",
     "level": 1,
     "strength": 3,
     "limitLevel": null,
@@ -25,6 +30,7 @@ window.CF3.pets = [
   {
     "id": "p20",
     "name": "ビー",
+    "skill": "なし",
     "level": 1,
     "strength": 30,
     "limitLevel": 3,
@@ -49,6 +55,7 @@ window.CF3.pets = [
   {
     "id": "p01",
     "name": "ももぽよ",
+    "skill": "なし",
     "level": 1,
     "strength": 4,
     "limitLevel": 3,
@@ -69,6 +76,7 @@ window.CF3.pets = [
   {
     "id": "p02",
     "name": "くちなし妖精",
+    "skill": "なし",
     "level": 1,
     "strength": 28,
     "limitLevel": 35,
@@ -77,6 +85,7 @@ window.CF3.pets = [
   {
     "id": "p09",
     "name": "ムバタフィーリー",
+    "skill": "なし",
     "level": 1,
     "strength": 38,
     "limitLevel": 49,
@@ -85,6 +94,7 @@ window.CF3.pets = [
   {
     "id": "p10",
     "name": "テンスィWS(堕)",
+    "skill": "なし",
     "level": 1,
     "strength": 112,
     "limitLevel": 50,
@@ -101,6 +111,7 @@ window.CF3.pets = [
   {
     "id": "p16",
     "name": "アカオニ",
+    "skill": "なし",
     "level": 1,
     "strength": 106,
     "limitLevel": 60,
@@ -109,6 +120,7 @@ window.CF3.pets = [
   {
     "id": "p15",
     "name": "シャチ之助",
+    "skill": "なし",
     "level": 1,
     "strength": 126,
     "limitLevel": 60,
@@ -117,6 +129,7 @@ window.CF3.pets = [
   {
     "id": "p12",
     "name": "ミズグモタヌキ",
+    "skill": "なし",
     "level": 1,
     "strength": 175,
     "limitLevel": 69,
@@ -133,6 +146,7 @@ window.CF3.pets = [
   {
     "id": "p07",
     "name": "大関さる",
+    "skill": "なし",
     "level": 1,
     "strength": 317,
     "limitLevel": 82,
@@ -141,6 +155,7 @@ window.CF3.pets = [
   {
     "id": "p08",
     "name": "浜クモ",
+    "skill": "なし",
     "level": 1,
     "strength": 208,
     "limitLevel": 84,
@@ -149,6 +164,7 @@ window.CF3.pets = [
   {
     "id": "p11",
     "name": "ペロペロブルー",
+    "skill": "なし",
     "level": 1,
     "strength": 96,
     "limitLevel": 87,
@@ -168,6 +184,7 @@ window.CF3.pets = [
   {
     "id": "p06",
     "name": "レッドファウン",
+    "skill": "なし",
     "level": 1,
     "strength": 215,
     "limitLevel": 91,
@@ -176,6 +193,7 @@ window.CF3.pets = [
   {
     "id": "p04",
     "name": "かっぱす",
+    "skill": "なし",
     "level": 1,
     "strength": 71,
     "limitLevel": 94,
@@ -184,6 +202,7 @@ window.CF3.pets = [
   {
     "id": "p22",
     "name": "ぴのこ",
+    "skill": "なし",
     "level": 1,
     "strength": 34,
     "limitLevel": 9,
@@ -195,6 +214,7 @@ window.CF3.pets = [
   {
     "id": "p23",
     "name": "ピカバット",
+    "skill": "なし",
     "level": 1,
     "strength": 27,
     "limitLevel": 5,
@@ -206,6 +226,7 @@ window.CF3.pets = [
   {
     "id": "p24",
     "name": "スピードウルフ",
+    "skill": "なし",
     "level": 1,
     "strength": 18,
     "limitLevel": 3,
@@ -285,6 +306,7 @@ window.CF3.pets = [
   {
     "id": "p33",
     "name": "みどりじか",
+    "skill": "なし",
     "level": 1,
     "strength": 90,
     "limitLevel": 40,
@@ -313,6 +335,7 @@ window.CF3.pets = [
   {
     "id": "p03",
     "name": "ばくだんぶた",
+    "skill": "なし",
     "level": 1,
     "strength": 133,
     "limitLevel": 55,
@@ -338,6 +361,7 @@ window.CF3.pets = [
   {
     "id": "p38",
     "name": "ねむりがめ",
+    "skill": "なし",
     "level": 1,
     "strength": 86,
     "limitLevel": 70,
@@ -372,6 +396,7 @@ window.CF3.pets = [
   {
     "id": "p42",
     "name": "こおりおおかみ",
+    "skill": "なし",
     "level": 1,
     "strength": 222,
     "limitLevel": 90,
@@ -390,6 +415,7 @@ window.CF3.pets = [
   {
     "id": "pet-stage-m11",
     "name": "ゴブリン",
+    "skill": "なし",
     "level": 2,
     "strength": 26,
     "limitLevel": 5,
@@ -401,6 +427,7 @@ window.CF3.pets = [
   {
     "id": "pet-stage-m16",
     "name": "切り裂きドワーフ",
+    "skill": "なし",
     "level": 1,
     "strength": 18,
     "limitLevel": 7,
@@ -412,6 +439,7 @@ window.CF3.pets = [
   {
     "id": "pet-stage-m12",
     "name": "ケイブビートル",
+    "skill": "なし",
     "level": 1,
     "strength": 14,
     "limitLevel": 5,
@@ -423,6 +451,7 @@ window.CF3.pets = [
   {
     "id": "pet-stage-m31",
     "name": "パンプン",
+    "skill": "なし",
     "level": 1,
     "strength": 42,
     "limitLevel": 13,
@@ -434,6 +463,7 @@ window.CF3.pets = [
   {
     "id": "pet-stage-m34",
     "name": "かぼちゃおばけ",
+    "skill": "なし",
     "level": 1,
     "strength": 22,
     "limitLevel": 14,
@@ -455,6 +485,7 @@ window.CF3.pets = [
   {
     "id": "pet-ozeki-panda",
     "name": "大関パンダ",
+    "skill": "なし",
     "level": 20,
     "strength": 304,
     "limitLevel": 69,
@@ -466,6 +497,7 @@ window.CF3.pets = [
   {
     "id": "pet-broom-witch",
     "name": "箒魔女",
+    "skill": "なし",
     "level": 1,
     "strength": 219,
     "limitLevel": 89,
@@ -485,6 +517,7 @@ window.CF3.pets = [
   {
     "id": "pet-komusubi-bear",
     "name": "小結くま",
+    "skill": "なし",
     "level": 1,
     "strength": 125,
     "limitLevel": 64,
@@ -497,6 +530,7 @@ window.CF3.pets = [
   {
     "id": "pet-afro-skull",
     "name": "アフロスカル",
+    "skill": "なし",
     "level": 1,
     "strength": 74,
     "limitLevel": 37,

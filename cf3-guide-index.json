@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "d43819e5d740d9807d63602765176d1ba781ee9b",
+  "cf3.html": "a837b2e8d1974162da596d975cc6235490dfbff7",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
   "cf3-equipment-archive-1.js": "0d5a063d8daaabc7b5ece74fca49d4518aaa81bb",
@@ -22,7 +22,7 @@
   "cf3-reed-images.js": "8757f405f06f0f56c619a6f9a02758d59296536c",
   "cf3-inlet-images.js": "4401b9e6d2b287ec38425f6263884a31c02b6e35",
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
-  "cf3-pets.js": "37dd13ce781693a2ff1b1f9b589f631913be9834",
+  "cf3-pets.js": "2e5c73cffd708a6f020c6512a50602063cfebdb6",
   "cf3-observed-equipment.js": "f9d01acc3ee6f1156414d989dc95aa582c387c06",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
@@ -8688,7 +8688,8 @@
     "evolution": true,
     "evolutionLevel": 15,
     "evolutionTo": "p19",
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p19",
@@ -8713,7 +8714,8 @@
     "fusion": true,
     "evolutionLevel": 18,
     "evolutionTo": "pet-queen-bee",
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "pet-queen-bee",
@@ -8738,7 +8740,8 @@
     "battle": "杖",
     "evolution": true,
     "evolutionLevel": 14,
-    "evolutionTo": "pet-momopoyo-mother"
+    "evolutionTo": "pet-momopoyo-mother",
+    "skill": "なし"
    },
    {
     "id": "p14",
@@ -8758,7 +8761,8 @@
     "level": 1,
     "strength": 28,
     "limitLevel": 35,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p09",
@@ -8766,7 +8770,8 @@
     "level": 1,
     "strength": 38,
     "limitLevel": 49,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p10",
@@ -8774,7 +8779,8 @@
     "level": 1,
     "strength": 112,
     "limitLevel": 50,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p13",
@@ -8794,7 +8800,8 @@
     "level": 1,
     "strength": 106,
     "limitLevel": 60,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p15",
@@ -8803,7 +8810,8 @@
     "strength": 126,
     "limitLevel": 60,
     "image": true,
-    "fusion": true
+    "fusion": true,
+    "skill": "なし"
    },
    {
     "id": "p12",
@@ -8811,7 +8819,8 @@
     "level": 1,
     "strength": 175,
     "limitLevel": 69,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p17",
@@ -8831,7 +8840,8 @@
     "level": 1,
     "strength": 317,
     "limitLevel": 82,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p08",
@@ -8840,7 +8850,8 @@
     "strength": 208,
     "limitLevel": 84,
     "image": true,
-    "fusion": true
+    "fusion": true,
+    "skill": "なし"
    },
    {
     "id": "p11",
@@ -8851,7 +8862,8 @@
     "image": true,
     "battle": "杖",
     "evolution": false,
-    "fusion": false
+    "fusion": false,
+    "skill": "なし"
    },
    {
     "id": "p05",
@@ -8873,7 +8885,8 @@
     "limitLevel": 91,
     "image": true,
     "battle": "剣",
-    "fusion": true
+    "fusion": true,
+    "skill": "なし"
    },
    {
     "id": "p04",
@@ -8882,7 +8895,8 @@
     "strength": 71,
     "limitLevel": 94,
     "image": true,
-    "fusion": true
+    "fusion": true,
+    "skill": "なし"
    },
    {
     "id": "p22",
@@ -8893,7 +8907,8 @@
     "battle": "剣",
     "evolution": true,
     "fusion": true,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p23",
@@ -8904,7 +8919,8 @@
     "battle": "弓",
     "evolution": true,
     "fusion": false,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p24",
@@ -8917,7 +8933,8 @@
     "fusion": false,
     "image": true,
     "evolutionLevel": 12,
-    "evolutionTo": "p-wolf-evolved"
+    "evolutionTo": "p-wolf-evolved",
+    "skill": "なし"
    },
    {
     "id": "p25",
@@ -9000,7 +9017,8 @@
     "evolution": false,
     "fusion": false,
     "petImage": true,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p34",
@@ -9025,7 +9043,8 @@
     "strength": 133,
     "limitLevel": 55,
     "image": true,
-    "gachaExclusive": true
+    "gachaExclusive": true,
+    "skill": "なし"
    },
    {
     "id": "p36",
@@ -9051,7 +9070,8 @@
     "limitLevel": 70,
     "gachaExclusive": true,
     "battle": "斧",
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p39",
@@ -9085,7 +9105,8 @@
     "limitLevel": 90,
     "gachaExclusive": true,
     "battle": "剣",
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "p43",
@@ -9105,7 +9126,8 @@
     "evolution": true,
     "fusion": true,
     "petImage": true,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "pet-stage-m16",
@@ -9117,7 +9139,8 @@
     "evolution": true,
     "fusion": false,
     "petImage": true,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "pet-stage-m12",
@@ -9129,7 +9152,8 @@
     "evolution": true,
     "fusion": true,
     "petImage": true,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "pet-stage-m31",
@@ -9141,7 +9165,8 @@
     "evolution": true,
     "fusion": true,
     "petImage": true,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "pet-stage-m34",
@@ -9153,7 +9178,8 @@
     "evolution": false,
     "fusion": true,
     "petImage": true,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "pet-komusubi-panda",
@@ -9175,7 +9201,8 @@
     "battle": "剣",
     "evolutionFrom": "pet-komusubi-panda",
     "fusion": true,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "pet-broom-witch",
@@ -9184,7 +9211,8 @@
     "strength": 219,
     "limitLevel": 89,
     "battle": "剣",
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "pet-mount-slug",
@@ -9206,7 +9234,8 @@
     "evolution": true,
     "evolutionLevel": 20,
     "evolutionTo": "pet-ozeki-bear",
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "pet-afro-skull",
@@ -9216,7 +9245,8 @@
     "limitLevel": 37,
     "battle": "剣",
     "evolution": true,
-    "image": true
+    "image": true,
+    "skill": "なし"
    },
    {
     "id": "pet-ozeki-bear",
@@ -9277,7 +9307,8 @@
     "image": true,
     "battle": "斧",
     "evolution": false,
-    "fusion": true
+    "fusion": true,
+    "skill": "なし"
    },
    {
     "id": "pet-stage-confirmed-extra-m-2-9",
@@ -9288,7 +9319,8 @@
     "image": true,
     "battle": "剣",
     "evolution": false,
-    "fusion": true
+    "fusion": true,
+    "skill": "なし"
    },
    {
     "id": "pet-stage-bamboo-m-0-2",
@@ -9326,7 +9358,8 @@
     "image": true,
     "battle": "剣",
     "evolution": true,
-    "petImage": true
+    "petImage": true,
+    "skill": "なし"
    }
   ],
   "petFusionRecipes": [
