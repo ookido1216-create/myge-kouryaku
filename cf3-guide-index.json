@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "3fcf1b43033cfe263014b6e8b0325554cb74b59a",
+  "cf3.html": "24635a8586b89eaf6487e0dac16fbd1d3d5eb7e9",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -37,7 +37,8 @@
   "cf3-inventory-dec6-images.js": "974b7b7ac979090f165d10c7f9f227f80b32d8fe",
   "cf3-guild-images.js": "a23dfbb2adfba4848977e9338eeca052099b54df",
   "cf3-inventory-dec9-images.js": "97e79da071c34cbc684c291fcf6896ec428f9baa",
-  "cf3-inventory-dec10-images.js": "a06a46927365597c35ef0f923bc00d5a53bc1c08"
+  "cf3-inventory-dec10-images.js": "a06a46927365597c35ef0f923bc00d5a53bc1c08",
+  "cf3-mist-lake-images.js": "844261872537f0d3a658b2a33386053b2acafd72"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -1144,6 +1145,23 @@
     ],
     "pending": true,
     "experiencePerRun": 67112
+   },
+   {
+    "id": "stage-mist-lake",
+    "name": "霧の湖",
+    "unlockLevel": 104,
+    "monsters": [
+     "mist-lake-m-0",
+     "mist-lake-m-1",
+     "mist-lake-m-2",
+     "mist-lake-m-3",
+     "mist-lake-m-4",
+     "mist-lake-m-5",
+     "mist-lake-m-6"
+    ],
+    "items": [],
+    "materials": [],
+    "pending": true
    }
   ],
   "monsters": [
@@ -2295,6 +2313,40 @@
     "id": "inlet-m-6",
     "name": "大槍イカ",
     "image": true
+   },
+   {
+    "id": "mist-lake-m-0",
+    "name": "大アマガエル",
+    "detail": "種族：魚／属性：土。弱点：風属性の武器。土属性の防具で受ける痛手が少し減り、「魚から守る」防具でも受ける痛手が減ります。",
+    "image": true
+   },
+   {
+    "id": "mist-lake-m-1",
+    "name": "ピッツァガエル",
+    "image": true
+   },
+   {
+    "id": "mist-lake-m-2",
+    "name": "河童",
+    "image": true
+   },
+   {
+    "id": "mist-lake-m-3",
+    "name": "マッスルゲロッグ",
+    "image": true
+   },
+   {
+    "id": "mist-lake-m-4",
+    "name": "がらっぱ",
+    "image": true
+   },
+   {
+    "id": "mist-lake-m-5",
+    "name": "貝カエル"
+   },
+   {
+    "id": "mist-lake-m-6",
+    "name": "ダレガエル"
    }
   ],
   "items": [
@@ -9203,6 +9255,34 @@
     "name": "釣り具屋",
     "detail": "釣りができる施設。",
     "image": true
+   },
+   {
+    "id": "race-facility-frog-shelter",
+    "name": "カエルの雨やどり",
+    "detail": "カエル族がやってきて、1人仲間にできる施設です。",
+    "population": 6,
+    "blueprintStages": [
+     "stage-mist-lake"
+    ],
+    "materials": [
+     {
+      "name": "丸太",
+      "count": 13
+     },
+     {
+      "name": "葦",
+      "count": 13
+     },
+     {
+      "name": "川魚",
+      "count": 7
+     },
+     {
+      "name": "金貨",
+      "count": 20000
+     }
+    ],
+    "buildSeconds": 100
    }
   ],
   "materials": [
