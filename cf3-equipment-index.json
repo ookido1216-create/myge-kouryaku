@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "source": "main",
  "sourceBlobs": {
-  "cf3.html": "ec38f684fdb4830dab562a81cd77c4db2edd688e",
+  "cf3.html": "36c2c679764fc0945c76e69e35c870dafb5bfb26",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -26,7 +26,7 @@
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
   "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
   "cf3-pets.js": "318402547d2697ee494fbfd6d4227d451451b9ae",
-  "cf3-observed-equipment.js": "3cc5b1634e920fa2e907628c4dee8f7746317292",
+  "cf3-observed-equipment.js": "366e35868758cf8c69b91de1ea357da493bad460",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -44,7 +44,8 @@
   "cf3-inventory-dec13-images.js": "9b41162c8a7a666015bda3da536bce7fa0c78172",
   "cf3-inventory-dec14-images.js": "8c633c17453d4487ccb55f3750ffc270cd01d074",
   "cf3-inventory-dec15-images.js": "431ff7b333c56911dac04916cc41c6cdc63a2ca5",
-  "cf3-inventory-dec16-images.js": "ce5c9bcc046381f9a9787e0da9fcd0a982ee64a8"
+  "cf3-inventory-dec16-images.js": "ce5c9bcc046381f9a9787e0da9fcd0a982ee64a8",
+  "cf3-inventory-dec17-images.js": "f5ba8e80937e9de927561cba4e083b15625eb5ec"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -5730,6 +5731,15 @@
      "element": null,
      "effects": [],
      "observedRaces": []
+    },
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 44",
+     "level": 51,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
     }
    ],
    "imageRegistered": true
@@ -5739,7 +5749,19 @@
    "stages": [
     "女王蜂の花園"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +13",
+     "level": 51,
+     "element": null,
+     "effects": [
+      "魚から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -5780,7 +5802,7 @@
    "name": "蜜ろうの守りの薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "迷彩服男上",
@@ -6152,7 +6174,19 @@
    "stages": [
     "麦畑の小道"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +5",
+     "level": 25,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -6716,6 +6750,94 @@
      "effects": [
       "見た目用",
       "魅力 +3"
+     ],
+     "observedRaces": []
+    }
+   ]
+  },
+  {
+   "name": "蜜ろうの黒檀小盾",
+   "stages": [],
+   "imageRegistered": true,
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +16",
+     "level": 65,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ]
+  },
+  {
+   "name": "蜜ろうの金円盾",
+   "stages": [],
+   "imageRegistered": true,
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +14",
+     "level": 54,
+     "element": null,
+     "effects": [
+      "精から守る"
+     ],
+     "observedRaces": []
+    }
+   ]
+  },
+  {
+   "name": "蜜ろうの金お守り",
+   "stages": [],
+   "imageRegistered": true,
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +87",
+     "level": 62,
+     "element": null,
+     "effects": [
+      "守り"
+     ],
+     "observedRaces": []
+    }
+   ]
+  },
+  {
+   "name": "蜜ろうの黒檀弓",
+   "stages": [],
+   "imageRegistered": true,
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 43",
+     "level": 50,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ]
+  },
+  {
+   "name": "桜鎧上IV",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "imageRegistered": true,
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +26",
+     "level": 52,
+     "element": null,
+     "effects": [
+      "桜鎧の一式"
      ],
      "observedRaces": []
     }
