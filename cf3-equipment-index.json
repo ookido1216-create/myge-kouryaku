@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "source": "main",
  "sourceBlobs": {
-  "cf3.html": "24635a8586b89eaf6487e0dac16fbd1d3d5eb7e9",
+  "cf3.html": "831f084633fd81155a8ac34c134011a88fd80a36",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -26,7 +26,7 @@
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
   "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
   "cf3-pets.js": "eb1ea866d01172fb49c1429cfa018c4555d8a48f",
-  "cf3-observed-equipment.js": "0cff3ad60726b8d4a691d003e282262c911270bf",
+  "cf3-observed-equipment.js": "e2dff3f06fc35d340b49fbf0b6e917b7673e7f6d",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -38,7 +38,8 @@
   "cf3-inventory-dec6-images.js": "974b7b7ac979090f165d10c7f9f227f80b32d8fe",
   "cf3-guild-images.js": "a23dfbb2adfba4848977e9338eeca052099b54df",
   "cf3-inventory-dec9-images.js": "97e79da071c34cbc684c291fcf6896ec428f9baa",
-  "cf3-inventory-dec10-images.js": "a06a46927365597c35ef0f923bc00d5a53bc1c08"
+  "cf3-inventory-dec10-images.js": "a06a46927365597c35ef0f923bc00d5a53bc1c08",
+  "cf3-inventory-dec11-images.js": "75f7baa39d415713b58f078dddba804401069b76"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -754,7 +755,9 @@
      "level": 15,
      "element": "水",
      "effects": [],
-     "observedRaces": []
+     "observedRaces": [
+      "雪の民"
+     ]
     }
    ],
    "imageRegistered": true
@@ -1810,7 +1813,20 @@
    "stages": [
     "かぼちゃ畑"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +5",
+     "level": 17,
+     "element": null,
+     "effects": [
+      "霊から守る",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -1818,7 +1834,19 @@
    "stages": [
     "かぼちゃ畑"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +5",
+     "level": 15,
+     "element": "土",
+     "effects": [
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -6452,6 +6480,22 @@
     }
    ],
    "imageRegistered": true
+  },
+  {
+   "name": "水渡りの番傘",
+   "stages": [],
+   "imageRegistered": true,
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "盾",
+     "stat": "守り +6",
+     "level": 17,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ]
   }
  ],
  "pendingImageFiles": {
