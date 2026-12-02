@@ -673,7 +673,7 @@ function normalizeSearch(value){
 let searchIndex;
 function getSearchIndex(){
  if(searchIndex)return searchIndex;
- const pages=new Map(all.map(item=>[item.id,item]));
+ const pages=new Map(all.filter(item=>!(d.pets||[]).includes(item)||!petMonsters(item).length).map(item=>[item.id,item]));
  for(const [id,name] of Object.entries({...names,companions:'仲間図鑑',visitors:'訪問者'})){
   pages.set(id,{id,name});
  }
@@ -710,7 +710,7 @@ function renderSearch(query){
  const summary=el('p','「'+query+'」の検索結果 '+hits.length+'件');
  summary.setAttribute('role','status');
  root.append(summary);
- if(hits.length){const results=el('div','','links');for(const {item} of hits){const stages=d.monsters.some(m=>m.id===item.id)?d.stages.filter(s=>(s.monsters||[]).includes(item.id)):[];if(stages.length){for(const s of stages){const a=link(item, item.name+'（'+s.name+'）');a.href='#'+s.id+'~monster~'+item.id;results.append(a);}}else results.append(link(item));}root.append(results);summary.textContent='「'+query+'」の検索結果 '+results.children.length+'件';}else root.append(el('p','該当する情報はありません。'));
+ if(hits.length){const results=el('div','','links');for(const {item} of hits)results.append(link(item));root.append(results);}else root.append(el('p','該当する情報はありません。'));
 }
 window.addEventListener('hashchange',render);
 document.getElementById('search').addEventListener('submit',event=>{
