@@ -608,3 +608,5 @@ for(const data of [
 
 // 合成限定の入手区分（合成素材としての可否とは別）
 for(const p of window.CF3.pets)if(['美白ぽよ','大関さる'].includes(p.name))p.fusionExclusive=true;
+
+{const from=window.CF3.pets.find(p=>p.name==='ピカバット');let to=window.CF3.pets.find(p=>p.name==='ほらこうもり');if(!to){to={id:'pet-hora-koumori',name:'ほらこうもり'};window.CF3.pets.push(to);}Object.assign(from,{evolution:true,evolutionLevel:12,evolutionTo:to.id});to.evolutionFrom=from.id;const m=window.CF3.monsters.find(x=>x.name===to.name);if(m?.image&&!to.image)to.image=m.image;}
