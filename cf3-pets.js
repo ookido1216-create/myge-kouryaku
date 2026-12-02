@@ -541,3 +541,5 @@ window.CF3.petFusionRecipes = [
 {const p=window.CF3.pets.find(x=>x.name==='緑はっぱーマン');if(p)Object.assign(p,{battle:'杖',skill:'なし',evolution:false,fusion:false});}
 
 for(const [name,strength,limitLevel] of [["うさぶ親子",129,75],["みどりうなぎ",54,20],["テンスィBT(堕)",144,50],["レッドウルフ",88,33]]){const p=window.CF3.pets.find(x=>x.name===name);if(p)Object.assign(p,{level:1,strength,limitLevel,battle:'剣',skill:'なし',evolution:false,fusion:false});}
+
+{const p=window.CF3.pets.find(x=>x.name==='ジャンコアラ');const data={level:1,strength:210,limitLevel:80,battle:'剣',skill:'なし',evolution:false,fusion:false};if(p)Object.assign(p,data);else window.CF3.pets.push({id:'p-jankoala',name:'ジャンコアラ',...data});}
