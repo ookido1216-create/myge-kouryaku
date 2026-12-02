@@ -1,8 +1,9 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "22d6206ec8d8fce80646fea7f17c9d9a11088a32",
+  "cf3.html": "03988181c95deab66cb30af0a6bfd4e0b44cc433",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
+  "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
   "cf3-equipment-archive-1.js": "0d5a063d8daaabc7b5ece74fca49d4518aaa81bb",
   "cf3-equipment-images.js": "d752ee73108955a4f90408ae7cd83887b119c80d",
@@ -22,8 +23,9 @@
   "cf3-reed-images.js": "8757f405f06f0f56c619a6f9a02758d59296536c",
   "cf3-inlet-images.js": "4401b9e6d2b287ec38425f6263884a31c02b6e35",
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
+  "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
   "cf3-pets.js": "eb1ea866d01172fb49c1429cfa018c4555d8a48f",
-  "cf3-observed-equipment.js": "4329e08a2b6b4f3f92cb29d3ee926ba7d202be86",
+  "cf3-observed-equipment.js": "99b14f75f786f584dac01b33a3d2622cca67f311",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -35,7 +37,7 @@
   "cf3-inventory-dec6-images.js": "974b7b7ac979090f165d10c7f9f227f80b32d8fe",
   "cf3-guild-images.js": "a23dfbb2adfba4848977e9338eeca052099b54df"
  },
- "notes": "現行の main の全外部スクリプトと初期化処理から抽出。画像本体は true に置換。未取得・未確認の画像は未登録と断定しない。表示時に生成される情報は別途確認。",
+ "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
  "d": {
   "stages": [
@@ -631,7 +633,17 @@
      "mayoi-monster-4"
     ],
     "items": [
-     "i241"
+     "mayoi-equipment-0",
+     "mayoi-equipment-1",
+     "mayoi-equipment-2",
+     "mayoi-equipment-3",
+     "mayoi-equipment-5",
+     "mayoi-equipment-6",
+     "i241",
+     "mayoi-equipment-8",
+     "mayoi-equipment-9",
+     "mayoi-equipment-10",
+     "mayoi-equipment-11"
     ],
     "materials": [
      "r5",
@@ -2306,7 +2318,17 @@
     "id": "i6",
     "name": "清めの杖",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 3",
+      "level": null,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i7",
@@ -2896,7 +2918,19 @@
     "id": "i72",
     "name": "茸籠盛",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 14",
+      "level": 14,
+      "element": "土",
+      "effects": [
+       "運 +2"
+      ]
+     }
+    ]
    },
    {
     "id": "i73",
@@ -2980,7 +3014,22 @@
     "id": "i80",
     "name": "いっぱい花かごβ",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "盾",
+      "stat": "守り +4",
+      "level": 10,
+      "element": "土",
+      "effects": [
+       "魅力 +1"
+      ],
+      "observedRaces": [
+       "妖精族"
+      ]
+     }
+    ]
    },
    {
     "id": "i81",
@@ -3095,6 +3144,17 @@
     "image": true,
     "equipmentVariants": [
      {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 15",
+      "level": 15,
+      "element": null,
+      "effects": [],
+      "observedRaces": [
+       "うさぎ族"
+      ]
+     },
+     {
       "variant": "＋",
       "slot": "武器（杖）",
       "stat": "強さ 17",
@@ -3160,7 +3220,17 @@
     "id": "i97",
     "name": "蓮の葉池",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +4",
+      "level": 13,
+      "element": "水",
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i98",
@@ -3550,7 +3620,22 @@
     "id": "i137",
     "name": "魔導師のローブ",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +11",
+      "level": 19,
+      "element": null,
+      "effects": [
+       "魅力 +1"
+      ],
+      "observedRaces": [
+       "かぼちゃ族"
+      ]
+     }
+    ]
    },
    {
     "id": "i138",
@@ -3876,6 +3961,7 @@
        "獣から守る"
       ],
       "observedRaces": [
+       "竜人",
        "獣人"
       ]
      }
@@ -3921,7 +4007,20 @@
     "id": "i186",
     "name": "鋼の盾",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +8",
+      "level": 31,
+      "element": null,
+      "effects": [
+       "鋼の一式",
+       "死から守る"
+      ]
+     }
+    ]
    },
    {
     "id": "i187",
@@ -3948,7 +4047,17 @@
     "id": "i188",
     "name": "鋼鉄の足鎧",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "足",
+      "stat": "守り +9",
+      "level": 32,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i189",
@@ -3966,7 +4075,21 @@
     "id": "i191",
     "name": "頭乗りかしわどり",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +3",
+      "level": 29,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "霊から守る",
+       "魅力 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "i192",
@@ -4339,6 +4462,9 @@
       "effects": [
        "くま指揮官の一式",
        "魔から守る"
+      ],
+      "observedRaces": [
+       "招き猫族"
       ]
      }
     ],
@@ -5670,6 +5796,7 @@
       "slot": "アクセサリー",
       "stat": "体力 +24",
       "level": 50,
+      "element": null,
       "effects": []
      }
     ],
@@ -5747,12 +5874,87 @@
     "image": true
    },
    {
+    "id": "mayoi-equipment-0",
+    "name": "麦穂の銀刀",
+    "image": true
+   },
+   {
+    "id": "mayoi-equipment-1",
+    "name": "麦穂の銀額当て",
+    "image": true
+   },
+   {
+    "id": "mayoi-equipment-2",
+    "name": "牧人の銀鎧",
+    "image": true
+   },
+   {
+    "id": "mayoi-equipment-3",
+    "name": "風車の銀具足",
+    "image": true
+   },
+   {
+    "id": "mayoi-equipment-5",
+    "name": "右豆",
+    "image": true
+   },
+   {
+    "id": "mayoi-equipment-6",
+    "name": "黒テンガロン",
+    "image": true
+   },
+   {
+    "id": "mayoi-equipment-8",
+    "name": "はずれモグラ",
+    "image": true
+   },
+   {
+    "id": "mayoi-equipment-9",
+    "name": "蓮華草フレーム",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +3",
+      "level": 35,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mayoi-equipment-10",
+    "name": "ふとっちょズボン",
+    "image": true
+   },
+   {
+    "id": "mayoi-equipment-11",
+    "name": "ゴージャススリッパ",
+    "image": true
+   },
+   {
     "id": "confirmed-extra-e-0-0",
-    "name": "風車の白樺ロッド"
+    "name": "風車の白樺ロッド",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 41",
+      "level": 40,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-0-1",
-    "name": "麦穂の銀兜"
+    "name": "麦穂の銀兜",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-0-3",
@@ -5773,27 +5975,58 @@
    },
    {
     "id": "confirmed-extra-e-0-4",
-    "name": "風車の白樺大盾"
+    "name": "風車の白樺大盾",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-0-5",
-    "name": "幸運のクローバーα"
+    "name": "幸運のクローバーα",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "武器（杖）",
+      "stat": "強さ 18",
+      "level": 37,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "運 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-0-6",
-    "name": "ヘッドターキー"
+    "name": "ヘッドターキー",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-0-7",
-    "name": "いっぱい花かごα"
+    "name": "いっぱい花かごα",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-0-8",
-    "name": "オーバーオールG"
+    "name": "オーバーオールG",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-0-9",
-    "name": "ぞうさんゾウロα"
+    "name": "ぞうさんゾウロα",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 16",
+      "level": 37,
+      "element": "水",
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-0-10",
@@ -5815,17 +6048,43 @@
    },
    {
     "id": "confirmed-extra-e-1-0",
-    "name": "風車の銀短剣"
+    "name": "風車の銀短剣",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-1-1",
-    "name": "風車の銀外套"
+    "name": "風車の銀外套",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "体",
+      "stat": "守り +23",
+      "level": 41,
+      "element": null,
+      "effects": [
+       "獣から守る"
+      ]
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-1-2",
     "name": "茶テンガロン",
     "image": true,
     "equipmentVariants": [
+     {
+      "variant": "★",
+      "slot": "頭",
+      "stat": "守り +6",
+      "level": 41,
+      "element": "火",
+      "effects": [
+       "見た目用",
+       "魅力 +1",
+       "運 +1"
+      ]
+     },
      {
       "variant": "通常",
       "slot": "頭",
@@ -5844,6 +6103,7 @@
    {
     "id": "confirmed-extra-e-1-3",
     "name": "ジドリマンゴー",
+    "image": true,
     "appearanceOnly": true
    },
    {
@@ -5908,52 +6168,132 @@
    {
     "id": "confirmed-extra-e-1-7",
     "name": "ピュアマリエージ",
+    "image": true,
     "appearanceOnly": true
    },
    {
     "id": "confirmed-extra-e-1-8",
     "name": "くまのお面",
+    "image": true,
     "appearanceOnly": true
    },
    {
     "id": "confirmed-extra-e-2-1",
-    "name": "紫桃花袴"
+    "name": "紫桃花袴",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +12",
+      "level": 45,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-2-3",
-    "name": "コルルン葉っぱ"
+    "name": "コルルン葉っぱ",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-2-4",
-    "name": "フローラルキャップ"
+    "name": "フローラルキャップ",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-2-5",
-    "name": "闇牡鹿の角"
+    "name": "闇牡鹿の角",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +4",
+      "level": 45,
+      "element": "土",
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-2-6",
-    "name": "レッドヘッドドレス"
+    "name": "レッドヘッドドレス",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-3-0",
-    "name": "フラワーソード"
+    "name": "フラワーソード",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 45",
+      "level": 52,
+      "element": null,
+      "effects": [
+       "運 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-3-1",
-    "name": "魔王の杖"
+    "name": "魔王の杖",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 46",
+      "level": 52,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-3-5",
-    "name": "黒桃花袴"
+    "name": "黒桃花袴",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +14",
+      "level": 55,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-3-7",
-    "name": "蜂蜜"
+    "name": "蜂蜜",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-3-8",
-    "name": "ぴこぴこ触覚"
+    "name": "ぴこぴこ触覚",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +5",
+      "level": 49,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "獣から守る",
+       "運 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-3-9",
@@ -5995,7 +6335,8 @@
    },
    {
     "id": "confirmed-extra-e-3-11",
-    "name": "おっとりフェアドール"
+    "name": "おっとりフェアドール",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-3-13",
@@ -6020,28 +6361,82 @@
    },
    {
     "id": "confirmed-extra-e-3-14",
-    "name": "フラワードレス"
+    "name": "フラワードレス",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-3-15",
-    "name": "ベアヘッド"
+    "name": "ベアヘッド",
+    "image": true
    },
    {
     "id": "confirmed-extra-e-3-16",
-    "name": "サブ革の手袋"
+    "name": "サブ革の手袋",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +4",
+      "level": 49,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "機から守る"
+      ]
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-3-17",
-    "name": "レッドボンネット"
+    "name": "レッドボンネット",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +4",
+      "level": 49,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-3-18",
-    "name": "ユリホワイト"
+    "name": "ユリホワイト",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +8",
+      "level": 49,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "honey-e-0-0",
     "name": "蜜ろうの金短剣",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "武器（剣）",
+      "stat": "強さ 48",
+      "level": 51,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "honey-e-0-1",
@@ -6082,7 +6477,19 @@
     "id": "honey-e-0-5",
     "name": "ぽよだらけ",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +5",
+      "level": 51,
+      "element": "水",
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ]
    },
    {
     "id": "honey-e-0-6",
@@ -6099,7 +6506,20 @@
    {
     "id": "honey-e-1-0",
     "name": "はちみつの金糸頭巾",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +14",
+      "level": 57,
+      "element": null,
+      "effects": [],
+      "observedRaces": [
+       "うさぎ族"
+      ]
+     }
+    ]
    },
    {
     "id": "honey-e-1-2",
@@ -6128,7 +6548,23 @@
     "id": "honey-e-1-6",
     "name": "うさワンピース赤",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +9",
+      "level": 54,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ],
+      "observedRaces": [
+       "翼人族"
+      ]
+     }
+    ]
    },
    {
     "id": "honey-e-2-1",
@@ -6140,7 +6576,20 @@
     "id": "honey-e-3-4",
     "name": "フラワーセシル",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +10",
+      "level": 64,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +2"
+      ]
+     }
+    ]
    },
    {
     "id": "honey-e-3-5",
@@ -6151,7 +6600,19 @@
    {
     "id": "bamboo-e-0-2",
     "name": "竹の白金お守り",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "体力 +105",
+      "level": 75,
+      "element": null,
+      "effects": [
+       "会心"
+      ]
+     }
+    ]
    },
    {
     "id": "bamboo-e-0-3",
@@ -6163,7 +6624,19 @@
     "id": "bamboo-e-0-4",
     "name": "天の叢雲",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 29",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ]
    },
    {
     "id": "bamboo-e-0-5",
@@ -6175,13 +6648,41 @@
     "id": "bamboo-e-0-6",
     "name": "赤鬼仮面",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +6",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "機から守る"
+      ]
+     }
+    ]
    },
    {
     "id": "bamboo-e-0-7",
     "name": "しゅるる手裏剣",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +6",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ],
+      "observedRaces": [
+       "カエル族"
+      ]
+     }
+    ]
    },
    {
     "id": "bamboo-e-0-8",
@@ -6228,13 +6729,39 @@
     "id": "bamboo-e-1-1",
     "name": "ポヨ縄",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +11",
+      "level": 74,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "霊から守る",
+       "魅力 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "bamboo-e-2-0",
     "name": "五月雨",
     "image": true,
-    "appearanceOnly": true
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 33",
+      "level": 79,
+      "element": "水",
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ]
    },
    {
     "id": "bamboo-e-2-1",
@@ -6276,7 +6803,22 @@
     "id": "reed-e-0-2",
     "name": "金時の槍",
     "appearanceOnly": true,
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 37",
+      "level": 89,
+      "element": "風",
+      "effects": [
+       "見た目用"
+      ],
+      "observedRaces": [
+       "うさぎ族"
+      ]
+     }
+    ]
    },
    {
     "id": "reed-e-0-3",
@@ -6302,6 +6844,25 @@
       ],
       "observedRaces": [
        "南の島の民"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-ピンクパンダ",
+    "name": "ピンクパンダ",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +6",
+      "level": 74,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "苔から守る",
+       "魅力 +2"
       ]
      }
     ]
@@ -6403,6 +6964,99 @@
       ]
      }
     ]
+   },
+   {
+    "id": "observed-equipment-蜂と蜜",
+    "name": "蜂と蜜",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +4",
+      "level": 45,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": false,
+    "imagePendingFile": "cf3-inventory-dec8-images.js"
+   },
+   {
+    "id": "observed-equipment-カインの鎧",
+    "name": "カインの鎧",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "体",
+      "stat": "守り +18",
+      "level": 28,
+      "element": null,
+      "effects": [
+       "魅力 +1",
+       "運 +1"
+      ],
+      "observedRaces": [
+       "南の島の民"
+      ]
+     }
+    ],
+    "image": false,
+    "imagePendingFile": "cf3-inventory-dec8-images.js"
+   },
+   {
+    "id": "observed-equipment-紅竜のうろこの盾",
+    "name": "紅竜のうろこの盾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +8",
+      "level": null,
+      "element": null,
+      "effects": []
+     }
+    ],
+    "recipeIcon": "🛡️",
+    "acquisition": "ログインボーナス",
+    "image": false
+   },
+   {
+    "id": "observed-equipment-流れ星のペンダント",
+    "name": "流れ星のペンダント",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": null,
+      "level": null,
+      "element": null,
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ],
+    "recipeIcon": "💍",
+    "image": false
+   },
+   {
+    "id": "observed-equipment-紅竜のよろい",
+    "name": "紅竜のよろい",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +19",
+      "level": null,
+      "element": null,
+      "effects": []
+     }
+    ],
+    "recipeIcon": "👕",
+    "acquisition": "ログインボーナス",
+    "image": false
    },
    {
     "id": "observed-equipment-蜜ろうの古桜小盾",
@@ -8067,25 +8721,6 @@
       "effects": []
      }
     ]
-   },
-   {
-    "id": "observed-equipment-ピンクパンダ",
-    "name": "ピンクパンダ",
-    "equipmentVariants": [
-     {
-      "variant": "通常",
-      "slot": "盾",
-      "stat": "守り +6",
-      "level": 74,
-      "element": null,
-      "effects": [
-       "見た目用",
-       "苔から守る",
-       "魅力 +2"
-      ]
-     }
-    ],
-    "image": false
    }
   ],
   "facility": [
@@ -9386,6 +10021,26 @@
     "image": true
    },
    {
+    "id": "pet-bihaku-poyo",
+    "name": "美白ぽよ",
+    "level": 1,
+    "strength": 12,
+    "limitLevel": 6,
+    "battle": "杖",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": false,
+    "image": true,
+    "petImage": true,
+    "fusionExclusive": true
+   },
+   {
+    "id": "pet-hora-koumori",
+    "name": "ほらこうもり",
+    "evolutionFrom": "p23",
+    "image": false
+   },
+   {
     "id": "pet-stage-m9",
     "name": "ケイブスラッグ",
     "level": null,
@@ -9438,25 +10093,6 @@
     "skill": "なし",
     "evolution": true,
     "petImage": true
-   },
-   {
-    "id": "pet-bihaku-poyo",
-    "name": "美白ぽよ",
-    "level": 1,
-    "strength": 12,
-    "limitLevel": 6,
-    "battle": "杖",
-    "skill": "なし",
-    "evolution": false,
-    "fusion": false,
-    "image": false,
-    "fusionExclusive": true
-   },
-   {
-    "id": "pet-hora-koumori",
-    "name": "ほらこうもり",
-    "evolutionFrom": "p23",
-    "image": false
    }
   ],
   "petFusionRecipes": [
@@ -10544,5 +11180,11 @@
   "nextStage": "討伐した翌週",
   "stage2GuildLevel": 2
  },
- "guildSourceBlob": "070f7e70bac684ecbecf376f3b23d73153df9c5a"
+ "guildSourceBlob": "070f7e70bac684ecbecf376f3b23d73153df9c5a",
+ "pendingImageFiles": {
+  "cf3-inventory-dec8-images.js": [
+   "蜂と蜜",
+   "カインの鎧"
+  ]
+ }
 }

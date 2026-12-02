@@ -2,8 +2,9 @@
  "schemaVersion": 1,
  "source": "main",
  "sourceBlobs": {
-  "cf3.html": "22d6206ec8d8fce80646fea7f17c9d9a11088a32",
+  "cf3.html": "03988181c95deab66cb30af0a6bfd4e0b44cc433",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
+  "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
   "cf3-equipment-archive-1.js": "0d5a063d8daaabc7b5ece74fca49d4518aaa81bb",
   "cf3-equipment-images.js": "d752ee73108955a4f90408ae7cd83887b119c80d",
@@ -23,8 +24,9 @@
   "cf3-reed-images.js": "8757f405f06f0f56c619a6f9a02758d59296536c",
   "cf3-inlet-images.js": "4401b9e6d2b287ec38425f6263884a31c02b6e35",
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
+  "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
   "cf3-pets.js": "eb1ea866d01172fb49c1429cfa018c4555d8a48f",
-  "cf3-observed-equipment.js": "4329e08a2b6b4f3f92cb29d3ee926ba7d202be86",
+  "cf3-observed-equipment.js": "99b14f75f786f584dac01b33a3d2622cca67f311",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -36,7 +38,7 @@
   "cf3-inventory-dec6-images.js": "974b7b7ac979090f165d10c7f9f227f80b32d8fe",
   "cf3-guild-images.js": "a23dfbb2adfba4848977e9338eeca052099b54df"
  },
- "coverage": "現行の main の全外部スクリプトと初期化処理から抽出した確認済み名称の一覧。画像nullは未確認（未登録とは限らない）。装備以外の既存アイテムも含む。",
+ "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
  "items": [
   {
@@ -138,8 +140,9 @@
     {
      "variant": "通常",
      "slot": "体",
-     "level": 50,
      "stat": "守り +48",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +2"
      ],
@@ -155,14 +158,28 @@
     "粉ひきの谷"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "いっぱい花かごβ",
    "stages": [
     "きのこの森"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "盾",
+     "stat": "守り +4",
+     "level": 10,
+     "element": "土",
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": [
+      "妖精族"
+     ]
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -176,6 +193,7 @@
      "slot": "武器（杖）",
      "stat": "強さ 10",
      "level": 10,
+     "element": null,
      "effects": [
       "魅力 +1"
      ],
@@ -193,8 +211,9 @@
     {
      "variant": "通常",
      "slot": "体",
-     "level": 50,
      "stat": "守り +48",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -216,7 +235,22 @@
    "stages": [
     "琥珀の木立"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +9",
+     "level": 54,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": [
+      "翼人族"
+     ]
+    }
+   ],
    "imageRegistered": true,
    "appearanceOnly": true
   },
@@ -227,8 +261,9 @@
     {
      "variant": "通常",
      "slot": "頭",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -243,8 +278,9 @@
     {
      "variant": "通常",
      "slot": "足",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -270,6 +306,7 @@
      "slot": "体",
      "stat": "守り +69",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     },
@@ -313,6 +350,7 @@
      "slot": "足",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -355,7 +393,7 @@
     "粉ひきの谷"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "オーバーオールY",
@@ -381,7 +419,7 @@
     "ミツバチの巣箱"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "お壱の間着",
@@ -410,6 +448,7 @@
      "slot": "頭",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -426,6 +465,7 @@
      "slot": "体",
      "stat": "守り +69",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -442,6 +482,7 @@
      "slot": "武器（剣）",
      "stat": "強さ 120",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -458,6 +499,7 @@
      "slot": "アクセサリー",
      "stat": "体力 +93",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -482,6 +524,7 @@
      "slot": "足",
      "stat": "守り +7",
      "level": 25,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -569,6 +612,7 @@
      "slot": "足",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -638,7 +682,7 @@
     "羊飼いの峠"
    ],
    "variants": [],
-   "imageRegistered": null,
+   "imageRegistered": true,
    "appearanceOnly": true
   },
   {
@@ -657,7 +701,9 @@
       "くま指揮官の一式",
       "魔から守る"
      ],
-     "observedRaces": []
+     "observedRaces": [
+      "招き猫族"
+     ]
     }
    ],
    "imageRegistered": true
@@ -756,6 +802,7 @@
      "slot": "体",
      "stat": "守り +11",
      "level": 17,
+     "element": null,
      "effects": [
       "運 +1"
      ],
@@ -775,6 +822,7 @@
      "slot": "アクセサリー",
      "stat": "体力 +21",
      "level": 15,
+     "element": null,
      "effects": [
       "根性"
      ],
@@ -813,8 +861,9 @@
     {
      "variant": "通常",
      "slot": "盾",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +2"
      ],
@@ -831,8 +880,9 @@
     {
      "variant": "通常",
      "slot": "体",
-     "level": 50,
      "stat": "守り +48",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +2"
      ],
@@ -849,8 +899,9 @@
     {
      "variant": "通常",
      "slot": "足",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +2",
       "ゴシクロの一式",
@@ -871,8 +922,9 @@
     {
      "variant": "通常",
      "slot": "頭",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +2"
      ],
@@ -918,7 +970,7 @@
     "花蜜の小道"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "こん棒",
@@ -993,6 +1045,7 @@
      "slot": "盾",
      "stat": "守り +12",
      "level": 45,
+     "element": null,
      "effects": [
       "運 +1"
      ],
@@ -1014,6 +1067,7 @@
      "slot": "盾",
      "stat": "守り +1",
      "level": 2,
+     "element": null,
      "effects": [
       "魅力 +1"
      ],
@@ -1027,8 +1081,21 @@
    "stages": [
     "ミツバチの巣箱"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +4",
+     "level": 49,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "機から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "サブ切り裂く熊爪",
@@ -1073,8 +1140,9 @@
     {
      "variant": "通常",
      "slot": "アクセサリー",
-     "level": 50,
      "stat": "体力 +47",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -1088,7 +1156,7 @@
     "羊飼いの峠"
    ],
    "variants": [],
-   "imageRegistered": null,
+   "imageRegistered": true,
    "appearanceOnly": true
   },
   {
@@ -1118,7 +1186,21 @@
    "stages": [
     "竹やぶの小道"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +6",
+     "level": 69,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": [
+      "カエル族"
+     ]
+    }
+   ],
    "imageRegistered": true,
    "appearanceOnly": true
   },
@@ -1184,6 +1266,7 @@
      "slot": "武器（弓）",
      "stat": "強さ 14",
      "level": 14,
+     "element": null,
      "effects": [
       "運 +1"
      ],
@@ -1199,8 +1282,9 @@
     {
      "variant": "通常",
      "slot": "頭",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +2"
      ],
@@ -1215,8 +1299,20 @@
    "stages": [
     "粉ひきの谷"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 16",
+     "level": 37,
+     "element": "水",
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "そよ風の羽根",
@@ -1322,6 +1418,7 @@
      "slot": "武器（弓）",
      "stat": "強さ 120",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -1346,6 +1443,7 @@
      "slot": "アクセサリー",
      "stat": "体力 +93",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -1376,8 +1474,9 @@
     {
      "variant": "通常",
      "slot": "武器（斧）",
-     "level": 50,
      "stat": "強さ 82",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": [
       "魔法族"
@@ -1394,8 +1493,9 @@
     {
      "variant": "通常",
      "slot": "盾",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -1419,8 +1519,9 @@
     {
      "variant": "通常",
      "slot": "盾",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +2"
      ],
@@ -1439,6 +1540,7 @@
      "slot": "武器（杖）",
      "stat": "強さ 120",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -1455,6 +1557,7 @@
      "slot": "アクセサリー",
      "stat": "体力 +93",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -1471,6 +1574,7 @@
      "slot": "武器（杖）",
      "stat": "強さ 120",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -1485,8 +1589,9 @@
     {
      "variant": "通常",
      "slot": "武器（杖）",
-     "level": 50,
      "stat": "強さ 98",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +3",
       "運 +3",
@@ -1507,6 +1612,7 @@
      "slot": "頭",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -1523,6 +1629,7 @@
      "slot": "武器（斧）",
      "stat": "強さ 118",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -1537,8 +1644,9 @@
     {
      "variant": "通常",
      "slot": "武器（弓）",
-     "level": 50,
      "stat": "強さ 82",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +1"
      ],
@@ -1555,8 +1663,9 @@
     {
      "variant": "通常",
      "slot": "盾",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +1"
      ],
@@ -1577,6 +1686,7 @@
      "slot": "頭",
      "stat": "守り +15",
      "level": 59,
+     "element": null,
      "effects": [
       "精から守る"
      ],
@@ -1596,6 +1706,7 @@
      "slot": "足",
      "stat": "守り +15",
      "level": 64,
+     "element": null,
      "effects": [
       "獣から守る"
      ],
@@ -1609,7 +1720,19 @@
    "stages": [
     "琥珀の木立"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +14",
+     "level": 57,
+     "element": null,
+     "effects": [],
+     "observedRaces": [
+      "うさぎ族"
+     ]
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -1621,6 +1744,7 @@
      "slot": "武器（杖）",
      "stat": "強さ 49",
      "level": 57,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -1743,6 +1867,17 @@
    ],
    "variants": [
     {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 15",
+     "level": 15,
+     "element": null,
+     "effects": [],
+     "observedRaces": [
+      "うさぎ族"
+     ]
+    },
+    {
      "variant": "＋",
      "slot": "武器（杖）",
      "stat": "強さ 17",
@@ -1759,8 +1894,22 @@
    "stages": [
     "ミツバチの巣箱"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +5",
+     "level": 49,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "獣から守る",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "ピュアマリエージ",
@@ -1768,7 +1917,7 @@
     "羊飼いの峠"
    ],
    "variants": [],
-   "imageRegistered": null,
+   "imageRegistered": true,
    "appearanceOnly": true
   },
   {
@@ -1811,6 +1960,7 @@
      "slot": "足",
      "stat": "守り +5",
      "level": 51,
+     "element": null,
      "effects": [
       "見た目用",
       "魅力 +1"
@@ -1898,7 +2048,9 @@
   },
   {
    "name": "ぷにぷに花畑の地図",
-   "stages": [],
+   "stages": [
+    "ぷにぷに花畑"
+   ],
    "variants": [],
    "imageRegistered": true
   },
@@ -1916,7 +2068,20 @@
    "stages": [
     "クマの昼寝場"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +10",
+     "level": 64,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true,
    "appearanceOnly": true
   },
@@ -1929,6 +2094,7 @@
      "slot": "頭",
      "stat": "守り +4",
      "level": 45,
+     "element": null,
      "effects": [
       "見た目用",
       "魅力 +1"
@@ -1945,8 +2111,20 @@
    "stages": [
     "ミツバチの巣箱"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 45",
+     "level": 52,
+     "element": null,
+     "effects": [
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "フラワードレス",
@@ -1954,7 +2132,7 @@
     "ミツバチの巣箱"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "フラワーレッグ",
@@ -1980,8 +2158,9 @@
     {
      "variant": "通常",
      "slot": "足",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +1"
      ],
@@ -1998,8 +2177,9 @@
     {
      "variant": "通常",
      "slot": "頭",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +1"
      ],
@@ -2016,8 +2196,9 @@
     {
      "variant": "通常",
      "slot": "体",
-     "level": 50,
      "stat": "守り +48",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +2"
      ],
@@ -2033,7 +2214,7 @@
     "花蜜の小道"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "ブロンズシールド",
@@ -2073,7 +2254,7 @@
     "ミツバチの巣箱"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "ヘッドターキー",
@@ -2081,7 +2262,7 @@
     "粉ひきの谷"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "ヘルメット",
@@ -2173,7 +2354,19 @@
    "stages": [
     "女王蜂の花園"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +5",
+     "level": 51,
+     "element": "水",
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true,
    "appearanceOnly": true
   },
@@ -2182,7 +2375,21 @@
    "stages": [
     "笹の谷"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +11",
+     "level": 74,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "霊から守る",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true,
    "appearanceOnly": true
   },
@@ -2218,6 +2425,7 @@
      "slot": "武器（杖）",
      "stat": "強さ 54",
      "level": 64,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -2351,8 +2559,21 @@
    "stages": [
     "ミツバチの巣箱"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +8",
+     "level": 49,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "よく効く薬",
@@ -2379,6 +2600,7 @@
      "slot": "武器（弓）",
      "stat": "強さ 15",
      "level": 15,
+     "element": null,
      "effects": [
       "魅力 +1"
      ],
@@ -2424,8 +2646,9 @@
     {
      "variant": "通常",
      "slot": "足",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +2"
      ],
@@ -2441,15 +2664,28 @@
     "花蜜の小道"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "レッドボンネット",
    "stages": [
     "ミツバチの巣箱"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +4",
+     "level": 49,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "ロイヤルゼリー",
@@ -2512,6 +2748,7 @@
      "slot": "足",
      "stat": "守り +20",
      "level": 84,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -2523,8 +2760,20 @@
    "stages": [
     "花蜜の小道"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +4",
+     "level": 45,
+     "element": "土",
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "羽かざりのブーツ",
@@ -2535,6 +2784,7 @@
      "slot": "足",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -2578,6 +2828,7 @@
      "slot": "武器（剣）",
      "stat": "強さ 155",
      "level": 187,
+     "element": null,
      "effects": [
       "かたい敵にも効く"
      ],
@@ -2595,6 +2846,7 @@
      "slot": "武器（杖）",
      "stat": "強さ 155",
      "level": 187,
+     "element": null,
      "effects": [
       "会心"
      ],
@@ -2667,6 +2919,7 @@
      "slot": "体",
      "stat": "守り +23",
      "level": 45,
+     "element": null,
      "effects": [
       "花婿衣装の一式",
       "魅力 +2"
@@ -2699,8 +2952,9 @@
     {
      "variant": "通常",
      "slot": "武器（剣）",
-     "level": 50,
      "stat": "強さ 82",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -2756,6 +3010,7 @@
      "slot": "頭",
      "stat": "守り +21",
      "level": 90,
+     "element": null,
      "effects": [
       "魅力 +2"
      ],
@@ -2783,6 +3038,7 @@
      "slot": "武器（弓）",
      "stat": "強さ 64",
      "level": 77,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -2798,6 +3054,7 @@
      "slot": "盾",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -2814,6 +3071,7 @@
      "slot": "武器（剣）",
      "stat": "強さ 15",
      "level": 15,
+     "element": null,
      "effects": [
       "連撃"
      ],
@@ -2829,8 +3087,9 @@
     {
      "variant": "通常",
      "slot": "アクセサリー",
-     "level": 50,
      "stat": "体力 +47",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     },
@@ -2839,6 +3098,7 @@
      "slot": "アクセサリー",
      "stat": "体力 +24",
      "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -2876,6 +3136,7 @@
      "slot": "武器（剣）",
      "stat": "強さ 71",
      "level": 74,
+     "element": null,
      "effects": [
       "連撃"
      ],
@@ -2899,6 +3160,7 @@
      "slot": "武器（剣）",
      "stat": "強さ 65",
      "level": 74,
+     "element": null,
      "effects": [
       "連撃"
      ],
@@ -2916,6 +3178,7 @@
      "slot": "武器（杖）",
      "stat": "強さ 65",
      "level": 74,
+     "element": null,
      "effects": [
       "会心"
      ],
@@ -2977,7 +3240,21 @@
    "stages": [
     "竹細工の古屋"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 37",
+     "level": 89,
+     "element": "風",
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": [
+      "うさぎ族"
+     ]
+    }
+   ],
    "imageRegistered": true,
    "appearanceOnly": true
   },
@@ -3019,6 +3296,7 @@
      "slot": "武器（弓）",
      "stat": "強さ 34",
      "level": 30,
+     "element": null,
      "effects": [
       "飛ぶ敵に強い"
      ],
@@ -3036,6 +3314,7 @@
      "slot": "武器（剣）",
      "stat": "強さ 34",
      "level": 30,
+     "element": null,
      "effects": [
       "会心"
      ],
@@ -3053,6 +3332,7 @@
      "slot": "アクセサリー",
      "stat": "体力 +93",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -3089,6 +3369,7 @@
      "slot": "頭",
      "stat": "守り +16",
      "level": 69,
+     "element": null,
      "effects": [
       "魅力 +1"
      ],
@@ -3099,6 +3380,7 @@
      "slot": "頭",
      "stat": "守り +18",
      "level": 69,
+     "element": null,
      "effects": [
       "魅力 +1"
      ],
@@ -3203,6 +3485,7 @@
      "slot": "武器（剣）",
      "stat": "強さ 85",
      "level": 99,
+     "element": null,
      "effects": [
       "ぬしに強い"
      ],
@@ -3220,6 +3503,7 @@
      "slot": "武器（杖）",
      "stat": "強さ 85",
      "level": 99,
+     "element": null,
      "effects": [
       "会心"
      ],
@@ -3249,7 +3533,19 @@
    "stages": [
     "たけのこ畑"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 33",
+     "level": 79,
+     "element": "水",
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true,
    "appearanceOnly": true
   },
@@ -3264,6 +3560,7 @@
      "slot": "足",
      "stat": "守り +8",
      "level": 28,
+     "element": null,
      "effects": [
       "虫から守る",
       "魅力 +3",
@@ -3278,6 +3575,7 @@
      "slot": "足",
      "stat": "守り +9",
      "level": 28,
+     "element": null,
      "effects": [
       "虫から守る",
       "魅力 +3",
@@ -3316,8 +3614,21 @@
    "stages": [
     "粉ひきの谷"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "武器（杖）",
+     "stat": "強さ 18",
+     "level": 37,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "紅クリスタルダガー",
@@ -3376,7 +3687,20 @@
    "stages": [
     "風車の丘"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +8",
+     "level": 31,
+     "element": null,
+     "effects": [
+      "鋼の一式",
+      "死から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -3394,8 +3718,9 @@
     {
      "variant": "通常",
      "slot": "武器（杖）",
-     "level": 50,
      "stat": "強さ 82",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -3410,8 +3735,9 @@
     {
      "variant": "通常",
      "slot": "盾",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -3432,7 +3758,17 @@
    "stages": [
     "風車の丘"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "足",
+     "stat": "守り +9",
+     "level": 32,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -3462,8 +3798,18 @@
    "stages": [
     "ミツバチの巣箱"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +14",
+     "level": 55,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "黒和服アイドル",
@@ -3474,6 +3820,7 @@
      "slot": "体",
      "stat": "守り +41",
      "level": 85,
+     "element": null,
      "effects": [
       "魅力 +2"
      ],
@@ -3536,6 +3883,7 @@
      "slot": "頭",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -3552,6 +3900,7 @@
      "slot": "盾",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": [
       "魔法族"
@@ -3583,8 +3932,18 @@
    "stages": [
     "花蜜の小道"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +12",
+     "level": 45,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "紫陽花",
@@ -3676,6 +4035,7 @@
      "slot": "盾",
      "stat": "守り +18",
      "level": 69,
+     "element": null,
      "effects": [],
      "observedRaces": [
       "雪の民"
@@ -3735,6 +4095,7 @@
      "slot": "盾",
      "stat": "守り +20",
      "level": 75,
+     "element": null,
      "effects": [
       "魅力 +1"
      ],
@@ -3892,6 +4253,7 @@
      "slot": "武器（弓）",
      "stat": "強さ 10",
      "level": 11,
+     "element": null,
      "effects": [
       "かたい敵にも効く"
      ],
@@ -3909,6 +4271,7 @@
      "slot": "体",
      "stat": "守り +10",
      "level": 11,
+     "element": null,
      "effects": [
       "守り"
      ],
@@ -3926,6 +4289,7 @@
      "slot": "武器（斧）",
      "stat": "強さ 10",
      "level": 11,
+     "element": null,
      "effects": [
       "根性"
      ],
@@ -3980,6 +4344,7 @@
      "slot": "体",
      "stat": "守り +12",
      "level": 13,
+     "element": null,
      "effects": [
       "根性"
      ],
@@ -3997,6 +4362,7 @@
      "slot": "武器（剣）",
      "stat": "強さ 9",
      "level": 9,
+     "element": null,
      "effects": [
       "ぬしに強い"
      ],
@@ -4014,6 +4380,7 @@
      "slot": "武器（杖）",
      "stat": "強さ 9",
      "level": 9,
+     "element": null,
      "effects": [
       "会心"
      ],
@@ -4069,8 +4436,9 @@
     {
      "variant": "通常",
      "slot": "アクセサリー",
-     "level": 50,
      "stat": "体力 +47",
+     "level": 50,
+     "element": null,
      "effects": [
       "魅力 +2"
      ],
@@ -4091,6 +4459,7 @@
      "slot": "アクセサリー",
      "stat": "体力 +5",
      "level": 5,
+     "element": null,
      "effects": [
       "根性",
       "運 +1"
@@ -4105,7 +4474,17 @@
    "stages": [
     "そよ風の花野"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 3",
+     "level": null,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -4117,6 +4496,7 @@
      "slot": "アクセサリー",
      "stat": "体力 +93",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -4213,7 +4593,20 @@
    "stages": [
     "竹やぶの小道"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +6",
+     "level": 69,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "機から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true,
    "appearanceOnly": true
   },
@@ -4226,6 +4619,7 @@
      "slot": "盾",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -4272,8 +4666,9 @@
     {
      "variant": "通常",
      "slot": "体",
-     "level": 50,
      "stat": "守り +48",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -4288,8 +4683,9 @@
     {
      "variant": "通常",
      "slot": "頭",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -4304,8 +4700,9 @@
     {
      "variant": "通常",
      "slot": "足",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -4345,8 +4742,9 @@
     {
      "variant": "通常",
      "slot": "盾",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -4379,7 +4777,19 @@
    "stages": [
     "きのこの森"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 14",
+     "level": 14,
+     "element": "土",
+     "effects": [
+      "運 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -4428,7 +4838,19 @@
    "stages": [
     "竹やぶの小道"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +105",
+     "level": 75,
+     "element": null,
+     "effects": [
+      "会心"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -4460,6 +4882,19 @@
    ],
    "variants": [
     {
+     "variant": "★",
+     "slot": "頭",
+     "stat": "守り +6",
+     "level": 41,
+     "element": "火",
+     "effects": [
+      "見た目用",
+      "魅力 +1",
+      "運 +1"
+     ],
+     "observedRaces": []
+    },
+    {
      "variant": "通常",
      "slot": "頭",
      "stat": "守り +4",
@@ -4483,8 +4918,9 @@
     {
      "variant": "通常",
      "slot": "武器（剣）",
-     "level": 50,
      "stat": "強さ 82",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -4499,8 +4935,9 @@
     {
      "variant": "通常",
      "slot": "盾",
-     "level": 50,
      "stat": "守り +24",
+     "level": 50,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -4567,7 +5004,19 @@
    "stages": [
     "竹やぶの小道"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 29",
+     "level": 69,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true,
    "appearanceOnly": true
   },
@@ -4628,6 +5077,7 @@
      "slot": "頭",
      "stat": "守り +6",
      "level": 69,
+     "element": null,
      "effects": [
       "見た目用"
      ],
@@ -4642,7 +5092,21 @@
    "stages": [
     "風車の丘"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +3",
+     "level": 29,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "霊から守る",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -4656,6 +5120,7 @@
      "slot": "頭",
      "stat": "守り +5",
      "level": 14,
+     "element": null,
      "effects": [
       "魅力 +1"
      ],
@@ -4750,7 +5215,7 @@
     "粉ひきの谷"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "麦穂の銀靴",
@@ -4817,6 +5282,7 @@
      "slot": "足",
      "stat": "守り +19",
      "level": 80,
+     "element": null,
      "effects": [
       "死から守る"
      ],
@@ -4888,8 +5354,20 @@
    "stages": [
     "羊飼いの峠"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "体",
+     "stat": "守り +23",
+     "level": 41,
+     "element": null,
+     "effects": [
+      "獣から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "風車の銀短剣",
@@ -4897,15 +5375,25 @@
     "羊飼いの峠"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "風車の白樺ロッド",
    "stages": [
     "粉ひきの谷"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 41",
+     "level": 40,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "風車の白樺杖",
@@ -4921,7 +5409,7 @@
     "粉ひきの谷"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "抱きつきライオン",
@@ -4953,7 +5441,7 @@
     "ミツバチの巣箱"
    ],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "冒険者の靴",
@@ -4986,6 +5474,7 @@
      "slot": "足",
      "stat": "守り +11",
      "level": 37,
+     "element": null,
      "effects": [
       "鳥から守る"
      ],
@@ -5026,6 +5515,7 @@
       "獣から守る"
      ],
      "observedRaces": [
+      "竜人",
       "獣人"
      ]
     }
@@ -5053,15 +5543,39 @@
    "stages": [
     "ミツバチの巣箱"
    ],
-   "variants": [],
-   "imageRegistered": null
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 46",
+     "level": 52,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   },
   {
    "name": "魔導師のローブ",
    "stages": [
     "古い遺跡"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +11",
+     "level": 19,
+     "element": null,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": [
+      "かぼちゃ族"
+     ]
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -5083,8 +5597,8 @@
      "slot": "武器（杖）",
      "stat": "強さ 13",
      "level": 13,
-     "effects": [],
      "element": "火",
+     "effects": [],
      "observedRaces": []
     }
    ],
@@ -5099,6 +5613,7 @@
      "slot": "体",
      "stat": "守り +69",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -5111,7 +5626,17 @@
    "stages": [
     "女王蜂の花園"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "武器（剣）",
+     "stat": "強さ 48",
+     "level": 51,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -5133,6 +5658,7 @@
      "slot": "武器（弓）",
      "stat": "強さ 58",
      "level": 70,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -5170,6 +5696,7 @@
      "slot": "体",
      "stat": "守り +30",
      "level": 60,
+     "element": null,
      "effects": [
       "迷彩服男の一式"
      ],
@@ -5206,6 +5733,7 @@
      "slot": "体",
      "stat": "守り +69",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -5239,11 +5767,11 @@
      "variant": "通常",
      "slot": "アクセサリー",
      "stat": "体力 +1",
+     "level": null,
+     "element": null,
      "effects": [
       "根性"
      ],
-     "level": null,
-     "element": null,
      "observedRaces": []
     }
    ],
@@ -5274,6 +5802,7 @@
      "slot": "頭",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -5290,6 +5819,7 @@
      "slot": "盾",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -5308,6 +5838,7 @@
      "slot": "武器（斧）",
      "stat": "強さ 13",
      "level": 12,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -5329,6 +5860,7 @@
      "slot": "頭",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -5345,6 +5877,7 @@
      "slot": "体",
      "stat": "守り +69",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -5361,6 +5894,7 @@
      "slot": "足",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -5377,6 +5911,7 @@
      "slot": "武器（剣）",
      "stat": "強さ 135",
      "level": 100,
+     "element": null,
      "effects": [
       "魅力 +3",
       "運 +3"
@@ -5416,6 +5951,7 @@
      "slot": "盾",
      "stat": "守り +34",
      "level": 100,
+     "element": null,
      "effects": [],
      "observedRaces": []
     }
@@ -5503,7 +6039,17 @@
    "stages": [
     "霧の沼"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +4",
+     "level": 13,
+     "element": "水",
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -5548,6 +6094,7 @@
      "slot": "盾",
      "stat": "守り +15",
      "level": 59,
+     "element": null,
      "effects": [
       "精から守る"
      ],
@@ -5567,6 +6114,7 @@
      "slot": "武器（剣）",
      "stat": "強さ 46",
      "level": 50,
+     "element": null,
      "effects": [
       "会心"
      ],
@@ -5586,6 +6134,7 @@
      "slot": "盾",
      "stat": "守り +15",
      "level": 49,
+     "element": null,
      "effects": [],
      "observedRaces": [
       "妖精族"
@@ -5603,6 +6152,7 @@
      "slot": "武器（杖）",
      "stat": "強さ 46",
      "level": 50,
+     "element": null,
      "effects": [
       "ぬしに強い"
      ],
@@ -5629,7 +6179,203 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": false
+   "imageRegistered": true
+  },
+  {
+   "name": "はずれモグラ",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ふとっちょズボン",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "カインの鎧",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "体",
+     "stat": "守り +18",
+     "level": 28,
+     "element": null,
+     "effects": [
+      "魅力 +1",
+      "運 +1"
+     ],
+     "observedRaces": [
+      "南の島の民"
+     ]
+    }
+   ],
+   "imageRegistered": false,
+   "imagePendingFile": "cf3-inventory-dec8-images.js"
+  },
+  {
+   "name": "ゴージャススリッパ",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "右豆",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "流れ星のペンダント",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": null,
+     "level": null,
+     "element": null,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": false,
+   "recipeIcon": "💍"
+  },
+  {
+   "name": "牧人の銀鎧",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "紅竜のうろこの盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +8",
+     "level": null,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": false,
+   "acquisition": "ログインボーナス",
+   "recipeIcon": "🛡️"
+  },
+  {
+   "name": "紅竜のよろい",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +19",
+     "level": null,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": false,
+   "acquisition": "ログインボーナス",
+   "recipeIcon": "👕"
+  },
+  {
+   "name": "蓮華草フレーム",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +3",
+     "level": 35,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "蜂と蜜",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +4",
+     "level": 45,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": false,
+   "imagePendingFile": "cf3-inventory-dec8-images.js"
+  },
+  {
+   "name": "風車の銀具足",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "麦穂の銀刀",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "麦穂の銀額当て",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "黒テンガロン",
+   "stages": [
+    "迷いヒツジの林"
+   ],
+   "variants": [],
+   "imageRegistered": true
   }
- ]
+ ],
+ "pendingImageFiles": {
+  "cf3-inventory-dec8-images.js": [
+   "蜂と蜜",
+   "カインの鎧"
+  ]
+ }
 }
