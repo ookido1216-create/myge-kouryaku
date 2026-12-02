@@ -680,7 +680,7 @@ function getSearchIndex(){
  }
  companionRaces.forEach(([name],index)=>pages.set('companion-'+index,{id:'companion-'+index,name}));
  visitors.forEach(([name],index)=>pages.set('visitor-'+index,{id:'visitor-'+index,name}));
- pages.set('guild-boss-1',{id:'guild-boss-1',name:'👑 デリバリコウノトリ',image:window.CF3GuildImages?.['デリバリコウノトリ']});searchIndex=Array.from(pages.values(),item=>({item,title:normalizeSearch(item.name).replace(/\s+/g,'')}));
+ pages.set('guild-boss-1',{id:'guild-boss-1',name:'👑 デリバリコウノトリ',image:window.CF3GuildImages?.['デリバリコウノトリ']});searchIndex=Array.from(pages.values()).filter(item=>!(/^未確認(?:アイテム|装備|武器)/.test(String(item.name||'').trim()))).map(item=>({item,title:normalizeSearch(item.name).replace(/\s+/g,'')}));
  return searchIndex;
 }
 const searchInput=document.getElementById('q');
