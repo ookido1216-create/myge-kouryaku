@@ -635,6 +635,16 @@ for(const [name,materials] of [
  const armor=d.items.find(item=>item.name==='桜鎧上IV');
  if(armor&&!stage.items.includes(armor.id))stage.items.push(armor.id);
 }
+{
+ const pharmacy=d.facility.find(facility=>facility.id==='f1');
+ pharmacy.detail="体力を回復する薬や、戦闘中の攻撃・守りを上げる薬を作る施設です。ステージの進行に応じて、作れる薬のレシピが増えていきます。";
+ const medicineImage=window.CF3InventoryDec17Images?.['蜜ろうの守りの薬'];
+ if(medicineImage){
+  for(const item of d.items){
+   if(item.observedRecipe?.facility==='薬屋'&&!item.image)item.image=medicineImage;
+  }
+ }
+}
 const all=[...d.stages,...d.monsters,...d.items,...(d.facility||[]),...(d.materials||[]),...(d.pets||[])];const names={guild:'ギルド',stages:'ステージ攻略',monsters:'モンスター図鑑',pets:'ペット図鑑',items:'アイテム図鑑',equipment:'装備・武器',materials:'素材一覧',evolve:'進化一覧',facility:'施設一覧',beginner:'初心者ガイド',tips:'お役立ち情報・小技',fishing:'釣り図鑑'};function dedupeEmoji(value){
  const s=String(value), pattern=/\p{Regional_Indicator}{2}|[#*0-9]\uFE0F?\u20E3|\p{Extended_Pictographic}[\uFE0E\uFE0F]?\p{Emoji_Modifier}?(?:\u200D\p{Extended_Pictographic}[\uFE0E\uFE0F]?\p{Emoji_Modifier}?)*/gu;
  let result='',end=0,previous='';

@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "36c2c679764fc0945c76e69e35c870dafb5bfb26",
+  "cf3.html": "18eb5b17d1f47683a9a459fb4585de7813ec6526",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -5384,7 +5384,8 @@
       ]
      ]
     },
-    "limited": true
+    "limited": true,
+    "image": true
    },
    {
     "id": "observed-recipe-11",
@@ -5404,7 +5405,8 @@
       ]
      ]
     },
-    "limited": true
+    "limited": true,
+    "image": true
    },
    {
     "id": "observed-recipe-12",
@@ -5423,7 +5425,8 @@
        2
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-13",
@@ -5442,7 +5445,8 @@
        2
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-14",
@@ -5461,7 +5465,8 @@
        2
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-15",
@@ -5480,7 +5485,8 @@
        2
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-16",
@@ -5519,7 +5525,8 @@
        2
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-18",
@@ -5538,7 +5545,8 @@
        2
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-19",
@@ -5557,7 +5565,8 @@
        2
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-20",
@@ -5576,7 +5585,8 @@
        2
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-21",
@@ -5595,7 +5605,8 @@
        2
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-22",
@@ -5618,7 +5629,8 @@
        1
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-23",
@@ -5637,7 +5649,8 @@
        1
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "costume50-1",
@@ -9319,7 +9332,7 @@
     "id": "f1",
     "name": "薬屋",
     "category": "作る台",
-    "detail": "木の実や草を使って、体力を回復する薬を作る施設です。",
+    "detail": "体力を回復する薬や、戦闘中の攻撃・守りを上げる薬を作る施設です。ステージの進行に応じて、作れる薬のレシピが増えていきます。",
     "population": 2,
     "materials": [
      {

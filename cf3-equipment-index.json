@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "source": "main",
  "sourceBlobs": {
-  "cf3.html": "36c2c679764fc0945c76e69e35c870dafb5bfb26",
+  "cf3.html": "18eb5b17d1f47683a9a459fb4585de7813ec6526",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -1805,7 +1805,7 @@
    "name": "はちみつの力の薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "はちみつ団子",
@@ -2650,7 +2650,7 @@
    "name": "よく効く薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "ヨツクロα",
@@ -2823,7 +2823,7 @@
    "name": "葦の力の薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "暗雲と月のズボン",
@@ -3442,7 +3442,7 @@
    "name": "栗の力の薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "月の宇宙服頭飾り",
@@ -3728,7 +3728,7 @@
    "name": "紅葉の守りの薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "鋼の鎧",
@@ -3934,7 +3934,7 @@
    "name": "笹の葉の守りの薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "笹舟",
@@ -4092,7 +4092,7 @@
    "name": "守りの薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "手乗りサツマイモ",
@@ -4753,7 +4753,7 @@
    "name": "川魚の守りの薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "船長のコート",
@@ -4953,7 +4953,7 @@
    "name": "竹の力の薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "竹盾",
@@ -5303,7 +5303,7 @@
    "name": "麦の力の薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "麦穂の銀兜",
@@ -5966,7 +5966,7 @@
    "name": "薬草の薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "勇者のはちがね",
@@ -6043,7 +6043,7 @@
    "name": "羊毛の守りの薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "羊毛の毛布",
@@ -6106,7 +6106,7 @@
    "name": "力の薬",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": true
   },
   {
    "name": "緑の羽根",
