@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "source": "main",
  "sourceBlobs": {
-  "cf3.html": "03988181c95deab66cb30af0a6bfd4e0b44cc433",
+  "cf3.html": "00db69292fa99388bdd785c4885e84b14e342940",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -26,7 +26,7 @@
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
   "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
   "cf3-pets.js": "eb1ea866d01172fb49c1429cfa018c4555d8a48f",
-  "cf3-observed-equipment.js": "99b14f75f786f584dac01b33a3d2622cca67f311",
+  "cf3-observed-equipment.js": "1b7ff2299398e70dcada6a6e6091c63f8b7b6a42",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -6370,12 +6370,77 @@
    ],
    "variants": [],
    "imageRegistered": true
+  },
+  {
+   "name": "カッパのお面2",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +6",
+     "level": 74,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "苔から守る",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": false
+  },
+  {
+   "name": "角隠し",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +6",
+     "level": 74,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": [
+      "狐族"
+     ]
+    }
+   ],
+   "imageRegistered": false
+  },
+  {
+   "name": "十二単ドレス抹茶",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +11",
+     "level": 74,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": false
   }
  ],
  "pendingImageFiles": {
   "cf3-inventory-dec8-images.js": [
    "蜂と蜜",
    "カインの鎧"
+  ],
+  "cf3-inventory-dec9-images.js": [
+   "カッパのお面2",
+   "角隠し",
+   "十二単ドレス抹茶"
   ]
  }
 }
