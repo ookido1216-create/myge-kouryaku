@@ -8872,5 +8872,21 @@
    ],
    null
   ]
- ]
+ ],
+ "guild": {
+  "trials": [
+   {
+    "stage": 1,
+    "monsterId": "m73",
+    "name": "デリバリコウノトリ",
+    "maxHp": 60510,
+    "rewardGold": 40,
+    "attemptsPerDay": 1,
+    "imageRegistered": true
+   }
+  ],
+  "nextStage": "討伐した翌週",
+  "stage2GuildLevel": 2
+ },
+ "guildSourceBlob": "070f7e70bac684ecbecf376f3b23d73153df9c5a"
 }
