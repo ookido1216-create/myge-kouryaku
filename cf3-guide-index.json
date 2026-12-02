@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "4dac37179f4f022216ad932354b5cc496041b752",
+  "cf3.html": "444e150eefdfa06611fbde6d621395c61637139e",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -25,7 +25,7 @@
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
   "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
   "cf3-pets.js": "eb1ea866d01172fb49c1429cfa018c4555d8a48f",
-  "cf3-observed-equipment.js": "e2dff3f06fc35d340b49fbf0b6e917b7673e7f6d",
+  "cf3-observed-equipment.js": "1d558374c2a020f23d2818b1f66e666c4d4adb2a",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -39,7 +39,8 @@
   "cf3-inventory-dec9-images.js": "97e79da071c34cbc684c291fcf6896ec428f9baa",
   "cf3-inventory-dec10-images.js": "a06a46927365597c35ef0f923bc00d5a53bc1c08",
   "cf3-mist-lake-images.js": "a449935eaf2ffa8b61bcf7cf8a115d385bd33488",
-  "cf3-inventory-dec11-images.js": "75f7baa39d415713b58f078dddba804401069b76"
+  "cf3-inventory-dec11-images.js": "75f7baa39d415713b58f078dddba804401069b76",
+  "cf3-inventory-dec12-images.js": "a861d5818560ec5acfab69c0ae49e46c8fd85db5"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -333,7 +334,7 @@
      "i103",
      "i238"
     ],
-    "experiencePerRun": 294.1,
+    "experiencePerRun": 286.1,
     "materials": [
      "r18",
      "r8",
@@ -343,6 +344,14 @@
      "r11",
      "r6",
      "r14"
+    ],
+    "previousExperiencePerRun": 294.1,
+    "experienceObservations": [
+     {
+      "source": "IMG_6212.png",
+      "runs": 10,
+      "experience": 2861
+     }
     ]
    },
    {
@@ -503,7 +512,7 @@
      "i175",
      "observed-equipment-麦穂の銀大盾"
     ],
-    "experiencePerRun": 1271.9,
+    "experiencePerRun": 1225.6,
     "materials": [
      "r20",
      "r21",
@@ -513,6 +522,14 @@
      "r11",
      "r12",
      "r18"
+    ],
+    "previousExperiencePerRun": 1271.9,
+    "experienceObservations": [
+     {
+      "source": "IMG_6220.png",
+      "runs": 10,
+      "experience": 12256
+     }
     ]
    },
    {
@@ -642,13 +659,16 @@
      "mayoi-equipment-1",
      "mayoi-equipment-2",
      "mayoi-equipment-3",
+     "mayoi-equipment-4",
      "mayoi-equipment-5",
      "mayoi-equipment-6",
      "i241",
      "mayoi-equipment-8",
      "mayoi-equipment-9",
      "mayoi-equipment-10",
-     "mayoi-equipment-11"
+     "mayoi-equipment-11",
+     "observed-equipment-牧人の白樺短弓",
+     "observed-equipment-カンガルーポッケ"
     ],
     "materials": [
      "r5",
@@ -656,10 +676,19 @@
      "r8",
      "r11",
      "r20",
-     "r22"
+     "r22",
+     "r12"
     ],
     "pending": true,
-    "experiencePerRun": 2622
+    "experiencePerRun": 2534.7,
+    "previousExperiencePerRun": 2622,
+    "experienceObservations": [
+     {
+      "source": "IMG_6221.png",
+      "runs": 10,
+      "experience": 25347
+     }
+    ]
    },
    {
     "id": "stage-confirmed-4",
@@ -1162,8 +1191,21 @@
      "mist-lake-m-6"
     ],
     "items": [],
-    "materials": [],
-    "pending": true
+    "materials": [
+     "r8",
+     "r15",
+     "r18",
+     "material-confirmed-葦"
+    ],
+    "pending": true,
+    "experiencePerRun": 96662.0,
+    "experienceObservations": [
+     {
+      "source": "IMG_6222.png",
+      "runs": 1,
+      "experience": 96662
+     }
+    ]
    }
   ],
   "monsters": [
@@ -3844,7 +3886,17 @@
     "id": "i149",
     "name": "カラフル羽根",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +7",
+      "level": 25,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i150",
@@ -3929,7 +3981,23 @@
     "id": "i159",
     "name": "ヨツクロα",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 11",
+      "level": 25,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "運 +1"
+      ],
+      "observedRaces": [
+       "妖精族"
+      ]
+     }
+    ]
    },
    {
     "id": "i160",
@@ -3947,7 +4015,20 @@
     "id": "i162",
     "name": "カンガルーズボン",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +3",
+      "level": 25,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "獣から守る"
+      ]
+     }
+    ]
    },
    {
     "id": "i163",
@@ -8911,6 +8992,48 @@
       "effects": []
      }
     ]
+   },
+   {
+    "id": "observed-equipment-牧人の白樺短弓",
+    "name": "牧人の白樺短弓",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（弓）",
+      "stat": "強さ 40",
+      "level": 38,
+      "element": null,
+      "effects": []
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-カンガルーポッケ",
+    "name": "カンガルーポッケ",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "体",
+      "stat": "守り +7",
+      "level": 35,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ],
+      "observedRaces": [
+       "招き猫族"
+      ]
+     }
+    ],
+    "appearanceOnly": true
+   },
+   {
+    "id": "mayoi-equipment-4",
+    "name": "一揆鎌β",
+    "image": true,
+    "appearanceOnly": true
    }
   ],
   "facility": [
