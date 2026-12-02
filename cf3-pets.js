@@ -539,3 +539,5 @@ window.CF3.petFusionRecipes = [
 {const w=window.CF3.pets.find(x=>x.name==='スピードウルフ');const id='p-wolf-evolved';if(w)Object.assign(w,{evolutionLevel:12,evolutionTo:id});if(!window.CF3.pets.some(x=>x.name==='オオカミ'))window.CF3.pets.push({id,name:'オオカミ',level:12,strength:31,limitLevel:3,battle:'剣',skill:'会心',fusion:true});}
 
 {const p=window.CF3.pets.find(x=>x.name==='緑はっぱーマン');if(p)Object.assign(p,{battle:'杖',skill:'なし',evolution:false,fusion:false});}
+
+for(const [name,strength,limitLevel] of [["うさぶ親子",129,75],["みどりうなぎ",54,20],["テンスィBT(堕)",144,50],["レッドウルフ",88,33]]){const p=window.CF3.pets.find(x=>x.name===name);if(p)Object.assign(p,{level:1,strength,limitLevel,battle:'剣',skill:'なし',evolution:false,fusion:false});}
