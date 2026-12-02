@@ -475,12 +475,15 @@ window.CF3.pets = [
   {
     "id": "pet-komusubi-panda",
     "name": "小結パンダ",
-    "level": null,
-    "strength": null,
-    "limitLevel": null,
+    "level": 1,
+    "strength": 120,
+    "limitLevel": 69,
     "evolution": true,
     "evolutionLevel": 20,
-    "evolutionTo": "pet-ozeki-panda"
+    "evolutionTo": "pet-ozeki-panda",
+    "battle": "剣",
+    "skill": "なし",
+    "fusion": false
   },
   {
     "id": "pet-ozeki-panda",

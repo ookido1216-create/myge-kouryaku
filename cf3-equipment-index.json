@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "source": "main",
  "sourceBlobs": {
-  "cf3.html": "444e150eefdfa06611fbde6d621395c61637139e",
+  "cf3.html": "07f8b5d74aba95d86ba619083d0ebcec7e6ace3f",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -25,8 +25,8 @@
   "cf3-inlet-images.js": "4401b9e6d2b287ec38425f6263884a31c02b6e35",
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
   "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
-  "cf3-pets.js": "eb1ea866d01172fb49c1429cfa018c4555d8a48f",
-  "cf3-observed-equipment.js": "1d558374c2a020f23d2818b1f66e666c4d4adb2a",
+  "cf3-pets.js": "318402547d2697ee494fbfd6d4227d451451b9ae",
+  "cf3-observed-equipment.js": "21468d691b930f7dfe73a84f6b8aeecca716dd59",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -40,7 +40,8 @@
   "cf3-inventory-dec9-images.js": "97e79da071c34cbc684c291fcf6896ec428f9baa",
   "cf3-inventory-dec10-images.js": "a06a46927365597c35ef0f923bc00d5a53bc1c08",
   "cf3-inventory-dec11-images.js": "75f7baa39d415713b58f078dddba804401069b76",
-  "cf3-inventory-dec12-images.js": "a861d5818560ec5acfab69c0ae49e46c8fd85db5"
+  "cf3-inventory-dec12-images.js": "a861d5818560ec5acfab69c0ae49e46c8fd85db5",
+  "cf3-inventory-dec13-images.js": "9b41162c8a7a666015bda3da536bce7fa0c78172"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -2374,7 +2375,19 @@
    "stages": [
     "ヒツジの牧場"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 14",
+     "level": 33,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -6585,6 +6598,25 @@
    "variants": [],
    "imageRegistered": true,
    "appearanceOnly": true
+  },
+  {
+   "name": "パープルバタフリ",
+   "stages": [],
+   "imageRegistered": true,
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +7",
+     "level": 45,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ]
   }
  ],
  "pendingImageFiles": {
