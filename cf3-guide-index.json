@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "831f084633fd81155a8ac34c134011a88fd80a36",
+  "cf3.html": "4dac37179f4f022216ad932354b5cc496041b752",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -38,7 +38,7 @@
   "cf3-guild-images.js": "a23dfbb2adfba4848977e9338eeca052099b54df",
   "cf3-inventory-dec9-images.js": "97e79da071c34cbc684c291fcf6896ec428f9baa",
   "cf3-inventory-dec10-images.js": "a06a46927365597c35ef0f923bc00d5a53bc1c08",
-  "cf3-mist-lake-images.js": "844261872537f0d3a658b2a33386053b2acafd72",
+  "cf3-mist-lake-images.js": "a449935eaf2ffa8b61bcf7cf8a115d385bd33488",
   "cf3-inventory-dec11-images.js": "75f7baa39d415713b58f078dddba804401069b76"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
@@ -2344,11 +2344,15 @@
    },
    {
     "id": "mist-lake-m-5",
-    "name": "貝カエル"
+    "name": "貝カエル",
+    "image": true,
+    "detail": "種族：魚／属性：土／特性：かたい。風の武器がよく効き、斧以外の武器ははね返されやすいです。土の防具や「魚から守る」防具で受ける痛手が減ります。"
    },
    {
     "id": "mist-lake-m-6",
-    "name": "ダレガエル"
+    "name": "ダレガエル",
+    "image": true,
+    "detail": "種族：魚／属性：水。土の武器がよく効きます。水の防具や「魚から守る」防具で受ける痛手が減ります。"
    }
   ],
   "items": [
