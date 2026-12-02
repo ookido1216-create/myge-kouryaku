@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "a837b2e8d1974162da596d975cc6235490dfbff7",
+  "cf3.html": "ff398aaa525758962550e89ca9d4b63765fd9fed",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
   "cf3-equipment-archive-1.js": "0d5a063d8daaabc7b5ece74fca49d4518aaa81bb",
@@ -22,8 +22,8 @@
   "cf3-reed-images.js": "8757f405f06f0f56c619a6f9a02758d59296536c",
   "cf3-inlet-images.js": "4401b9e6d2b287ec38425f6263884a31c02b6e35",
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
-  "cf3-pets.js": "2e5c73cffd708a6f020c6512a50602063cfebdb6",
-  "cf3-observed-equipment.js": "f9d01acc3ee6f1156414d989dc95aa582c387c06",
+  "cf3-pets.js": "e01c1cda6b7070add2007f242ab28ba888b1b7f6",
+  "cf3-observed-equipment.js": "4329e08a2b6b4f3f92cb29d3ee926ba7d202be86",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -3356,7 +3356,17 @@
     "id": "i120",
     "name": "サンタのベルα",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 18",
+      "level": 18,
+      "element": null,
+      "effects": []
+     }
+    ]
    },
    {
     "id": "i121",
@@ -7252,7 +7262,10 @@
       "slot": "盾",
       "stat": "守り +34",
       "level": 100,
-      "effects": []
+      "effects": [],
+      "observedRaces": [
+       "魔法族"
+      ]
      }
     ],
     "image": true,
@@ -8681,6 +8694,7 @@
    {
     "id": "p18",
     "name": "ぽよ",
+    "skill": "なし",
     "level": 1,
     "strength": 3,
     "limitLevel": null,
@@ -8688,8 +8702,7 @@
     "evolution": true,
     "evolutionLevel": 15,
     "evolutionTo": "p19",
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "p19",
@@ -8706,6 +8719,7 @@
    {
     "id": "p20",
     "name": "ビー",
+    "skill": "なし",
     "level": 1,
     "strength": 30,
     "limitLevel": 3,
@@ -8714,8 +8728,7 @@
     "fusion": true,
     "evolutionLevel": 18,
     "evolutionTo": "pet-queen-bee",
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "pet-queen-bee",
@@ -8733,6 +8746,7 @@
    {
     "id": "p01",
     "name": "ももぽよ",
+    "skill": "なし",
     "level": 1,
     "strength": 4,
     "limitLevel": 3,
@@ -8740,8 +8754,7 @@
     "battle": "杖",
     "evolution": true,
     "evolutionLevel": 14,
-    "evolutionTo": "pet-momopoyo-mother",
-    "skill": "なし"
+    "evolutionTo": "pet-momopoyo-mother"
    },
    {
     "id": "p14",
@@ -8758,29 +8771,29 @@
    {
     "id": "p02",
     "name": "くちなし妖精",
+    "skill": "なし",
     "level": 1,
     "strength": 28,
     "limitLevel": 35,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "p09",
     "name": "ムバタフィーリー",
+    "skill": "なし",
     "level": 1,
     "strength": 38,
     "limitLevel": 49,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "p10",
     "name": "テンスィWS(堕)",
+    "skill": "なし",
     "level": 1,
     "strength": 112,
     "limitLevel": 50,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "p13",
@@ -8797,30 +8810,30 @@
    {
     "id": "p16",
     "name": "アカオニ",
+    "skill": "なし",
     "level": 1,
     "strength": 106,
     "limitLevel": 60,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "p15",
     "name": "シャチ之助",
+    "skill": "なし",
     "level": 1,
     "strength": 126,
     "limitLevel": 60,
     "image": true,
-    "fusion": true,
-    "skill": "なし"
+    "fusion": true
    },
    {
     "id": "p12",
     "name": "ミズグモタヌキ",
+    "skill": "なし",
     "level": 1,
     "strength": 175,
     "limitLevel": 69,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "p17",
@@ -8837,33 +8850,33 @@
    {
     "id": "p07",
     "name": "大関さる",
+    "skill": "なし",
     "level": 1,
     "strength": 317,
     "limitLevel": 82,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "p08",
     "name": "浜クモ",
+    "skill": "なし",
     "level": 1,
     "strength": 208,
     "limitLevel": 84,
     "image": true,
-    "fusion": true,
-    "skill": "なし"
+    "fusion": true
    },
    {
     "id": "p11",
     "name": "ペロペロブルー",
+    "skill": "なし",
     "level": 1,
     "strength": 96,
     "limitLevel": 87,
     "image": true,
     "battle": "杖",
     "evolution": false,
-    "fusion": false,
-    "skill": "なし"
+    "fusion": false
    },
    {
     "id": "p05",
@@ -8880,27 +8893,28 @@
    {
     "id": "p06",
     "name": "レッドファウン",
+    "skill": "なし",
     "level": 1,
     "strength": 215,
     "limitLevel": 91,
     "image": true,
     "battle": "剣",
-    "fusion": true,
-    "skill": "なし"
+    "fusion": true
    },
    {
     "id": "p04",
     "name": "かっぱす",
+    "skill": "なし",
     "level": 1,
     "strength": 71,
     "limitLevel": 94,
     "image": true,
-    "fusion": true,
-    "skill": "なし"
+    "fusion": true
    },
    {
     "id": "p22",
     "name": "ぴのこ",
+    "skill": "なし",
     "level": 1,
     "strength": 34,
     "limitLevel": 9,
@@ -8908,23 +8922,25 @@
     "evolution": true,
     "fusion": true,
     "image": true,
-    "skill": "なし"
+    "evolutionLevel": 16,
+    "evolutionTo": "pet-stage-m21"
    },
    {
     "id": "p23",
     "name": "ピカバット",
+    "skill": "なし",
     "level": 1,
     "strength": 27,
     "limitLevel": 5,
     "battle": "弓",
     "evolution": true,
     "fusion": false,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "p24",
     "name": "スピードウルフ",
+    "skill": "なし",
     "level": 1,
     "strength": 18,
     "limitLevel": 3,
@@ -8933,8 +8949,7 @@
     "fusion": false,
     "image": true,
     "evolutionLevel": 12,
-    "evolutionTo": "p-wolf-evolved",
-    "skill": "なし"
+    "evolutionTo": "p-wolf-evolved"
    },
    {
     "id": "p25",
@@ -9009,6 +9024,7 @@
    {
     "id": "p33",
     "name": "みどりじか",
+    "skill": "なし",
     "level": 1,
     "strength": 90,
     "limitLevel": 40,
@@ -9017,8 +9033,7 @@
     "evolution": false,
     "fusion": false,
     "petImage": true,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "p34",
@@ -9039,12 +9054,12 @@
    {
     "id": "p03",
     "name": "ばくだんぶた",
+    "skill": "なし",
     "level": 1,
     "strength": 133,
     "limitLevel": 55,
     "image": true,
-    "gachaExclusive": true,
-    "skill": "なし"
+    "gachaExclusive": true
    },
    {
     "id": "p36",
@@ -9065,13 +9080,13 @@
    {
     "id": "p38",
     "name": "ねむりがめ",
+    "skill": "なし",
     "level": 1,
     "strength": 86,
     "limitLevel": 70,
     "gachaExclusive": true,
     "battle": "斧",
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "p39",
@@ -9100,13 +9115,13 @@
    {
     "id": "p42",
     "name": "こおりおおかみ",
+    "skill": "なし",
     "level": 1,
     "strength": 222,
     "limitLevel": 90,
     "gachaExclusive": true,
     "battle": "剣",
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "p43",
@@ -9119,6 +9134,7 @@
    {
     "id": "pet-stage-m11",
     "name": "ゴブリン",
+    "skill": "なし",
     "level": 2,
     "strength": 26,
     "limitLevel": 5,
@@ -9126,12 +9142,12 @@
     "evolution": true,
     "fusion": true,
     "petImage": true,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "pet-stage-m16",
     "name": "切り裂きドワーフ",
+    "skill": "なし",
     "level": 1,
     "strength": 18,
     "limitLevel": 7,
@@ -9139,12 +9155,12 @@
     "evolution": true,
     "fusion": false,
     "petImage": true,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "pet-stage-m12",
     "name": "ケイブビートル",
+    "skill": "なし",
     "level": 1,
     "strength": 14,
     "limitLevel": 5,
@@ -9152,12 +9168,12 @@
     "evolution": true,
     "fusion": true,
     "petImage": true,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "pet-stage-m31",
     "name": "パンプン",
+    "skill": "なし",
     "level": 1,
     "strength": 42,
     "limitLevel": 13,
@@ -9165,12 +9181,12 @@
     "evolution": true,
     "fusion": true,
     "petImage": true,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "pet-stage-m34",
     "name": "かぼちゃおばけ",
+    "skill": "なし",
     "level": 1,
     "strength": 22,
     "limitLevel": 14,
@@ -9178,8 +9194,7 @@
     "evolution": false,
     "fusion": true,
     "petImage": true,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "pet-komusubi-panda",
@@ -9195,24 +9210,24 @@
    {
     "id": "pet-ozeki-panda",
     "name": "大関パンダ",
+    "skill": "なし",
     "level": 20,
     "strength": 304,
     "limitLevel": 69,
     "battle": "剣",
     "evolutionFrom": "pet-komusubi-panda",
     "fusion": true,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "pet-broom-witch",
     "name": "箒魔女",
+    "skill": "なし",
     "level": 1,
     "strength": 219,
     "limitLevel": 89,
     "battle": "剣",
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "pet-mount-slug",
@@ -9227,6 +9242,7 @@
    {
     "id": "pet-komusubi-bear",
     "name": "小結くま",
+    "skill": "なし",
     "level": 1,
     "strength": 125,
     "limitLevel": 64,
@@ -9235,18 +9251,18 @@
     "evolutionLevel": 20,
     "evolutionTo": "pet-ozeki-bear",
     "image": true,
-    "skill": "なし"
+    "fusion": false
    },
    {
     "id": "pet-afro-skull",
     "name": "アフロスカル",
+    "skill": "なし",
     "level": 1,
     "strength": 74,
     "limitLevel": 37,
     "battle": "剣",
     "evolution": true,
-    "image": true,
-    "skill": "なし"
+    "image": true
    },
    {
     "id": "pet-ozeki-bear",
@@ -9290,6 +9306,55 @@
     "image": true
    },
    {
+    "id": "pet-stage-bamboo-m-2-0",
+    "name": "爆竹ぶどう",
+    "level": 1,
+    "strength": 60,
+    "limitLevel": 79,
+    "battle": "杖",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": true,
+    "image": true
+   },
+   {
+    "id": "pet-stage-bamboo-m-2-3",
+    "name": "竹槍すいかくん",
+    "level": 2,
+    "strength": 59,
+    "limitLevel": 80,
+    "battle": "杖",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": true,
+    "image": true
+   },
+   {
+    "id": "pet-stage-confirmed-extra-m-0-0",
+    "name": "線香ぶた",
+    "level": 1,
+    "strength": 96,
+    "limitLevel": 37,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": false,
+    "image": true
+   },
+   {
+    "id": "pet-stage-m21",
+    "name": "土ぴのこ",
+    "level": 16,
+    "strength": 44,
+    "limitLevel": 10,
+    "battle": "斧",
+    "skill": "かたい敵にも効く",
+    "evolution": true,
+    "fusion": true,
+    "evolutionFrom": "p22",
+    "image": true
+   },
+   {
     "id": "pet-stage-m9",
     "name": "ケイブスラッグ",
     "level": null,
@@ -9306,9 +9371,9 @@
     "limitLevel": 45,
     "image": true,
     "battle": "斧",
+    "skill": "なし",
     "evolution": false,
-    "fusion": true,
-    "skill": "なし"
+    "fusion": true
    },
    {
     "id": "pet-stage-confirmed-extra-m-2-9",
@@ -9318,31 +9383,13 @@
     "limitLevel": 46,
     "image": true,
     "battle": "剣",
+    "skill": "なし",
     "evolution": false,
-    "fusion": true,
-    "skill": "なし"
+    "fusion": true
    },
    {
     "id": "pet-stage-bamboo-m-0-2",
     "name": "ユーカリコアラ",
-    "level": null,
-    "strength": null,
-    "limitLevel": null,
-    "image": true,
-    "fusion": true
-   },
-   {
-    "id": "pet-stage-bamboo-m-2-0",
-    "name": "爆竹ぶどう",
-    "level": null,
-    "strength": null,
-    "limitLevel": null,
-    "image": true,
-    "fusion": true
-   },
-   {
-    "id": "pet-stage-bamboo-m-2-3",
-    "name": "竹槍すいかくん",
     "level": null,
     "strength": null,
     "limitLevel": null,
@@ -9357,9 +9404,9 @@
     "limitLevel": 95,
     "image": true,
     "battle": "剣",
+    "skill": "なし",
     "evolution": true,
-    "petImage": true,
-    "skill": "なし"
+    "petImage": true
    }
   ],
   "petFusionRecipes": [

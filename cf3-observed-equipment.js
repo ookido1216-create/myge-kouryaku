@@ -787,5 +787,6 @@ window.CF3ObservedEquipment = [
     ],
     null,
     null
-  ]
+  ],
+  ["サンタのベルα","通常","武器（杖）","強さ 18",18,null,[],null,null]
 ];

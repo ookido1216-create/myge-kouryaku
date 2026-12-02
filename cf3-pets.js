@@ -591,3 +591,13 @@ window.CF3.petFusionRecipes = [
 for(const [name,strength,limitLevel] of [["うさぶ親子",129,75],["みどりうなぎ",54,20],["テンスィBT(堕)",144,50],["レッドウルフ",88,33]]){const p=window.CF3.pets.find(x=>x.name===name);if(p)Object.assign(p,{level:1,strength,limitLevel,battle:'剣',skill:'なし',evolution:false,fusion:false});}
 
 {const p=window.CF3.pets.find(x=>x.name==='ジャンコアラ');const data={level:1,strength:210,limitLevel:80,battle:'剣',skill:'なし',evolution:false,fusion:false};if(p)Object.assign(p,data);else window.CF3.pets.push({id:'p-jankoala',name:'ジャンコアラ',...data});}
+
+// 2026-12-02: IMG_6153–6157 のペット詳細画面と確認済み進化条件。
+{const p=window.CF3.pets.find(x=>x.name==='ぴのこ');if(p)Object.assign(p,{evolution:true,evolutionLevel:16,evolutionTo:'pet-stage-m21'});}
+{const p=window.CF3.pets.find(x=>x.name==='小結くま');if(p)Object.assign(p,{level:1,strength:125,limitLevel:64,battle:'剣',skill:'なし',evolution:true,fusion:false});}
+for(const data of [
+ {id:'pet-stage-bamboo-m-2-0',name:'爆竹ぶどう',level:1,strength:60,limitLevel:79,battle:'杖',skill:'なし',evolution:false,fusion:true},
+ {id:'pet-stage-bamboo-m-2-3',name:'竹槍すいかくん',level:2,strength:59,limitLevel:80,battle:'杖',skill:'なし',evolution:false,fusion:true},
+ {id:'pet-stage-confirmed-extra-m-0-0',name:'線香ぶた',level:1,strength:96,limitLevel:37,battle:'剣',skill:'なし',evolution:false,fusion:false},
+ {id:'pet-stage-m21',name:'土ぴのこ',level:16,strength:44,limitLevel:10,battle:'斧',skill:'かたい敵にも効く',evolution:true,fusion:true,evolutionFrom:'p22'},
+]){const p=window.CF3.pets.find(x=>x.name===data.name);if(p)Object.assign(p,data);else window.CF3.pets.push(data);}
