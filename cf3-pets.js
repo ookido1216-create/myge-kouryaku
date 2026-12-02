@@ -535,3 +535,5 @@ window.CF3.petFusionRecipes = [
   { materials: ['大関パンダ', null] },
   { materials: [null, 'シャチ之助'] }
 ];
+
+{const w=window.CF3.pets.find(x=>x.name==='スピードウルフ');const id='p-wolf-evolved';if(w)Object.assign(w,{evolutionLevel:12,evolutionTo:id});if(!window.CF3.pets.some(x=>x.name==='オオカミ'))window.CF3.pets.push({id,name:'オオカミ',level:12,strength:31,limitLevel:3,battle:'剣',skill:'会心',fusion:true});}
