@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "18eb5b17d1f47683a9a459fb4585de7813ec6526",
+  "cf3.html": "bedd323382d3c2e6837e64e54b8fa7e203a0bbec",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -45,7 +45,8 @@
   "cf3-inventory-dec14-images.js": "8c633c17453d4487ccb55f3750ffc270cd01d074",
   "cf3-inventory-dec15-images.js": "431ff7b333c56911dac04916cc41c6cdc63a2ca5",
   "cf3-inventory-dec16-images.js": "ce5c9bcc046381f9a9787e0da9fcd0a982ee64a8",
-  "cf3-inventory-dec17-images.js": "f5ba8e80937e9de927561cba4e083b15625eb5ec"
+  "cf3-inventory-dec17-images.js": "f5ba8e80937e9de927561cba4e083b15625eb5ec",
+  "cf3-material-dec-images.js": "979050674f2ff5b91880ce08ebd8443241c6b58f"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -9964,7 +9965,8 @@
    },
    {
     "id": "material-confirmed-ほら穴の水晶",
-    "name": "ほら穴の水晶"
+    "name": "ほら穴の水晶",
+    "image": true
    },
    {
     "id": "material-confirmed-金のきのこ",
@@ -9972,15 +9974,18 @@
    },
    {
     "id": "material-confirmed-金の竹",
-    "name": "金の竹"
+    "name": "金の竹",
+    "image": true
    },
    {
     "id": "material-confirmed-湖の真珠",
-    "name": "湖の真珠"
+    "name": "湖の真珠",
+    "image": true
    },
    {
     "id": "material-confirmed-黄金のもみじ",
-    "name": "黄金のもみじ"
+    "name": "黄金のもみじ",
+    "image": true
    }
   ],
   "pets": [
