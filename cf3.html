@@ -85,7 +85,7 @@ for(const [i,recipe] of observedRecipes.entries()){
  if(recipe.ingredients.some(([n])=>['栗','紅葉'].includes(n)))item.limited=true;
 }
 function showObservedRecipe(b,recipe,showFacility){
- b.append(el('h2',(['台所','薬屋'].includes(recipe.facility)?'🧪 ':'')+recipe.name+'の作成レシピ'),el('p',recipe.effect));if(recipe.ingredients.some(([n])=>['栗','紅葉'].includes(n)))b.append(el('p','季節限定素材を使用します。栗・紅葉は現在入手不可ですが、所持素材が足りれば作成できます。','notice'));
+ b.append(el('h2',(recipe.facility==='鍛冶屋'?smithIcon(recipe.name)+' ':(isRecoveryItem(d.items.find(x=>x.name===recipe.name)||{})?'🧪 ':''))+recipe.name+'の作成レシピ'),el('p',recipe.effect));if(recipe.ingredients.some(([n])=>['栗','紅葉'].includes(n)))b.append(el('p','季節限定素材を使用します。栗・紅葉は現在入手不可ですが、所持素材が足りれば作成できます。','notice'));
  if(showFacility){const f=d.facility.find(x=>x.name===recipe.facility);if(f)b.append(links([f]));}
  const list=el('div','','links');
  for(const [name,count] of recipe.ingredients){const m=(d.materials||[]).find(x=>x.name===name);list.append(m?link(m,name+' × '+count):el('span',name+' × '+count,'pill'));}
@@ -450,13 +450,15 @@ if(bambooValley&&!bambooValley.items.includes(bambooDew.id))bambooValley.items.p
 bambooDew.detail=[bambooDew.detail,'隊のみんなの体力＋2348。市場での購入はLv74から。入手済みならLv74未満でも使用できます。'].filter(Boolean).join(' ');
 function isFishItem(item){return item.category==='魚系'||/^焼き/.test(item.name.replace(/^(?:🧪\s*)+/,''));}
 function isRecoveryItem(item){
- return d.items.includes(item)&&!isFishItem(item)&&(
-  Boolean(item.observedRecipe)||/回復|薬|ポーション/.test(item.category||'')||
-  /回復薬|ポーション/.test(item.name)
+ return d.items.includes(item)&&!isFishItem(item)&&item.observedRecipe?.facility!=='鍛冶屋'&&!(item.equipmentVariants||[]).length&&(
+ /体力\s*\+|回復/.test(item.observedRecipe?.effect||'')||/回復|薬|ポーション/.test(item.category||'')||/回復薬|ポーション/.test(item.name)
  );
 }
+function smithIcon(name){return name.endsWith('剣')?'⚔️':name.endsWith('斧')?'🪓':name.endsWith('弓')?'🏹':name.endsWith('杖')?'🪄':name.endsWith('胸当て')?'👕':'';}
 function itemLabel(item,label=item.name){
- label=label.replace(/^(?:🧪\s*)+/, '🧪 ');return isRecoveryItem(item)&&!item.recoveryIconInImage&&!label.startsWith('🧪')?'🧪 '+label:label;
+ label=label.replace(/^(?:🧪\s*)+/,'');
+ if(item.observedRecipe?.facility==='鍛冶屋'){const icon=smithIcon(item.name);return icon&&!label.startsWith(icon)?icon+' '+label:label;}
+ return isRecoveryItem(item)&&!item.recoveryIconInImage?'🧪 '+label:label;
 }
 const chestnutBaitName='栗だんご';
 let chestnutBait=d.items.find(item=>item.name===chestnutBaitName);
