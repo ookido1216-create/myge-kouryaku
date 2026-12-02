@@ -30,6 +30,20 @@ window.CF3.pets = [
     "limitLevel": 3,
     "battle": "剣",
     "evolution": true,
+    "fusion": true,
+    "evolutionLevel": 18,
+    "evolutionTo": "pet-queen-bee"
+  },
+  {
+    "id": "pet-queen-bee",
+    "name": "女王ビー",
+    "level": 18,
+    "strength": 36,
+    "limitLevel": 3,
+    "battle": "剣",
+    "skill": "連撃",
+    "evolution": false,
+    "evolutionFrom": "p20",
     "fusion": true
   },
   {
