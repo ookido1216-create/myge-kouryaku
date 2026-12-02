@@ -605,3 +605,6 @@ for(const data of [
 // 2026-12-02 IMG_6160–6162
 {const p=window.CF3.pets.find(x=>x.name==='こおりおおかみ');if(p)Object.assign(p,{evolution:false,fusion:false});}
 {const data={"id":"pet-bihaku-poyo","name":"美白ぽよ","level":1,"strength":12,"limitLevel":6,"battle":"杖","skill":"なし","evolution":false,"fusion":false};let p=window.CF3.pets.find(x=>x.name===data.name);if(p)Object.assign(p,data);else{p=data;window.CF3.pets.push(p);}const img=window.CF3PetDecImages?.[p.name];if(img){p.image=img;p.petImage=img;}}
+
+// 合成限定の入手区分（合成素材としての可否とは別）
+for(const p of window.CF3.pets)if(['美白ぽよ','大関さる'].includes(p.name))p.fusionExclusive=true;
