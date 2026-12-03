@@ -213,7 +213,7 @@ window.CF3ObservedEquipment = [
     55,
     "水",
     [
-      "紫陽花の一式"
+      "紫陽花の一式（2つ装備：かたい敵にも効く）"
     ],
     null,
     null
@@ -374,7 +374,7 @@ window.CF3ObservedEquipment = [
     60,
     "水",
     [
-      "紫陽花の一式"
+      "紫陽花の一式（2つ装備：かたい敵にも効く）"
     ],
     null,
     null
