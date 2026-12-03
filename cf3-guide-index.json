@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "d67a08846c2dacd8cc720b7aa772bfc691b6069c",
+  "cf3.html": "a42ff9ba960f7779531a948dd691fdcd883420db",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -27,7 +27,7 @@
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
   "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
   "cf3-pets.js": "cd9b739a2e58d609139906d3fc8bcc560f6b9f6b",
-  "cf3-observed-equipment.js": "572b2de0e3957c8040f0105c051a6d8efdfdf183",
+  "cf3-observed-equipment.js": "b03afc23c51956c28f87d8c8863ec6c743b3e0ad",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
   "cf3-inventory-dec-images.js": "86a5bda2fb717adf0de6507b256ff6a82d4a7ed3",
@@ -54,7 +54,8 @@
   "cf3-inventory-dec20-images.js": "de41ae2a05ade92d9fbb55268823fd50cea91f25",
   "cf3-pet-ranch-images.js": "82c5b73b2d4a0e07db82c4c14bf15f020460331b",
   "cf3-inventory-dec21-images.js": "16f7acee3e79eda7943ee116eb1a0909a11894a1",
-  "cf3-pier-images.js": "e7fbadbdb6022911b34d2f98bf84b0bd57a2ce80"
+  "cf3-pier-images.js": "e7fbadbdb6022911b34d2f98bf84b0bd57a2ce80",
+  "cf3-inventory-dec22-images.js": "33b757ab17a38abc67c74dbf18a43199746c532a"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -1272,7 +1273,9 @@
      "pier-m-3",
      "pier-m-4"
     ],
-    "items": [],
+    "items": [
+     "observed-equipment-水車の精霊樹ロッド"
+    ],
     "materials": [
      "material-confirmed-川魚",
      "r12",
@@ -5304,7 +5307,8 @@
       "element": "火",
       "effects": [],
       "observedRaces": [
-       "風の民"
+       "風の民",
+       "巨人族"
       ]
      }
     ],
@@ -5670,7 +5674,8 @@
        1
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-7",
@@ -6911,7 +6916,21 @@
    {
     "id": "confirmed-extra-e-3-7",
     "name": "蜂蜜",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +4",
+      "level": 49,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "茸から守る",
+       "魅力 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-3-8",
@@ -7020,6 +7039,9 @@
       "effects": [
        "見た目用",
        "機から守る"
+      ],
+      "observedRaces": [
+       "お菓子族"
       ]
      }
     ]
@@ -10909,6 +10931,21 @@
       ]
      ]
     },
+    "image": true
+   },
+   {
+    "id": "observed-equipment-水車の精霊樹ロッド",
+    "name": "水車の精霊樹ロッド",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 88",
+      "level": 107,
+      "element": null,
+      "effects": []
+     }
+    ],
     "image": true
    }
   ],
