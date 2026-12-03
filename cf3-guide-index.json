@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "b2fd4d109705c59130f76b8ea3fd19c96116a113",
+  "cf3.html": "7164e8b171096b683f25c295b38da2b6d767fc41",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -93,7 +93,23 @@
      "r9",
      "r10"
     ],
-    "experiencePerRun": 8.4
+    "experiencePerRun": 8.4,
+    "materialObservations": [
+     {
+      "source": "chat:2026-11-30T07:00:18Z",
+      "runs": 10,
+      "materialCounts": {
+       "r8": 10,
+       "r3": 16,
+       "r2": 9,
+       "r1": 13,
+       "r9": 4,
+       "r10": 2
+      },
+      "materialsComplete": false,
+      "sourceNote": "過去チャットの読み取り記録（元画像未再確認）"
+     }
+    ]
    },
    {
     "id": "s2",
@@ -138,7 +154,23 @@
        "count": 3
       }
      ]
-    }
+    },
+    "materialObservations": [
+     {
+      "source": "chat:2026-11-30T07:03:52Z",
+      "runs": 10,
+      "materialCounts": {
+       "r2": 14,
+       "r9": 12,
+       "r11": 12,
+       "r8": 12,
+       "r1": 5,
+       "r10": 2
+      },
+      "materialsComplete": false,
+      "sourceNote": "過去チャットの読み取り記録（元画像未再確認）"
+     }
+    ]
    },
    {
     "id": "s3",
@@ -173,7 +205,24 @@
      "r12",
      "material-confirmed-金の牙"
     ],
-    "experiencePerRun": 64.5
+    "experiencePerRun": 64.5,
+    "materialObservations": [
+     {
+      "source": "chat:2026-11-30T07:08:04Z",
+      "runs": 10,
+      "materialCounts": {
+       "r9": 9,
+       "r11": 4,
+       "r1": 3,
+       "r6": 18,
+       "r4": 12,
+       "r2": 12,
+       "r12": 2
+      },
+      "materialsComplete": false,
+      "sourceNote": "過去チャットの読み取り記録（元画像未再確認）"
+     }
+    ]
    },
    {
     "id": "s4",
