@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "7bf673df824189151dac159ae6b70c259169b84a",
+  "cf3.html": "4e26ab3649fe6c839057c56894a11539ef198f2c",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -59,7 +59,8 @@
   "cf3-inventory-dec23-images.js": "3b15f461e772715be59054bc9b36188a84533440",
   "cf3-inventory-dec24-images.js": "fb23e2dc8856e4ae59430749e318015d3574811c",
   "cf3-inventory-dec25-images.js": "5c2728e4c19fda31e3051f9765a545b0122c8e4f",
-  "cf3-inventory-dec26-images.js": "803849d2bbff7cdb8799e89bb244b016c2748b93"
+  "cf3-inventory-dec26-images.js": "803849d2bbff7cdb8799e89bb244b016c2748b93",
+  "cf3-waterwheel-village-images.js": "7a23fed9d7f812924389d5dd53f14dc01cb92d9f"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -1958,6 +1959,82 @@
       "materialsComplete": true
      }
     ]
+   },
+   {
+    "id": "stage-waterwheel-village",
+    "name": "水車の村",
+    "unlockLevel": 110,
+    "battlesPerRun": 7,
+    "monsters": [
+     "waterwheel-village-m-0",
+     "waterwheel-village-m-1",
+     "waterwheel-village-m-2",
+     "waterwheel-village-m-3",
+     "waterwheel-village-m-4",
+     "waterwheel-village-m-5",
+     "waterwheel-village-m-6"
+    ],
+    "items": [],
+    "materials": [
+     "material-confirmed-川魚",
+     "r8",
+     "r6",
+     "r14",
+     "material-confirmed-葦"
+    ],
+    "pending": true,
+    "itemTotalUnknown": true,
+    "experienceObservations": [
+     {
+      "source": "IMG_6405.png",
+      "runs": 1,
+      "experience": 118531
+     },
+     {
+      "source": "IMG_6406.png",
+      "runs": 1,
+      "experience": 99508
+     },
+     {
+      "source": "IMG_6407.png",
+      "runs": 1,
+      "experience": 138075
+     }
+    ],
+    "experiencePerRun": 118704.66666666667,
+    "materialObservations": [
+     {
+      "source": "IMG_6405.png",
+      "runs": 1,
+      "materialCounts": {
+       "material-confirmed-川魚": 1,
+       "r8": 5,
+       "r6": 1,
+       "r14": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6406.png",
+      "runs": 1,
+      "materialCounts": {
+       "material-confirmed-葦": 5,
+       "r8": 1,
+       "material-confirmed-川魚": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6407.png",
+      "runs": 1,
+      "materialCounts": {
+       "r8": 4,
+       "material-confirmed-川魚": 2,
+       "material-confirmed-葦": 1
+      },
+      "materialsComplete": true
+     }
+    ]
    }
   ],
   "monsters": [
@@ -3172,6 +3249,46 @@
    {
     "id": "pier-m-4",
     "name": "指揮エビ",
+    "image": true
+   },
+   {
+    "id": "waterwheel-village-m-0",
+    "name": "スキーゲロッグ",
+    "detail": "種族：魚。「魚から守る」防具で受ける痛手が減ります。特性：未確認。",
+    "image": true
+   },
+   {
+    "id": "waterwheel-village-m-1",
+    "name": "のぼせ温泉ゲロッグ",
+    "imageNeedsCleanReplacement": true,
+    "image": true
+   },
+   {
+    "id": "waterwheel-village-m-2",
+    "name": "踊りゲロッグ",
+    "image": true
+   },
+   {
+    "id": "waterwheel-village-m-3",
+    "name": "かえるカー",
+    "imageNeedsCleanReplacement": true,
+    "image": true
+   },
+   {
+    "id": "waterwheel-village-m-4",
+    "name": "子ネコぐるみガエル",
+    "imageNeedsCleanReplacement": true,
+    "image": true
+   },
+   {
+    "id": "waterwheel-village-m-5",
+    "name": "だるまかえる",
+    "image": true
+   },
+   {
+    "id": "waterwheel-village-m-6",
+    "name": "ハードボイルドガエル",
+    "imageNeedsCleanReplacement": true,
     "image": true
    }
   ],
