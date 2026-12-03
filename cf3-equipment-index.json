@@ -53,7 +53,7 @@
   "cf3-inventory-dec20-images.js": "de41ae2a05ade92d9fbb55268823fd50cea91f25",
   "cf3-pet-ranch-images.js": "82c5b73b2d4a0e07db82c4c14bf15f020460331b",
   "cf3-inventory-dec21-images.js": "16f7acee3e79eda7943ee116eb1a0909a11894a1",
-  "cf3-pier-images.js": "48f4d257ee6a4b98e2b171301c613c9e8141596b"
+  "cf3-pier-images.js": "e7fbadbdb6022911b34d2f98bf84b0bd57a2ce80"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
