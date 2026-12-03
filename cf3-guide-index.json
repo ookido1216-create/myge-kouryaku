@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "08ca0d9e60a7bec7212560d90146b96abc32e618",
+  "cf3.html": "5c9c453f8c7293eef11f0f7fc822ba62cef66054",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -6409,7 +6409,8 @@
      ]
     },
     "limited": true,
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-11",
@@ -6430,7 +6431,8 @@
      ]
     },
     "limited": true,
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-12",
@@ -6450,7 +6452,8 @@
       ]
      ]
     },
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-13",
@@ -6470,7 +6473,8 @@
       ]
      ]
     },
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-14",
@@ -6490,7 +6494,8 @@
       ]
      ]
     },
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-15",
@@ -6510,7 +6515,8 @@
       ]
      ]
     },
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-16",
@@ -6530,7 +6536,8 @@
       ]
      ]
     },
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-17",
@@ -6550,7 +6557,8 @@
       ]
      ]
     },
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-18",
@@ -6570,7 +6578,8 @@
       ]
      ]
     },
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-19",
@@ -6590,7 +6599,8 @@
       ]
      ]
     },
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-20",
@@ -6610,7 +6620,8 @@
       ]
      ]
     },
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-21",
@@ -6630,7 +6641,8 @@
       ]
      ]
     },
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-recipe-22",
@@ -11656,7 +11668,8 @@
       ]
      ]
     },
-    "image": true
+    "image": true,
+    "itemGroup": "薬・回復アイテム"
    },
    {
     "id": "observed-equipment-水車の精霊樹ロッド",
