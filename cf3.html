@@ -829,6 +829,11 @@ for(const [name,materials] of Object.entries({
 })){
  const facility=d.facility.find(f=>f.name===name);
  facility.upgrades=[{level:1,materials,effect:"街にいる間の体力回復がさらに早くなります。",...(name==="養蜂の巣箱"?{buildSeconds:7380}:{})}];
+ if(name==="養蜂の巣箱"){
+  // IMG_6416.png: 2段目の必要素材と、1段目強化後の利用者実測。
+  Object.assign(facility.upgrades[0],{effect:"街にいる間の体力回復がさらに早くなります。1分あたりの体力回復量が306増加します（実測）。",recoveryPerMinuteIncrease:306});
+  facility.upgrades.push({level:2,materials:[{name:"はちみつ",count:2720},{name:"蜜ろう",count:1440}],effect:"街にいる間の体力回復がさらに早くなります。具体的な回復量・所要時間・3段目以降の有無は未確認です。",source:"IMG_6416.png"});
+ }
  if(!facility.image&&window.CF3PierImages?.[name])facility.image=window.CF3PierImages[name];
 }
 // 2026-12-03: 装備の確認済み性能（所持品・市場の画像）。同名の個体は重複登録せず既存情報を保持する。

@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "09cc4ffe9a17225bb23082219ca0475b289be64e",
+  "cf3.html": "6ec78657c4967e6525cdad6966e82bcfbe3e5982",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -13090,8 +13090,24 @@
         "count": 720
        }
       ],
-      "effect": "街にいる間の体力回復がさらに早くなります。",
-      "buildSeconds": 7380
+      "effect": "街にいる間の体力回復がさらに早くなります。1分あたりの体力回復量が306増加します（実測）。",
+      "buildSeconds": 7380,
+      "recoveryPerMinuteIncrease": 306
+     },
+     {
+      "level": 2,
+      "materials": [
+       {
+        "name": "はちみつ",
+        "count": 2720
+       },
+       {
+        "name": "蜜ろう",
+        "count": 1440
+       }
+      ],
+      "effect": "街にいる間の体力回復がさらに早くなります。具体的な回復量・所要時間・3段目以降の有無は未確認です。",
+      "source": "IMG_6416.png"
      }
     ]
    },
