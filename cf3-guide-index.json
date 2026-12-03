@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "1edeece040590770780fb8ca4b653a1e220c0bbc",
+  "cf3.html": "80dccf55e9930b1db6ffac24f719885f7b93e57e",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -49,7 +49,8 @@
   "cf3-material-dec-images.js": "979050674f2ff5b91880ce08ebd8443241c6b58f",
   "cf3-inventory-dec18-images.js": "fb232f7f251978891f5abb49b4a48c7f6405ef76",
   "cf3-inventory-dec19-images.js": "df3d1a36ea3b7733cbd5322ff90a90a0e99da665",
-  "cf3-inventory-dec20-images.js": "de41ae2a05ade92d9fbb55268823fd50cea91f25"
+  "cf3-inventory-dec20-images.js": "de41ae2a05ade92d9fbb55268823fd50cea91f25",
+  "cf3-pet-ranch-images.js": "82c5b73b2d4a0e07db82c4c14bf15f020460331b"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -11239,6 +11240,30 @@
      }
     ],
     "buildSeconds": 100
+   },
+   {
+    "id": "facility-pet-ranch",
+    "name": "ペット牧場",
+    "detail": "ペットを20匹まで預け、えさを与えて育てられます。ペット同士の対戦や大会にも参加できます。",
+    "materials": [
+     {
+      "id": "r4",
+      "name": "丸太",
+      "count": 40
+     },
+     {
+      "id": "r5",
+      "name": "石",
+      "count": 30
+     },
+     {
+      "id": "r6",
+      "name": "毛皮",
+      "count": 10
+     }
+    ],
+    "buildSeconds": 300,
+    "image": true
    }
   ],
   "materials": [
@@ -11924,10 +11949,15 @@
    {
     "id": "p43",
     "name": "はねくま",
-    "level": null,
-    "strength": null,
-    "limitLevel": null,
-    "gachaExclusive": true
+    "level": 1,
+    "strength": 211,
+    "limitLevel": 100,
+    "gachaExclusive": true,
+    "battle": "弓",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": false,
+    "image": true
    },
    {
     "id": "pet-stage-m11",
@@ -12234,7 +12264,8 @@
     "battle": "剣",
     "skill": "なし",
     "evolution": true,
-    "petImage": true
+    "petImage": true,
+    "fusion": false
    },
    {
     "id": "pet-stage-inlet-m-0",
@@ -12246,7 +12277,9 @@
     "skill": "なし",
     "evolution": true,
     "fusion": false,
-    "image": true
+    "image": true,
+    "evolutionLevel": 20,
+    "evolutionTo": "yellow-frog"
    },
    {
     "id": "pet-stage-inlet-m-2",
@@ -12294,6 +12327,43 @@
     "skill": "なし",
     "evolution": false,
     "fusion": false,
+    "image": true
+   },
+   {
+    "id": "pet-m24",
+    "name": "ゲロッグ",
+    "level": 1,
+    "strength": 40,
+    "limitLevel": 12,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": true,
+    "fusion": true,
+    "image": true
+   },
+   {
+    "id": "pet-m25",
+    "name": "槍ゲロッグ",
+    "level": 1,
+    "strength": 71,
+    "limitLevel": 13,
+    "battle": "剣",
+    "skill": "会心",
+    "evolution": true,
+    "fusion": true,
+    "image": true
+   },
+   {
+    "id": "yellow-frog",
+    "name": "カエルんイエロー",
+    "level": 20,
+    "strength": 320,
+    "limitLevel": 99,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": true,
+    "evolutionFrom": "pet-stage-inlet-m-0",
     "image": true
    }
   ],
