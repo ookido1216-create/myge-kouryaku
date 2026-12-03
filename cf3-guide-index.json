@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "e371d2b97b170293492207f6cdc5a955a7f8c333",
+  "cf3.html": "08ca0d9e60a7bec7212560d90146b96abc32e618",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -1319,10 +1319,50 @@
      "r2",
      "r14",
      "material-confirmed-葦",
-     "material-confirmed-川魚"
+     "material-confirmed-川魚",
+     "r8"
     ],
     "pending": true,
-    "experiencePerRun": 52688
+    "experiencePerRun": 60307.166666666664,
+    "previousExperiencePerRun": 52688,
+    "experienceObservations": [
+     {
+      "source": "IMG_6388.webp",
+      "runs": 3,
+      "experience": 177092
+     },
+     {
+      "source": "IMG_6389.png",
+      "runs": 3,
+      "experience": 184751
+     }
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6388.webp",
+      "runs": 3,
+      "materialCounts": {
+       "r2": 5,
+       "r8": 6,
+       "material-confirmed-葦": 5,
+       "r14": 3,
+       "material-confirmed-川魚": 3
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6389.png",
+      "runs": 3,
+      "materialCounts": {
+       "r8": 11,
+       "r14": 5,
+       "material-confirmed-葦": 3,
+       "material-confirmed-川魚": 1,
+       "r2": 1
+      },
+      "materialsComplete": true
+     }
+    ]
    },
    {
     "id": "stage-confirmed-19",
@@ -1350,13 +1390,33 @@
      "r14"
     ],
     "pending": true,
-    "experiencePerRun": 66997.33333333333,
+    "experiencePerRun": 67840.57142857143,
     "previousExperiencePerRun": 67112,
     "experienceObservations": [
      {
       "source": "IMG_6382.png",
       "runs": 3,
       "experience": 200992
+     },
+     {
+      "source": "IMG_6384.png",
+      "runs": 1,
+      "experience": 66007
+     },
+     {
+      "source": "IMG_6385(1).webp",
+      "runs": 1,
+      "experience": 73256
+     },
+     {
+      "source": "IMG_6386(1).png",
+      "runs": 1,
+      "experience": 68675
+     },
+     {
+      "source": "IMG_6387.webp",
+      "runs": 1,
+      "experience": 65954
      }
     ],
     "materialObservations": [
@@ -1371,6 +1431,55 @@
        "material-confirmed-葦": 3,
        "material-confirmed-川魚": 1,
        "r5": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6384.png",
+      "runs": 1,
+      "materialCounts": {
+       "r6": 1,
+       "r8": 1,
+       "material-confirmed-川魚": 3,
+       "r14": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6385(1).webp",
+      "runs": 1,
+      "materialCounts": {
+       "r8": 2,
+       "r12": 1,
+       "material-confirmed-葦": 2,
+       "r6": 1,
+       "material-confirmed-川魚": 1,
+       "r5": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6386(1).png",
+      "runs": 1,
+      "materialCounts": {
+       "material-confirmed-葦": 2,
+       "r8": 3,
+       "r21": 1,
+       "r6": 1,
+       "r14": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6387.webp",
+      "runs": 1,
+      "materialCounts": {
+       "r21": 1,
+       "r6": 1,
+       "r5": 1,
+       "material-confirmed-葦": 1,
+       "material-confirmed-川魚": 1,
+       "r8": 1
       },
       "materialsComplete": true
      }
