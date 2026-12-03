@@ -4,7 +4,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "e3f5fa8671935099649c675227a1c6fdc17d1500",
+  "cf3.html": "b78f404f59ace87ad373feee6dc43ceb344d81dc",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -55,7 +55,8 @@
   "cf3-inventory-dec21-images.js": "16f7acee3e79eda7943ee116eb1a0909a11894a1",
   "cf3-pier-images.js": "e7fbadbdb6022911b34d2f98bf84b0bd57a2ce80",
   "cf3-inventory-dec22-images.js": "33b757ab17a38abc67c74dbf18a43199746c532a",
-  "cf3-inventory-dec23-images.js": "3b15f461e772715be59054bc9b36188a84533440"
+  "cf3-inventory-dec23-images.js": "3b15f461e772715be59054bc9b36188a84533440",
+  "cf3-inventory-dec24-images.js": "fb23e2dc8856e4ae59430749e318015d3574811c"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -709,7 +710,9 @@
       "見た目用",
       "獣から守る"
      ],
-     "observedRaces": []
+     "observedRaces": [
+      "妖精族"
+     ]
     }
    ],
    "imageRegistered": true
@@ -1564,7 +1567,19 @@
    "stages": [
     "麦畑の小道"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 11",
+     "level": 25,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -1572,7 +1587,21 @@
    "stages": [
     "雪の村"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +5",
+     "level": 16,
+     "element": "風",
+     "effects": [
+      "虫から守る",
+      "魅力 +1",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -1892,7 +1921,21 @@
    "stages": [
     "かぼちゃ畑"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +10",
+     "level": 15,
+     "element": "土",
+     "effects": [
+      "ハロウィンの一式",
+      "精から守る",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -2608,7 +2651,17 @@
    "stages": [
     "霧の沼"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 14",
+     "level": 15,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -2652,7 +2705,20 @@
    "stages": [
     "こもれび草原"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "体",
+     "stat": "守り +4",
+     "level": 3,
+     "element": null,
+     "effects": [
+      "むー木の一式",
+      "魔から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -2660,7 +2726,17 @@
    "stages": [
     "こもれび草原"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 6",
+     "level": 3,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -2732,7 +2808,19 @@
    "stages": [
     "きのこの森"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +5",
+     "level": 12,
+     "element": null,
+     "effects": [
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -2859,7 +2947,21 @@
    "stages": [
     "花蜜の小道"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +4",
+     "level": 45,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魚から守る",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -2961,6 +3063,17 @@
      "variant": "通常",
      "slot": "頭",
      "stat": "守り +4",
+     "level": 45,
+     "element": "土",
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    },
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +5",
      "level": 45,
      "element": "土",
      "effects": [
@@ -3237,7 +3350,17 @@
    "stages": [
     "こもれび草原"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "体",
+     "stat": "守り +6",
+     "level": 6,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -4355,7 +4478,17 @@
    "stages": [
     "こもれび草原"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（弓）",
+     "stat": "強さ 6",
+     "level": 4,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -4944,7 +5077,19 @@
    "stages": [
     "そよ風の花野"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +2",
+     "level": 2,
+     "element": null,
+     "effects": [
+      "獣から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -5129,7 +5274,9 @@
      "effects": [
       "魅力 +1"
      ],
-     "observedRaces": []
+     "observedRaces": [
+      "人間"
+     ]
     }
    ],
    "imageRegistered": true
@@ -5175,7 +5322,17 @@
    "stages": [
     "ドワーフの石切り場"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +4",
+     "level": 10,
+     "element": "火",
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -5907,6 +6064,15 @@
      "observedRaces": [
       "雪の民"
      ]
+    },
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +3",
+     "level": 6,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
     }
    ],
    "imageRegistered": true
@@ -6031,7 +6197,17 @@
    "stages": [
     "こもれび草原"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 6",
+     "level": 4,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -6555,6 +6731,17 @@
      "variant": "通常",
      "slot": "体",
      "stat": "守り +5",
+     "level": 25,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    },
+    {
+     "variant": "＋",
+     "slot": "体",
+     "stat": "守り +6",
      "level": 25,
      "element": null,
      "effects": [
@@ -8445,6 +8632,586 @@
    ],
    "variants": [],
    "imageRegistered": true
+  },
+  {
+   "name": "ホリホックパニエ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +13",
+     "level": 160,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "チャームナイフ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 65",
+     "level": 160,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "コサージュバッグ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 65",
+     "level": 160,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": [
+      "妖精族"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "フラワリストバンド赤",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 65",
+     "level": 160,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "黒レザーレース帽",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +13",
+     "level": 160,
+     "element": "火",
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ベールフレーム２",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +13",
+     "level": 160,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "赤リボン",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +13",
+     "level": 160,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": [
+      "花の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ピンクバック",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 69",
+     "level": 170,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "リップズボン",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +13",
+     "level": 170,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ハンドいちょう",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +4",
+     "level": 33,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "甘栗",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +4",
+     "level": 33,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "おいもスティックα",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 13",
+     "level": 33,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "おいもスティックβ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +4",
+     "level": 33,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "死から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ドングリーズ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 13",
+     "level": 33,
+     "element": "火",
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "もみじフレーム",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +4",
+     "level": 33,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "秋の味覚盛り",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "武器（剣）",
+     "stat": "強さ 15",
+     "level": 33,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ハンドもみじ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "★",
+     "slot": "武器（斧）",
+     "stat": "強さ 16",
+     "level": 33,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "112gまつたけ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 13",
+     "level": 33,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "干し柿",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 13",
+     "level": 33,
+     "element": "土",
+     "effects": [
+      "見た目用",
+      "運 +1"
+     ],
+     "observedRaces": [
+      "獣人"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "秋ご膳",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "武器（杖）",
+     "stat": "強さ 15",
+     "level": 33,
+     "element": "火",
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "しかＴ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +9",
+     "level": 33,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "獣から守る",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "もみじスーツ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "体",
+     "stat": "守り +10",
+     "level": 33,
+     "element": "風",
+     "effects": [
+      "見た目用",
+      "もみじの一式",
+      "精から守る",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "秋ジャンパー茶",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +9",
+     "level": 33,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "鳥から守る",
+      "運 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "モー付け",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +3",
+     "level": 25,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ベアハンドα",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 19",
+     "level": 45,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "めだこスカート",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +9",
+     "level": 110,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "きのこだらけ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "足",
+     "stat": "守り +6",
+     "level": 64,
+     "element": "土",
+     "effects": [
+      "見た目用",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ポーネススカート",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +9",
+     "level": 110,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "鳥から守る",
+      "運 +2"
+     ],
+     "observedRaces": [
+      "南の島の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "左小鷺山",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "★",
+     "slot": "盾",
+     "stat": "守り +10",
+     "level": 94,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "桃花烏帽子",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +13",
+     "level": 45,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "牧人のトネリコ長弓",
+   "stages": [],
+   "variants": [],
+   "imageRegistered": false
   }
  ],
  "pendingImageFiles": {}
