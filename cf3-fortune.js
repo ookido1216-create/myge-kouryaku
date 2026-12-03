@@ -108,6 +108,7 @@
       share.href = shareLink(pet);
       share.target = '_blank';
       share.rel = 'noopener noreferrer';
+      share.addEventListener('click', () => window.CF3Analytics?.event('fortune_share_x', {pet_name: pet.name}));
       result.append(petLink, share, node('p', '明日も占いに来てくださいね。', 'fortune-note'));
       status.textContent = '';
     }
@@ -145,6 +146,7 @@
         }
         const tip = Math.floor(Math.random() * dailyTips.length);
         saveResult({date: drawDay, id: pet.id, tip});
+        window.CF3Analytics?.event('fortune_draw', {pet_name: pet.name});
         capsule.classList.remove('fortune-spinning');
         showResult(pet, tip);
         return;

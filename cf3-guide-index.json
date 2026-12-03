@@ -1,7 +1,9 @@
 {
  "schemaVersion": 1,
  "sourceBlobs": {
-  "cf3.html": "80dccf55e9930b1db6ffac24f719885f7b93e57e",
+  "cf3-analytics.js": "95c3a307ec8e2da46eccfbb960556a9b67afe5c9",
+  "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
+  "cf3.html": "989f21d568330c58252c1573d8b312061f42f48b",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
