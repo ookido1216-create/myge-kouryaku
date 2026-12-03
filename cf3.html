@@ -601,7 +601,7 @@ for(const monster of [{"id":"pier-m-0","name":"マカダミアンゲロッグ","
  const image=window.CF3PierImages?.[monster.name];
  d.monsters.push(image?{...monster,image}:monster);
 }
-d.stages.push({"id":"stage-sunken-pier","name":"沈んだ桟橋","monsters":["pier-m-0","pier-m-1","pier-m-2","pier-m-3","pier-m-4"],"items":[],"materials":["material-confirmed-川魚","r12","material-confirmed-葦","r14","r8"],"pending":true});
+d.stages.push({"id":"stage-sunken-pier","name":"沈んだ桟橋","unlockLevel":107,"monsters":["pier-m-0","pier-m-1","pier-m-2","pier-m-3","pier-m-4"],"items":[],"materials":["material-confirmed-川魚","r12","material-confirmed-葦","r14","r8"],"pending":true});
 const stageRunObservations={
  "沈んだ桟橋":[{"source":"IMG_6342.png","runs":1,"experience":78138},{"source":"IMG_6343.png","runs":1,"experience":86995},{"source":"IMG_6344.png","runs":1,"experience":78277}],
  "ミツバチの巣箱":[{"source":"IMG_6244.png","runs":10,"experience":86988}],
