@@ -86,7 +86,6 @@ main nav .home-nav{background:#25385f;color:#fff;border-color:#25385f;font-weigh
 .material-average-table .pill span{min-width:0;overflow-wrap:anywhere}
 .material-average-table .item-thumb{width:30px;height:30px}
 .material-average-table .material-average-value strong{color:#25385f;font-size:17px}
-.material-average-table .material-average-sample{display:block;font-size:12px;color:var(--muted);line-height:1.5}
 .material-average-note,.material-average-pending{color:var(--muted);font-size:13px}
 .material-rank-name{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .material-rank-number{font-size:13px;color:#25385f;flex:none}
@@ -1039,7 +1038,7 @@ function formatMaterialAverage(stats){
 function materialAverageCell(stats){
  const cell=el('td','','material-average-value');
  if(!stats){cell.append(el('span','未計測','material-average-pending'));return cell}
- cell.append(el('strong',formatMaterialAverage(stats)),el('small',stats.runs.toLocaleString('ja-JP')+'周の実測','material-average-sample'));
+ cell.append(el('strong',formatMaterialAverage(stats)));
  return cell;
 }
 function makeMaterialAverageTable(firstLabel){
