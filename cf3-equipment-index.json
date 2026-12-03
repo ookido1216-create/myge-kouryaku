@@ -4,7 +4,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "3e63b8637647eed9bba424305a143714a4f3c497",
+  "cf3.html": "41aefb267da4e782234bab189b297b6268c37274",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -61,7 +61,8 @@
   "cf3-inventory-dec26-images.js": "803849d2bbff7cdb8799e89bb244b016c2748b93",
   "cf3-waterwheel-village-images.js": "7a23fed9d7f812924389d5dd53f14dc01cb92d9f",
   "cf3-inventory-dec27-images.js": "a9b1b696d1eeb29dc17762a75bdcfce1e4b000d4",
-  "cf3-inventory-dec28-images.js": "59b6eae0b495a421035857f079856517dcb58d1e"
+  "cf3-inventory-dec28-images.js": "59b6eae0b495a421035857f079856517dcb58d1e",
+  "cf3-inventory-dec29-images.js": "c4d10d4337b9020f3a47e4102303cd534fa116c6"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -560,7 +561,8 @@
    "name": "お弁当",
    "stages": [],
    "variants": [],
-   "imageRegistered": null
+   "imageRegistered": false,
+   "recipeIcon": "🧪"
   },
   {
    "name": "カインの足鎧",
@@ -9484,6 +9486,82 @@
    ],
    "imageRegistered": true,
    "variants": []
+  },
+  {
+   "name": "バラのボンネット",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +3",
+     "level": null,
+     "element": null,
+     "effects": [
+      "売れない"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": false,
+   "acquisition": "ログインボーナス",
+   "recipeIcon": "⛑️"
+  },
+  {
+   "name": "紅竜の牙のつるぎ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 11",
+     "level": null,
+     "element": null,
+     "effects": [
+      "売れない"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": false,
+   "acquisition": "ログインボーナス",
+   "recipeIcon": "⚔️"
+  },
+  {
+   "name": "流れ星のブーツ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +5",
+     "level": null,
+     "element": null,
+     "effects": [
+      "売れない"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": false,
+   "acquisition": "ログインボーナス",
+   "recipeIcon": "👖"
+  },
+  {
+   "name": "かえるハット",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +6",
+     "level": 13,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
   }
  ],
  "pendingImageFiles": {}

@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "3e63b8637647eed9bba424305a143714a4f3c497",
+  "cf3.html": "41aefb267da4e782234bab189b297b6268c37274",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -62,7 +62,8 @@
   "cf3-inventory-dec26-images.js": "803849d2bbff7cdb8799e89bb244b016c2748b93",
   "cf3-waterwheel-village-images.js": "7a23fed9d7f812924389d5dd53f14dc01cb92d9f",
   "cf3-inventory-dec27-images.js": "a9b1b696d1eeb29dc17762a75bdcfce1e4b000d4",
-  "cf3-inventory-dec28-images.js": "59b6eae0b495a421035857f079856517dcb58d1e"
+  "cf3-inventory-dec28-images.js": "59b6eae0b495a421035857f079856517dcb58d1e",
+  "cf3-inventory-dec29-images.js": "c4d10d4337b9020f3a47e4102303cd534fa116c6"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -6889,7 +6890,9 @@
        1
       ]
      ]
-    }
+    },
+    "recipeIcon": "🧪",
+    "image": false
    },
    {
     "id": "observed-recipe-10",
@@ -12905,6 +12908,78 @@
     "id": "observed-equipment-花輪フレーム黄",
     "name": "花輪フレーム黄",
     "detail": "性能・装備部位は未確認。",
+    "image": true
+   },
+   {
+    "id": "observed-equipment-バラのボンネット",
+    "name": "バラのボンネット",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +3",
+      "level": null,
+      "element": null,
+      "effects": [
+       "売れない"
+      ]
+     }
+    ],
+    "acquisition": "ログインボーナス",
+    "recipeIcon": "⛑️",
+    "image": false
+   },
+   {
+    "id": "observed-equipment-紅竜の牙のつるぎ",
+    "name": "紅竜の牙のつるぎ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 11",
+      "level": null,
+      "element": null,
+      "effects": [
+       "売れない"
+      ]
+     }
+    ],
+    "acquisition": "ログインボーナス",
+    "recipeIcon": "⚔️",
+    "image": false
+   },
+   {
+    "id": "observed-equipment-流れ星のブーツ",
+    "name": "流れ星のブーツ",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "足",
+      "stat": "守り +5",
+      "level": null,
+      "element": null,
+      "effects": [
+       "売れない"
+      ]
+     }
+    ],
+    "acquisition": "ログインボーナス",
+    "recipeIcon": "👖",
+    "image": false
+   },
+   {
+    "id": "observed-equipment-かえるハット",
+    "name": "かえるハット",
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "頭",
+      "stat": "守り +6",
+      "level": 13,
+      "element": null,
+      "effects": []
+     }
+    ],
     "image": true
    }
   ],
