@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "90af6c3829683ff6258716a545a6721ce5ee8639",
+  "cf3.html": "0ecdfd5242d6320f16552c870c2b2f1d9f192aeb",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -328,7 +328,31 @@
      "r12",
      "material-confirmed-人形の心石"
     ],
-    "experiencePerRun": 119.8
+    "experiencePerRun": 120.9,
+    "previousExperiencePerRun": 119.8,
+    "experienceObservations": [
+     {
+      "source": "IMG_6440.png",
+      "runs": 10,
+      "experience": 1209
+     }
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6440.png",
+      "runs": 10,
+      "materialCounts": {
+       "r5": 24,
+       "r6": 2,
+       "r14": 4,
+       "r3": 10,
+       "r16": 16,
+       "r12": 2
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 6
    },
    {
     "id": "s6",
@@ -354,7 +378,7 @@
      "i70",
      "i71"
     ],
-    "experiencePerRun": 226.9,
+    "experiencePerRun": 228,
     "materials": [
      "r17",
      "r5",
@@ -363,7 +387,30 @@
      "r13",
      "material-confirmed-ほら穴の水晶"
     ],
-    "randomUnlockFromStage": "s5"
+    "randomUnlockFromStage": "s5",
+    "previousExperiencePerRun": 226.9,
+    "experienceObservations": [
+     {
+      "source": "IMG_6441.png",
+      "runs": 10,
+      "experience": 2280
+     }
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6441.png",
+      "runs": 10,
+      "materialCounts": {
+       "r13": 11,
+       "r5": 19,
+       "r17": 31,
+       "r16": 9,
+       "r15": 8
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 8
    },
    {
     "id": "s7",
@@ -1042,10 +1089,11 @@
      "r15",
      "r17",
      "material-confirmed-はちみつ",
-     "material-confirmed-蜜ろう"
+     "material-confirmed-蜜ろう",
+     "material-confirmed-琥珀"
     ],
     "pending": true,
-    "experiencePerRun": 8864.7,
+    "experiencePerRun": 8827.05,
     "experienceObservations": [
      {
       "source": "IMG_6244.png",
@@ -1061,6 +1109,11 @@
       "source": "IMG_6365.png",
       "runs": 10,
       "experience": 92625
+     },
+     {
+      "source": "IMG_6439.webp",
+      "runs": 10,
+      "experience": 87141
      }
     ],
     "materialObservations": [
@@ -1093,8 +1146,26 @@
        "r11": 5
       },
       "materialsComplete": true
+     },
+     {
+      "source": "IMG_6439.webp",
+      "runs": 10,
+      "materialCounts": {
+       "material-confirmed-はちみつ": 27,
+       "r8": 14,
+       "material-confirmed-蜜ろう": 11,
+       "r17": 6,
+       "r11": 6,
+       "r15": 1,
+       "r14": 4,
+       "r12": 2,
+       "material-confirmed-琥珀": 1,
+       "r6": 2
+      },
+      "materialsComplete": true
      }
-    ]
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "stage-confirmed-8",
@@ -2178,7 +2249,9 @@
      "waterwheel-village-m-5",
      "waterwheel-village-m-6"
     ],
-    "items": [],
+    "items": [
+     "observed-equipment-ヒイラギダガー"
+    ],
     "materials": [
      "material-confirmed-川魚",
      "r8",
