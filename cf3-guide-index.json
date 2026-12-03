@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "2037ef9a841f7274c29fc70b8d5c80c7b39adf04",
+  "cf3.html": "95712113ceb2a921ad85e5a36415172015bf4ef9",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -1398,7 +1398,9 @@
      "r12",
      "material-confirmed-葦",
      "r14",
-     "r8"
+     "r8",
+     "r6",
+     "r17"
     ],
     "pending": true,
     "experienceObservations": [
@@ -1416,10 +1418,107 @@
       "source": "IMG_6344.png",
       "runs": 1,
       "experience": 78277
+     },
+     {
+      "source": "IMG_6370.png",
+      "runs": 1,
+      "experience": 60075
+     },
+     {
+      "source": "IMG_6371.png",
+      "runs": 1,
+      "experience": 78349
+     },
+     {
+      "source": "IMG_6372.png",
+      "runs": 1,
+      "experience": 73537
+     },
+     {
+      "source": "IMG_6373.png",
+      "runs": 1,
+      "experience": 93162
+     },
+     {
+      "source": "IMG_6374.png",
+      "runs": 1,
+      "experience": 79066
+     },
+     {
+      "source": "IMG_6375.png",
+      "runs": 1,
+      "experience": 69805
      }
     ],
-    "experiencePerRun": 81136.67,
-    "unlockLevel": 107
+    "experiencePerRun": 77489.33,
+    "unlockLevel": 107,
+    "materialObservations": [
+     {
+      "source": "IMG_6370.png",
+      "runs": 1,
+      "materialCounts": {
+       "r6": 1,
+       "material-confirmed-葦": 1,
+       "r8": 3,
+       "material-confirmed-川魚": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6371.png",
+      "runs": 1,
+      "materialCounts": {
+       "material-confirmed-葦": 2,
+       "r8": 1,
+       "material-confirmed-川魚": 2,
+       "r14": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6372.png",
+      "runs": 1,
+      "materialCounts": {
+       "r6": 1,
+       "material-confirmed-川魚": 1,
+       "material-confirmed-葦": 2,
+       "r8": 1,
+       "r14": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6373.png",
+      "runs": 1,
+      "materialCounts": {
+       "r8": 2,
+       "material-confirmed-川魚": 2,
+       "material-confirmed-葦": 1,
+       "r14": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6374.png",
+      "runs": 1,
+      "materialCounts": {
+       "r8": 2,
+       "r17": 2,
+       "material-confirmed-葦": 2
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6375.png",
+      "runs": 1,
+      "materialCounts": {
+       "material-confirmed-葦": 2,
+       "r17": 1,
+       "r8": 2
+      },
+      "materialsComplete": true
+     }
+    ]
    }
   ],
   "monsters": [
@@ -12197,7 +12296,8 @@
         "count": 720
        }
       ],
-      "effect": "街にいる間の体力回復がさらに早くなります。"
+      "effect": "街にいる間の体力回復がさらに早くなります。",
+      "buildSeconds": 7380
      }
     ]
    },

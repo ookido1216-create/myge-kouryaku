@@ -632,7 +632,7 @@ const stageRunObservations={
  "そよ風の花野":[{"source":"chat:2026-11-30T07:00:18Z","runs":10,"materialCounts":{"r8":10,"r3":16,"r2":9,"r1":13,"r9":4,"r10":2},"materialsComplete":false,"sourceNote":"過去チャットの読み取り記録（元画像未再確認）"}],
  "ぷにぷに花畑":[{"source":"chat:2026-11-30T07:03:52Z","runs":10,"materialCounts":{"r2":14,"r9":12,"r11":12,"r8":12,"r1":5,"r10":2},"materialsComplete":false,"sourceNote":"過去チャットの読み取り記録（元画像未再確認）"}],
  "こもれび草原":[{"source":"chat:2026-11-30T07:08:04Z","runs":10,"materialCounts":{"r9":9,"r11":4,"r1":3,"r6":18,"r4":12,"r2":12,"r12":2},"materialsComplete":false,"sourceNote":"過去チャットの読み取り記録（元画像未再確認）"}],
- "沈んだ桟橋":[{"source":"IMG_6342.png","runs":1,"experience":78138},{"source":"IMG_6343.png","runs":1,"experience":86995},{"source":"IMG_6344.png","runs":1,"experience":78277}],
+ "沈んだ桟橋":[{"source":"IMG_6342.png","runs":1,"experience":78138},{"source":"IMG_6343.png","runs":1,"experience":86995},{"source":"IMG_6344.png","runs":1,"experience":78277},{"source":"IMG_6370.png","runs":1,"experience":60075,"materialCounts":{"r6":1,"material-confirmed-葦":1,"r8":3,"material-confirmed-川魚":1},"materialsComplete":true},{"source":"IMG_6371.png","runs":1,"experience":78349,"materialCounts":{"material-confirmed-葦":2,"r8":1,"material-confirmed-川魚":2,"r14":1},"materialsComplete":true},{"source":"IMG_6372.png","runs":1,"experience":73537,"materialCounts":{"r6":1,"material-confirmed-川魚":1,"material-confirmed-葦":2,"r8":1,"r14":1},"materialsComplete":true},{"source":"IMG_6373.png","runs":1,"experience":93162,"materialCounts":{"r8":2,"material-confirmed-川魚":2,"material-confirmed-葦":1,"r14":1},"materialsComplete":true},{"source":"IMG_6374.png","runs":1,"experience":79066,"materialCounts":{"r8":2,"r17":2,"material-confirmed-葦":2},"materialsComplete":true},{"source":"IMG_6375.png","runs":1,"experience":69805,"materialCounts":{"material-confirmed-葦":2,"r17":1,"r8":2},"materialsComplete":true}],
  "ミツバチの巣箱":[{"source":"IMG_6244.png","runs":10,"experience":86988},{"source":"IMG_6364.png","runs":10,"experience":86328,"materialCounts":{"material-confirmed-はちみつ":21,"r17":4,"r8":18,"material-confirmed-蜜ろう":11,"r15":3,"r11":2,"r12":2,"r14":6,"r6":1},"materialsComplete":true},{"source":"IMG_6365.png","runs":10,"experience":92625,"materialCounts":{"r8":22,"material-confirmed-はちみつ":18,"material-confirmed-蜜ろう":7,"r15":4,"r14":10,"r17":4,"r11":5},"materialsComplete":true}],
  "クマの昼寝場":[{"source":"IMG_6233.png","runs":5,"experience":91219},{"source":"IMG_6361.png","runs":5,"experience":95883,"materialCounts":{"r12":4,"r6":10,"r15":3,"material-confirmed-はちみつ":7,"material-confirmed-蜜ろう":5,"r9":4,"r11":3},"materialsComplete":true}],
  "麦畑の小道":[{"source":"IMG_6220.png","runs":10,"experience":12256}],
@@ -791,7 +791,7 @@ for(const [name,materials] of Object.entries({
  ]
 })){
  const facility=d.facility.find(f=>f.name===name);
- facility.upgrades=[{level:1,materials,effect:"街にいる間の体力回復がさらに早くなります。"}];
+ facility.upgrades=[{level:1,materials,effect:"街にいる間の体力回復がさらに早くなります。",...(name==="養蜂の巣箱"?{buildSeconds:7380}:{})}];
  if(!facility.image&&window.CF3PierImages?.[name])facility.image=window.CF3PierImages[name];
 }
 // 2026-12-03: 装備の確認済み性能（所持品・市場の画像）。同名の個体は重複登録せず既存情報を保持する。
@@ -1995,7 +1995,14 @@ function renderContent(rawKey=readPageKey(),target=root){const root=target;root.
 for(const upgrade of x.upgrades||[]){
  b.append(el('h2','強化情報（'+upgrade.level+'段目）'));
  const upgradeTable=el('table','','facility-table');
- for(const [label,value] of [['必要素材',upgrade.materials],['強化効果',upgrade.effect]]){
+ const upgradeRows=[['必要素材',upgrade.materials],['強化効果',upgrade.effect]];
+ if(Number.isFinite(upgrade.buildSeconds)){
+  const seconds=upgrade.buildSeconds;
+  const hours=Math.floor(seconds/3600),minutes=Math.floor(seconds%3600/60),rest=seconds%60;
+  const duration=(hours?hours+'時間':'')+(minutes?minutes+'分':'')+(rest?rest+'秒':'')||'0秒';
+  upgradeRows.push(['所要時間',duration]);
+ }
+ for(const [label,value] of upgradeRows){
   const row=el('tr'),heading=el('th',label),cell=el('td');
   heading.scope='row';
   if(Array.isArray(value)){
