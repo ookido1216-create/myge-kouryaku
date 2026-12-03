@@ -377,7 +377,9 @@ window.CF3.pets = [
     "limitLevel": 75,
     "gachaExclusive": true,
     "battle": "杖",
-    "skill": "なし"
+    "skill": "なし",
+    "evolution": false,
+    "fusion": false
   },
   {
     "id": "p40",
