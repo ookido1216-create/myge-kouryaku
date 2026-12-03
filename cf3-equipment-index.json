@@ -4,7 +4,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "6ec78657c4967e6525cdad6966e82bcfbe3e5982",
+  "cf3.html": "3e63b8637647eed9bba424305a143714a4f3c497",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -60,7 +60,8 @@
   "cf3-inventory-dec25-images.js": "5c2728e4c19fda31e3051f9765a545b0122c8e4f",
   "cf3-inventory-dec26-images.js": "803849d2bbff7cdb8799e89bb244b016c2748b93",
   "cf3-waterwheel-village-images.js": "7a23fed9d7f812924389d5dd53f14dc01cb92d9f",
-  "cf3-inventory-dec27-images.js": "a9b1b696d1eeb29dc17762a75bdcfce1e4b000d4"
+  "cf3-inventory-dec27-images.js": "a9b1b696d1eeb29dc17762a75bdcfce1e4b000d4",
+  "cf3-inventory-dec28-images.js": "59b6eae0b495a421035857f079856517dcb58d1e"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -9475,6 +9476,14 @@
    "variants": [],
    "imageRegistered": true,
    "appearanceOnly": true
+  },
+  {
+   "name": "花輪フレーム黄",
+   "stages": [
+    "クマの昼寝場"
+   ],
+   "imageRegistered": true,
+   "variants": []
   }
  ],
  "pendingImageFiles": {}

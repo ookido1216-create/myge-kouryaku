@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "6ec78657c4967e6525cdad6966e82bcfbe3e5982",
+  "cf3.html": "3e63b8637647eed9bba424305a143714a4f3c497",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -61,7 +61,8 @@
   "cf3-inventory-dec25-images.js": "5c2728e4c19fda31e3051f9765a545b0122c8e4f",
   "cf3-inventory-dec26-images.js": "803849d2bbff7cdb8799e89bb244b016c2748b93",
   "cf3-waterwheel-village-images.js": "7a23fed9d7f812924389d5dd53f14dc01cb92d9f",
-  "cf3-inventory-dec27-images.js": "a9b1b696d1eeb29dc17762a75bdcfce1e4b000d4"
+  "cf3-inventory-dec27-images.js": "a9b1b696d1eeb29dc17762a75bdcfce1e4b000d4",
+  "cf3-inventory-dec28-images.js": "59b6eae0b495a421035857f079856517dcb58d1e"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -491,14 +492,37 @@
      "i114",
      "i115"
     ],
-    "experiencePerRun": 287.8,
+    "experiencePerRun": 276.8,
     "materials": [
      "r19",
      "r13",
      "r11",
      "r9",
      "r2"
-    ]
+    ],
+    "experienceObservations": [
+     {
+      "source": "IMG_6420.png",
+      "runs": 10,
+      "experience": 2768
+     }
+    ],
+    "previousExperiencePerRun": 287.8,
+    "materialObservations": [
+     {
+      "source": "IMG_6420.png",
+      "runs": 10,
+      "materialCounts": {
+       "r19": 45,
+       "r11": 5,
+       "r2": 6,
+       "r13": 4,
+       "r9": 6
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 6
    },
    {
     "id": "s10",
@@ -690,7 +714,7 @@
      "i204",
      "i205"
     ],
-    "experiencePerRun": 1951.5,
+    "experiencePerRun": 1942.3333333333333,
     "materials": [
      "r12",
      "r17",
@@ -700,7 +724,32 @@
      "r22",
      "r8",
      "material-confirmed-金の麦穂"
-    ]
+    ],
+    "experienceObservations": [
+     {
+      "source": "IMG_6417.png",
+      "runs": 3,
+      "experience": 5827
+     }
+    ],
+    "previousExperiencePerRun": 1951.5,
+    "materialObservations": [
+     {
+      "source": "IMG_6417.png",
+      "runs": 3,
+      "materialCounts": {
+       "r17": 2,
+       "r6": 4,
+       "r20": 4,
+       "r8": 3,
+       "r12": 5,
+       "r22": 1,
+       "r21": 2
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "s14",
@@ -1138,7 +1187,8 @@
      "honey-e-3-4",
      "honey-e-3-5",
      "observed-equipment-旅行者のカバン",
-     "observed-equipment-ダンディローブ"
+     "observed-equipment-ダンディローブ",
+     "observed-equipment-花輪フレーム黄"
     ],
     "materials": [
      "r6",
@@ -1150,7 +1200,7 @@
      "material-confirmed-蜜ろう"
     ],
     "pending": true,
-    "experiencePerRun": 18710.2,
+    "experiencePerRun": 19108.24,
     "previousExperiencePerRun": 18993,
     "experienceObservations": [
      {
@@ -1162,6 +1212,21 @@
       "source": "IMG_6361.png",
       "runs": 5,
       "experience": 95883
+     },
+     {
+      "source": "IMG_6421.png",
+      "runs": 5,
+      "experience": 98493
+     },
+     {
+      "source": "IMG_6422.png",
+      "runs": 5,
+      "experience": 98034
+     },
+     {
+      "source": "IMG_6423.png",
+      "runs": 5,
+      "experience": 94077
      }
     ],
     "materialObservations": [
@@ -1178,8 +1243,49 @@
        "r11": 3
       },
       "materialsComplete": true
+     },
+     {
+      "source": "IMG_6421.png",
+      "runs": 5,
+      "materialCounts": {
+       "material-confirmed-はちみつ": 8,
+       "material-confirmed-蜜ろう": 7,
+       "r12": 3,
+       "r6": 8,
+       "r9": 2,
+       "r15": 2,
+       "r11": 4
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6422.png",
+      "runs": 5,
+      "materialCounts": {
+       "r6": 9,
+       "material-confirmed-はちみつ": 9,
+       "material-confirmed-蜜ろう": 9,
+       "r9": 3,
+       "r15": 2,
+       "r12": 2
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6423.png",
+      "runs": 5,
+      "materialCounts": {
+       "r6": 9,
+       "material-confirmed-はちみつ": 7,
+       "r11": 10,
+       "material-confirmed-蜜ろう": 3,
+       "r9": 4,
+       "r12": 2
+      },
+      "materialsComplete": true
      }
-    ]
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "stage-confirmed-12",
@@ -12794,6 +12900,12 @@
     "appearanceOnly": true,
     "detail": "見た目用。性能・装備部位は未確認。",
     "image": true
+   },
+   {
+    "id": "observed-equipment-花輪フレーム黄",
+    "name": "花輪フレーム黄",
+    "detail": "性能・装備部位は未確認。",
+    "image": true
    }
   ],
   "facility": [
@@ -14531,6 +14643,30 @@
     "fusion": true,
     "image": true,
     "petImage": true
+   },
+   {
+    "id": "pet-stage-bamboo-m-3-0",
+    "name": "ジョージョコアラ",
+    "level": 1,
+    "strength": 164,
+    "limitLevel": 84,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": false,
+    "image": true
+   },
+   {
+    "id": "pet-stage-m69",
+    "name": "こぼれミルク",
+    "level": 1,
+    "strength": 30,
+    "limitLevel": 33,
+    "battle": "杖",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": true,
+    "image": true
    }
   ],
   "petFusionRecipes": [
