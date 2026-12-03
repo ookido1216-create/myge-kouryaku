@@ -1,6 +1,6 @@
 // Set the GA4 web stream's measurement ID here to start collection.
 (() => {
-  const measurementId = '';
+  const measurementId = 'G-2CL5S0M9MY';
   if (!/^G-[A-Z0-9]+$/.test(measurementId)) return;
 
   const pageLocation = location.origin + location.pathname;
