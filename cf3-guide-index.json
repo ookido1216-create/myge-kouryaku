@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "6561059356052033c4a3fae0da6554e645dbb51f",
+  "cf3.html": "253d0b4389d869eb25828f7e1186a29522152dc7",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -1247,10 +1247,56 @@
     "materials": [
      "r6",
      "r8",
-     "r18"
+     "r18",
+     "r11",
+     "material-confirmed-笹の葉",
+     "r12",
+     "material-confirmed-竹"
     ],
     "pending": true,
-    "experiencePerRun": 44527
+    "experiencePerRun": 42132.833333333336,
+    "experienceObservations": [
+     {
+      "source": "IMG_6394.webp",
+      "runs": 3,
+      "experience": 127275
+     },
+     {
+      "source": "IMG_6395.png",
+      "runs": 3,
+      "experience": 125522
+     }
+    ],
+    "previousExperiencePerRun": 44527,
+    "materialObservations": [
+     {
+      "source": "IMG_6394.webp",
+      "runs": 3,
+      "materialCounts": {
+       "r11": 4,
+       "material-confirmed-笹の葉": 3,
+       "r8": 4,
+       "r18": 1,
+       "r12": 2,
+       "r6": 4,
+       "material-confirmed-竹": 3
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6395.png",
+      "runs": 3,
+      "materialCounts": {
+       "r8": 7,
+       "material-confirmed-竹": 5,
+       "material-confirmed-笹の葉": 4,
+       "r12": 1,
+       "r6": 2,
+       "r18": 1
+      },
+      "materialsComplete": true
+     }
+    ]
    },
    {
     "id": "stage-confirmed-16",
