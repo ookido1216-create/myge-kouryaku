@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "253d0b4389d869eb25828f7e1186a29522152dc7",
+  "cf3.html": "16c9c37bf5ad769ebfddfb8101bdab5340270b76",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -26,7 +26,7 @@
   "cf3-inlet-images.js": "4401b9e6d2b287ec38425f6263884a31c02b6e35",
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
   "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
-  "cf3-pets.js": "cd9b739a2e58d609139906d3fc8bcc560f6b9f6b",
+  "cf3-pets.js": "1387766889c55260be87ff110fd6022402ff96dd",
   "cf3-observed-equipment.js": "b03afc23c51956c28f87d8c8863ec6c743b3e0ad",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
@@ -1313,10 +1313,35 @@
      "r12",
      "material-confirmed-笹の葉",
      "material-confirmed-竹",
-     "r6"
+     "r6",
+     "r8",
+     "r18"
     ],
     "pending": true,
-    "experiencePerRun": 33803
+    "experiencePerRun": 36063.333333333336,
+    "experienceObservations": [
+     {
+      "source": "IMG_6396.png",
+      "runs": 3,
+      "experience": 108190
+     }
+    ],
+    "previousExperiencePerRun": 33803,
+    "materialObservations": [
+     {
+      "source": "IMG_6396.png",
+      "runs": 3,
+      "materialCounts": {
+       "material-confirmed-竹": 5,
+       "r8": 4,
+       "material-confirmed-笹の葉": 1,
+       "r6": 2,
+       "r18": 3,
+       "r12": 2
+      },
+      "materialsComplete": true
+     }
+    ]
    },
    {
     "id": "stage-confirmed-17",
@@ -13933,14 +13958,26 @@
    {
     "id": "pet-stage-bamboo-m-2-3",
     "name": "竹槍すいかくん",
-    "level": 2,
-    "strength": 59,
+    "level": 1,
+    "strength": 58,
     "limitLevel": 80,
     "battle": "杖",
     "skill": "なし",
     "evolution": false,
     "fusion": true,
-    "image": true
+    "image": true,
+    "statObservations": [
+     {
+      "level": 2,
+      "strength": 59,
+      "source": "既存確認記録（2026-12-02）"
+     },
+     {
+      "level": 1,
+      "strength": 58,
+      "source": "IMG_6397.png"
+     }
+    ]
    },
    {
     "id": "pet-stage-confirmed-extra-m-0-0",

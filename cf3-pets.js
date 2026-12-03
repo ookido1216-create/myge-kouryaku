@@ -604,7 +604,7 @@ for(const [name,strength,limitLevel] of [["うさぶ親子",129,75],["みどり�
 {const p=window.CF3.pets.find(x=>x.name==='小結くま');if(p)Object.assign(p,{level:1,strength:125,limitLevel:64,battle:'剣',skill:'なし',evolution:true,fusion:false});}
 for(const data of [
  {id:'pet-stage-bamboo-m-2-0',name:'爆竹ぶどう',level:1,strength:60,limitLevel:79,battle:'杖',skill:'なし',evolution:false,fusion:true},
- {id:'pet-stage-bamboo-m-2-3',name:'竹槍すいかくん',level:2,strength:59,limitLevel:80,battle:'杖',skill:'なし',evolution:false,fusion:true},
+ {id:'pet-stage-bamboo-m-2-3',name:'竹槍すいかくん',level:1,strength:58,limitLevel:80,battle:'杖',skill:'なし',evolution:false,fusion:true,statObservations:[{"level":2,"strength":59,"source":"既存確認記録（2026-12-02）"},{"level":1,"strength":58,"source":"IMG_6397.png"}]},
  {id:'pet-stage-confirmed-extra-m-0-0',name:'線香ぶた',level:1,strength:96,limitLevel:37,battle:'剣',skill:'なし',evolution:false,fusion:false},
  {id:'pet-stage-m21',name:'土ぴのこ',level:16,strength:44,limitLevel:10,battle:'斧',skill:'かたい敵にも効く',evolution:true,fusion:true,evolutionFrom:'p22'},
 ]){const p=window.CF3.pets.find(x=>x.name===data.name);if(p)Object.assign(p,data);else window.CF3.pets.push(data);}
