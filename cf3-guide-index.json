@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "989f21d568330c58252c1573d8b312061f42f48b",
+  "cf3.html": "50ca4cea0d7e3dd245bb30479edf450fd5a4fc18",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -26,7 +26,7 @@
   "cf3-inlet-images.js": "4401b9e6d2b287ec38425f6263884a31c02b6e35",
   "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
   "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
-  "cf3-pets.js": "318402547d2697ee494fbfd6d4227d451451b9ae",
+  "cf3-pets.js": "14a57c1b4e30ff0e3930bb61a9e3a55d1cc4fec9",
   "cf3-observed-equipment.js": "a3ce56a051ab4bf7ec5e1fe22bec6c29ef50ff2a",
   "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
   "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
@@ -52,7 +52,8 @@
   "cf3-inventory-dec18-images.js": "fb232f7f251978891f5abb49b4a48c7f6405ef76",
   "cf3-inventory-dec19-images.js": "df3d1a36ea3b7733cbd5322ff90a90a0e99da665",
   "cf3-inventory-dec20-images.js": "de41ae2a05ade92d9fbb55268823fd50cea91f25",
-  "cf3-pet-ranch-images.js": "82c5b73b2d4a0e07db82c4c14bf15f020460331b"
+  "cf3-pet-ranch-images.js": "82c5b73b2d4a0e07db82c4c14bf15f020460331b",
+  "cf3-inventory-dec21-images.js": "16f7acee3e79eda7943ee116eb1a0909a11894a1"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -1247,10 +1248,11 @@
      "r8",
      "r15",
      "r18",
-     "material-confirmed-葦"
+     "material-confirmed-葦",
+     "material-confirmed-古い櫂"
     ],
     "pending": true,
-    "experiencePerRun": 96662.0,
+    "experiencePerRun": 96662,
     "experienceObservations": [
      {
       "source": "IMG_6222.png",
@@ -11266,6 +11268,60 @@
     ],
     "buildSeconds": 300,
     "image": true
+   },
+   {
+    "id": "facility-boat-hut",
+    "name": "舟小屋",
+    "category": "特別な建物",
+    "detail": "拾い物が増えるお守りを作る施設です。街にいる間は体力の回復も早くなります。",
+    "population": 7,
+    "materials": [
+     {
+      "id": "material-confirmed-古い櫂",
+      "name": "古い櫂",
+      "count": 1
+     },
+     {
+      "id": "r4",
+      "name": "丸太",
+      "count": 20
+     },
+     {
+      "id": "material-confirmed-葦",
+      "name": "葦",
+      "count": 20
+     },
+     {
+      "id": "material-confirmed-川魚",
+      "name": "川魚",
+      "count": 10
+     }
+    ],
+    "buildSeconds": 125
+   },
+   {
+    "id": "facility-item-storage",
+    "name": "アイテム倉庫",
+    "category": "マイショップ",
+    "detail": "道具を100個まで預けられます。値段をつけると、街に来た人が購入できます。",
+    "materials": [
+     {
+      "name": "CP",
+      "count": 500
+     }
+    ]
+   },
+   {
+    "id": "facility-pet-storage",
+    "name": "ペット小屋",
+    "category": "マイショップ",
+    "detail": "ペットを100匹まで預けられます。値段をつけると、街に来た人が購入できます。",
+    "materials": [
+     {
+      "name": "CP",
+      "count": 500
+     }
+    ]
    }
   ],
   "materials": [
@@ -11504,6 +11560,12 @@
    {
     "id": "material-confirmed-黄金のもみじ",
     "name": "黄金のもみじ",
+    "image": true
+   },
+   {
+    "id": "material-confirmed-古い櫂",
+    "name": "古い櫂",
+    "detail": "舟小屋の建設に使用する素材です。",
     "image": true
    }
   ],
@@ -11914,10 +11976,14 @@
    {
     "id": "p39",
     "name": "はなようせい",
-    "level": null,
-    "strength": null,
-    "limitLevel": null,
-    "gachaExclusive": true
+    "level": 1,
+    "strength": 72,
+    "limitLevel": 75,
+    "gachaExclusive": true,
+    "battle": "杖",
+    "skill": "なし",
+    "image": true,
+    "petImage": true
    },
    {
     "id": "p40",

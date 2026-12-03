@@ -372,10 +372,12 @@ window.CF3.pets = [
   {
     "id": "p39",
     "name": "はなようせい",
-    "level": null,
-    "strength": null,
-    "limitLevel": null,
-    "gachaExclusive": true
+    "level": 1,
+    "strength": 72,
+    "limitLevel": 75,
+    "gachaExclusive": true,
+    "battle": "杖",
+    "skill": "なし"
   },
   {
     "id": "p40",
