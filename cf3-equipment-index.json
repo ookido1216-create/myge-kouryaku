@@ -4,7 +4,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "cbf47c646a81286f700ed97bcf3afaa845622f17",
+  "cf3.html": "e371d2b97b170293492207f6cdc5a955a7f8c333",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -57,7 +57,8 @@
   "cf3-inventory-dec22-images.js": "33b757ab17a38abc67c74dbf18a43199746c532a",
   "cf3-inventory-dec23-images.js": "3b15f461e772715be59054bc9b36188a84533440",
   "cf3-inventory-dec24-images.js": "fb23e2dc8856e4ae59430749e318015d3574811c",
-  "cf3-inventory-dec25-images.js": "5c2728e4c19fda31e3051f9765a545b0122c8e4f"
+  "cf3-inventory-dec25-images.js": "5c2728e4c19fda31e3051f9765a545b0122c8e4f",
+  "cf3-inventory-dec26-images.js": "803849d2bbff7cdb8799e89bb244b016c2748b93"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -1697,6 +1698,15 @@
      "variant": "通常",
      "slot": "アクセサリー",
      "stat": "体力 +93",
+     "level": 100,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    },
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +47",
      "level": 100,
      "element": null,
      "effects": [],
@@ -3621,7 +3631,19 @@
    "stages": [
     "古い遺跡"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +6",
+     "level": 19,
+     "element": null,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -4357,7 +4379,17 @@
    "stages": [
     "古い遺跡"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "武器（杖）",
+     "stat": "強さ 21",
+     "level": 19,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -5245,7 +5277,19 @@
    "stages": [
     "古い遺跡"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +9",
+     "level": 24,
+     "element": null,
+     "effects": [],
+     "observedRaces": [
+      "かぼちゃ族"
+     ]
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -6599,7 +6643,19 @@
    "stages": [
     "古い遺跡"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "アクセサリー",
+     "stat": "体力 +29",
+     "level": 21,
+     "element": "風",
+     "effects": [
+      "連撃"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -7174,6 +7230,15 @@
      "effects": [
       "鳥から守る"
      ],
+     "observedRaces": []
+    },
+    {
+     "variant": "∞",
+     "slot": null,
+     "stat": "未確認",
+     "level": null,
+     "element": null,
+     "effects": [],
      "observedRaces": []
     }
    ],
@@ -9282,6 +9347,63 @@
      "effects": [
       "見た目用",
       "りすだらけの一式"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "お月見フレーム",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +7",
+     "level": 84,
+     "element": "火",
+     "effects": [
+      "見た目用",
+      "獣から守る",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "手乗りニャン忍",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 35",
+     "level": 84,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "シルフィンフェアリ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 21",
+     "level": 49,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
      ],
      "observedRaces": []
     }
