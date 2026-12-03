@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "e5b21fc69d9a4c298fc44978bf270e9add705837",
+  "cf3.html": "90af6c3829683ff6258716a545a6721ce5ee8639",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -63,7 +63,8 @@
   "cf3-waterwheel-village-images.js": "7a23fed9d7f812924389d5dd53f14dc01cb92d9f",
   "cf3-inventory-dec27-images.js": "a9b1b696d1eeb29dc17762a75bdcfce1e4b000d4",
   "cf3-inventory-dec28-images.js": "59b6eae0b495a421035857f079856517dcb58d1e",
-  "cf3-inventory-dec29-images.js": "c4d10d4337b9020f3a47e4102303cd534fa116c6"
+  "cf3-inventory-dec29-images.js": "c4d10d4337b9020f3a47e4102303cd534fa116c6",
+  "cf3-inventory-dec30-images.js": "51df9b65f4d0bfee8177c7a291bf9da9997f6ac8"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -2183,7 +2184,8 @@
      "r8",
      "r6",
      "r14",
-     "material-confirmed-葦"
+     "material-confirmed-葦",
+     "r17"
     ],
     "pending": true,
     "experienceObservations": [
@@ -2201,9 +2203,29 @@
       "source": "IMG_6407.png",
       "runs": 1,
       "experience": 138075
+     },
+     {
+      "source": "IMG_6431(1).png",
+      "runs": 1,
+      "experience": 109629
+     },
+     {
+      "source": "IMG_6432(1).png",
+      "runs": 1,
+      "experience": 104839
+     },
+     {
+      "source": "IMG_6437(1).png",
+      "runs": 1,
+      "experience": 115700
+     },
+     {
+      "source": "IMG_6438.png",
+      "runs": 1,
+      "experience": 100497
      }
     ],
-    "experiencePerRun": 118704.66666666667,
+    "experiencePerRun": 112397,
     "materialObservations": [
      {
       "source": "IMG_6405.png",
@@ -2232,6 +2254,50 @@
       "materialCounts": {
        "r8": 4,
        "material-confirmed-川魚": 2,
+       "material-confirmed-葦": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6431(1).png",
+      "runs": 1,
+      "materialCounts": {
+       "r8": 2,
+       "r6": 1,
+       "material-confirmed-葦": 4,
+       "r14": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6432(1).png",
+      "runs": 1,
+      "materialCounts": {
+       "r17": 1,
+       "r8": 2,
+       "material-confirmed-葦": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6437(1).png",
+      "runs": 1,
+      "materialCounts": {
+       "material-confirmed-葦": 1,
+       "r14": 2,
+       "r6": 1,
+       "r8": 1,
+       "material-confirmed-川魚": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6438.png",
+      "runs": 1,
+      "materialCounts": {
+       "material-confirmed-川魚": 1,
+       "r6": 1,
+       "r14": 3,
        "material-confirmed-葦": 1
       },
       "materialsComplete": true
@@ -3463,7 +3529,6 @@
    {
     "id": "waterwheel-village-m-1",
     "name": "のぼせ温泉ゲロッグ",
-    "imageNeedsCleanReplacement": true,
     "image": true
    },
    {
@@ -13026,6 +13091,21 @@
      }
     ],
     "image": true
+   },
+   {
+    "id": "observed-equipment-ヒイラギダガー",
+    "name": "ヒイラギダガー",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（剣）",
+      "stat": "強さ 90",
+      "level": 110,
+      "element": null,
+      "effects": []
+     }
+    ],
+    "image": true
    }
   ],
   "facility": [
@@ -14832,6 +14912,42 @@
     "skill": "なし",
     "evolution": false,
     "fusion": true,
+    "image": true
+   },
+   {
+    "id": "pet-stage-waterwheel-village-m-0",
+    "name": "スキーゲロッグ",
+    "level": 1,
+    "strength": 246,
+    "limitLevel": 110,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": false,
+    "image": true
+   },
+   {
+    "id": "pet-stage-waterwheel-village-m-1",
+    "name": "のぼせ温泉ゲロッグ",
+    "level": 1,
+    "strength": 265,
+    "limitLevel": 110,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": false,
+    "image": true
+   },
+   {
+    "id": "pet-stage-waterwheel-village-m-2",
+    "name": "踊りゲロッグ",
+    "level": 1,
+    "strength": 211,
+    "limitLevel": 111,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": true,
+    "fusion": false,
     "image": true
    }
   ],
