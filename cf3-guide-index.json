@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "50ca4cea0d7e3dd245bb30479edf450fd5a4fc18",
+  "cf3.html": "6e6acd656fc60842ba9c41e9113fd246a109917f",
   "cf3-data.js": "8f33c1ee9451f604b1f94616a2b7890b954579e4",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -53,7 +53,8 @@
   "cf3-inventory-dec19-images.js": "df3d1a36ea3b7733cbd5322ff90a90a0e99da665",
   "cf3-inventory-dec20-images.js": "de41ae2a05ade92d9fbb55268823fd50cea91f25",
   "cf3-pet-ranch-images.js": "82c5b73b2d4a0e07db82c4c14bf15f020460331b",
-  "cf3-inventory-dec21-images.js": "16f7acee3e79eda7943ee116eb1a0909a11894a1"
+  "cf3-inventory-dec21-images.js": "16f7acee3e79eda7943ee116eb1a0909a11894a1",
+  "cf3-pier-images.js": "48f4d257ee6a4b98e2b171301c613c9e8141596b"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -1260,6 +1261,44 @@
       "experience": 96662
      }
     ]
+   },
+   {
+    "id": "stage-sunken-pier",
+    "name": "沈んだ桟橋",
+    "monsters": [
+     "pier-m-0",
+     "pier-m-1",
+     "pier-m-2",
+     "pier-m-3",
+     "pier-m-4"
+    ],
+    "items": [],
+    "materials": [
+     "material-confirmed-川魚",
+     "r12",
+     "material-confirmed-葦",
+     "r14",
+     "r8"
+    ],
+    "pending": true,
+    "experienceObservations": [
+     {
+      "source": "IMG_6342.png",
+      "runs": 1,
+      "experience": 78138
+     },
+     {
+      "source": "IMG_6343.png",
+      "runs": 1,
+      "experience": 86995
+     },
+     {
+      "source": "IMG_6344.png",
+      "runs": 1,
+      "experience": 78277
+     }
+    ],
+    "experiencePerRun": 81136.67
    }
   ],
   "monsters": [
@@ -2449,6 +2488,29 @@
     "name": "ダレガエル",
     "image": true,
     "detail": "種族：魚／属性：水。土の武器がよく効きます。水の防具や「魚から守る」防具で受ける痛手が減ります。"
+   },
+   {
+    "id": "pier-m-0",
+    "name": "マカダミアンゲロッグ",
+    "detail": "種族：魚／属性：火。水の武器がよく効きます。火の防具で受ける痛手が少し減り、「魚から守る」防具でも受ける痛手が減ります。",
+    "image": true
+   },
+   {
+    "id": "pier-m-1",
+    "name": "うさぐるみガエル",
+    "image": true
+   },
+   {
+    "id": "pier-m-2",
+    "name": "小ガニ"
+   },
+   {
+    "id": "pier-m-3",
+    "name": "カニコック"
+   },
+   {
+    "id": "pier-m-4",
+    "name": "指揮エビ"
    }
   ],
   "items": [
@@ -5526,7 +5588,8 @@
        3
       ]
      ]
-    }
+    },
+    "image": true
    },
    {
     "id": "observed-recipe-3",
@@ -10823,6 +10886,26 @@
      }
     ],
     "image": true
+   },
+   {
+    "id": "observed-recipe-24",
+    "name": "大漁のお守り",
+    "observedRecipe": {
+     "name": "大漁のお守り",
+     "facility": "舟小屋",
+     "effect": "拾い物が少し増えます（10戦）。",
+     "ingredients": [
+      [
+       "葦",
+       3
+      ],
+      [
+       "川魚",
+       3
+      ]
+     ]
+    },
+    "image": true
    }
   ],
   "facility": [
@@ -11103,7 +11186,7 @@
    {
     "id": "facility-observed-5",
     "name": "養蜂の巣箱",
-    "detail": "ロイヤルゼリーを作成できる。",
+    "detail": "ロイヤルゼリーを作成できる。1段目の強化にははちみつ1,360個と蜜ろう720個が必要です。強化すると、街にいる間の体力回復がさらに早くなります。",
     "conditions": [],
     "image": true
    },
@@ -11273,7 +11356,7 @@
     "id": "facility-boat-hut",
     "name": "舟小屋",
     "category": "特別な建物",
-    "detail": "拾い物が増えるお守りを作る施設です。街にいる間は体力の回復も早くなります。",
+    "detail": "拾い物が増えるお守りを作る施設です。街にいる間は体力の回復も早くなります。1段目の強化には葦1,600個と川魚800個が必要です。強化すると、街にいる間の体力回復がさらに早くなります。",
     "population": 7,
     "materials": [
      {
@@ -11297,7 +11380,8 @@
       "count": 10
      }
     ],
-    "buildSeconds": 125
+    "buildSeconds": 125,
+    "image": true
    },
    {
     "id": "facility-item-storage",
@@ -13284,6 +13368,21 @@
     [
      "紅葉",
      98
+    ]
+   ]
+  },
+  {
+   "name": "大漁のお守り",
+   "facility": "舟小屋",
+   "effect": "拾い物が少し増えます（10戦）。",
+   "ingredients": [
+    [
+     "葦",
+     3
+    ],
+    [
+     "川魚",
+     3
     ]
    ]
   }
