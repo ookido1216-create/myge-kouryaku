@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "5c9c453f8c7293eef11f0f7fc822ba62cef66054",
+  "cf3.html": "6561059356052033c4a3fae0da6554e645dbb51f",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -1296,10 +1296,93 @@
      "material-confirmed-竹",
      "r12",
      "r17",
-     "r11"
+     "r11",
+     "r6",
+     "r8",
+     "r15"
     ],
     "pending": true,
-    "experiencePerRun": 51516
+    "experiencePerRun": 51012.166666666664,
+    "experienceObservations": [
+     {
+      "source": "IMG_6390.webp",
+      "runs": 3,
+      "experience": 152776
+     },
+     {
+      "source": "IMG_6391.png",
+      "runs": 3,
+      "experience": 156546
+     },
+     {
+      "source": "IMG_6392.webp",
+      "runs": 3,
+      "experience": 154138
+     },
+     {
+      "source": "IMG_6393.png",
+      "runs": 3,
+      "experience": 148686
+     }
+    ],
+    "previousExperiencePerRun": 51516,
+    "materialObservations": [
+     {
+      "source": "IMG_6390.webp",
+      "runs": 3,
+      "materialCounts": {
+       "r6": 4,
+       "material-confirmed-竹": 5,
+       "r17": 4,
+       "r11": 4,
+       "r8": 1,
+       "material-confirmed-笹の葉": 3,
+       "r15": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6391.png",
+      "runs": 3,
+      "materialCounts": {
+       "r17": 2,
+       "r6": 2,
+       "r11": 4,
+       "material-confirmed-竹": 4,
+       "r12": 1,
+       "r8": 2,
+       "material-confirmed-笹の葉": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6392.webp",
+      "runs": 3,
+      "materialCounts": {
+       "r11": 4,
+       "r6": 3,
+       "r12": 2,
+       "material-confirmed-笹の葉": 3,
+       "r17": 2,
+       "material-confirmed-竹": 5,
+       "r8": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6393.png",
+      "runs": 3,
+      "materialCounts": {
+       "r6": 7,
+       "material-confirmed-笹の葉": 5,
+       "r17": 3,
+       "material-confirmed-竹": 3,
+       "r8": 1,
+       "r11": 1
+      },
+      "materialsComplete": true
+     }
+    ]
    },
    {
     "id": "stage-confirmed-18",
