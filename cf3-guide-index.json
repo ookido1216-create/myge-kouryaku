@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "4e26ab3649fe6c839057c56894a11539ef198f2c",
+  "cf3.html": "09cc4ffe9a17225bb23082219ca0475b289be64e",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -60,7 +60,8 @@
   "cf3-inventory-dec24-images.js": "fb23e2dc8856e4ae59430749e318015d3574811c",
   "cf3-inventory-dec25-images.js": "5c2728e4c19fda31e3051f9765a545b0122c8e4f",
   "cf3-inventory-dec26-images.js": "803849d2bbff7cdb8799e89bb244b016c2748b93",
-  "cf3-waterwheel-village-images.js": "7a23fed9d7f812924389d5dd53f14dc01cb92d9f"
+  "cf3-waterwheel-village-images.js": "7a23fed9d7f812924389d5dd53f14dc01cb92d9f",
+  "cf3-inventory-dec27-images.js": "a9b1b696d1eeb29dc17762a75bdcfce1e4b000d4"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -403,7 +404,7 @@
      "i103",
      "i238"
     ],
-    "experiencePerRun": 286.1,
+    "experiencePerRun": 294.7,
     "materials": [
      "r18",
      "r8",
@@ -412,7 +413,8 @@
      "r13",
      "r11",
      "r6",
-     "r14"
+     "r14",
+     "r12"
     ],
     "previousExperiencePerRun": 294.1,
     "experienceObservations": [
@@ -420,8 +422,50 @@
       "source": "IMG_6212.png",
       "runs": 10,
       "experience": 2861
+     },
+     {
+      "source": "IMG_6408.webp",
+      "runs": 10,
+      "experience": 2988
+     },
+     {
+      "source": "IMG_6412.webp",
+      "runs": 10,
+      "experience": 2992
      }
-    ]
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6408.webp",
+      "runs": 10,
+      "materialCounts": {
+       "r8": 32,
+       "r18": 8,
+       "r13": 4,
+       "r4": 9,
+       "r2": 10,
+       "r11": 5
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6412.webp",
+      "runs": 10,
+      "materialCounts": {
+       "r8": 29,
+       "r18": 5,
+       "r6": 6,
+       "r2": 12,
+       "r11": 3,
+       "r4": 9,
+       "r12": 1,
+       "r13": 2,
+       "r14": 1
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "s9",
@@ -1161,7 +1205,9 @@
      "bamboo-e-0-9",
      "bamboo-e-0-10",
      "bamboo-e-0-11",
-     "bamboo-e-0-12"
+     "bamboo-e-0-12",
+     "observed-equipment-水海月リング",
+     "observed-equipment-ポヨだるま"
     ],
     "materials": [
      "r6",
@@ -1195,7 +1241,8 @@
       },
       "materialsComplete": true
      }
-    ]
+    ],
+    "itemTotal": 45
    },
    {
     "id": "stage-confirmed-13",
@@ -1583,7 +1630,8 @@
      "inlet-m-6"
     ],
     "items": [
-     "observed-equipment-水のサークレット"
+     "observed-equipment-水のサークレット",
+     "observed-equipment-水のサークレット∞"
     ],
     "materials": [
      "r5",
@@ -1689,7 +1737,8 @@
       },
       "materialsComplete": true
      }
-    ]
+    ],
+    "itemTotal": 29
    },
    {
     "id": "stage-mist-lake",
@@ -1706,13 +1755,13 @@
     ],
     "items": [],
     "materials": [
-     "r8",
-     "r15",
-     "r18",
-     "material-confirmed-葦",
-     "material-confirmed-古い櫂",
      "r14",
-     "material-confirmed-川魚"
+     "r8",
+     "material-confirmed-葦",
+     "r18",
+     "r15",
+     "material-confirmed-川魚",
+     "material-confirmed-古い櫂"
     ],
     "pending": true,
     "experiencePerRun": 91378.57142857143,
@@ -1818,7 +1867,8 @@
       },
       "materialsComplete": true
      }
-    ]
+    ],
+    "itemTotal": 30
    },
    {
     "id": "stage-sunken-pier",
@@ -1958,7 +2008,8 @@
       },
       "materialsComplete": true
      }
-    ]
+    ],
+    "itemTotal": 30
    },
    {
     "id": "stage-waterwheel-village",
@@ -1983,7 +2034,6 @@
      "material-confirmed-葦"
     ],
     "pending": true,
-    "itemTotalUnknown": true,
     "experienceObservations": [
      {
       "source": "IMG_6405.png",
@@ -2034,7 +2084,8 @@
       },
       "materialsComplete": true
      }
-    ]
+    ],
+    "itemTotal": 30
    }
   ],
   "monsters": [
@@ -4576,14 +4627,36 @@
    {
     "id": "i98",
     "name": "蒼水裾避け",
-    "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "★",
+      "slot": "足",
+      "stat": "守り +7",
+      "level": 17,
+      "element": "水",
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "i99",
     "name": "水風船緑β",
-    "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +5",
+      "level": 13,
+      "element": null,
+      "effects": [
+       "魅力 +1"
+      ]
+     }
+    ]
    },
    {
     "id": "i100",
@@ -10605,17 +10678,8 @@
       "effects": [
        "鳥から守る"
       ]
-     },
-     {
-      "variant": "∞",
-      "slot": null,
-      "stat": "未確認",
-      "level": null,
-      "element": null,
-      "effects": []
      }
-    ],
-    "detail": "「水のサークレット∞」の入手を確認。∞付きの性能・必要Lv・効果は未確認。"
+    ]
    },
    {
     "id": "observed-equipment-水渡りの番傘",
@@ -12687,6 +12751,49 @@
      }
     ],
     "appearanceOnly": true
+   },
+   {
+    "id": "observed-equipment-水のサークレット∞",
+    "name": "水のサークレット∞",
+    "namedVariant": true,
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "∞",
+      "slot": "頭",
+      "stat": "守り +23",
+      "level": 99,
+      "element": "水",
+      "effects": [],
+      "observedRaces": [
+       "星の民"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-水海月リング",
+    "name": "水海月リング",
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 62",
+      "level": 75,
+      "element": "火",
+      "effects": [
+       "運 +5"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "observed-equipment-ポヨだるま",
+    "name": "ポヨだるま",
+    "appearanceOnly": true,
+    "detail": "見た目用。性能・装備部位は未確認。",
+    "image": true
    }
   ],
   "facility": [
@@ -13220,6 +13327,39 @@
       "count": 500
      }
     ]
+   },
+   {
+    "id": "facility-streetlight",
+    "name": "街灯",
+    "detail": "夜になると灯る",
+    "materials": [
+     {
+      "id": "r1",
+      "name": "枝",
+      "count": 4
+     },
+     {
+      "id": "r3",
+      "name": "小石",
+      "count": 3
+     },
+     {
+      "id": "r2",
+      "name": "つる草",
+      "count": 2
+     }
+    ],
+    "buildSeconds": 10,
+    "category": "灯り",
+    "image": true
+   },
+   {
+    "id": "facility-beeswax-candle",
+    "name": "蜜ろうのキャンドル台",
+    "detail": "夜になると灯る",
+    "visitorReward": "黄ハチっ子",
+    "category": "灯り",
+    "image": true
    }
   ],
   "materials": [
