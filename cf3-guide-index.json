@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "1155b87b92665b4ef6b7493ebb84ab71dc2cf88a",
+  "cf3.html": "e17bf2f1ebe5aef3040976460a0630a1330d40f3",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -67,7 +67,8 @@
   "cf3-inventory-dec30-images.js": "51df9b65f4d0bfee8177c7a291bf9da9997f6ac8",
   "cf3-inventory-dec31-images.js": "966d3ffa60eb1b8be52f08fe5eecf23de6c9172b",
   "cf3-inventory-dec32-images.js": "ffd315027665cf8154ca957e9ff7127469920076",
-  "cf3-inventory-dec33-images.js": "568ae65b1c56dac7c20186971eee863eeb375a91"
+  "cf3-inventory-dec33-images.js": "568ae65b1c56dac7c20186971eee863eeb375a91",
+  "cf3-inventory-dec34-images.js": "6c9ac3e1f087bd90227b2ee397d45cf9ae64034c"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -15428,7 +15429,9 @@
     "evolution": true,
     "fusion": true,
     "image": true,
-    "petImage": true
+    "petImage": true,
+    "evolutionLevel": 25,
+    "evolutionTo": "pet-wind-sword-gerog"
    },
    {
     "id": "pet-stage-bamboo-m-3-0",
@@ -15499,6 +15502,32 @@
     "battle": "剣",
     "skill": "なし",
     "evolution": false,
+    "fusion": false,
+    "image": true
+   },
+   {
+    "id": "pet-wind-sword-gerog",
+    "name": "風剣ゲロッグ",
+    "level": 25,
+    "strength": 411,
+    "limitLevel": 99,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": false,
+    "fusion": true,
+    "evolutionFrom": "pet-stage-inlet-m-1",
+    "image": true,
+    "petImage": true
+   },
+   {
+    "id": "pet-stage-pier-m-0",
+    "name": "マカダミアンゲロッグ",
+    "level": 1,
+    "strength": 259,
+    "limitLevel": 107,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": true,
     "fusion": false,
     "image": true
    }
