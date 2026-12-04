@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "23d55cfea1572367de517c75c6631785c19da75d",
+    "cf3.html": "3e70486bf2698608ef14d5610473051a5808add6",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
     "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -1135,7 +1135,7 @@
           "r12"
         ],
         "pending": true,
-        "experiencePerRun": 2497.75,
+        "experiencePerRun": 2502.233333333333,
         "previousExperiencePerRun": 2622,
         "experienceObservations": [
           {
@@ -1147,6 +1147,11 @@
             "source": "IMG_6451.webp",
             "runs": 10,
             "experience": 24608
+          },
+          {
+            "source": "IMG_6571(1).png",
+            "runs": 10,
+            "experience": 25112
           }
         ],
         "materialObservations": [
@@ -1161,6 +1166,20 @@
               "r11": 5,
               "r5": 4,
               "r12": 1
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6571(1).png",
+            "runs": 10,
+            "materialCounts": {
+              "r8": 14,
+              "r5": 8,
+              "r20": 9,
+              "r22": 8,
+              "r11": 8,
+              "r6": 2,
+              "r12": 2
             },
             "materialsComplete": true
           }
@@ -17821,6 +17840,19 @@
         "statSource": "IMG_6570.png",
         "image": true,
         "petImage": true
+      },
+      {
+        "id": "pet-stage-bamboo-m-2-1",
+        "name": "忍々うさ",
+        "level": 1,
+        "strength": 160,
+        "limitLevel": 79,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "statSource": "IMG_6576(1).png",
+        "image": true
       }
     ],
     "petFusionRecipes": [
