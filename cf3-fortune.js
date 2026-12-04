@@ -80,7 +80,7 @@
     result.setAttribute('aria-live', 'polite');
     const status = node('p', '', 'fortune-status');
     status.setAttribute('role', 'status');
-    const details = node('p', '無料で楽しめる非公式のお遊び占いです。日本時間の0時に更新され、同じブラウザでは1日1回引けます。ゲーム内でペットを入手する機能ではありません。', 'fortune-note');
+    const details = node('p', '無料で楽しめる占いです。日本時間の0時に更新され、同じブラウザでは1日1回引けます。ゲーム内でペットを入手する機能ではありません。', 'fortune-note');
     section.append(badge, dateLabel, intro, headline, hint, capsule, count, drawButton, status, result, details);
     root.append(node('h1', '🔮 今日の魔物占い'), section);
 
