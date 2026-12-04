@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "e6e11627afc5d2f826207bc808158e888496afcb",
+  "cf3.html": "1155b87b92665b4ef6b7493ebb84ab71dc2cf88a",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -66,7 +66,8 @@
   "cf3-inventory-dec29-images.js": "c4d10d4337b9020f3a47e4102303cd534fa116c6",
   "cf3-inventory-dec30-images.js": "51df9b65f4d0bfee8177c7a291bf9da9997f6ac8",
   "cf3-inventory-dec31-images.js": "966d3ffa60eb1b8be52f08fe5eecf23de6c9172b",
-  "cf3-inventory-dec32-images.js": "ffd315027665cf8154ca957e9ff7127469920076"
+  "cf3-inventory-dec32-images.js": "ffd315027665cf8154ca957e9ff7127469920076",
+  "cf3-inventory-dec33-images.js": "568ae65b1c56dac7c20186971eee863eeb375a91"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -2664,9 +2665,14 @@
       "source": "IMG_6438.png",
       "runs": 1,
       "experience": 100497
+     },
+     {
+      "source": "IMG_6467.png",
+      "runs": 1,
+      "experience": 99329
      }
     ],
-    "experiencePerRun": 112397,
+    "experiencePerRun": 110763.5,
     "materialObservations": [
      {
       "source": "IMG_6405.png",
@@ -2740,6 +2746,17 @@
        "r6": 1,
        "r14": 3,
        "material-confirmed-葦": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6467.png",
+      "runs": 1,
+      "materialCounts": {
+       "material-confirmed-葦": 4,
+       "r17": 1,
+       "r8": 2,
+       "r14": 1
       },
       "materialsComplete": true
      }
@@ -3980,7 +3997,6 @@
    {
     "id": "waterwheel-village-m-3",
     "name": "かえるカー",
-    "imageNeedsCleanReplacement": true,
     "image": true
    },
    {
@@ -13599,6 +13615,26 @@
      }
     ],
     "image": true
+   },
+   {
+    "id": "observed-equipment-ブルーフィッシュ",
+    "name": "ブルーフィッシュ",
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +9",
+      "level": 110,
+      "element": "水",
+      "effects": [
+       "見た目用",
+       "鬼から守る",
+       "運 +1"
+      ]
+     }
+    ],
+    "image": true
    }
   ],
   "facility": [
@@ -15451,6 +15487,18 @@
     "battle": "剣",
     "skill": "なし",
     "evolution": true,
+    "fusion": false,
+    "image": true
+   },
+   {
+    "id": "pet-stage-waterwheel-village-m-3",
+    "name": "かえるカー",
+    "level": 1,
+    "strength": 280,
+    "limitLevel": 112,
+    "battle": "剣",
+    "skill": "なし",
+    "evolution": false,
     "fusion": false,
     "image": true
    }
