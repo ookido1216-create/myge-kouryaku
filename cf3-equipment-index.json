@@ -4,7 +4,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "eac08fa7c39fb0b089dce3f45d410a56f7042461",
+  "cf3.html": "7fa67f660e4c24ab7555f6a1c4a086b37a06c537",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -70,7 +70,8 @@
   "cf3-inventory-dec34-images.js": "6c9ac3e1f087bd90227b2ee397d45cf9ae64034c",
   "cf3-fishing-dec-images.js": "2ab400c5e04d2622544d6f4d766eb6133e0e8e61",
   "cf3-inventory-dec35-images.js": "d73c84f8b8ae89bab051cf96eae34f7c8ff53a3a",
-  "cf3-inventory-dec36-images.js": "f6e258228285b396b4a5b107717816c243359d88"
+  "cf3-inventory-dec36-images.js": "f6e258228285b396b4a5b107717816c243359d88",
+  "cf3-inventory-dec37-images.js": "01a8f2ad76adaf1f013c46ef29364676b1494606"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -351,7 +352,20 @@
    "stages": [
     "竹やぶの小道"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +6",
+     "level": 69,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true,
    "appearanceOnly": true
   },
@@ -9763,6 +9777,53 @@
    ],
    "imageRegistered": true,
    "appearanceOnly": true
+  },
+  {
+   "name": "流浪人アンダー",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +6",
+     "level": 69,
+     "element": "土",
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "落語家の服緑",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "体",
+     "stat": "守り +12",
+     "level": 74,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "流浪人トップ",
+   "stages": [
+    "笹の谷"
+   ],
+   "variants": [],
+   "imageRegistered": true
   }
  ],
  "pendingImageFiles": {}
