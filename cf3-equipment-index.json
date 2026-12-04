@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "ff215eba2d78c8393a1a082238986615c923d627",
+    "cf3.html": "5516e7ec2c2af369c40404ce7b146fd36940c47f",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
     "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -79,7 +79,8 @@
     "cf3-inventory-dec42-images.js": "6bdc6fee50d6acc14524cacbd332121d5aaf1b4f",
     "cf3-inventory-dec43-images.js": "257f85c73d46aeaaaafa6bc21be03c6d3578e9cc",
     "cf3-inventory-dec44-images.js": "f35f47e13bee491edeed587d772b1bea6cf79095",
-    "cf3-inventory-dec45-images.js": "13920aa7a57cd94c7d8117015fc4770898a3b832"
+    "cf3-inventory-dec45-images.js": "13920aa7a57cd94c7d8117015fc4770898a3b832",
+    "cf3-inventory-dec46-images.js": "c0fce9894e97a3526fb2d342959910f364ecaa7e"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -900,7 +901,8 @@
           "element": "水",
           "effects": [],
           "observedRaces": [
-            "雪の民"
+            "雪の民",
+            "星の民"
           ]
         }
       ],
@@ -3094,6 +3096,18 @@
             "魅力 +1"
           ],
           "observedRaces": []
+        },
+        {
+          "variant": "＋",
+          "slot": "頭",
+          "stat": "守り +5",
+          "level": 49,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "魅力 +1"
+          ],
+          "observedRaces": []
         }
       ],
       "imageRegistered": true,
@@ -3652,7 +3666,9 @@
             "魅力 +1",
             "運 +2"
           ],
-          "observedRaces": []
+          "observedRaces": [
+            "かぼちゃ族"
+          ]
         }
       ],
       "imageRegistered": true
@@ -4975,9 +4991,23 @@
             "守り"
           ],
           "observedRaces": []
+        },
+        {
+          "variant": "＋",
+          "slot": "体",
+          "stat": "守り +11",
+          "level": 11,
+          "element": null,
+          "effects": [
+            "守り"
+          ],
+          "observedRaces": [
+            "風の民"
+          ]
         }
       ],
-      "imageRegistered": null
+      "imageRegistered": false,
+      "recipeIcon": "👕"
     },
     {
       "name": "心石の斧",
@@ -10922,6 +10952,26 @@
           "effects": [
             "見た目用",
             "魅力 +1"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true
+    },
+    {
+      "name": "小鷺エグレッタ",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +15",
+          "level": 99,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "魅力 +2"
           ],
           "observedRaces": []
         }

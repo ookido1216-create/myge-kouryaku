@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "ff215eba2d78c8393a1a082238986615c923d627",
+    "cf3.html": "5516e7ec2c2af369c40404ce7b146fd36940c47f",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
     "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -80,7 +80,8 @@
     "cf3-inventory-dec42-images.js": "6bdc6fee50d6acc14524cacbd332121d5aaf1b4f",
     "cf3-inventory-dec43-images.js": "257f85c73d46aeaaaafa6bc21be03c6d3578e9cc",
     "cf3-inventory-dec44-images.js": "f35f47e13bee491edeed587d772b1bea6cf79095",
-    "cf3-inventory-dec45-images.js": "13920aa7a57cd94c7d8117015fc4770898a3b832"
+    "cf3-inventory-dec45-images.js": "13920aa7a57cd94c7d8117015fc4770898a3b832",
+    "cf3-inventory-dec46-images.js": "c0fce9894e97a3526fb2d342959910f364ecaa7e"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -2673,7 +2674,7 @@
           "r14"
         ],
         "pending": true,
-        "experiencePerRun": 69524.72,
+        "experiencePerRun": 69101.67741935483,
         "previousExperiencePerRun": 67112,
         "experienceObservations": [
           {
@@ -2730,6 +2731,16 @@
             "source": "IMG_6561.png",
             "runs": 3,
             "experience": 211223
+          },
+          {
+            "source": "IMG_6567.png",
+            "runs": 3,
+            "experience": 203743
+          },
+          {
+            "source": "IMG_6568.webp",
+            "runs": 3,
+            "experience": 200291
           }
         ],
         "materialObservations": [
@@ -2875,6 +2886,34 @@
               "material-confirmed-葦": 2,
               "r5": 2,
               "r21": 1,
+              "r8": 2
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6567.png",
+            "runs": 3,
+            "materialCounts": {
+              "r21": 4,
+              "material-confirmed-葦": 7,
+              "r8": 3,
+              "r6": 1,
+              "r14": 1,
+              "r5": 1,
+              "material-confirmed-川魚": 3
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6568.webp",
+            "runs": 3,
+            "materialCounts": {
+              "r5": 6,
+              "r14": 4,
+              "material-confirmed-葦": 4,
+              "r12": 1,
+              "r6": 2,
+              "material-confirmed-川魚": 2,
               "r8": 2
             },
             "materialsComplete": true
@@ -5537,6 +5576,9 @@
             "effects": [
               "魅力 +1",
               "運 +2"
+            ],
+            "observedRaces": [
+              "かぼちゃ族"
             ]
           }
         ]
@@ -5917,7 +5959,8 @@
             "element": "水",
             "effects": [],
             "observedRaces": [
-              "雪の民"
+              "雪の民",
+              "星の民"
             ]
           }
         ]
@@ -9663,6 +9706,17 @@
               "見た目用",
               "魅力 +1"
             ]
+          },
+          {
+            "variant": "＋",
+            "slot": "頭",
+            "stat": "守り +5",
+            "level": 49,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ]
           }
         ],
         "appearanceOnly": true
@@ -11635,6 +11689,19 @@
             "effects": [
               "守り"
             ]
+          },
+          {
+            "variant": "＋",
+            "slot": "体",
+            "stat": "守り +11",
+            "level": 11,
+            "element": null,
+            "effects": [
+              "守り"
+            ],
+            "observedRaces": [
+              "風の民"
+            ]
           }
         ],
         "observedRecipe": {
@@ -11655,7 +11722,9 @@
               12
             ]
           ]
-        }
+        },
+        "image": false,
+        "recipeIcon": "👕"
       },
       {
         "id": "smith-心石の弓",
@@ -15494,6 +15563,25 @@
           }
         ],
         "image": true
+      },
+      {
+        "id": "observed-equipment-小鷺エグレッタ",
+        "name": "小鷺エグレッタ",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +15",
+            "level": 99,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +2"
+            ]
+          }
+        ],
+        "image": true
       }
     ],
     "facility": [
@@ -15964,8 +16052,30 @@
       {
         "id": "facility-fishing-shop",
         "name": "釣り具屋",
-        "detail": "釣りができる施設。",
-        "image": true
+        "detail": "竿とえさを作って、釣り場へ出かける。びく・いけす・魚の図鑑も利用できる施設。",
+        "image": true,
+        "category": "特別な建物",
+        "conditions": [
+          "主人公Lv20"
+        ],
+        "materials": [
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 120
+          },
+          {
+            "id": "r5",
+            "name": "石",
+            "count": 80
+          },
+          {
+            "id": "r2",
+            "name": "つる草",
+            "count": 100
+          }
+        ],
+        "buildSeconds": 600
       },
       {
         "id": "race-facility-frog-shelter",
