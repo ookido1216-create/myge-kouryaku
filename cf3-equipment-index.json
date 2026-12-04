@@ -4,7 +4,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "fe5c3512deb2c82f43f841befdbe68c8453dd7e5",
+  "cf3.html": "e5db5d4538efa2448f051a434984ade407e9718c",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -73,7 +73,8 @@
   "cf3-inventory-dec36-images.js": "f6e258228285b396b4a5b107717816c243359d88",
   "cf3-inventory-dec37-images.js": "01a8f2ad76adaf1f013c46ef29364676b1494606",
   "cf3-inventory-dec38-images.js": "838e157dfdd8bf094d1f36dca9423096ff58560a",
-  "cf3-inventory-dec39-images.js": "a76009c6b9f574ef5354693eac99260645c8b4c5"
+  "cf3-inventory-dec39-images.js": "a76009c6b9f574ef5354693eac99260645c8b4c5",
+  "cf3-inventory-dec40-images.js": "3d6e0c00ab74f49f728cbef4d1e76e62bdc09a74"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -1496,7 +1497,8 @@
       "精から守る"
      ],
      "observedRaces": [
-      "竜人"
+      "竜人",
+      "カエル族"
      ]
     }
    ],
@@ -3909,7 +3911,32 @@
    "stages": [
     "古い遺跡"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 22",
+     "level": 24,
+     "element": null,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": [
+      "翼人族"
+     ]
+    },
+    {
+     "variant": "＋",
+     "slot": "武器（杖）",
+     "stat": "強さ 24",
+     "level": 24,
+     "element": null,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -3925,7 +3952,17 @@
    "stages": [
     "古い遺跡"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 18",
+     "level": 20,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -4096,7 +4133,9 @@
       "魅力 +3",
       "運 +3"
      ],
-     "observedRaces": []
+     "observedRaces": [
+      "獣人"
+     ]
     }
    ],
    "imageRegistered": true
@@ -4294,6 +4333,15 @@
      "element": null,
      "effects": [],
      "observedRaces": []
+    },
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +8",
+     "level": 32,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
     }
    ],
    "imageRegistered": true
@@ -4344,7 +4392,9 @@
      "level": 55,
      "element": null,
      "effects": [],
-     "observedRaces": []
+     "observedRaces": [
+      "お菓子族"
+     ]
     }
    ],
    "imageRegistered": true
@@ -4957,6 +5007,19 @@
       "根性"
      ],
      "observedRaces": []
+    },
+    {
+     "variant": "＋",
+     "slot": "体",
+     "stat": "守り +13",
+     "level": 13,
+     "element": null,
+     "effects": [
+      "根性"
+     ],
+     "observedRaces": [
+      "妖精族"
+     ]
     }
    ],
    "imageRegistered": null
@@ -5876,7 +5939,17 @@
    "stages": [
     "古い遺跡"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +7",
+     "level": 24,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -5976,7 +6049,9 @@
      "effects": [
       "鳥から守る"
      ],
-     "observedRaces": []
+     "observedRaces": [
+      "カエル族"
+     ]
     }
    ],
    "imageRegistered": true
@@ -6164,7 +6239,17 @@
    "stages": [
     "風車の丘"
    ],
-   "variants": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 30",
+     "level": 34,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
    "imageRegistered": true
   },
   {
@@ -7766,7 +7851,8 @@
       "獣から守る"
      ],
      "observedRaces": [
-      "ドワーフ"
+      "ドワーフ",
+      "うさぎ族"
      ]
     }
    ],
@@ -7799,6 +7885,15 @@
      "variant": "通常",
      "slot": "武器（剣）",
      "stat": "強さ 129",
+     "level": 158,
+     "element": "土",
+     "effects": [],
+     "observedRaces": []
+    },
+    {
+     "variant": "＋",
+     "slot": "武器（剣）",
+     "stat": "強さ 140",
      "level": 158,
      "element": "土",
      "effects": [],
@@ -8203,6 +8298,17 @@
      "observedRaces": [
       "翼人族"
      ]
+    },
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +7",
+     "level": 74,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
     }
    ],
    "imageRegistered": true
@@ -8651,6 +8757,15 @@
      "variant": "＋",
      "slot": "頭",
      "stat": "守り +29",
+     "level": 114,
+     "element": "水",
+     "effects": [],
+     "observedRaces": []
+    },
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +26",
      "level": 114,
      "element": "水",
      "effects": [],
@@ -9980,6 +10095,675 @@
       "鬼から守る"
      ],
      "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "アドニスブーケ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 62",
+     "level": 150,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": [
+      "星の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ウルフドール",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +13",
+     "level": 170,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "けろキャップ黄Ⅴ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +10",
+     "level": 110,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "けろソード",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 82",
+     "level": 100,
+     "element": "水",
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ゲロッグサークレット",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +25",
+     "level": 107,
+     "element": "水",
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "たこあし",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +14",
+     "level": 180,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "つるのミスリル盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +32",
+     "level": 140,
+     "element": null,
+     "effects": [
+      "精から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "つるの水晶頭巾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +38",
+     "level": 170,
+     "element": null,
+     "effects": [
+      "鳥から守る"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "トラッコフード",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +13",
+     "level": 170,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "はなぽよ頭上",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +13",
+     "level": 170,
+     "element": "火",
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ピンクのカッパズボン",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +25",
+     "level": 105,
+     "element": "水",
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ぶどうの星糸帽子",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +40",
+     "level": 178,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "プレーンレザー帽",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +11",
+     "level": 150,
+     "element": "火",
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "フワクラハット赤",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +13",
+     "level": 170,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "モモふわすかーと",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +11",
+     "level": 150,
+     "element": "火",
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "レインコート",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +57",
+     "level": 123,
+     "element": "水",
+     "effects": [
+      "レインコートの一式"
+     ],
+     "observedRaces": [
+      "お菓子族"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "ローブ水",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +52",
+     "level": 110,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "葦の精霊樹ロッド",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 98",
+     "level": 120,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "葦の精霊樹大盾",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +27",
+     "level": 117,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "葦の精霊樹弩",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "武器（弓）",
+     "stat": "強さ 102",
+     "level": 114,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "火精霊の靴",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +37",
+     "level": 180,
+     "element": "火",
+     "effects": [
+      "火精霊のの一式",
+      "獣から守る"
+     ],
+     "observedRaces": [
+      "竜人"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "海戦隊フレーム",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +14",
+     "level": 180,
+     "element": "水",
+     "effects": [
+      "見た目用",
+      "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "海柄コート",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +55",
+     "level": 117,
+     "element": null,
+     "effects": [
+      "機から守る",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "収穫のミスリル胸当て",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +69",
+     "level": 150,
+     "element": null,
+     "effects": [
+      "鬼から守る"
+     ],
+     "observedRaces": [
+      "桜の民"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "収穫の星糸帽子",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +36",
+     "level": 158,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "小鷺冠羽",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "＋",
+     "slot": "頭",
+     "stat": "守り +30",
+     "level": 117,
+     "element": null,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": [
+      "ドワーフ"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "信仰の大剣",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（剣）",
+     "stat": "強さ 25",
+     "level": 28,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "水のローブ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +48",
+     "level": 102,
+     "element": "水",
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "水精霊の帽子",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +24",
+     "level": 97,
+     "element": "水",
+     "effects": [
+      "水精霊のの一式"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "水渡りのスカート",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +23",
+     "level": 99,
+     "element": null,
+     "effects": [
+      "魅力 +1"
+     ],
+     "observedRaces": [
+      "狐族"
+     ]
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "青和服アイドル",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "体",
+     "stat": "守り +41",
+     "level": 84,
+     "element": null,
+     "effects": [
+      "機から守る",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "赤レザーミニスカ",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +11",
+     "level": 150,
+     "element": "火",
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "船長帽子青",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +24",
+     "level": 94,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "鯛β",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +14",
+     "level": 180,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "日の丸軍配",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "盾",
+     "stat": "守り +6",
+     "level": 69,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "風車の白樺ワンド",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（杖）",
+     "stat": "強さ 42",
+     "level": 44,
+     "element": null,
+     "effects": [],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true
+  },
+  {
+   "name": "編ブーツグレー",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "足",
+     "stat": "守り +11",
+     "level": 150,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": [
+      "うさぎ族"
+     ]
     }
    ],
    "imageRegistered": true
