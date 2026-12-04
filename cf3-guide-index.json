@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "9719243f7ffc6049fa0ee943c822f43ed46040d3",
+  "cf3.html": "fe5c3512deb2c82f43f841befdbe68c8453dd7e5",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -73,7 +73,8 @@
   "cf3-inventory-dec35-images.js": "d73c84f8b8ae89bab051cf96eae34f7c8ff53a3a",
   "cf3-inventory-dec36-images.js": "f6e258228285b396b4a5b107717816c243359d88",
   "cf3-inventory-dec37-images.js": "01a8f2ad76adaf1f013c46ef29364676b1494606",
-  "cf3-inventory-dec38-images.js": "838e157dfdd8bf094d1f36dca9423096ff58560a"
+  "cf3-inventory-dec38-images.js": "838e157dfdd8bf094d1f36dca9423096ff58560a",
+  "cf3-inventory-dec39-images.js": "a76009c6b9f574ef5354693eac99260645c8b4c5"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -1027,9 +1028,14 @@
       "source": "IMG_6448.png",
       "runs": 10,
       "experience": 27785
+     },
+     {
+      "source": "IMG_6511(1).png",
+      "runs": 5,
+      "experience": 13748
      }
     ],
-    "experiencePerRun": 2778.5,
+    "experiencePerRun": 2768.866666666667,
     "materialObservations": [
      {
       "source": "IMG_6448.png",
@@ -1042,6 +1048,21 @@
        "r21": 7,
        "r22": 11,
        "r12": 7,
+       "r14": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6511(1).png",
+      "runs": 5,
+      "materialCounts": {
+       "r8": 5,
+       "r12": 4,
+       "r6": 6,
+       "r21": 6,
+       "r18": 3,
+       "r22": 4,
+       "r20": 3,
        "r14": 1
       },
       "materialsComplete": true
@@ -1644,12 +1665,17 @@
      "material-confirmed-蜜ろう"
     ],
     "pending": true,
-    "experiencePerRun": 15211,
+    "experiencePerRun": 15108.266666666666,
     "experienceObservations": [
      {
       "source": "IMG_6462.webp",
       "runs": 5,
       "experience": 76055
+     },
+     {
+      "source": "IMG_6509(1).png",
+      "runs": 10,
+      "experience": 150569
      }
     ],
     "materialObservations": [
@@ -1665,6 +1691,22 @@
        "r2": 1,
        "r17": 1,
        "r8": 1
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6509(1).png",
+      "runs": 10,
+      "materialCounts": {
+       "material-confirmed-はちみつ": 16,
+       "r2": 12,
+       "r11": 5,
+       "r6": 8,
+       "r15": 3,
+       "r8": 9,
+       "r12": 11,
+       "r17": 2,
+       "material-confirmed-蜜ろう": 4
       },
       "materialsComplete": true
      }
@@ -1909,7 +1951,7 @@
      "r4"
     ],
     "pending": true,
-    "experiencePerRun": 28637.076923076922,
+    "experiencePerRun": 28879.11111111111,
     "experienceObservations": [
      {
       "source": "IMG_6463.png",
@@ -1925,6 +1967,11 @@
       "source": "IMG_6494.png",
       "runs": 5,
       "experience": 146583
+     },
+     {
+      "source": "IMG_6516(1).png",
+      "runs": 5,
+      "experience": 147542
      }
     ],
     "materialObservations": [
@@ -1968,6 +2015,21 @@
        "r6": 1,
        "r15": 2,
        "r12": 2
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6516(1).png",
+      "runs": 5,
+      "materialCounts": {
+       "r12": 3,
+       "r6": 5,
+       "r4": 5,
+       "material-confirmed-竹": 9,
+       "material-confirmed-笹の葉": 5,
+       "r8": 5,
+       "r11": 3,
+       "r15": 2
       },
       "materialsComplete": true
      }
@@ -6303,7 +6365,19 @@
     "id": "i155",
     "name": "鋼鉄の盾",
     "detail": "性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +8",
+      "level": 28,
+      "element": null,
+      "effects": [
+       "鋼鉄のの一式"
+      ]
+     }
+    ]
    },
    {
     "id": "i156",
@@ -8459,6 +8533,14 @@
       "slot": "アクセサリー",
       "stat": "体力 +24",
       "level": 50,
+      "element": null,
+      "effects": []
+     },
+     {
+      "variant": "通常",
+      "slot": "アクセサリー",
+      "stat": "守り +8",
+      "level": null,
       "element": null,
       "effects": []
      }
@@ -14070,6 +14152,121 @@
      }
     ],
     "image": true
+   },
+   {
+    "id": "observed-equipment-幸運のクローバーβ",
+    "name": "幸運のクローバーβ",
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +3",
+      "level": 33,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "運 +1"
+      ],
+      "observedRaces": [
+       "うさぎ族"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-和牛かぶり",
+    "name": "和牛かぶり",
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +3",
+      "level": 33,
+      "element": "土",
+      "effects": [
+       "見た目用"
+      ],
+      "observedRaces": [
+       "雪の民"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-ホリホックミニ",
+    "name": "ホリホックミニ",
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "体",
+      "stat": "守り +6",
+      "level": 33,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-忍者頭巾",
+    "name": "忍者頭巾",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +18",
+      "level": 75,
+      "element": null,
+      "effects": [],
+      "observedRaces": [
+       "獣人"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-水精の契約リング",
+    "name": "水精の契約リング",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "盾",
+      "stat": "守り +24",
+      "level": 100,
+      "element": null,
+      "effects": [
+       "獣から守る"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-鋼鉄の兜",
+    "name": "鋼鉄の兜",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +8",
+      "level": 32,
+      "element": null,
+      "effects": [
+       "鋼鉄のの一式",
+       "鬼から守る"
+      ]
+     }
+    ],
+    "image": true
    }
   ],
   "facility": [
@@ -17131,5 +17328,12 @@
   "statScope": "装備の能力値",
   "multiplier": 1.3,
   "rounding": "小数点以下四捨五入"
+ },
+ "equipmentSetBonuses": {
+  "鋼鉄のの一式": {
+   "pieces": 2,
+   "effect": "かたい敵にも効く",
+   "source": "IMG_6517(1).png"
+  }
  }
 }
