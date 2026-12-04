@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "24ceacd79963bca703baef6a2da46ae940b3679d",
-  "cf3.html": "0ecdfd5242d6320f16552c870c2b2f1d9f192aeb",
+  "cf3.html": "6112a0dd1fbc84291f962198995a88af448c63cf",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -441,7 +441,7 @@
      "i89",
      "i88"
     ],
-    "experiencePerRun": 218.1,
+    "experiencePerRun": 208.9,
     "materials": [
      "r18",
      "r6",
@@ -450,7 +450,32 @@
      "r4",
      "r5",
      "material-confirmed-金のきのこ"
-    ]
+    ],
+    "previousExperiencePerRun": 218.1,
+    "experienceObservations": [
+     {
+      "source": "IMG_6442.png",
+      "runs": 10,
+      "experience": 2089
+     }
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6442.png",
+      "runs": 10,
+      "materialCounts": {
+       "r18": 38,
+       "r6": 8,
+       "r9": 6,
+       "r12": 7,
+       "r5": 3,
+       "r4": 9
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7,
+    "itemTotal": 18
    },
    {
     "id": "s8",
@@ -627,7 +652,7 @@
      "i128",
      "i129"
     ],
-    "experiencePerRun": 410.8,
+    "experiencePerRun": 402.7,
     "materials": [
      "r5",
      "r4",
@@ -636,7 +661,32 @@
      "r17",
      "r9",
      "r6"
-    ]
+    ],
+    "previousExperiencePerRun": 410.8,
+    "experienceObservations": [
+     {
+      "source": "IMG_6443.png",
+      "runs": 10,
+      "experience": 4027
+     }
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6443.png",
+      "runs": 10,
+      "materialCounts": {
+       "r11": 10,
+       "r5": 13,
+       "r4": 22,
+       "r17": 9,
+       "r6": 4,
+       "r9": 8,
+       "r13": 4
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "s11",
@@ -667,7 +717,7 @@
      "i144",
      "i145"
     ],
-    "experiencePerRun": 571.4,
+    "experiencePerRun": 575.9,
     "materials": [
      "r15",
      "r16",
@@ -675,7 +725,31 @@
      "r17",
      "r14",
      "r11"
-    ]
+    ],
+    "previousExperiencePerRun": 571.4,
+    "experienceObservations": [
+     {
+      "source": "IMG_6445.webp",
+      "runs": 10,
+      "experience": 5759
+     }
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6445.webp",
+      "runs": 10,
+      "materialCounts": {
+       "r5": 15,
+       "r17": 19,
+       "r15": 35,
+       "r11": 4,
+       "r16": 7,
+       "r14": 3
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 8
    },
    {
     "id": "s12",
@@ -725,7 +799,7 @@
      "i175",
      "observed-equipment-麦穂の銀大盾"
     ],
-    "experiencePerRun": 1225.6,
+    "experiencePerRun": 1240.85,
     "materials": [
      "r20",
      "r21",
@@ -742,8 +816,31 @@
       "source": "IMG_6220.png",
       "runs": 10,
       "experience": 12256
+     },
+     {
+      "source": "IMG_6447.webp",
+      "runs": 10,
+      "experience": 12561
      }
-    ]
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6447.webp",
+      "runs": 10,
+      "materialCounts": {
+       "r8": 2,
+       "r21": 11,
+       "r22": 14,
+       "r6": 10,
+       "r20": 11,
+       "r18": 7,
+       "r11": 11,
+       "r12": 3
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "s13",
