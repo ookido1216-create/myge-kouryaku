@@ -4,7 +4,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "e891003e9717d0c6ce034cbea914de33695678c2",
+  "cf3.html": "4f07057e4f0b1ccf82c3c42ff613e6ac74f1121f",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -76,7 +76,8 @@
   "cf3-inventory-dec39-images.js": "a76009c6b9f574ef5354693eac99260645c8b4c5",
   "cf3-inventory-dec40-images.js": "3d6e0c00ab74f49f728cbef4d1e76e62bdc09a74",
   "cf3-inventory-dec41-images.js": "080df5ac4e7b50f9c0acfcde066046606164584e",
-  "cf3-inventory-dec42-images.js": "6bdc6fee50d6acc14524cacbd332121d5aaf1b4f"
+  "cf3-inventory-dec42-images.js": "6bdc6fee50d6acc14524cacbd332121d5aaf1b4f",
+  "cf3-inventory-dec43-images.js": "257f85c73d46aeaaaafa6bc21be03c6d3578e9cc"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -10861,6 +10862,14 @@
    "name": "はちみつの黒檀短弓",
    "stages": [
     "ミツバチの巣箱"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "ビーストキラーナイフ",
+   "stages": [
+    "花蜜の小道"
    ],
    "variants": [],
    "imageRegistered": true
