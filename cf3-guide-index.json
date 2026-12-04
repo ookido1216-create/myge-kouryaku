@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "907995addc97a7c3380b0c1d202cdf1cb81164ce",
+  "cf3.html": "41ef9133df184317b38385bf4055b8a043af9151",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -64,7 +64,8 @@
   "cf3-inventory-dec27-images.js": "a9b1b696d1eeb29dc17762a75bdcfce1e4b000d4",
   "cf3-inventory-dec28-images.js": "59b6eae0b495a421035857f079856517dcb58d1e",
   "cf3-inventory-dec29-images.js": "c4d10d4337b9020f3a47e4102303cd534fa116c6",
-  "cf3-inventory-dec30-images.js": "51df9b65f4d0bfee8177c7a291bf9da9997f6ac8"
+  "cf3-inventory-dec30-images.js": "51df9b65f4d0bfee8177c7a291bf9da9997f6ac8",
+  "cf3-inventory-dec31-images.js": "966d3ffa60eb1b8be52f08fe5eecf23de6c9172b"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -977,7 +978,33 @@
      "r20",
      "r21",
      "r22"
-    ]
+    ],
+    "experienceObservations": [
+     {
+      "source": "IMG_6448.png",
+      "runs": 10,
+      "experience": 27785
+     }
+    ],
+    "experiencePerRun": 2778.5,
+    "materialObservations": [
+     {
+      "source": "IMG_6448.png",
+      "runs": 10,
+      "materialCounts": {
+       "r18": 6,
+       "r20": 17,
+       "r6": 10,
+       "r8": 12,
+       "r21": 7,
+       "r22": 11,
+       "r12": 7,
+       "r14": 1
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "stage-confirmed-3",
@@ -1015,15 +1042,37 @@
      "r12"
     ],
     "pending": true,
-    "experiencePerRun": 2534.7,
+    "experiencePerRun": 2497.75,
     "previousExperiencePerRun": 2622,
     "experienceObservations": [
      {
       "source": "IMG_6221.png",
       "runs": 10,
       "experience": 25347
+     },
+     {
+      "source": "IMG_6451.webp",
+      "runs": 10,
+      "experience": 24608
      }
-    ]
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6451.webp",
+      "runs": 10,
+      "materialCounts": {
+       "r20": 14,
+       "r22": 6,
+       "r8": 15,
+       "r6": 9,
+       "r11": 5,
+       "r5": 4,
+       "r12": 1
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 5
    },
    {
     "id": "stage-confirmed-4",
@@ -1062,7 +1111,34 @@
      "r22"
     ],
     "pending": true,
-    "experiencePerRun": 3941
+    "experiencePerRun": 3829.4,
+    "previousExperiencePerRun": 3941,
+    "experienceObservations": [
+     {
+      "source": "IMG_6453.webp",
+      "runs": 10,
+      "experience": 38294
+     }
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6453.webp",
+      "runs": 10,
+      "materialCounts": {
+       "r20": 17,
+       "r6": 13,
+       "r15": 9,
+       "r14": 11,
+       "r22": 3,
+       "r17": 7,
+       "r8": 8,
+       "r12": 2,
+       "r11": 1
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "stage-confirmed-5",
@@ -1087,8 +1163,43 @@
      "confirmed-extra-e-1-7",
      "confirmed-extra-e-1-8"
     ],
-    "materials": [],
-    "pending": true
+    "materials": [
+     "r20",
+     "r14",
+     "r12",
+     "r8",
+     "r6",
+     "r15",
+     "r22",
+     "r2"
+    ],
+    "pending": true,
+    "experienceObservations": [
+     {
+      "source": "IMG_6454.webp",
+      "runs": 10,
+      "experience": 51988
+     }
+    ],
+    "experiencePerRun": 5198.8,
+    "materialObservations": [
+     {
+      "source": "IMG_6454.webp",
+      "runs": 10,
+      "materialCounts": {
+       "r20": 20,
+       "r14": 4,
+       "r12": 3,
+       "r8": 10,
+       "r6": 10,
+       "r15": 3,
+       "r22": 11,
+       "r2": 9
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "stage-confirmed-6",
@@ -1126,10 +1237,38 @@
      "r11",
      "r18",
      "material-confirmed-はちみつ",
-     "material-confirmed-蜜ろう"
+     "material-confirmed-蜜ろう",
+     "r12",
+     "r14"
     ],
     "pending": true,
-    "experiencePerRun": 6753
+    "experiencePerRun": 6773.2,
+    "previousExperiencePerRun": 6753,
+    "experienceObservations": [
+     {
+      "source": "IMG_6458.png",
+      "runs": 10,
+      "experience": 67732
+     }
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6458.png",
+      "runs": 10,
+      "materialCounts": {
+       "r11": 17,
+       "r18": 6,
+       "r12": 6,
+       "material-confirmed-蜜ろう": 6,
+       "material-confirmed-はちみつ": 16,
+       "r8": 10,
+       "r6": 8,
+       "r14": 4
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "stage-confirmed-7",
@@ -1294,7 +1433,33 @@
      "material-confirmed-はちみつ",
      "material-confirmed-蜜ろう"
     ],
-    "pending": true
+    "pending": true,
+    "experienceObservations": [
+     {
+      "source": "IMG_6459.png",
+      "runs": 10,
+      "experience": 74663
+     }
+    ],
+    "experiencePerRun": 7466.3,
+    "materialObservations": [
+     {
+      "source": "IMG_6459.png",
+      "runs": 10,
+      "materialCounts": {
+       "material-confirmed-蜜ろう": 6,
+       "r8": 5,
+       "material-confirmed-はちみつ": 9,
+       "r4": 7,
+       "r12": 13,
+       "r6": 11,
+       "r21": 4,
+       "r14": 1
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 5
    },
    {
     "id": "stage-confirmed-9",
@@ -1322,9 +1487,41 @@
      "honey-e-1-6"
     ],
     "materials": [
-     "material-confirmed-琥珀"
+     "material-confirmed-琥珀",
+     "r5",
+     "r8",
+     "material-confirmed-はちみつ",
+     "material-confirmed-蜜ろう",
+     "r6",
+     "r14",
+     "r12"
     ],
-    "pending": true
+    "pending": true,
+    "experienceObservations": [
+     {
+      "source": "IMG_6461.png",
+      "runs": 10,
+      "experience": 117769
+     }
+    ],
+    "experiencePerRun": 11776.9,
+    "materialObservations": [
+     {
+      "source": "IMG_6461.png",
+      "runs": 10,
+      "materialCounts": {
+       "r5": 10,
+       "r8": 15,
+       "material-confirmed-はちみつ": 24,
+       "material-confirmed-蜜ろう": 7,
+       "r6": 7,
+       "r14": 1,
+       "r12": 5
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "stage-confirmed-10",
@@ -8294,7 +8491,22 @@
    {
     "id": "confirmed-extra-e-2-4",
     "name": "フローラルキャップ",
-    "image": true
+    "image": true,
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +4",
+      "level": 45,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "竜から守る",
+       "魅力 +2"
+      ]
+     }
+    ]
    },
    {
     "id": "confirmed-extra-e-2-5",
@@ -13273,6 +13485,24 @@
       "level": 110,
       "element": null,
       "effects": []
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-ぴよふく",
+    "name": "ぴよふく",
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "＋",
+      "slot": "体",
+      "stat": "守り +7",
+      "level": 37,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
      }
     ],
     "image": true
