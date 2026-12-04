@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "33a7292a43fd0988e4dca496f2d566d5e6eb0ece",
+    "cf3.html": "4cd5c5098131dd101d3688f0ad66f050195d3abf",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
     "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -83,7 +83,8 @@
     "cf3-inventory-dec45-images.js": "13920aa7a57cd94c7d8117015fc4770898a3b832",
     "cf3-inventory-dec46-images.js": "c0fce9894e97a3526fb2d342959910f364ecaa7e",
     "cf3-inventory-dec47-images.js": "fd4b559443fd5ce6d7fd9064d1dd58de42d5560b",
-    "cf3-inventory-dec48-images.js": "d9ff7698cec030dcaec98ca007954bbe30ffd101"
+    "cf3-inventory-dec48-images.js": "d9ff7698cec030dcaec98ca007954bbe30ffd101",
+    "cf3-inventory-dec49-images.js": "ab1b5b67c7cad01baf7aa3c17c1e130fa330410b"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -667,7 +668,7 @@
           "i114",
           "i115"
         ],
-        "experiencePerRun": 276.8,
+        "experiencePerRun": 288.25,
         "materials": [
           "r19",
           "r13",
@@ -680,6 +681,11 @@
             "source": "IMG_6420.png",
             "runs": 10,
             "experience": 2768
+          },
+          {
+            "source": "IMG_6581.webp",
+            "runs": 10,
+            "experience": 2997
           }
         ],
         "previousExperiencePerRun": 287.8,
@@ -693,6 +699,17 @@
               "r2": 6,
               "r13": 4,
               "r9": 6
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6581.webp",
+            "runs": 10,
+            "materialCounts": {
+              "r19": 42,
+              "r2": 10,
+              "r13": 4,
+              "r9": 11
             },
             "materialsComplete": true
           }
@@ -1298,9 +1315,19 @@
             "source": "IMG_6464.webp",
             "runs": 10,
             "experience": 53161
+          },
+          {
+            "source": "IMG_6578.webp",
+            "runs": 10,
+            "experience": 52422
+          },
+          {
+            "source": "IMG_6580.png",
+            "runs": 10,
+            "experience": 51473
           }
         ],
-        "experiencePerRun": 5257.45,
+        "experiencePerRun": 5226.1,
         "materialObservations": [
           {
             "source": "IMG_6454.webp",
@@ -1329,6 +1356,36 @@
               "r2": 4,
               "r14": 2,
               "r15": 3
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6578.webp",
+            "runs": 10,
+            "materialCounts": {
+              "r22": 10,
+              "r12": 3,
+              "r2": 10,
+              "r20": 12,
+              "r6": 15,
+              "r8": 14,
+              "r15": 4,
+              "r14": 1
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6580.png",
+            "runs": 10,
+            "materialCounts": {
+              "r8": 9,
+              "r12": 3,
+              "r2": 8,
+              "r6": 11,
+              "r22": 15,
+              "r20": 21,
+              "r15": 4,
+              "r14": 3
             },
             "materialsComplete": true
           }
@@ -2695,7 +2752,7 @@
           "r14"
         ],
         "pending": true,
-        "experiencePerRun": 69101.67741935483,
+        "experiencePerRun": 69240.78378378379,
         "previousExperiencePerRun": 67112,
         "experienceObservations": [
           {
@@ -2762,6 +2819,16 @@
             "source": "IMG_6568.webp",
             "runs": 3,
             "experience": 200291
+          },
+          {
+            "source": "IMG_6582.webp",
+            "runs": 3,
+            "experience": 206482
+          },
+          {
+            "source": "IMG_6584.png",
+            "runs": 3,
+            "experience": 213275
           }
         ],
         "materialObservations": [
@@ -2936,6 +3003,34 @@
               "r6": 2,
               "material-confirmed-川魚": 2,
               "r8": 2
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6582.webp",
+            "runs": 3,
+            "materialCounts": {
+              "r8": 4,
+              "material-confirmed-葦": 3,
+              "r5": 4,
+              "material-confirmed-川魚": 3,
+              "r14": 5,
+              "r12": 1
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6584.png",
+            "runs": 3,
+            "materialCounts": {
+              "material-confirmed-葦": 4,
+              "r21": 1,
+              "r8": 3,
+              "r6": 2,
+              "r5": 4,
+              "r14": 4,
+              "r12": 1,
+              "material-confirmed-川魚": 1
             },
             "materialsComplete": true
           }
@@ -9125,7 +9220,23 @@
       {
         "id": "mayoi-equipment-6",
         "name": "黒テンガロン",
-        "image": true
+        "image": true,
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +3",
+            "level": 35,
+            "element": "火",
+            "effects": [
+              "見た目用",
+              "魔から守る",
+              "魅力 +1",
+              "運 +1"
+            ]
+          }
+        ]
       },
       {
         "id": "mayoi-equipment-8",
@@ -9292,6 +9403,16 @@
             "effects": [
               "獣から守る"
             ]
+          },
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +21",
+            "level": 41,
+            "element": null,
+            "effects": [
+              "獣から守る"
+            ]
           }
         ]
       },
@@ -9396,7 +9517,21 @@
         "id": "confirmed-extra-e-1-7",
         "name": "ピュアマリエージ",
         "image": true,
-        "appearanceOnly": true
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +7",
+            "level": 41,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "精から守る",
+              "魅力 +3"
+            ]
+          }
+        ]
       },
       {
         "id": "confirmed-extra-e-1-8",
@@ -15603,6 +15738,26 @@
           }
         ],
         "image": true
+      },
+      {
+        "id": "observed-equipment-サギカモオーラ",
+        "name": "サギカモオーラ",
+        "image": true,
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +8",
+            "level": 99,
+            "element": "風",
+            "effects": [
+              "見た目用",
+              "魅力 +1",
+              "運 +4"
+            ]
+          }
+        ]
       }
     ],
     "facility": [
