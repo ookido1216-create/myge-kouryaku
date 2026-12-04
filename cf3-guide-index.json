@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "496851654ddcac49b4070940da38f5a406a2bc90",
+  "cf3.html": "0f907aff82ff9825ca49a40e45f53a0f4f708ffb",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -75,7 +75,8 @@
   "cf3-inventory-dec37-images.js": "01a8f2ad76adaf1f013c46ef29364676b1494606",
   "cf3-inventory-dec38-images.js": "838e157dfdd8bf094d1f36dca9423096ff58560a",
   "cf3-inventory-dec39-images.js": "a76009c6b9f574ef5354693eac99260645c8b4c5",
-  "cf3-inventory-dec40-images.js": "3d6e0c00ab74f49f728cbef4d1e76e62bdc09a74"
+  "cf3-inventory-dec40-images.js": "3d6e0c00ab74f49f728cbef4d1e76e62bdc09a74",
+  "cf3-inventory-dec41-images.js": "080df5ac4e7b50f9c0acfcde066046606164584e"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -861,9 +862,8 @@
      "i171",
      "i172",
      "i173",
-     "i174",
-     "i175",
-     "observed-equipment-麦穂の銀大盾"
+     "observed-equipment-麦穂の銀大盾",
+     "observed-equipment-段々かしわどり"
     ],
     "experiencePerRun": 1240.85,
     "materials": [
@@ -906,7 +906,8 @@
       "materialsComplete": true
      }
     ],
-    "battlesPerRun": 7
+    "battlesPerRun": 7,
+    "itemTotal": 30
    },
    {
     "id": "s13",
@@ -951,7 +952,7 @@
      "i202",
      "i203",
      "i204",
-     "i205"
+     "observed-equipment-六白黒豚ボトム"
     ],
     "experiencePerRun": 1942.3333333333333,
     "materials": [
@@ -988,7 +989,8 @@
       "materialsComplete": true
      }
     ],
-    "battlesPerRun": 7
+    "battlesPerRun": 7,
+    "itemTotal": 30
    },
    {
     "id": "s14",
@@ -1420,7 +1422,9 @@
      "confirmed-extra-e-3-18",
      "observed-equipment-桜鎧上IV",
      "confirmed-extra-e-3-19",
-     "confirmed-extra-e-3-20"
+     "confirmed-extra-e-3-20",
+     "observed-equipment-はちみつの黒檀短弓",
+     "observed-equipment-シルフィンフェアリ"
     ],
     "materials": [
      "r6",
@@ -1507,7 +1511,8 @@
       "materialsComplete": true
      }
     ],
-    "battlesPerRun": 7
+    "battlesPerRun": 7,
+    "itemTotal": 30
    },
    {
     "id": "stage-confirmed-8",
@@ -1959,7 +1964,8 @@
      "observed-equipment-赤雑煮ぱん",
      "observed-equipment-桜舞のこてαIV",
      "observed-equipment-十二単ドレス抹茶",
-     "observed-equipment-流浪人トップ"
+     "observed-equipment-流浪人トップ",
+     "observed-equipment-落語家の服緑"
     ],
     "materials": [
      "r6",
@@ -6481,7 +6487,8 @@
     "id": "i156",
     "name": "手乗りサツマイモ",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "i157",
@@ -6509,13 +6516,15 @@
        "見た目用"
       ]
      }
-    ]
+    ],
+    "appearanceOnly": true
    },
    {
     "id": "i158",
     "name": "小鎌",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "i159",
@@ -6537,7 +6546,8 @@
        "妖精族"
       ]
      }
-    ]
+    ],
+    "appearanceOnly": true
    },
    {
     "id": "i160",
@@ -6555,13 +6565,15 @@
        "見た目用"
       ]
      }
-    ]
+    ],
+    "appearanceOnly": true
    },
    {
     "id": "i161",
     "name": "ロマンスヘッド黒",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "i162",
@@ -6583,7 +6595,8 @@
        "妖精族"
       ]
      }
-    ]
+    ],
+    "appearanceOnly": true
    },
    {
     "id": "i163",
@@ -6715,7 +6728,7 @@
    },
    {
     "id": "i180",
-    "name": "タビヒトのズボン",
+    "name": "タビビトのズボン",
     "detail": "性能・個別のドロップ条件は未確認。",
     "image": true
    },
@@ -6817,13 +6830,15 @@
     "id": "i189",
     "name": "わら２",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "i190",
     "name": "モーミルク",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "i191",
@@ -6843,25 +6858,29 @@
        "魅力 +1"
       ]
      }
-    ]
+    ],
+    "appearanceOnly": true
    },
    {
     "id": "i192",
     "name": "ファーマーキャップ",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "i193",
     "name": "抱きつきライオン",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "i194",
     "name": "フワクラワンピ青",
     "detail": "見た目用。性能・個別のドロップ条件は未確認。",
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "i195",
@@ -6879,7 +6898,8 @@
        "見た目用"
       ]
      }
-    ]
+    ],
+    "appearanceOnly": true
    },
    {
     "id": "i196",
@@ -14332,7 +14352,8 @@
     "id": "observed-equipment-流浪人トップ",
     "name": "流浪人トップ",
     "detail": "性能・装備部位は未確認。",
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "observed-equipment-九天玄女の冠",
@@ -15115,6 +15136,26 @@
      }
     ],
     "appearanceOnly": true,
+    "image": true
+   },
+   {
+    "id": "observed-equipment-段々かしわどり",
+    "name": "段々かしわどり",
+    "detail": "見た目用。性能・装備部位は未確認。",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "observed-equipment-六白黒豚ボトム",
+    "name": "六白黒豚ボトム",
+    "detail": "見た目用。性能・装備部位は未確認。",
+    "image": true,
+    "appearanceOnly": true
+   },
+   {
+    "id": "observed-equipment-はちみつの黒檀短弓",
+    "name": "はちみつの黒檀短弓",
+    "detail": "性能・装備部位は未確認。",
     "image": true
    }
   ],

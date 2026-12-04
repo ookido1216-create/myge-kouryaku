@@ -4,7 +4,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "496851654ddcac49b4070940da38f5a406a2bc90",
+  "cf3.html": "0f907aff82ff9825ca49a40e45f53a0f4f708ffb",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -74,7 +74,8 @@
   "cf3-inventory-dec37-images.js": "01a8f2ad76adaf1f013c46ef29364676b1494606",
   "cf3-inventory-dec38-images.js": "838e157dfdd8bf094d1f36dca9423096ff58560a",
   "cf3-inventory-dec39-images.js": "a76009c6b9f574ef5354693eac99260645c8b4c5",
-  "cf3-inventory-dec40-images.js": "3d6e0c00ab74f49f728cbef4d1e76e62bdc09a74"
+  "cf3-inventory-dec40-images.js": "3d6e0c00ab74f49f728cbef4d1e76e62bdc09a74",
+  "cf3-inventory-dec41-images.js": "080df5ac4e7b50f9c0acfcde066046606164584e"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -460,7 +461,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "オーバーオールG",
@@ -494,7 +496,8 @@
     "ミツバチの巣箱"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "お壱の間着",
@@ -747,7 +750,8 @@
      ]
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "かんざし紅白2",
@@ -1253,7 +1257,8 @@
      ]
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "サブ切り裂く熊爪",
@@ -1384,7 +1389,8 @@
      ]
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "シンプルスカート",
@@ -1491,7 +1497,7 @@
    "appearanceOnly": true
   },
   {
-   "name": "タビヒトのズボン",
+   "name": "タビビトのズボン",
    "stages": [
     "風車の丘"
    ],
@@ -1631,7 +1637,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "ニット帽子",
@@ -2163,7 +2170,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "ピュアマリエージ",
@@ -2180,7 +2188,8 @@
     "風車の丘"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "フィロラフェザーα",
@@ -2203,7 +2212,8 @@
      ]
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "フェアウィンウィング",
@@ -2400,7 +2410,8 @@
     "ミツバチの巣箱"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "フラワーレッグ",
@@ -2541,7 +2552,8 @@
     "風車の丘"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "ベアヘッド",
@@ -2549,7 +2561,8 @@
     "ミツバチの巣箱"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "ヘッドターキー",
@@ -2846,7 +2859,8 @@
     "風車の丘"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "モーミルクカフェ",
@@ -2964,7 +2978,8 @@
      ]
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "ラブアロー",
@@ -3077,7 +3092,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "ロイヤルゼリー",
@@ -3091,7 +3107,8 @@
     "麦畑の小道"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "わら１",
@@ -3107,7 +3124,8 @@
     "風車の丘"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "葦の精霊樹盾",
@@ -4393,7 +4411,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "黒桃花袴",
@@ -4628,7 +4647,8 @@
     "麦畑の小道"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "手斧",
@@ -4790,7 +4810,8 @@
     "麦畑の小道"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "小骨サークレット",
@@ -5908,7 +5929,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "頭乗りこけぎん",
@@ -6002,7 +6024,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "白骨飾り１",
@@ -6282,7 +6305,8 @@
     "風車の丘"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "胞子のズボン",
@@ -6320,7 +6344,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "冒険者の靴",
@@ -7046,7 +7071,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "和牛スーツ(下)ＩＶ",
@@ -9665,7 +9691,9 @@
   },
   {
    "name": "シルフィンフェアリ",
-   "stages": [],
+   "stages": [
+    "ミツバチの巣箱"
+   ],
    "variants": [
     {
      "variant": "通常",
@@ -9680,7 +9708,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "水のサークレット∞",
@@ -9975,7 +10004,9 @@
   },
   {
    "name": "落語家の服緑",
-   "stages": [],
+   "stages": [
+    "笹の谷"
+   ],
    "variants": [
     {
      "variant": "＋",
@@ -9999,7 +10030,8 @@
     "笹の谷"
    ],
    "variants": [],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "九天玄女の冠",
@@ -10804,6 +10836,32 @@
      ]
     }
    ],
+   "imageRegistered": true
+  },
+  {
+   "name": "段々かしわどり",
+   "stages": [
+    "麦畑の小道"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "六白黒豚ボトム",
+   "stages": [
+    "風車の丘"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "はちみつの黒檀短弓",
+   "stages": [
+    "ミツバチの巣箱"
+   ],
+   "variants": [],
    "imageRegistered": true
   }
  ],
