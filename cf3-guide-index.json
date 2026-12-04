@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "37cfb438b95a383f116f2d5f1bd94fac4ee91f3b",
+  "cf3.html": "4f6359b6a57d2027ad279aefeb8d44ed7ce094e5",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -69,7 +69,8 @@
   "cf3-inventory-dec32-images.js": "ffd315027665cf8154ca957e9ff7127469920076",
   "cf3-inventory-dec33-images.js": "568ae65b1c56dac7c20186971eee863eeb375a91",
   "cf3-inventory-dec34-images.js": "6c9ac3e1f087bd90227b2ee397d45cf9ae64034c",
-  "cf3-fishing-dec-images.js": "2ab400c5e04d2622544d6f4d766eb6133e0e8e61"
+  "cf3-fishing-dec-images.js": "2ab400c5e04d2622544d6f4d766eb6133e0e8e61",
+  "cf3-inventory-dec35-images.js": "d73c84f8b8ae89bab051cf96eae34f7c8ff53a3a"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -1769,12 +1770,17 @@
      "material-confirmed-笹の葉"
     ],
     "pending": true,
-    "experiencePerRun": 23037.8,
+    "experiencePerRun": 23445,
     "experienceObservations": [
      {
       "source": "IMG_6400.webp",
       "runs": 5,
       "experience": 115189
+     },
+     {
+      "source": "IMG_6478.png",
+      "runs": 5,
+      "experience": 119261
      }
     ],
     "previousExperiencePerRun": 24968,
@@ -1791,9 +1797,23 @@
        "r9": 3
       },
       "materialsComplete": true
+     },
+     {
+      "source": "IMG_6478.png",
+      "runs": 5,
+      "materialCounts": {
+       "material-confirmed-笹の葉": 5,
+       "material-confirmed-竹": 9,
+       "r9": 8,
+       "r6": 6,
+       "r15": 3,
+       "r12": 3
+      },
+      "materialsComplete": true
      }
     ],
-    "itemTotal": 45
+    "itemTotal": 45,
+    "battlesPerRun": 7
    },
    {
     "id": "stage-confirmed-13",
@@ -1810,7 +1830,14 @@
     "items": [
      "i247",
      "bamboo-e-1-1",
-     "bamboo-dew-remedy"
+     "bamboo-dew-remedy",
+     "observed-equipment-皐月兜",
+     "observed-equipment-ピンクパンダ",
+     "observed-equipment-カッパのお面2",
+     "observed-equipment-角隠し",
+     "observed-equipment-赤雑煮ぱん",
+     "observed-equipment-桜舞のこてαIV",
+     "observed-equipment-十二単ドレス抹茶"
     ],
     "materials": [
      "r6",
@@ -1847,7 +1874,8 @@
       "materialsComplete": true
      }
     ],
-    "battlesPerRun": 7
+    "battlesPerRun": 7,
+    "itemTotal": 45
    },
    {
     "id": "stage-confirmed-14",
@@ -9186,7 +9214,8 @@
        "機から守る"
       ],
       "observedRaces": [
-       "招き猫族"
+       "招き猫族",
+       "うさぎ族"
       ]
      }
     ]
@@ -9419,7 +9448,8 @@
        "魅力 +2"
       ]
      }
-    ]
+    ],
+    "appearanceOnly": true
    },
    {
     "id": "observed-equipment-カグヤ山紫水明",
@@ -11316,7 +11346,8 @@
       ]
      }
     ],
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "observed-equipment-角隠し",
@@ -11337,7 +11368,8 @@
       ]
      }
     ],
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "observed-equipment-十二単ドレス抹茶",
@@ -11355,7 +11387,8 @@
       ]
      }
     ],
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "observed-equipment-水のサークレット",
@@ -12025,7 +12058,8 @@
       ]
      }
     ],
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "observed-equipment-業物一都β",
@@ -12078,7 +12112,8 @@
       ]
      }
     ],
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "observed-equipment-妻岩",
@@ -12093,9 +12128,20 @@
       "effects": [
        "見た目用"
       ]
+     },
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +6",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
      }
     ],
-    "image": true
+    "image": true,
+    "appearanceOnly": true
    },
    {
     "id": "observed-equipment-月見うどん",
@@ -13644,6 +13690,63 @@
     "category": "魚系",
     "fishRecovery": 960,
     "detail": "ホシイワナを焼いて作れる回復アイテム。体力＋960。"
+   },
+   {
+    "id": "observed-equipment-皐月兜",
+    "name": "皐月兜",
+    "detail": "性能・装備部位は未確認。",
+    "image": true
+   },
+   {
+    "id": "observed-equipment-赤雑煮ぱん",
+    "name": "赤雑煮ぱん",
+    "appearanceOnly": true,
+    "detail": "見た目用。性能・装備部位は未確認。",
+    "image": true
+   },
+   {
+    "id": "observed-equipment-桜舞のこてαIV",
+    "name": "桜舞のこてαIV",
+    "appearanceOnly": true,
+    "detail": "見た目用。性能・装備部位は未確認。",
+    "image": true
+   },
+   {
+    "id": "observed-equipment-カグヤ百花繚乱",
+    "name": "カグヤ百花繚乱",
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +6",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +2"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-紅と桃",
+    "name": "紅と桃",
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（斧）",
+      "stat": "強さ 29",
+      "level": 69,
+      "element": null,
+      "effects": [
+       "見た目用"
+      ]
+     }
+    ],
+    "image": true
    }
   ],
   "facility": [

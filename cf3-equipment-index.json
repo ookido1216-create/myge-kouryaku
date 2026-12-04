@@ -4,7 +4,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "37cfb438b95a383f116f2d5f1bd94fac4ee91f3b",
+  "cf3.html": "4f6359b6a57d2027ad279aefeb8d44ed7ce094e5",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -68,7 +68,8 @@
   "cf3-inventory-dec32-images.js": "ffd315027665cf8154ca957e9ff7127469920076",
   "cf3-inventory-dec33-images.js": "568ae65b1c56dac7c20186971eee863eeb375a91",
   "cf3-inventory-dec34-images.js": "6c9ac3e1f087bd90227b2ee397d45cf9ae64034c",
-  "cf3-fishing-dec-images.js": "2ab400c5e04d2622544d6f4d766eb6133e0e8e61"
+  "cf3-fishing-dec-images.js": "2ab400c5e04d2622544d6f4d766eb6133e0e8e61",
+  "cf3-inventory-dec35-images.js": "d73c84f8b8ae89bab051cf96eae34f7c8ff53a3a"
  },
  "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
  "unreadImageFiles": [],
@@ -3501,8 +3502,8 @@
      "slot": "武器（弓）",
      "stat": "強さ 64",
      "level": 77,
-     "element": null,
      "effects": [],
+     "element": null,
      "observedRaces": []
     }
    ],
@@ -5218,7 +5219,8 @@
       "機から守る"
      ],
      "observedRaces": [
-      "招き猫族"
+      "招き猫族",
+      "うさぎ族"
      ]
     }
    ],
@@ -7009,7 +7011,9 @@
   },
   {
    "name": "ピンクパンダ",
-   "stages": [],
+   "stages": [
+    "笹の谷"
+   ],
    "variants": [
     {
      "variant": "通常",
@@ -7025,7 +7029,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "はずれモグラ",
@@ -7231,7 +7236,9 @@
   },
   {
    "name": "カッパのお面2",
-   "stages": [],
+   "stages": [
+    "笹の谷"
+   ],
    "variants": [
     {
      "variant": "通常",
@@ -7247,11 +7254,14 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "角隠し",
-   "stages": [],
+   "stages": [
+    "笹の谷"
+   ],
    "variants": [
     {
      "variant": "通常",
@@ -7268,11 +7278,14 @@
      ]
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "十二単ドレス抹茶",
-   "stages": [],
+   "stages": [
+    "笹の谷"
+   ],
    "variants": [
     {
      "variant": "通常",
@@ -7287,7 +7300,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "水のサークレット",
@@ -8008,7 +8022,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "業物一都β",
@@ -8064,7 +8079,8 @@
      "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "妻岩",
@@ -8080,9 +8096,21 @@
       "見た目用"
      ],
      "observedRaces": []
+    },
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +6",
+     "level": 69,
+     "element": null,
+     "effects": [
+      "見た目用"
+     ],
+     "observedRaces": []
     }
    ],
-   "imageRegistered": true
+   "imageRegistered": true,
+   "appearanceOnly": true
   },
   {
    "name": "月見うどん",
@@ -9663,6 +9691,71 @@
       "見た目用",
       "鬼から守る",
       "運 +1"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "皐月兜",
+   "stages": [
+    "笹の谷"
+   ],
+   "variants": [],
+   "imageRegistered": true
+  },
+  {
+   "name": "赤雑煮ぱん",
+   "stages": [
+    "笹の谷"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "桜舞のこてαIV",
+   "stages": [
+    "笹の谷"
+   ],
+   "variants": [],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "カグヤ百花繚乱",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "頭",
+     "stat": "守り +6",
+     "level": 69,
+     "element": null,
+     "effects": [
+      "見た目用",
+      "魅力 +2"
+     ],
+     "observedRaces": []
+    }
+   ],
+   "imageRegistered": true,
+   "appearanceOnly": true
+  },
+  {
+   "name": "紅と桃",
+   "stages": [],
+   "variants": [
+    {
+     "variant": "通常",
+     "slot": "武器（斧）",
+     "stat": "強さ 29",
+     "level": 69,
+     "element": null,
+     "effects": [
+      "見た目用"
      ],
      "observedRaces": []
     }
