@@ -2025,6 +2025,12 @@ for(const [name,materials] of Object.entries({
   const stage=d.stages.find(s=>s.name===name);if(stage)stage.battlesPerRun=battlesPerRun;
  }
 }
+// 利用者確認：ぴよふくの入手先は粉ひきの谷。
+{
+ const stage=d.stages.find(s=>s.name==='粉ひきの谷');
+ const item=d.items.find(i=>i.name==='ぴよふく');
+ if(stage&&item&&!stage.items.includes(item.id))stage.items.push(item.id);
+}
 // レア・特殊素材は入手可能ステージのみ掲載し、周回の実測値は内部に保持する。
 for(const material of d.materials||[]){
  if(["きらめくねばねば","金の牙","人形の心石","金の麦穂","琥珀","ほら穴の水晶","金のきのこ","金の竹","湖の真珠","黄金のもみじ","古い櫂"].includes(material.name))material.dropStageOnly=true;
