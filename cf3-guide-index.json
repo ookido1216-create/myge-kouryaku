@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "3e70486bf2698608ef14d5610473051a5808add6",
+    "cf3.html": "b880943cade6336be623159db25b7f8aa1ccd466",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
     "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -82,7 +82,8 @@
     "cf3-inventory-dec44-images.js": "f35f47e13bee491edeed587d772b1bea6cf79095",
     "cf3-inventory-dec45-images.js": "13920aa7a57cd94c7d8117015fc4770898a3b832",
     "cf3-inventory-dec46-images.js": "c0fce9894e97a3526fb2d342959910f364ecaa7e",
-    "cf3-inventory-dec47-images.js": "fd4b559443fd5ce6d7fd9064d1dd58de42d5560b"
+    "cf3-inventory-dec47-images.js": "fd4b559443fd5ce6d7fd9064d1dd58de42d5560b",
+    "cf3-inventory-dec48-images.js": "d9ff7698cec030dcaec98ca007954bbe30ffd101"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -16206,7 +16207,54 @@
             "name": "CP",
             "count": 500
           }
-        ]
+        ],
+        "image": true,
+        "appearanceRepresentative": "和の倉",
+        "appearanceNote": "外観と名前は変更できます。街で見かける施設の見た目や名前は、プレイヤーによって異なります。",
+        "appearanceChange": "施設を開き、「見た目」タブで好きな外観を選び、「これにする」を押します。名前の変更、移動、左右反転も可能です。",
+        "appearanceVariants": [
+          {
+            "name": "チョコの倉",
+            "image": true,
+            "source": "IMG_6573(1).png"
+          },
+          {
+            "name": "レンガの倉",
+            "image": true,
+            "source": "IMG_6573(1).png"
+          },
+          {
+            "name": "丸太の倉",
+            "image": true,
+            "source": "IMG_6573(1).png"
+          },
+          {
+            "name": "若葉の倉",
+            "image": true,
+            "source": "IMG_6573(1).png"
+          },
+          {
+            "name": "よるの倉",
+            "image": true,
+            "source": "IMG_6573(1).png"
+          },
+          {
+            "name": "きのこの倉",
+            "image": true,
+            "source": "IMG_6573(1).png"
+          },
+          {
+            "name": "空色の倉",
+            "image": true,
+            "source": "IMG_6573(1).png"
+          },
+          {
+            "name": "和の倉",
+            "image": true,
+            "source": "IMG_6573(1).png"
+          }
+        ],
+        "appearanceSource": "IMG_6572(1).png"
       },
       {
         "id": "facility-pet-storage",
@@ -16218,7 +16266,54 @@
             "name": "CP",
             "count": 500
           }
-        ]
+        ],
+        "image": true,
+        "appearanceRepresentative": "桜の小屋",
+        "appearanceNote": "外観と名前は変更できます。街で見かける施設の見た目や名前は、プレイヤーによって異なります。",
+        "appearanceChange": "施設を開き、「見た目」タブで好きな外観を選び、「これにする」を押します。名前の変更、移動、左右反転も可能です。",
+        "appearanceVariants": [
+          {
+            "name": "チョコの小屋",
+            "image": true,
+            "source": "IMG_6575(1).png"
+          },
+          {
+            "name": "レンガの小屋",
+            "image": true,
+            "source": "IMG_6575(1).png"
+          },
+          {
+            "name": "丸太の小屋",
+            "image": true,
+            "source": "IMG_6575(1).png"
+          },
+          {
+            "name": "若葉の小屋",
+            "image": true,
+            "source": "IMG_6575(1).png"
+          },
+          {
+            "name": "よるの小屋",
+            "image": true,
+            "source": "IMG_6575(1).png"
+          },
+          {
+            "name": "きのこの小屋",
+            "image": true,
+            "source": "IMG_6575(1).png"
+          },
+          {
+            "name": "空色の小屋",
+            "image": true,
+            "source": "IMG_6575(1).png"
+          },
+          {
+            "name": "桜の小屋",
+            "image": true,
+            "source": "IMG_6575(1).png"
+          }
+        ],
+        "appearanceSource": "IMG_6574(1).png"
       },
       {
         "id": "facility-streetlight",
