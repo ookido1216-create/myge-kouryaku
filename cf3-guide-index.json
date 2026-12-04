@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "efdd66b76b75c6fedf895521c6d269c0790651ed",
+  "cf3.html": "382cb42f72e75fcca018edf885572f589b59711b",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -78,7 +78,8 @@
   "cf3-inventory-dec40-images.js": "3d6e0c00ab74f49f728cbef4d1e76e62bdc09a74",
   "cf3-inventory-dec41-images.js": "080df5ac4e7b50f9c0acfcde066046606164584e",
   "cf3-inventory-dec42-images.js": "6bdc6fee50d6acc14524cacbd332121d5aaf1b4f",
-  "cf3-inventory-dec43-images.js": "257f85c73d46aeaaaafa6bc21be03c6d3578e9cc"
+  "cf3-inventory-dec43-images.js": "257f85c73d46aeaaaafa6bc21be03c6d3578e9cc",
+  "cf3-inventory-dec44-images.js": "f35f47e13bee491edeed587d772b1bea6cf79095"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -1353,7 +1354,7 @@
      "r14"
     ],
     "pending": true,
-    "experiencePerRun": 6736.3,
+    "experiencePerRun": 6815.35,
     "previousExperiencePerRun": 6753,
     "experienceObservations": [
      {
@@ -1370,6 +1371,21 @@
       "source": "IMG_6548.png",
       "runs": 10,
       "experience": 65907
+     },
+     {
+      "source": "IMG_6549.png",
+      "runs": 10,
+      "experience": 68837
+     },
+     {
+      "source": "IMG_6555.png",
+      "runs": 10,
+      "experience": 69909
+     },
+     {
+      "source": "IMG_6557.png",
+      "runs": 10,
+      "experience": 68086
      }
     ],
     "materialObservations": [
@@ -1415,6 +1431,51 @@
        "r8": 10,
        "material-confirmed-蜜ろう": 7,
        "r12": 5
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6549.png",
+      "runs": 10,
+      "materialCounts": {
+       "material-confirmed-はちみつ": 17,
+       "r12": 4,
+       "material-confirmed-蜜ろう": 11,
+       "r11": 12,
+       "r14": 6,
+       "r6": 7,
+       "r8": 8,
+       "r18": 5
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6555.png",
+      "runs": 10,
+      "materialCounts": {
+       "material-confirmed-蜜ろう": 7,
+       "material-confirmed-はちみつ": 23,
+       "r11": 9,
+       "r14": 7,
+       "r6": 8,
+       "r8": 9,
+       "r12": 5,
+       "r18": 4
+      },
+      "materialsComplete": true
+     },
+     {
+      "source": "IMG_6557.png",
+      "runs": 10,
+      "materialCounts": {
+       "r11": 3,
+       "material-confirmed-はちみつ": 21,
+       "r12": 3,
+       "r14": 6,
+       "material-confirmed-蜜ろう": 12,
+       "r18": 4,
+       "r8": 14,
+       "r6": 9
       },
       "materialsComplete": true
      }
@@ -15239,6 +15300,58 @@
     "id": "observed-equipment-ビーストキラーナイフ",
     "name": "ビーストキラーナイフ",
     "detail": "性能・装備部位は未確認。",
+    "image": true
+   },
+   {
+    "id": "observed-equipment-黄金ロッド",
+    "name": "黄金ロッド",
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "武器（杖）",
+      "stat": "強さ 44",
+      "level": 50,
+      "element": "火",
+      "effects": [
+       "魅力 +5"
+      ],
+      "observedRaces": [
+       "招き猫族"
+      ]
+     },
+     {
+      "variant": "★",
+      "slot": "武器（杖）",
+      "stat": "強さ 53",
+      "level": 50,
+      "element": "火",
+      "effects": [
+       "魅力 +5"
+      ],
+      "observedRaces": [
+       "竜人"
+      ]
+     }
+    ],
+    "image": true
+   },
+   {
+    "id": "observed-equipment-ユリベール",
+    "name": "ユリベール",
+    "appearanceOnly": true,
+    "equipmentVariants": [
+     {
+      "variant": "通常",
+      "slot": "頭",
+      "stat": "守り +4",
+      "level": 45,
+      "element": null,
+      "effects": [
+       "見た目用",
+       "魅力 +1"
+      ]
+     }
+    ],
     "image": true
    }
   ],
