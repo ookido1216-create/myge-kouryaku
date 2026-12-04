@@ -661,6 +661,8 @@ for (const item of d.items) {
  if (image && !item.image) item.image = image;
 }
 const stageRunObservations={
+ "蜜ろうのほら穴":[{"source":"IMG_6462.webp","runs":5,"experience":76055,"materialCounts":{"material-confirmed-はちみつ":10,"material-confirmed-蜜ろう":6,"r6":7,"r12":8,"r11":1,"r2":1,"r17":1,"r8":1},"materialsComplete":true}],
+ "笹の谷":[{"source":"IMG_6463.png","runs":3,"experience":88169,"materialCounts":{"material-confirmed-竹":5,"r15":2,"material-confirmed-笹の葉":6,"r8":4,"r6":1,"r11":3,"r4":2},"materialsComplete":true}],
  "古い遺跡":[{"source":"IMG_6445.webp","runs":10,"experience":5759,"materialCounts":{"r5":15,"r17":19,"r15":35,"r11":4,"r16":7,"r14":3},"materialsComplete":true}],
  "雪の村":[{"source":"IMG_6443.png","runs":10,"experience":4027,"materialCounts":{"r11":10,"r5":13,"r4":22,"r17":9,"r6":4,"r9":8,"r13":4},"materialsComplete":true}],
  "きのこの森":[{"source":"IMG_6442.png","runs":10,"experience":2089,"materialCounts":{"r18":38,"r6":8,"r9":6,"r12":7,"r5":3,"r4":9},"materialsComplete":true}],
@@ -2030,6 +2032,10 @@ for(const [name,materials] of Object.entries({
  const stage=d.stages.find(s=>s.name==='粉ひきの谷');
  const item=d.items.find(i=>i.name==='ぴよふく');
  if(stage&&item&&!stage.items.includes(item.id))stage.items.push(item.id);
+}
+// 2026-12-04: IMG_6462・IMG_6463で各周7戦を確認。
+for(const name of ['蜜ろうのほら穴','笹の谷']){
+ const stage=d.stages.find(s=>s.name===name);if(stage)stage.battlesPerRun=7;
 }
 // レア・特殊素材は入手可能ステージのみ掲載し、周回の実測値は内部に保持する。
 for(const material of d.materials||[]){

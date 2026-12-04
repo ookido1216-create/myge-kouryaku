@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "44e370508ae5e815c394b894300461a2836300f8",
+  "cf3.html": "f301fc281f313ad077a31c438a5d9c1fea4c454f",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -1560,7 +1560,33 @@
      "material-confirmed-はちみつ",
      "material-confirmed-蜜ろう"
     ],
-    "pending": true
+    "pending": true,
+    "experiencePerRun": 15211,
+    "experienceObservations": [
+     {
+      "source": "IMG_6462.webp",
+      "runs": 5,
+      "experience": 76055
+     }
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6462.webp",
+      "runs": 5,
+      "materialCounts": {
+       "material-confirmed-はちみつ": 10,
+       "material-confirmed-蜜ろう": 6,
+       "r6": 7,
+       "r12": 8,
+       "r11": 1,
+       "r2": 1,
+       "r17": 1,
+       "r8": 1
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "stage-confirmed-11",
@@ -1769,9 +1795,35 @@
      "r12",
      "r15",
      "material-confirmed-竹",
-     "material-confirmed-笹の葉"
+     "material-confirmed-笹の葉",
+     "r4"
     ],
-    "pending": true
+    "pending": true,
+    "experiencePerRun": 29389.666666666668,
+    "experienceObservations": [
+     {
+      "source": "IMG_6463.png",
+      "runs": 3,
+      "experience": 88169
+     }
+    ],
+    "materialObservations": [
+     {
+      "source": "IMG_6463.png",
+      "runs": 3,
+      "materialCounts": {
+       "material-confirmed-竹": 5,
+       "r15": 2,
+       "material-confirmed-笹の葉": 6,
+       "r8": 4,
+       "r6": 1,
+       "r11": 3,
+       "r4": 2
+      },
+      "materialsComplete": true
+     }
+    ],
+    "battlesPerRun": 7
    },
    {
     "id": "stage-confirmed-14",
