@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "4f6359b6a57d2027ad279aefeb8d44ed7ce094e5",
+  "cf3.html": "cd9eeb8337b9f203119db9b5a0eda9b20fec6c83",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -70,7 +70,8 @@
   "cf3-inventory-dec33-images.js": "568ae65b1c56dac7c20186971eee863eeb375a91",
   "cf3-inventory-dec34-images.js": "6c9ac3e1f087bd90227b2ee397d45cf9ae64034c",
   "cf3-fishing-dec-images.js": "2ab400c5e04d2622544d6f4d766eb6133e0e8e61",
-  "cf3-inventory-dec35-images.js": "d73c84f8b8ae89bab051cf96eae34f7c8ff53a3a"
+  "cf3-inventory-dec35-images.js": "d73c84f8b8ae89bab051cf96eae34f7c8ff53a3a",
+  "cf3-inventory-dec36-images.js": "f6e258228285b396b4a5b107717816c243359d88"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -15641,6 +15642,17 @@
     "evolution": true,
     "fusion": false,
     "image": true
+   },
+   {
+    "id": "pet-stage-bamboo-m-0-3",
+    "name": "刀チビ鬼",
+    "level": 1,
+    "strength": 151,
+    "limitLevel": 71,
+    "battle": "剣",
+    "skill": "会心",
+    "image": true,
+    "petImage": true
    }
   ],
   "petFusionRecipes": [
