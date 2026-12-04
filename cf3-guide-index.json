@@ -3,7 +3,7 @@
  "sourceBlobs": {
   "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
   "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-  "cf3.html": "e17bf2f1ebe5aef3040976460a0630a1330d40f3",
+  "cf3.html": "37cfb438b95a383f116f2d5f1bd94fac4ee91f3b",
   "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
   "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
   "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -68,7 +68,8 @@
   "cf3-inventory-dec31-images.js": "966d3ffa60eb1b8be52f08fe5eecf23de6c9172b",
   "cf3-inventory-dec32-images.js": "ffd315027665cf8154ca957e9ff7127469920076",
   "cf3-inventory-dec33-images.js": "568ae65b1c56dac7c20186971eee863eeb375a91",
-  "cf3-inventory-dec34-images.js": "6c9ac3e1f087bd90227b2ee397d45cf9ae64034c"
+  "cf3-inventory-dec34-images.js": "6c9ac3e1f087bd90227b2ee397d45cf9ae64034c",
+  "cf3-fishing-dec-images.js": "2ab400c5e04d2622544d6f4d766eb6133e0e8e61"
  },
  "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
  "failedSources": [],
@@ -13636,6 +13637,13 @@
      }
     ],
     "image": true
+   },
+   {
+    "id": "cooked-fish-ホシイワナ",
+    "name": "焼きホシイワナ",
+    "category": "魚系",
+    "fishRecovery": 960,
+    "detail": "ホシイワナを焼いて作れる回復アイテム。体力＋960。"
    }
   ],
   "facility": [
@@ -16557,7 +16565,7 @@
    [
     [
      "コオリハゼ",
-     "朝昼夕"
+     "朝昼夕夜"
     ],
     [
      "ユキワカサギ",
@@ -16565,7 +16573,12 @@
     ],
     [
      "シロマス",
-     "朝昼夜"
+     "朝昼夕夜"
+    ],
+    [
+     "ホシイワナ",
+     "夜",
+     true
     ]
    ]
   ]
@@ -16633,5 +16646,45 @@
   "stage2GuildLevel": 2
  },
  "guildSourceBlob": "070f7e70bac684ecbecf376f3b23d73153df9c5a",
- "pendingImageFiles": {}
+ "pendingImageFiles": {},
+ "fishingDescriptions": {
+  "花びらメダカ": "花びらが流れてきたのかと思うほど小さい",
+  "オイカワ": "浅い瀬をすいすい泳ぐ",
+  "カワムツ": "黒い帯のある、元気な川魚",
+  "虹ヤマメ": "夕焼けの色をうつしたような、小川のぬし",
+  "ハナミドジョウ": "朝だけ、花の根もとから顔を出す",
+  "ドロブナ": "泥の中でも元気なフナ",
+  "ヌマエビ": "水草のかげに隠れている",
+  "タナゴ": "ほおが桃色にそまる小さな魚",
+  "アサモヤメダカ": "朝もやが晴れると見えなくなる",
+  "キンブナ": "うろこが金色にかがやく",
+  "ギンブナ": "銀色のうろこのフナ",
+  "マゴイ": "湖のどこにでもいる、力の強いコイ",
+  "ニジマス": "朝の霧の中で、虹色の帯が光る",
+  "ワカサギ": "冬の湖でたくさん群れる",
+  "コオリハゼ": "冷たい底でじっとしている",
+  "ユキワカサギ": "氷の下で群れになって泳ぐ",
+  "シロマス": "冬の氷の穴に集まる銀白の魚",
+  "ホシイワナ": "冬の夜、星のような白い点を光らせる"
+ },
+ "fishingImageRegistered": {
+  "花びらメダカ": true,
+  "オイカワ": true,
+  "カワムツ": true,
+  "虹ヤマメ": true,
+  "ハナミドジョウ": true,
+  "ドロブナ": true,
+  "ヌマエビ": true,
+  "タナゴ": true,
+  "アサモヤメダカ": true,
+  "キンブナ": true,
+  "ギンブナ": true,
+  "マゴイ": true,
+  "ニジマス": true,
+  "ワカサギ": true,
+  "コオリハゼ": true,
+  "ユキワカサギ": true,
+  "シロマス": true,
+  "ホシイワナ": true
+ }
 }
