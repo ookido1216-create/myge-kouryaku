@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "b880943cade6336be623159db25b7f8aa1ccd466",
+    "cf3.html": "33a7292a43fd0988e4dca496f2d566d5e6eb0ece",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
     "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -15630,7 +15630,8 @@
           }
         ],
         "buildSeconds": 40,
-        "image": true
+        "image": true,
+        "facilityListGroup": "アイテムを作る施設"
       },
       {
         "id": "f2",
@@ -15675,7 +15676,8 @@
             "count": 1
           }
         ],
-        "recruitNote": "仲間の見た目は一度決めると、後から変更できません。見た目を重視する方は決定前によく確認しましょう。"
+        "recruitNote": "仲間の見た目は一度決めると、後から変更できません。見た目を重視する方は決定前によく確認しましょう。",
+        "facilityListGroup": "仲間を増やす施設"
       },
       {
         "id": "f3",
@@ -15707,7 +15709,8 @@
         ],
         "blueprintStages": [
           "s2"
-        ]
+        ],
+        "facilityListGroup": "アイテムを作る施設"
       },
       {
         "id": "f4",
@@ -15739,7 +15742,8 @@
           }
         ],
         "buildSeconds": 40,
-        "image": true
+        "image": true,
+        "facilityListGroup": "アイテムを作る施設"
       },
       {
         "id": "f5",
@@ -15769,7 +15773,8 @@
         "buildSeconds": 40,
         "populationIncreasePerBuild": 2,
         "population": 2,
-        "recoveryPerMinuteIncreasePerBuild": 64
+        "recoveryPerMinuteIncreasePerBuild": 64,
+        "facilityListGroup": "体力回復施設"
       },
       {
         "id": "f6",
@@ -15795,7 +15800,8 @@
           }
         ],
         "buildSeconds": 40,
-        "image": true
+        "image": true,
+        "facilityListGroup": "アイテムを作る施設"
       },
       {
         "id": "f7",
@@ -15824,7 +15830,8 @@
           }
         ],
         "buildSeconds": 60,
-        "image": true
+        "image": true,
+        "facilityListGroup": "アイテムを作る施設"
       },
       {
         "id": "f8",
@@ -15849,7 +15856,8 @@
           }
         ],
         "buildSeconds": 40,
-        "image": true
+        "image": true,
+        "facilityListGroup": "新しい機能・アクションが増える施設"
       },
       {
         "id": "facility-observed-1",
@@ -15858,14 +15866,16 @@
         "conditions": [
           "Lv50から建設可能"
         ],
-        "image": true
+        "image": true,
+        "facilityListGroup": "新しい機能・アクションが増える施設"
       },
       {
         "id": "facility-observed-2",
         "name": "シール交換所",
         "detail": "シールを交換する施設。",
         "conditions": [],
-        "image": true
+        "image": true,
+        "facilityListGroup": "新しい機能・アクションが増える施設"
       },
       {
         "id": "facility-observed-3",
@@ -15896,14 +15906,16 @@
           }
         ],
         "buildSeconds": 80,
-        "blueprintRandomDrop": true
+        "blueprintRandomDrop": true,
+        "facilityListGroup": "アイテムを作る施設"
       },
       {
         "id": "facility-observed-4",
         "name": "羊小屋",
         "detail": "羊毛の毛布を作成できる。",
         "conditions": [],
-        "image": true
+        "image": true,
+        "facilityListGroup": "アイテムを作る施設"
       },
       {
         "id": "facility-observed-5",
@@ -15943,14 +15955,16 @@
             "effect": "街にいる間の体力回復がさらに早くなります。具体的な回復量・所要時間・3段目以降の有無は未確認です。",
             "source": "IMG_6416.png"
           }
-        ]
+        ],
+        "facilityListGroup": "アイテムを作る施設"
       },
       {
         "id": "facility-observed-6",
         "name": "わが家",
         "detail": "家具の作成・配置、CP家具、部屋のカスタマイズが可能。家具は回す・動かす・しまうことができる。建物の見た目も変更できる。",
         "conditions": [],
-        "image": true
+        "image": true,
+        "facilityListGroup": "新しい機能・アクションが増える施設"
       },
       {
         "id": "race-facility-鉱山小屋",
@@ -15963,7 +15977,8 @@
         "blueprintStages": [
           "s5"
         ],
-        "image": true
+        "image": true,
+        "facilityListGroup": "仲間を増やす施設"
       },
       {
         "id": "race-facility-森の庵",
@@ -15976,7 +15991,8 @@
         "blueprintStages": [
           "s7"
         ],
-        "image": true
+        "image": true,
+        "facilityListGroup": "仲間を増やす施設"
       },
       {
         "id": "race-facility-気球の発着場",
@@ -15989,7 +16005,8 @@
         "blueprintStages": [
           "s13"
         ],
-        "image": true
+        "image": true,
+        "facilityListGroup": "仲間を増やす施設"
       },
       {
         "id": "race-facility-妖精の花かご",
@@ -16000,7 +16017,8 @@
           "花蜜の小道・ミツバチの巣箱・女王蜂の花園のいずれかで設計図を入手可能（詳細未確認）"
         ],
         "blueprintStages": [],
-        "image": true
+        "image": true,
+        "facilityListGroup": "仲間を増やす施設"
       },
       {
         "id": "race-facility-うさぎの家",
@@ -16013,7 +16031,8 @@
         "blueprintStages": [
           "stage-confirmed-15"
         ],
-        "image": true
+        "image": true,
+        "facilityListGroup": "仲間を増やす施設"
       },
       {
         "id": "facility-royal-gacha",
@@ -16038,7 +16057,8 @@
           }
         ],
         "buildSeconds": 1800,
-        "image": true
+        "image": true,
+        "facilityListGroup": "新しい機能・アクションが増える施設"
       },
       {
         "id": "facility-event-plaza",
@@ -16068,7 +16088,8 @@
             "count": 6
           }
         ],
-        "buildSeconds": 120
+        "buildSeconds": 120,
+        "facilityListGroup": "新しい機能・アクションが増える施設"
       },
       {
         "id": "facility-fishing-shop",
@@ -16096,7 +16117,8 @@
             "count": 100
           }
         ],
-        "buildSeconds": 600
+        "buildSeconds": 600,
+        "facilityListGroup": "新しい機能・アクションが増える施設"
       },
       {
         "id": "race-facility-frog-shelter",
@@ -16124,7 +16146,8 @@
             "count": 20000
           }
         ],
-        "buildSeconds": 100
+        "buildSeconds": 100,
+        "facilityListGroup": "仲間を増やす施設"
       },
       {
         "id": "facility-pet-ranch",
@@ -16148,7 +16171,8 @@
           }
         ],
         "buildSeconds": 300,
-        "image": true
+        "image": true,
+        "facilityListGroup": "新しい機能・アクションが増える施設"
       },
       {
         "id": "facility-boat-hut",
@@ -16195,7 +16219,8 @@
             ],
             "effect": "街にいる間の体力回復がさらに早くなります。"
           }
-        ]
+        ],
+        "facilityListGroup": "アイテムを作る施設"
       },
       {
         "id": "facility-item-storage",
@@ -16254,7 +16279,10 @@
             "source": "IMG_6573(1).png"
           }
         ],
-        "appearanceSource": "IMG_6572(1).png"
+        "appearanceSource": "IMG_6572(1).png",
+        "facilityListGroup": "新しい機能・アクションが増える施設",
+        "hideBuildCondition": true,
+        "hideBuildTime": true
       },
       {
         "id": "facility-pet-storage",
@@ -16313,7 +16341,10 @@
             "source": "IMG_6575(1).png"
           }
         ],
-        "appearanceSource": "IMG_6574(1).png"
+        "appearanceSource": "IMG_6574(1).png",
+        "facilityListGroup": "新しい機能・アクションが増える施設",
+        "hideBuildCondition": true,
+        "hideBuildTime": true
       },
       {
         "id": "facility-streetlight",
@@ -16338,7 +16369,8 @@
         ],
         "buildSeconds": 10,
         "category": "灯り",
-        "image": true
+        "image": true,
+        "facilityListGroup": "装飾施設"
       },
       {
         "id": "facility-beeswax-candle",
@@ -16346,7 +16378,8 @@
         "detail": "夜になると灯る",
         "visitorReward": "黄ハチっ子",
         "category": "灯り",
-        "image": true
+        "image": true,
+        "facilityListGroup": "装飾施設"
       }
     ],
     "materials": [
