@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "f199b63580f8dbac2ac6bdfd52aefcc304e7b17d",
+    "cf3.html": "134d57eee8ab3bc3761cf262c974440fa80bef23",
     "cf3-recommend.js": "f5bc27132dce69665079a5714152360201d46aad",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -86,7 +86,8 @@
     "cf3-inventory-dec47-images.js": "fd4b559443fd5ce6d7fd9064d1dd58de42d5560b",
     "cf3-inventory-dec48-images.js": "d9ff7698cec030dcaec98ca007954bbe30ffd101",
     "cf3-inventory-dec49-images.js": "ab1b5b67c7cad01baf7aa3c17c1e130fa330410b",
-    "cf3-inventory-dec50-images.js": "1a41a1bc57d7f4961a77808eedb3d63a71bdc704"
+    "cf3-inventory-dec50-images.js": "1a41a1bc57d7f4961a77808eedb3d63a71bdc704",
+    "cf3-inventory-dec51-images.js": "898db1050f3104184687259bde5c4f84a7077c2e"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -2742,7 +2743,11 @@
           "observed-equipment-水のサークレット",
           "observed-equipment-水のサークレット∞",
           "observed-equipment-九天玄女の冠",
-          "observed-equipment-浮遊する金魚"
+          "observed-equipment-浮遊する金魚",
+          "observed-equipment-サギカモオーラ",
+          "observed-equipment-スワンうきわ1",
+          "observed-equipment-水のローブ",
+          "observed-equipment-銀女神の盾"
         ],
         "materials": [
           "r5",
@@ -5254,13 +5259,37 @@
         "id": "i33",
         "name": "カシワ",
         "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "アクセサリー",
+            "stat": "体力 +3",
+            "level": 3,
+            "element": null,
+            "effects": [
+              "会心"
+            ]
+          }
+        ]
       },
       {
         "id": "i34",
         "name": "そよ風の羽根",
         "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "アクセサリー",
+            "stat": "体力 +6",
+            "level": 6,
+            "element": "風",
+            "effects": [
+              "ぬしに強い"
+            ]
+          }
+        ]
       },
       {
         "id": "i35",
@@ -5407,6 +5436,16 @@
         "equipmentVariants": [
           {
             "variant": "通常",
+            "slot": "アクセサリー",
+            "stat": "体力 +7",
+            "level": 8,
+            "element": "火",
+            "effects": [
+              "ぬしに強い"
+            ]
+          },
+          {
+            "variant": "＋",
             "slot": "アクセサリー",
             "stat": "体力 +7",
             "level": 8,
@@ -15776,6 +15815,46 @@
             "effects": [
               "見た目用",
               "運 +2"
+            ]
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-スワンうきわ1",
+        "name": "スワンうきわ1",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +15",
+            "level": 99,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "茸から守る",
+              "魅力 +1"
+            ]
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-銀女神の盾",
+        "name": "銀女神の盾",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +12",
+            "level": 99,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ],
+            "observedRaces": [
+              "巨人族"
             ]
           }
         ],
