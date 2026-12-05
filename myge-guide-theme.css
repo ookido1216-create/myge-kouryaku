@@ -42,6 +42,8 @@ body.guide-page [hidden],body.site-info-page [hidden]{display:none!important}
 .guide-page .placeholder,.guide-page .search-kind{background:var(--soft);color:var(--muted)}
 .guide-page .detail-image,.guide-page .facility-image,.guide-page .pet-card img,.guide-page .fortune-pet-image{background:#fffdf8;border:1px solid #eee5ce;border-radius:12px}
 .guide-page .pet-card small,.guide-page .facility-material-links small{color:var(--muted)}
+/* Highlight the information contributor without changing the credited text. */
+.guide-page .entry .pet-info-credit{margin:16px 0 12px;padding:9px 12px;background:#fff0b8;border-left:4px solid #d5ae57;border-radius:6px;color:#344b2e;font-weight:700;line-height:1.6;overflow-wrap:anywhere}
 .guide-page .facility-table th,.guide-page .facility-table td{border-bottom-color:#ded8bd}
 .guide-page .detail-info-table th,.guide-page .facility-recipe-table thead th,.guide-page .material-average-table thead th{background:#f2efd9;color:#3f5737}
 .guide-page .detail-info-table td{background:#fffdf8}
