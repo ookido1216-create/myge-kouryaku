@@ -96,7 +96,7 @@
   }
   // Keep ordinary clicks and keyboard activation; repeat only while a pointer is held.
   function holdButton(text,step) {
-    let pointer=null,timer=null,repeated=false,started=0;
+    let pointer=null,timer=null,repeated=false;
     const b=button(text,event=>{
       if(repeated&&(event.detail>0||event.pointerType)){repeated=false;return;}
       repeated=false;step();
@@ -111,12 +111,11 @@
       if(pointer===null||!b.isConnected||document.hidden){stop();return;}
       repeated=true;
       if(!step()){stop();return;}
-      const elapsed=performance.now()-started;
-      timer=setTimeout(repeat,Math.max(45,200-(elapsed-350)*0.06));
+      timer=setTimeout(repeat,130);
     };
     b.addEventListener('pointerdown',event=>{
       if(event.button!==0||!event.isPrimary||pointer!==null)return;
-      pointer=event.pointerId;repeated=false;started=performance.now();
+      pointer=event.pointerId;repeated=false;
       b.setPointerCapture(event.pointerId);
       window.addEventListener('blur',stop);
       timer=setTimeout(repeat,350);
@@ -181,7 +180,7 @@
       input.addEventListener('change',()=>{config[key]=input.checked;update();});
       l.append(input,document.createTextNode(label));checks.append(l);
     }
-    settings.append(levelLabel,stepper,node('p','＋・−は長押しで加速します。数値の直接入力もできます。','rec-levelhint'),presets,node('span','周回の目的','rec-label'),modes,explain,weaponLabel,weapon,checks);
+    settings.append(levelLabel,stepper,node('p','＋・−は長押しで連続調整できます。数値の直接入力もできます。','rec-levelhint'),presets,node('span','周回の目的','rec-label'),modes,explain,weaponLabel,weapon,checks);
     const result=node('section','','rec-panel'),head=node('div','','rec-resulthead');
     const title=node('h2'),sub=node('div','','rec-muted'),stats=node('div','','rec-stats'),statNote=node('div','','rec-statnote');
     sub.setAttribute('role','status');
