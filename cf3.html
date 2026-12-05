@@ -842,7 +842,7 @@ for(const [id,stats] of Object.entries({"pet-stage-m9":{"level":1,"strength":10,
  if(pet)Object.assign(pet,stats);
 }
 const petRanchImages=window.CF3PetRanchImages||{};
-d.facility.push({...{"id":"facility-pet-ranch","name":"ペット牧場","detail":"ペットを20匹まで預け、えさを与えて育てられます。ペット同士の対戦や大会にも参加できます。","materials":[{"id":"r4","name":"丸太","count":40},{"id":"r5","name":"石","count":30},{"id":"r6","name":"毛皮","count":10}],"buildSeconds":300},image:petRanchImages["ペット牧場"]});
+d.facility.push({...{"id":"facility-pet-ranch","name":"ペット牧場","conditions":["ペットを仲間にする"],"detail":"ペットを20匹まで預け、えさを与えて育てられます。ペット同士の対戦や大会にも参加できます。","materials":[{"id":"r4","name":"丸太","count":40},{"id":"r5","name":"石","count":30},{"id":"r6","name":"毛皮","count":10}],"buildSeconds":300},image:petRanchImages["ペット牧場"]});
 for(const data of [{"id":"pet-m24","name":"ゲロッグ","level":1,"strength":40,"limitLevel":12,"battle":"剣","skill":"なし","evolution":true,"fusion":true},{"id":"pet-m25","name":"槍ゲロッグ","level":1,"strength":71,"limitLevel":13,"battle":"剣","skill":"会心","evolution":true,"fusion":true},{"id":"p43","name":"はねくま","level":1,"strength":211,"limitLevel":100,"battle":"弓","skill":"なし","evolution":false,"fusion":false},{"id":"yellow-frog","name":"カエルんイエロー","level":20,"strength":320,"limitLevel":99,"battle":"剣","skill":"なし","evolution":false,"fusion":true,"evolutionFrom":"pet-stage-inlet-m-0"}]){
  const pet=d.pets.find(entry=>entry.name===data.name);
  const image=pet?.image||petRanchImages[data.name]||d.monsters.find(monster=>monster.name===data.name)?.image;
