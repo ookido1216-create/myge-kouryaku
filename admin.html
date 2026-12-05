@@ -2,6 +2,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#20283a;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif;line-height:1.6}header{background:#17233b;color:#fff;padding:22px 16px}header h1{font-size:23px;margin:5px 0}header p{font-size:13px;margin:0;color:#d7e0f0}main{max-width:760px;margin:18px auto;padding:0 14px}.card{background:#fff;border:1px solid #e4e8f0;border-radius:14px;margin:12px 0;padding:16px;overflow-wrap:anywhere}button,input,select,textarea{font:inherit;font-size:16px;border-radius:9px;border:1px solid #cbd3e2;padding:10px}input,textarea{width:100%}textarea{display:block;resize:vertical;min-height:105px;background:white;color:#20283a}button{background:#4169e1;color:#fff;border:0;font-weight:700;cursor:pointer}button:disabled{opacity:.5}button.secondary{background:#e7ecf5;color:#263958}button.danger{background:#b42318}label{font-size:14px;font-weight:700}.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.row>*{max-width:100%}.muted{color:#667085;font-size:13px}.body{white-space:pre-wrap;overflow-wrap:anywhere}.badge{background:#fff1cf;color:#705000;border-radius:8px;padding:4px 7px;font-size:12px}a{color:#4169e1}[hidden]{display:none!important}#status{min-height:1.5em;font-size:14px;color:#475467}
 .article-summary{display:grid;gap:8px;margin-top:10px}.article-list{display:grid;gap:7px;max-height:350px;overflow:auto;padding:2px}.article-choice{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;background:#f4f6f0;color:#234a35;border:1px solid #cbd5bc;overflow-wrap:anywhere}.article-choice[aria-pressed="true"]{color:white;background:#315d38;border-color:#315d38}.article-choice span:first-child{min-width:0;flex:1}.article-choice small{flex:none;font-size:12px}.article-title{display:block;font-weight:800;font-size:17px;background:#e9eed9;border-radius:8px;padding:10px;margin:10px 0;color:#234a35;text-decoration:none}.reply-box{background:#fffdf5;border-left:3px solid #b99a51;padding:12px;border-radius:8px;margin-top:15px}.reply-box label{display:block;color:#234a35;margin-bottom:6px}.reply-box textarea{margin:8px 0}.reply-box .row{margin-top:8px}.reply-box button[type="submit"]{background:#315d38}.reply-box .muted{margin:6px 0}.filter-title{font-size:15px;margin:0}#page-summary{margin:5px 0}.legacy-note{margin:6px 0}
+.reply-feedback{display:block;margin:12px 0 0;border:1px solid transparent;border-radius:9px;padding:12px 14px;font-size:15px;font-weight:800;line-height:1.5;overflow-wrap:anywhere}.reply-feedback.success,.badge.reply-published{background:#e4f4e7;color:#176436;border-color:#a4cdb0}.reply-feedback.saved,.badge.reply-saved{background:#fff2d2;color:#805400;border-color:#e4c46c}.reply-feedback.waiting{background:#eff2f7;color:#475467;border-color:#d6dce8}.reply-feedback.error{background:#fce9e7;color:#a02319;border-color:#eab0aa}.reply-feedback:focus{outline:2px solid currentColor;outline-offset:2px}.reply-feedback[hidden]{display:none!important}
 </style></head><body><header><h1>マイゲ攻略　コメント管理</h1><p>管理者専用｜全記事のコメント・承認・返信</p></header><main>
 <div id="login" class="card"><form id="login-form"><label for="password">管理者専用パスワード</label><input id="password" type="password" autocomplete="current-password" required placeholder="Cloudflareで設定したパスワード"><p class="muted">パスワードは端末のブラウザに保存しません（端末のパスワード管理機能を除く）。</p><button type="submit" id="login-button">ログイン</button></form></div>
 <div id="dashboard" hidden>
@@ -46,20 +47,64 @@ async function perform(path,payload,message,control){
  try{await api(path,'POST',payload);if(token!==session)return;if(await load())$('status').textContent=message;}catch(e){if(token!==session)return;if(e.status===401)signOut();$('status').textContent=e.message;}finally{busy=false;setControls();}
 }
 function button(label,cls,action,c){const b=el('button',label,cls);b.type='button';b.addEventListener('click',()=>{if(busy||loading)return;if(action==='delete'&&!confirm('投稿 No.'+c.id+' と管理人の返信を完全に削除します。よろしいですか？'))return;perform('/api/admin/moderate',{id:c.id,action},'更新しました。',b);});return b;}
+function replyState(c){
+ if(!c.reply_body)return null;
+ return c.status==='approved'?{kind:'success',label:'✓ 返信公開済み',message:'✓ 返信は公開済みです。'}:{kind:'saved',label:'✓ 返信保存済み（非公開）',message:'✓ 返信は保存済みです。元のコメントの承認後に公開されます。'};
+}
+function showReplyFeedback(node,message,kind,focus=false){
+ node.className='reply-feedback '+kind;node.hidden=false;node.textContent=message;
+ if(focus){node.focus({preventScroll:true});node.scrollIntoView({block:'nearest'});}
+}
+async function replyAction(c,payload,control){
+ if(busy||loading||!token)return;
+ const session=token,card=control.closest('article'),feedback=card.querySelector('.reply-feedback'),input=card.querySelector('textarea'),originalLabel=control.textContent;
+ const saving=payload.action==='save';
+ busy=true;setControls();input.readOnly=true;$('status').textContent='';
+ control.textContent=saving?'返信を送信中…':'削除中…';
+ showReplyFeedback(feedback,saving?'返信を保存しています…':'返信を削除しています…','waiting');
+ try{
+  const d=await api('/api/admin/reply','POST',payload);
+  if(token!==session)return;
+  if(d.ok!==true)throw Error('処理結果を確認できませんでした。');
+  let updated,message,kind;
+  if(saving){
+   const saved=d.reply;
+   if(!saved||saved.comment_id!==c.id||typeof saved.reply_body!=='string'||!['pending','approved','rejected'].includes(saved.status)){
+    showReplyFeedback(feedback,'✓ 返信は保存されました。公開状況を確認するには「更新」を押してください。','saved',true);return;
+   }
+   updated={...c,...saved};
+   kind=saved.status==='approved'?'success':'saved';
+   message=saved.status==='approved'?'✓ 返信を公開しました！':'✓ 返信を保存しました！ 元のコメントはまだ非公開です。';
+  }else{
+   updated={...c,reply_body:null,reply_created_at:null,reply_updated_at:null};message='✓ 返信を削除しました。';kind='success';
+  }
+  const replacement=draw(updated);card.replaceWith(replacement);
+  showReplyFeedback(replacement.querySelector('.reply-feedback'),message,kind,true);
+ }catch(e){
+  if(token!==session)return;
+  if(e.status===401){signOut();$('status').textContent=e.message;return;}
+  showReplyFeedback(feedback,e.status&&e.status<500?'返信を処理できませんでした：'+e.message:'保存状況を確認できませんでした。入力は残しています。「更新」で保存状況をご確認ください。','error',true);
+ }finally{
+  busy=false;control.textContent=originalLabel;input.readOnly=false;setControls();
+ }
+}
 function replyForm(c){
  const form=el('form',undefined,'reply-box');const label=el('label',c.reply_body?'管理人からの返信（編集できます）':'管理人から返信する');label.htmlFor='reply-'+c.id;
  const input=el('textarea');input.id=label.htmlFor;input.maxLength=1000;input.required=true;input.placeholder='コメントへの返信を入力';input.value=c.reply_body||'';
  const note=el('p',c.status==='approved'?'保存すると、この記事のコメント欄に管理人名義で公開されます。':'返信を保存しても、元のコメントを承認・公開するまでは一般公開されません。','muted');
- const row=el('div',undefined,'row'),send=el('button',c.status==='approved'?'返信を公開・保存':'返信を保存');send.type='submit';row.append(send);
- if(c.reply_body){const del=el('button','返信を削除','danger');del.type='button';del.addEventListener('click',()=>{if(busy||loading||!confirm('この管理人の返信を削除しますか？'))return;perform('/api/admin/reply',{id:c.id,action:'delete'},'返信を削除しました。',del);});row.append(del);}
- form.append(label,note,input,row);
+ const row=el('div',undefined,'row'),send=el('button',c.reply_body?(c.status==='approved'?'返信を更新・公開':'返信を更新・保存'):(c.status==='approved'?'返信を公開・保存':'返信を保存'));send.type='submit';row.append(send);
+ if(c.reply_body){const del=el('button','返信を削除','danger');del.type='button';del.addEventListener('click',()=>{if(busy||loading||!confirm('この管理人の返信を削除しますか？'))return;replyAction(c,{id:c.id,action:'delete'},del);});row.append(del);}
+ const feedback=el('p',undefined,'reply-feedback');feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');feedback.tabIndex=-1;feedback.hidden=true;
+ form.append(label,note,input,row,feedback);
+ const state=replyState(c);if(state)showReplyFeedback(feedback,state.message,state.kind);
  if(c.reply_updated_at)form.append(el('p','最終更新：'+formatDate(c.reply_updated_at),'muted'));
- form.addEventListener('submit',e=>{e.preventDefault();if(!input.value.trim()){input.focus();return;}perform('/api/admin/reply',{id:c.id,action:'save',body:input.value},c.status==='approved'?'返信を公開しました。':'返信を保存しました。承認後に公開されます。',send);});
+ form.addEventListener('submit',e=>{e.preventDefault();if(!input.value.trim()){input.focus();return;}replyAction(c,{id:c.id,action:'save',body:input.value},send);});
  return form;
 }
 function draw(c){
  const item=el('article',undefined,'card'),top=el('div',undefined,'row');
- top.append(el('strong',c.name),el('span',({pending:'承認待ち',approved:'公開済み',rejected:'非公開'})[c.status]||c.status,'badge'),el('span',c.reply_body?'返信あり':'未返信','badge'));
+ const state=replyState(c);
+ top.append(el('strong',c.name),el('span',({pending:'承認待ち',approved:'公開済み',rejected:'非公開'})[c.status]||c.status,'badge'),el('span',state?state.label:'未返信',state?'badge '+(state.kind==='success'?'reply-published':'reply-saved'):'badge'));
  if(c.report_count>0)top.append(el('span','通報 '+c.report_count+'件','badge'));
  const article=PAGE.test(c.page_id)?el('a',articleTitle(c.page_id)+'　›','article-title'):el('p',articleTitle(c.page_id),'article-title');
  if(PAGE.test(c.page_id)){article.href=articleURL(c.page_id);article.target='_blank';article.rel='noopener noreferrer';}

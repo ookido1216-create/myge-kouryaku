@@ -127,14 +127,14 @@ async function api(req,env,url){
       const body=typeof b.body==='string'?normalize(b.body):'';
       if(b.action==='save'&&(!body||Array.from(body).length>1000))return fail('返信は1〜1000文字で入力してください。');
       await ensureReplyTable(env.DB);
-      let result;
       if(b.action==='delete'){
-        result=await env.DB.prepare('DELETE FROM comment_replies WHERE comment_id=?').bind(b.id).run();
-      }else{
-        result=await env.DB.prepare("INSERT INTO comment_replies(comment_id,body) SELECT id,? FROM comments WHERE id=? ON CONFLICT(comment_id) DO UPDATE SET body=excluded.body,updated_at=CURRENT_TIMESTAMP").bind(body,b.id).run();
+        const result=await env.DB.prepare('DELETE FROM comment_replies WHERE comment_id=?').bind(b.id).run();
+        if(!result.meta?.changes)return fail('該当する返信がありません。',404);
+        return json({ok:true});
       }
-      if(!result.meta?.changes)return fail('該当するコメントまたは返信がありません。',404);
-      return json({ok:true});
+      const reply=await env.DB.prepare("INSERT INTO comment_replies(comment_id,body) SELECT id,? FROM comments WHERE id=? ON CONFLICT(comment_id) DO UPDATE SET body=excluded.body,updated_at=CURRENT_TIMESTAMP RETURNING comment_id,body AS reply_body,created_at AS reply_created_at,updated_at AS reply_updated_at,(SELECT status FROM comments WHERE id=comment_replies.comment_id) AS status").bind(body,b.id).first();
+      if(!reply)return fail('該当するコメントがありません。',404);
+      return json({ok:true,reply});
     }
     if(path==='/api/admin/moderate'&&method==='POST'){
       let b;try{b=await readJSON(req);}catch{return fail('操作内容を確認してください。');}
