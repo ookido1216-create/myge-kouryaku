@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "4dd5430b9e0477000591a0522087f5d9a60bd718",
+    "cf3.html": "ac1183cfbd572bb0798623e9c7fd40ef5fb95580",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -2759,7 +2759,9 @@
           "observed-equipment-かえるポンチョ",
           "observed-equipment-くまはな",
           "observed-equipment-水渡りのスカート",
-          "observed-equipment-旅行者のジャケット"
+          "observed-equipment-旅行者のジャケット",
+          "observed-equipment-蛙斬り",
+          "observed-equipment-カエルゴーグル2"
         ],
         "materials": [
           "r5",
@@ -2772,7 +2774,7 @@
           "r14"
         ],
         "pending": true,
-        "experiencePerRun": 69240.78378378379,
+        "experiencePerRun": 69506.525,
         "previousExperiencePerRun": 67112,
         "experienceObservations": [
           {
@@ -2849,6 +2851,11 @@
             "source": "IMG_6584.png",
             "runs": 3,
             "experience": 213275
+          },
+          {
+            "source": "IMG_6648.png",
+            "runs": 3,
+            "experience": 218352
           }
         ],
         "materialObservations": [
@@ -3053,6 +3060,21 @@
               "material-confirmed-川魚": 1
             },
             "materialsComplete": true
+          },
+          {
+            "source": "IMG_6648.png",
+            "runs": 3,
+            "materialCounts": {
+              "r8": 9,
+              "material-confirmed-川魚": 4,
+              "r5": 1,
+              "r6": 2,
+              "material-confirmed-葦": 3,
+              "r21": 1,
+              "r12": 1,
+              "r14": 1
+            },
+            "materialsComplete": true
           }
         ],
         "itemTotal": 29,
@@ -3082,7 +3104,7 @@
           "material-confirmed-古い櫂"
         ],
         "pending": true,
-        "experiencePerRun": 92215.875,
+        "experiencePerRun": 93047.92857142857,
         "experienceObservations": [
           {
             "source": "IMG_6222.png",
@@ -3123,6 +3145,16 @@
             "source": "IMG_6424.png",
             "runs": 1,
             "experience": 98077
+          },
+          {
+            "source": "IMG_6646.png",
+            "runs": 3,
+            "experience": 282812
+          },
+          {
+            "source": "IMG_6647.png",
+            "runs": 3,
+            "experience": 282132
           }
         ],
         "materialObservations": [
@@ -3199,6 +3231,31 @@
               "r18": 2,
               "r8": 2,
               "material-confirmed-葦": 1
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6646.png",
+            "runs": 3,
+            "materialCounts": {
+              "material-confirmed-葦": 3,
+              "r14": 6,
+              "material-confirmed-川魚": 5,
+              "r8": 3,
+              "r18": 2
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6647.png",
+            "runs": 3,
+            "materialCounts": {
+              "material-confirmed-葦": 5,
+              "r8": 7,
+              "material-confirmed-川魚": 3,
+              "r14": 3,
+              "r15": 2,
+              "r18": 1
             },
             "materialsComplete": true
           }
@@ -3279,9 +3336,19 @@
             "source": "IMG_6500.png",
             "runs": 3,
             "experience": 207112
+          },
+          {
+            "source": "IMG_6649.png",
+            "runs": 3,
+            "experience": 193640
+          },
+          {
+            "source": "IMG_6650.png",
+            "runs": 3,
+            "experience": 215191
           }
         ],
-        "experiencePerRun": 75376.33333333333,
+        "experiencePerRun": 72963.72222222222,
         "unlockLevel": 107,
         "materialObservations": [
           {
@@ -3359,6 +3426,32 @@
               "r14": 2,
               "r8": 2,
               "r6": 2
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6649.png",
+            "runs": 3,
+            "materialCounts": {
+              "r6": 2,
+              "material-confirmed-川魚": 2,
+              "r14": 3,
+              "r8": 3,
+              "material-confirmed-葦": 2,
+              "r17": 2,
+              "r12": 2
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6650.png",
+            "runs": 3,
+            "materialCounts": {
+              "r8": 7,
+              "material-confirmed-川魚": 4,
+              "r14": 2,
+              "r17": 1,
+              "material-confirmed-葦": 1
             },
             "materialsComplete": true
           }
