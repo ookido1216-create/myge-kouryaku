@@ -2,19 +2,68 @@ const CATEGORIES = ['攻略情報の提供','間違いの報告','質問・そ�
 const STATUSES = ['pending','approved','rejected'];
 const PAGE = /^cf3:[\p{L}\p{N}\p{M}_★∞-]{1,128}$/u;
 const enc = new TextEncoder();
-let schemaReady, replySchemaReady;
+let schemaReady, replySchemaReady, sessionSchemaReady;
+const SESSION_COOKIE='__Host-myge_admin';
+const SESSION_TTL=7*86400;
 
-function json(data, status=200) {
-  return Response.json(data,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
+function json(data, status=200, extra={}) {
+  return Response.json(data,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff',...extra}});
 }
 function fail(message,status=400){return json({error:message},status);}
 function configured(env){return env.DB && typeof env.ADMIN_TOKEN==='string' && /^[\x21-\x7e]{24,200}$/.test(env.ADMIN_TOKEN);}
-async function auth(req,env){
-  const provided=req.headers.get('Authorization')||'';
-  if(!configured(env)||!provided.startsWith('Bearer ')||provided.length>210)return false;
-  const a=new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(provided.slice(7))));
+async function validPassword(value,env){
+  if(typeof value!=='string'||value.length<24||value.length>200)return false;
+  const a=new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(value)));
   const b=new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(env.ADMIN_TOKEN)));
   let diff=0;for(let i=0;i<a.length;i++)diff|=a[i]^b[i];return diff===0;
+}
+function hex(bytes){return Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('');}
+function sessionToken(req){
+  const cookies=(req.headers.get('Cookie')||'').split(';').map(s=>s.trim());
+  const matches=cookies.filter(s=>s.startsWith(SESSION_COOKIE+'='));
+  const value=matches.length===1?matches[0].slice(SESSION_COOKIE.length+1):'';
+  return /^[a-f0-9]{64}$/.test(value)?value:null;
+}
+function sessionCookie(value,age){
+  return SESSION_COOKIE+'='+value+'; Path=/; Max-Age='+age+'; Secure; HttpOnly; SameSite=Strict';
+}
+async function sessionDigest(value,env){
+  const key=await crypto.subtle.importKey('raw',enc.encode(env.ADMIN_TOKEN),{name:'HMAC',hash:'SHA-256'},false,['sign']);
+  return hex(new Uint8Array(await crypto.subtle.sign('HMAC',key,enc.encode('myge-admin-session-v1:'+value))));
+}
+async function ensureSessionTable(db){
+  if(!sessionSchemaReady){
+    sessionSchemaReady=db.prepare('CREATE TABLE IF NOT EXISTS admin_sessions (token_digest TEXT PRIMARY KEY, expires_at INTEGER NOT NULL)').run().catch(e=>{sessionSchemaReady=undefined;throw e;});
+  }
+  await sessionSchemaReady;
+}
+async function auth(req,env){
+  const value=sessionToken(req);
+  if(!value)return false;
+  await ensureSessionTable(env.DB);
+  const digest=await sessionDigest(value,env);
+  return !!await env.DB.prepare('SELECT 1 FROM admin_sessions WHERE token_digest=? AND expires_at>?').bind(digest,Math.floor(Date.now()/1000)).first();
+}
+async function login(req,env){
+  let b;try{b=await readJSON(req);}catch{return fail('入力内容を確認してください。');}
+  const r=await rate(req,env,'admin-login',8);
+  if(!r.allowed)return fail('ログインの試行回数が上限に達しました。時間をおいてください。',429);
+  if(!await validPassword(b.password,env))return fail('管理者パスワードを確認してください。',401);
+  const now=Math.floor(Date.now()/1000), previous=sessionToken(req);
+  const value=hex(crypto.getRandomValues(new Uint8Array(32)));
+  await ensureSessionTable(env.DB);
+  await env.DB.prepare('DELETE FROM admin_sessions WHERE expires_at<=?').bind(now).run();
+  if(previous)await env.DB.prepare('DELETE FROM admin_sessions WHERE token_digest=?').bind(await sessionDigest(previous,env)).run();
+  await env.DB.prepare('INSERT INTO admin_sessions(token_digest,expires_at) VALUES(?,?)').bind(await sessionDigest(value,env),now+SESSION_TTL).run();
+  return json({ok:true},200,{'Set-Cookie':sessionCookie(value,SESSION_TTL)});
+}
+async function logout(req,env){
+  const value=sessionToken(req);
+  if(value){
+    await ensureSessionTable(env.DB);
+    await env.DB.prepare('DELETE FROM admin_sessions WHERE token_digest=?').bind(await sessionDigest(value,env)).run();
+  }
+  return json({ok:true},200,{'Set-Cookie':sessionCookie('',0)});
 }
 async function readJSON(req){
   if(!(req.headers.get('Content-Type')||'').toLowerCase().startsWith('application/json'))throw new Error('JSON');
@@ -103,7 +152,9 @@ async function api(req,env,url){
     return json({ok:true});
   }
   if(path.startsWith('/api/admin/')){
-    if(!await auth(req,env))return fail('管理者パスワードを確認してください。',401);
+    if(path==='/api/admin/login'&&method==='POST')return login(req,env);
+    if(path==='/api/admin/logout'&&method==='POST')return logout(req,env);
+    if(!await auth(req,env))return fail('ログインが必要です。',401);
     if(path==='/api/admin/comments'&&method==='GET'){
       const filter=url.searchParams.get('status')||'all';
       const beforeRaw=url.searchParams.get('before');
