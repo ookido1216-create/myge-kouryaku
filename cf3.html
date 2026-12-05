@@ -2387,10 +2387,10 @@ for(const id of ["facility-item-storage","facility-pet-storage"]){
  const inlet=d.stages.find(x=>x.name==="小舟の入江");
  if(inlet)inlet.items=[...new Set([...(inlet.items||[]),item.id])];
 }
-// 2026-12-05: IMG_6619.png・IMG_6623.png の装備性能と小舟の入江の確認済みドロップ。
+// 2026-12-05: IMG_6619.png・IMG_6623.png の装備性能と小舟の入江の確認済みドロップ。IMG_6660.png で銀女神の盾＋の性能を補完。
 {
  const images=window.CF3InventoryDec51Images||{};
- const records=[{"id":"i33","name":"カシワ","equipmentVariants":[{"variant":"通常","slot":"アクセサリー","stat":"体力 +3","level":3,"element":null,"effects":["会心"]}]},{"id":"i34","name":"そよ風の羽根","equipmentVariants":[{"variant":"通常","slot":"アクセサリー","stat":"体力 +6","level":6,"element":"風","effects":["ぬしに強い"]}]},{"id":"i47","name":"鬼の指輪","equipmentVariants":[{"variant":"＋","slot":"アクセサリー","stat":"体力 +7","level":8,"element":"火","effects":["ぬしに強い"]}]},{"id":"observed-equipment-サギカモオーラ","name":"サギカモオーラ"},{"id":"observed-equipment-スワンうきわ1","name":"スワンうきわ1","appearanceOnly":true,"equipmentVariants":[{"variant":"通常","slot":"体","stat":"守り +15","level":99,"element":null,"effects":["見た目用","茸から守る","魅力 +1"]}]},{"id":"observed-equipment-水のローブ","name":"水のローブ"},{"id":"observed-equipment-銀女神の盾","name":"銀女神の盾","equipmentVariants":[{"variant":"通常","slot":"盾","stat":"守り +12","level":99,"element":null,"effects":["魅力 +1"],"observedRaces":["巨人族"]}]}];
+ const records=[{"id":"i33","name":"カシワ","equipmentVariants":[{"variant":"通常","slot":"アクセサリー","stat":"体力 +3","level":3,"element":null,"effects":["会心"]}]},{"id":"i34","name":"そよ風の羽根","equipmentVariants":[{"variant":"通常","slot":"アクセサリー","stat":"体力 +6","level":6,"element":"風","effects":["ぬしに強い"]}]},{"id":"i47","name":"鬼の指輪","equipmentVariants":[{"variant":"＋","slot":"アクセサリー","stat":"体力 +7","level":8,"element":"火","effects":["ぬしに強い"]}]},{"id":"observed-equipment-サギカモオーラ","name":"サギカモオーラ"},{"id":"observed-equipment-スワンうきわ1","name":"スワンうきわ1","appearanceOnly":true,"equipmentVariants":[{"variant":"通常","slot":"体","stat":"守り +15","level":99,"element":null,"effects":["見た目用","茸から守る","魅力 +1"]}]},{"id":"observed-equipment-水のローブ","name":"水のローブ"},{"id":"observed-equipment-銀女神の盾","name":"銀女神の盾","equipmentVariants":[{"variant":"通常","slot":"盾","stat":"守り +12","level":99,"element":null,"effects":["魅力 +1"],"observedRaces":["巨人族"]},{"variant":"＋","slot":"盾","stat":"守り +13","level":99,"element":null,"effects":["魅力 +1"]}]}];
  const inlet=d.stages.find(x=>x.name==="小舟の入江");
  for(const record of records){
   let item=d.items.find(x=>x.id===record.id||equipmentImageKey(x.name)===equipmentImageKey(record.name));
