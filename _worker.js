@@ -1,8 +1,8 @@
 const CATEGORIES = ['攻略情報の提供','間違いの報告','質問・その他'];
 const STATUSES = ['pending','approved','rejected'];
-const PAGE = /^cf3:[a-z0-9_-]{1,48}$/i;
+const PAGE = /^cf3:[\p{L}\p{N}\p{M}_★∞-]{1,128}$/u;
 const enc = new TextEncoder();
-let schemaReady;
+let schemaReady, replySchemaReady;
 
 function json(data, status=200) {
   return Response.json(data,{status,headers:{'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
@@ -33,6 +33,12 @@ async function ensureRateTable(db){
     await db.prepare('CREATE INDEX IF NOT EXISTS comments_page_status ON comments(page_id,status,id)').run();
   })().catch(e=>{schemaReady=undefined;throw e;});}
   await schemaReady;
+}
+async function ensureReplyTable(db){
+  if(!replySchemaReady){
+    replySchemaReady=db.prepare("CREATE TABLE IF NOT EXISTS comment_replies (comment_id INTEGER PRIMARY KEY REFERENCES comments(id) ON DELETE CASCADE, body TEXT NOT NULL, created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP, updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)").run().catch(e=>{replySchemaReady=undefined;throw e;});
+  }
+  await replySchemaReady;
 }
 async function actorHash(req,env){
   const ip=req.headers.get('CF-Connecting-IP')||'unknown';
@@ -69,7 +75,8 @@ async function api(req,env,url){
   if(path==='/api/comments'&&method==='GET'){
     const page=url.searchParams.get('page')||'';
     if(!PAGE.test(page))return fail('ページが不明です。');
-    const {results}=await env.DB.prepare("SELECT id,name,category,body,created_at FROM comments WHERE page_id=? AND status='approved' ORDER BY id DESC LIMIT 50").bind(page).all();
+    await ensureReplyTable(env.DB);
+    const {results}=await env.DB.prepare("SELECT c.id,c.name,c.category,c.body,c.created_at,r.body AS reply_body,r.created_at AS reply_created_at,r.updated_at AS reply_updated_at FROM comments c LEFT JOIN comment_replies r ON r.comment_id=c.id WHERE c.page_id=? AND c.status='approved' ORDER BY c.id DESC LIMIT 50").bind(page).all();
     return json({comments:results});
   }
   if(path==='/api/comments'&&method==='POST'){
@@ -98,14 +105,36 @@ async function api(req,env,url){
   if(path.startsWith('/api/admin/')){
     if(!await auth(req,env))return fail('管理者パスワードを確認してください。',401);
     if(path==='/api/admin/comments'&&method==='GET'){
-      const filter=url.searchParams.get('status')||'pending';
+      const filter=url.searchParams.get('status')||'all';
       const beforeRaw=url.searchParams.get('before');
       const before=beforeRaw===null?Number.MAX_SAFE_INTEGER:Number(beforeRaw);
-      if(!validID(before)||(!STATUSES.includes(filter)&&filter!=='reported'))return fail('選択を確認してください。');
-      const cols='id,page_id,name,category,body,status,created_at,report_count';
-      const statement=filter==='reported'?env.DB.prepare("SELECT "+cols+" FROM comments WHERE status='approved' AND report_count>0 AND id<? ORDER BY id DESC LIMIT 50").bind(before):env.DB.prepare("SELECT "+cols+" FROM comments WHERE status=? AND id<? ORDER BY id DESC LIMIT 50").bind(filter,before);
-      const {results}=await statement.all();
-      return json({comments:results,next:results.length===50?results[49].id:null});
+      const page=url.searchParams.get('page')||'';
+      if(!validID(before)||(!STATUSES.includes(filter)&&!['all','reported'].includes(filter))||(page&&!PAGE.test(page)))return fail('選択を確認してください。');
+      await ensureReplyTable(env.DB);
+      const cols='c.id,c.page_id,c.name,c.category,c.body,c.status,c.created_at,c.report_count,r.body AS reply_body,r.created_at AS reply_created_at,r.updated_at AS reply_updated_at';
+      const where=['c.id<?'],params=[before];
+      if(filter==='reported')where.push("c.status='approved' AND c.report_count>0");
+      else if(filter!=='all'){where.push('c.status=?');params.push(filter);}
+      if(page){where.push('c.page_id=?');params.push(page);}
+      const {results}=await env.DB.prepare("SELECT "+cols+" FROM comments c LEFT JOIN comment_replies r ON r.comment_id=c.id WHERE "+where.join(' AND ')+" ORDER BY c.id DESC LIMIT 51").bind(...params).all();
+      const comments=results.slice(0,50);
+      const pages=beforeRaw===null?(await env.DB.prepare("SELECT page_id,COUNT(*) AS total,SUM(CASE WHEN status='pending' THEN 1 ELSE 0 END) AS pending FROM comments GROUP BY page_id ORDER BY MAX(id) DESC").all()).results:undefined;
+      return json({comments,next:results.length>50?comments[49].id:null,...(pages!==undefined?{pages}:{})});
+    }
+    if(path==='/api/admin/reply'&&method==='POST'){
+      let b;try{b=await readJSON(req);}catch{return fail('返信内容を確認してください。');}
+      if(!validID(b.id)||!['save','delete'].includes(b.action))return fail('返信内容を確認してください。');
+      const body=typeof b.body==='string'?normalize(b.body):'';
+      if(b.action==='save'&&(!body||Array.from(body).length>1000))return fail('返信は1〜1000文字で入力してください。');
+      await ensureReplyTable(env.DB);
+      let result;
+      if(b.action==='delete'){
+        result=await env.DB.prepare('DELETE FROM comment_replies WHERE comment_id=?').bind(b.id).run();
+      }else{
+        result=await env.DB.prepare("INSERT INTO comment_replies(comment_id,body) SELECT id,? FROM comments WHERE id=? ON CONFLICT(comment_id) DO UPDATE SET body=excluded.body,updated_at=CURRENT_TIMESTAMP").bind(body,b.id).run();
+      }
+      if(!result.meta?.changes)return fail('該当するコメントまたは返信がありません。',404);
+      return json({ok:true});
     }
     if(path==='/api/admin/moderate'&&method==='POST'){
       let b;try{b=await readJSON(req);}catch{return fail('操作内容を確認してください。');}
@@ -127,7 +156,7 @@ export default {async fetch(request,env){
   }
   const response=await env.ASSETS.fetch(request);
   if(request.method==='GET'&&['/cf3','/cf3.html','/cf3/'].includes(url.pathname)&&response.ok&&(response.headers.get('Content-Type')||'').includes('text/html')){
-    return new HTMLRewriter().on('body',{element(e){e.append('<script src="/comments.js?v=1" defer></script>',{html:true});}}).transform(response);
+    return new HTMLRewriter().on('body',{element(e){e.append('<script src="/comments.js?v=2" defer></script>',{html:true});}}).transform(response);
   }
   return response;
 }};
