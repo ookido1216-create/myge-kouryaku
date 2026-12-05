@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "a5f71d806b4f160868cf420fe5c28af5e837ad2a",
+    "cf3.html": "952e4e2fe1815e0213ed59e7c5b1afae1da36b5f",
     "cf3-recommend.js": "f5bc27132dce69665079a5714152360201d46aad",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -87,7 +87,9 @@
     "cf3-inventory-dec49-images.js": "ab1b5b67c7cad01baf7aa3c17c1e130fa330410b",
     "cf3-inventory-dec50-images.js": "1a41a1bc57d7f4961a77808eedb3d63a71bdc704",
     "cf3-inventory-dec51-images.js": "898db1050f3104184687259bde5c4f84a7077c2e",
-    "cf3-inventory-dec52-images.js": "a98dd010eda10754879a7dbac8859c5eb61646a3"
+    "cf3-inventory-dec52-images.js": "a98dd010eda10754879a7dbac8859c5eb61646a3",
+    "cf3-inventory-dec53-images.js": "996e3dbd9040986afff0286d6c010b3ea51b584b",
+    "cf3-official-help.js": "c9fbc69fa85f48d43a85a28bb8c40cedd7e6f8a7"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -11173,6 +11175,33 @@
         }
       ],
       "imageRegistered": true
+    },
+    {
+      "name": "かえるポンチョ",
+      "stages": [
+        "小舟の入江"
+      ],
+      "variants": [
+        {
+          "variant": "＋",
+          "slot": "体",
+          "stat": "守り +17",
+          "level": 99,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true
+    },
+    {
+      "name": "日記の紙",
+      "stages": [],
+      "variants": [],
+      "imageRegistered": false
     }
   ],
   "pendingImageFiles": {},
