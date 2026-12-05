@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "84da7eb2b17f3550df6dc0d99708cb2fb8dffdfd",
+    "cf3.html": "a5f71d806b4f160868cf420fe5c28af5e837ad2a",
     "cf3-recommend.js": "f5bc27132dce69665079a5714152360201d46aad",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -86,7 +86,8 @@
     "cf3-inventory-dec48-images.js": "d9ff7698cec030dcaec98ca007954bbe30ffd101",
     "cf3-inventory-dec49-images.js": "ab1b5b67c7cad01baf7aa3c17c1e130fa330410b",
     "cf3-inventory-dec50-images.js": "1a41a1bc57d7f4961a77808eedb3d63a71bdc704",
-    "cf3-inventory-dec51-images.js": "898db1050f3104184687259bde5c4f84a7077c2e"
+    "cf3-inventory-dec51-images.js": "898db1050f3104184687259bde5c4f84a7077c2e",
+    "cf3-inventory-dec52-images.js": "a98dd010eda10754879a7dbac8859c5eb61646a3"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -11149,6 +11150,26 @@
           "observedRaces": [
             "巨人族"
           ]
+        }
+      ],
+      "imageRegistered": true
+    },
+    {
+      "name": "ケロンレインコート",
+      "stages": [
+        "小舟の入江"
+      ],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +47",
+          "level": 99,
+          "element": null,
+          "effects": [
+            "魅力 +1"
+          ],
+          "observedRaces": []
         }
       ],
       "imageRegistered": true
