@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "c9dab2b98eda27e1297cef0cd8646b576ac3f010",
+    "cf3.html": "e28d4078dd4a02f5591c49e9f248cc4be1e7dcc7",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -21861,6 +21861,17 @@
             "scope": "進化の可否・合成の可否"
           }
         ]
+      },
+      {
+        "id": "pet-m54",
+        "name": "フォレストウルフ",
+        "recruitDetailsUnconfirmed": true,
+        "image": true,
+        "fusion": true
+      },
+      {
+        "id": "pet-fusion-オオカミおとこ",
+        "name": "オオカミおとこ"
       }
     ],
     "petFusionRecipes": [
@@ -21999,6 +22010,14 @@
           null,
           "シャチ之助"
         ]
+      },
+      {
+        "materials": [
+          "オオカミ",
+          "フォレストウルフ"
+        ],
+        "result": "オオカミおとこ",
+        "source": "2026-12-06 利用者報告"
       }
     ]
   },

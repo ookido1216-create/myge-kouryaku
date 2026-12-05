@@ -2559,6 +2559,22 @@ for(const item of d.items){if(hasTenBattleEffect(item))item.itemGroup='薬・回
   }
  }
 }
+// 2026-12-06 利用者からの合成情報：オオカミ＋フォレストウルフ。
+{
+ const record={materials:['オオカミ','フォレストウルフ'],result:'オオカミおとこ',source:'2026-12-06 利用者報告'};
+ if(!petFusionRecipes.some(r=>r.result===record.result&&r.materials.length===2&&record.materials.every(name=>r.materials.includes(name))))petFusionRecipes.push(record);
+ for(const name of record.materials){
+  let pet=d.pets.find(p=>p.name===name);
+  if(!pet){
+   const monster=d.monsters.find(m=>m.name===name);
+   pet={id:monster?'pet-'+monster.id:'pet-fusion-'+name,name,recruitDetailsUnconfirmed:true};
+   if(monster?.image)pet.image=monster.image;
+   d.pets.push(pet);
+  }
+  pet.fusion=true;
+ }
+ if(!d.pets.some(p=>p.name===record.result))d.pets.push({id:'pet-fusion-オオカミおとこ',name:record.result});
+}
 const all=[...d.stages,...d.monsters,...d.items,...(d.facility||[]),...(d.materials||[]),...(d.pets||[])];const names={guild:'ギルド',stages:'ステージ攻略',monsters:'モンスター図鑑',pets:'ペット図鑑',fortune:'魔物占い',items:'アイテム図鑑',equipment:'装備・武器',recommend:'レベル別おすすめ周回装備',materials:'素材一覧',evolve:'進化一覧',facility:'施設一覧',beginner:'初心者ガイド',tips:'お役立ち情報・小技',fishing:'釣り図鑑'};function dedupeEmoji(value){
  const s=String(value), pattern=/\p{Regional_Indicator}{2}|[#*0-9]\uFE0F?\u20E3|\p{Extended_Pictographic}[\uFE0E\uFE0F]?\p{Emoji_Modifier}?(?:\u200D\p{Extended_Pictographic}[\uFE0E\uFE0F]?\p{Emoji_Modifier}?)*/gu;
  let result='',end=0,previous='';
@@ -2700,7 +2716,8 @@ function renderPets(root){
  const pets=d.pets||[];
  const rank=p=>d.stages.findIndex(s=>petMonsters(p).some(m=>s.monsters.includes(m.id)));
  const isEvolved=p=>Boolean(p.evolutionFrom||pets.some(x=>x.evolutionTo===p.id));
- const ordinary=p=>!p.gachaExclusive&&!p.fusionExclusive&&(p.directRecruitConfirmed===true||!isEvolved(p));
+ const fusionAcquisitionUnconfirmed=p=>!p.fusionExclusive&&!p.gachaExclusive&&!p.directRecruitConfirmed&&!isEvolved(p)&&petFusionRecipes.some(recipe=>recipe.result===p.name);
+ const ordinary=p=>!p.gachaExclusive&&!p.fusionExclusive&&!fusionAcquisitionUnconfirmed(p)&&(p.directRecruitConfirmed===true||!isEvolved(p));
  const normal=pets.filter(p=>ordinary(p)&&rank(p)>=0).sort((a,b)=>rank(a)-rank(b));
  const unknown=pets.filter(p=>ordinary(p)&&rank(p)<0);
  const evolved=pets.filter(p=>!p.gachaExclusive&&!p.fusionExclusive&&isEvolved(p)&&!p.directRecruitConfirmed&&!p.directRecruitUnconfirmed);
@@ -2720,6 +2737,8 @@ function renderPets(root){
  section('進化でのみ入手',evolved,'該当するペットはありません。');
  if(evolvedUnconfirmed.length)section('進化で入手（直接勧誘は未確認）',evolvedUnconfirmed,'');
  section('合成でのみ入手',fused,'該当するペットはありません。');
+ const fusionKnown=pets.filter(fusionAcquisitionUnconfirmed);
+ if(fusionKnown.length)section('合成で入手（他の入手方法未確認）',fusionKnown,'');
  section('ペットガチャ限定',gacha,'ガチャ限定と確認できたペットを順次追加します。');
  root.append(b);
 }
