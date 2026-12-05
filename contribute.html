@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#234a35"><meta name="description" content="チビファンタジー3の攻略情報やスクリーンショットを募集しています。攻略協力者名鑑と撮影ガイド。">
+<title>情報提供・攻略協力者名鑑｜マイゲ攻略</title>
+<link rel="canonical" href="https://myge-kouryaku.pages.dev/contribute">
+<link rel="stylesheet" href="/contribute.css"><script defer src="/contribute.js"></script>
+</head>
+<body>
+<header><div class="wrap mast"><a class="brand" href="/">✦ マイゲ攻略</a><a class="home" href="/cf3">攻略ガイドへ ›</a></div></header>
+<main class="wrap">
+  <section class="hero">
+    <span class="kicker">チビファンタジー3 攻略情報募集</span>
+    <h1>一緒に作る、<br>みんなの攻略サイト。</h1>
+    <p>あなたの発見が、次の冒険者の道しるべになります。<br>スクリーンショット1枚から、お気軽にご協力ください！</p>
+    <div class="hero-links"><a class="primary" href="#form">📨 情報提供する</a><a class="outline" href="#guide">📷 撮影ガイド</a><a class="outline" href="#contributors">🏅 攻略協力者名鑑</a></div>
+  </section>
+  <section class="panel" id="guide">
+    <h2>📷 どんな画像を送ればいい？</h2>
+    <p>ゲーム画面の<strong>名前・数値・説明が読める、編集していないスクリーンショット</strong>が特に役立ちます。画面に入りきらない場合は複数枚で大丈夫です。</p>
+    <div class="guides">
+      <article><div class="sample"><span>⚔️ 装備・アイテム</span><div>アイテム名<br><small>種類 / 強さ・守り / Lv / 効果</small></div></div><h3>装備・アイテム詳細</h3><p>アイテム名、絵、種類、強さ・守り、制限Lv、属性や追加効果が分かる画面。入手したステージも分かると助かります。</p></article>
+      <article><div class="sample"><span>🐾 魔物・ペット</span><div>ペット名<br><small>Lv / 強さ / 戦闘タイプ / 特技</small></div></div><h3>魔物・ペット詳細</h3><p>魔物名やペット名、全身の絵、現在Lv、強さ、「〇〇のように戦う」、特技、制限Lv、進化・合成の気配が見える画面。</p></article>
+      <article><div class="sample"><span>✨ 進化・合成</span><div>進化前・合成元 → 結果<br><small>条件 / 現在Lv / 進化した名前</small></div></div><h3>進化・合成したとき</h3><p>進化・合成前の詳細、結果画面、進化・合成後の詳細をセットで。進化したLvや合成相手を補足すると確認しやすくなります。</p></article>
+      <article><div class="sample"><span>🗺️ ステージ・周回</span><div>ステージ名 / 周回数<br><small>経験値 / 戦った数 / ドロップ</small></div></div><h3>解放画面・周回結果</h3><p>ステージ名と解放時の隊の最高Lvが分かる画面、周回数・戦った数・経験値・素材が写った周回結果、装備の入手画面。</p></article>
+      <article><div class="sample"><span>🏠 施設・レシピ</span><div>施設名 / 作成する物<br><small>必要素材 / 個数 / 効果</small></div></div><h3>施設・作成・レシピ</h3><p>施設名・作成物の名前・必要な素材と個数・効果が見える画面。施設の解放条件も大歓迎です。</p></article>
+      <article><div class="sample"><span>🎣 釣り・その他</span><div>魚の名前 / 釣り場<br><small>竿 / えさ / 時間帯</small></div></div><h3>釣り・小技・新発見</h3><p>魚の名前や釣り場、竿・えさ・時間帯、その他の発見や誤りの箇所が分かる画面。画像がない場合は文章だけでも歓迎です。</p></article>
+    </div>
+    <p class="note">上の図は撮影箇所を示す説明用のイメージです。スクリーンショットを加工・合成したり、数値を変更したりせずに送ってください。通知・本名など、個人情報が写らない状態で撮影してください。</p>
+  </section>
+  <section class="panel request"><h2>🔎 こんな情報を募集中です！</h2><ul><li>ペットの進化先・進化するLv・合成相手</li><li>装備の入手場所や追加効果</li><li>ステージ解放時の隊の最高Lv、周回結果・ドロップ素材</li><li>図鑑に未掲載の魔物・アイテムや、誤っている情報</li></ul><p class="muted">登録済みと思われる情報でも、不足している項目が分かる画像は歓迎です。</p></section>
+  <section class="panel" id="form">
+    <h2>📨 攻略情報を送る</h2>
+    <p>送信された内容と画像は確認用です。投稿そのものは一般公開されません。</p>
+    <form id="contribution-form" action="/api/contributions" method="post" enctype="multipart/form-data">
+      <fieldset><legend>掲載名 <span class="required">必須</span></legend>
+        <div class="radios"><label><input type="radio" name="visibility" value="nickname" checked> ニックネームで掲載</label><label><input type="radio" name="visibility" value="anonymous"> 匿名で掲載</label></div>
+        <div id="nickname-wrap"><label for="nickname">ニックネーム（30文字以内）</label><input id="nickname" name="name" maxlength="30" placeholder="ゲーム内のプレイヤー名など" autocomplete="off" required><p class="muted">採用された情報にニックネームを掲載します。</p></div>
+        <p id="anonymous-info" class="note" hidden>匿名で受け付けます。ニックネームの送信・公開は行いません。</p>
+      </fieldset>
+      <label for="category">情報の種類 <span class="optional">任意</span></label>
+      <select id="category" name="category"><option>未選択</option><option>装備・アイテム</option><option>魔物・ペット</option><option>進化・合成</option><option>ステージ・周回</option><option>施設・作成</option><option>釣り・その他</option><option>間違いの報告</option></select>
+      <label for="images">スクリーンショット <span class="optional">任意</span></label>
+      <div class="upload"><p>🖼️ スクリーンショットを添付</p><input id="images" type="file" name="images" accept="image/jpeg,image/png,image/webp" multiple disabled><p class="muted">最大10枚・1枚5MB以内・合計25MB以内<br>PNG / JPEG / WebP</p><p id="upload-status" role="status">画像受付の状態を確認しています…</p><div id="previews" class="previews"></div></div>
+      <label for="body">補足・提供内容 <span class="optional">任意</span></label><textarea name="body" id="body" rows="4" maxlength="2000" placeholder="例：〇〇から入手しました。進化したときのLvは〇〇です。"></textarea>
+      <p class="muted">画像だけでも、補足だけでも送信できます。画像が添付できないときは文章をご利用ください。</p>
+      <div class="trap" aria-hidden="true"><label for="website">入力不要</label><input name="website" id="website" tabindex="-1" autocomplete="off"></div>
+      <details><summary>投稿ルール・情報の取り扱い</summary><p>虚偽情報、加工した画像、個人情報、誹謗中傷、無断転載、宣伝は禁止です。自分のゲーム画面、または提供する許可がある画像を送ってください。投稿内容は確認のうえ、攻略情報や掲載用の切り出し画像として利用する場合があります。元のスクリーンショットや補足の原文は公開しません。詳しくは<a href="/privacy">プライバシーポリシー</a>をご確認ください。</p></details>
+      <label class="agree"><input name="agree" type="checkbox" value="yes" required> 投稿ルールと情報の取り扱いを確認しました</label>
+      <button class="primary submit" type="submit" id="send" disabled>情報提供を送信する</button>
+      <p id="result" role="status" aria-live="polite"></p>
+      <noscript>情報提供フォームの利用にはJavaScriptが必要です。</noscript>
+    </form>
+  </section>
+  <section class="panel" id="contributors"><h2>🏅 攻略協力者名鑑</h2><p>実際に攻略サイトへ採用された情報を提供してくださった皆さまです。ご協力ありがとうございます！</p>
+    <div class="ranks"><div>🌱 <strong>駆け出し冒険者</strong><small>1件〜</small></div><div>🧭 <strong>熟練調査員</strong><small>10件〜</small></div><div>📚 <strong>攻略の賢者</strong><small>30件〜</small></div><div>👑 <strong>伝説の開拓者</strong><small>100件〜</small></div></div>
+    <p class="muted">採用された新しい情報を対象項目と提供内容ごとに数えます。同じ情報や未確認の投稿は加算しません。匿名での協力も歓迎しています。順位は設けていません。ニックネームは本人確認済みのアカウント名ではありません。</p>
+    <div id="contributors-list" aria-live="polite"><p class="muted">協力者名鑑を読み込んでいます…</p></div>
+  </section>
+</main>
+<footer><a href="/">トップ</a> ・ <a href="/cf3">攻略ガイド</a> ・ <a href="/privacy">プライバシーポリシー</a> ・ <a href="/contact">お問い合わせ</a><p>© マイゲ攻略</p></footer>
+</body></html>

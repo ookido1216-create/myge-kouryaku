@@ -33,6 +33,7 @@
   const panel=document.createElement('section');panel.id='myge-comments';
   panel.innerHTML=`
     <h2>攻略情報・コメント</h2>
+    <p class="mc-muted">図鑑への情報提供は <a href="/contribute">情報提供フォーム・撮影ガイド</a> からも受け付けています。</p>
     <p class="mc-muted" id="mc-target"></p>
     <div class="mc-list" id="mc-list" aria-live="polite"></div>
     <form id="mc-form">

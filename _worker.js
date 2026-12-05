@@ -117,10 +117,160 @@ function invalidText(s){
     || /(?:\+81[\s-]?|0)(?:\d[\s-]?){9,10}(?!\d)/.test(v);
 }
 function validID(v){return Number.isSafeInteger(v)&&v>0;}
+// Private information contributions. Images are never served by ASSETS.
+const CONTRIBUTION_LIMIT=8_000_000_000, MAX_IMAGE=5_000_000, MAX_UPLOAD=25_000_000;
+const CONTRIB_CATEGORIES=['未選択','装備・アイテム','魔物・ペット','進化・合成','ステージ・周回','施設・作成','釣り・その他','間違いの報告'];
+let contribSchemaReady;
+async function contribSchema(db){
+  if(!contribSchemaReady)contribSchemaReady=db.batch([
+    db.prepare("CREATE TABLE IF NOT EXISTS contributions (id TEXT PRIMARY KEY, name TEXT, category TEXT NOT NULL, body TEXT NOT NULL, status TEXT NOT NULL, created_at INTEGER NOT NULL, reviewed_at INTEGER, review_note TEXT NOT NULL DEFAULT '', reserved_bytes INTEGER NOT NULL DEFAULT 0)"),
+    db.prepare("CREATE TABLE IF NOT EXISTS contribution_images (id TEXT PRIMARY KEY, contribution_id TEXT NOT NULL REFERENCES contributions(id), sha256 TEXT NOT NULL UNIQUE, object_key TEXT NOT NULL UNIQUE, mime TEXT NOT NULL, size INTEGER NOT NULL, deleted_at INTEGER)"),
+    db.prepare("CREATE INDEX IF NOT EXISTS contributions_review ON contributions(status,created_at)"),
+    db.prepare("CREATE INDEX IF NOT EXISTS contribution_images_parent ON contribution_images(contribution_id)"),
+    db.prepare("CREATE INDEX IF NOT EXISTS contributions_storage ON contributions(reserved_bytes) WHERE reserved_bytes>0")
+  ]).catch(e=>{contribSchemaReady=undefined;throw e;});
+  await contribSchemaReady;
+}
+const contribNow=()=>Math.floor(Date.now()/1000);
+const randomID=()=>hex(crypto.getRandomValues(new Uint8Array(16)));
+const contribID=v=>typeof v==='string'&&/^[a-f0-9]{32}$/.test(v);
+function imageMime(bytes){
+  if(bytes.length>=24&&bytes[0]===137&&bytes[1]===80&&bytes[2]===78&&bytes[3]===71&&bytes[4]===13&&bytes[5]===10&&bytes[6]===26&&bytes[7]===10&&bytes[12]===73&&bytes[13]===72&&bytes[14]===68&&bytes[15]===82)return 'image/png';
+  if(bytes.length>=4&&bytes[0]===255&&bytes[1]===216&&bytes[2]===255&&bytes[bytes.length-2]===255&&bytes[bytes.length-1]===217)return 'image/jpeg';
+  if(bytes.length>=20&&String.fromCharCode(...bytes.slice(0,4))==='RIFF'&&String.fromCharCode(...bytes.slice(8,12))==='WEBP'&&['VP8 ','VP8L','VP8X'].includes(String.fromCharCode(...bytes.slice(12,16))))return 'image/webp';
+  return null;
+}
+async function contributionUsage(db){
+  const row=await db.prepare('SELECT COALESCE(SUM(reserved_bytes),0) AS bytes FROM contributions WHERE reserved_bytes>0').first();
+  return Number(row.bytes);
+}
+async function cleanupContributions(env){
+  if(!env.CONTRIBUTION_IMAGES)return;
+  const now=contribNow(),db=env.DB;
+  // Expired completed submissions and abandoned uploads only. Pending and held evidence stays intact.
+  const {results}=await db.prepare("SELECT id,status FROM contributions WHERE reserved_bytes>0 AND ((status IN ('approved','rejected','duplicate') AND reviewed_at<=?) OR (status IN ('uploading','failed') AND created_at<=?)) ORDER BY created_at LIMIT 2").bind(now-30*86400,now-3600).all();
+  for(const c of results){
+    const imgs=(await db.prepare('SELECT id,object_key FROM contribution_images WHERE contribution_id=? AND deleted_at IS NULL').bind(c.id).all()).results;
+    if(imgs.length)await env.CONTRIBUTION_IMAGES.delete(imgs.map(i=>i.object_key));
+    // Release capacity only after storage confirms deletion. Keep hashes of reviewed evidence.
+    const failed=['uploading','failed'].includes(c.status);
+    await db.batch([
+      failed?db.prepare('DELETE FROM contribution_images WHERE contribution_id=?').bind(c.id):db.prepare('UPDATE contribution_images SET deleted_at=? WHERE contribution_id=? AND deleted_at IS NULL').bind(now,c.id),
+      db.prepare("UPDATE contributions SET reserved_bytes=0,status=CASE WHEN status='uploading' THEN 'failed' ELSE status END WHERE id=?").bind(c.id)
+    ]);
+  }
+}
+async function multipartBounded(req){
+  const ct=req.headers.get('Content-Type')||'';
+  if(!/^multipart\/form-data\s*;/i.test(ct)||!req.body)throw Error('form');
+  const header=req.headers.get('Content-Length');
+  if(header!==null&&(!/^\d+$/.test(header)||Number(header)>MAX_UPLOAD+100_000))throw Error('size');
+  let bytes=0;
+  const bounded=req.body.pipeThrough(new TransformStream({transform(chunk,controller){bytes+=chunk.byteLength;if(bytes>MAX_UPLOAD+100_000)throw Error('size');controller.enqueue(chunk);}}));
+  return new Response(bounded,{headers:{'Content-Type':ct}}).formData();
+}
+async function contributionPost(req,env){
+  const db=env.DB,r=await rate(req,env,'contribution',4);
+  if(!r.allowed||!await take(db,'contribution-day',r.actor,86400,12)||!await take(db,'contribution-global','all',600,40))return fail('投稿が混み合っています。時間をおいてお試しください。',429);
+  let f;try{f=await multipartBounded(req);}catch{return fail('入力内容と画像の容量（合計25MB以内）をご確認ください。',400);}
+  if(f.get('website')||f.get('agree')!=='yes')return fail('投稿ルールをご確認ください。');
+  const anonymous=f.get('visibility'),category=f.get('category'),raw=f.get('body'),rawName=f.get('name');
+  if(!['nickname','anonymous'].includes(anonymous)||!CONTRIB_CATEGORIES.includes(category)||typeof raw!=='string'||(anonymous==='nickname'&&typeof rawName!=='string'))return fail('入力内容をご確認ください。');
+  const name=anonymous==='anonymous'?null:normalize(rawName),body=normalize(raw);
+  if(name!==null&&(!name||Array.from(name).length>30||invalidText(name)))return fail('ニックネームは30文字以内で、個人情報・URLを含めず入力してください。');
+  if(Array.from(body).length>2000||invalidText(body))return fail('補足は2000文字以内で、個人情報・URL・不適切な表現を含めず入力してください。');
+  const files=f.getAll('images').filter(v=>!(typeof v!=='string'&&v.size===0&&v.name===''));
+  if(!body&&!files.length)return fail('画像または補足を入力してください。');
+  if(files.length>10||files.some(v=>typeof v==='string'||v.size<=0||v.size>MAX_IMAGE))return fail('画像は10枚まで、1枚5MB以内です。');
+  let total=0;for(const file of files)total+=file.size;
+  if(total>MAX_UPLOAD)return fail('画像の合計容量は25MB以内です。');
+  if(files.length&&!env.CONTRIBUTION_IMAGES)return fail('画像受付は準備中です。補足のみの投稿をご利用ください。',503);
+  const id=randomID(),now=contribNow(),images=[],seen=new Set();
+  for(const file of files){
+    const bytes=new Uint8Array(await file.arrayBuffer()),mime=imageMime(bytes);
+    if(!mime)return fail('PNG・JPEG・WebPの画像をご利用ください。');
+    const hash=hex(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)));
+    if(seen.has(hash))return fail('同じ画像が複数選ばれています。',409);
+    seen.add(hash);
+    const imageId=randomID();
+    images.push({id:imageId,hash,mime,key:'contributions/'+id+'/'+imageId,file});
+  }
+  if(images.length){
+    const checks=await db.batch(images.map(i=>db.prepare('SELECT 1 FROM contribution_images WHERE sha256=?').bind(i.hash)));
+    if(checks.some(result=>result.results?.length))return fail('すでに受け付けた画像が含まれています。新しい画像のみ選択してください。',409);
+    try{await cleanupContributions(env);}catch{ /* leave reserved capacity unchanged */ }
+  }
+  // Serialized SQLite write atomically reserves capacity even for concurrent requests.
+  const row=await db.prepare("INSERT INTO contributions(id,name,category,body,status,created_at,reserved_bytes) SELECT ?,?,?,?, ?,?,? WHERE ?=0 OR COALESCE((SELECT SUM(reserved_bytes) FROM contributions WHERE reserved_bytes>0),0)+?<=? RETURNING id").bind(id,name,category,body,images.length?'uploading':'pending',now,total,total,total,CONTRIBUTION_LIMIT).first();
+  if(!row)return fail('画像保管容量の上限に達したため、画像受付を一時停止しています。',507);
+  if(!images.length)return json({ok:true,id},201);
+  try{
+    // Record the complete manifest before writing an object, so failures can be cleaned safely.
+    await db.batch(images.map(i=>db.prepare('INSERT INTO contribution_images(id,contribution_id,sha256,object_key,mime,size) VALUES(?,?,?,?,?,?)').bind(i.id,id,i.hash,i.key,i.mime,i.file.size)));
+    for(const i of images)await env.CONTRIBUTION_IMAGES.put(i.key,i.file.stream(),{httpMetadata:{contentType:i.mime}});
+    const updated=await db.prepare("UPDATE contributions SET status='pending' WHERE id=? AND status='uploading' RETURNING id").bind(id).first();
+    if(!updated)throw Error('upload expired');
+  }catch(e){
+    // Retain reservations on uncertain storage failures. Cleanup can retry safely.
+    try{await db.prepare("UPDATE contributions SET status='failed' WHERE id=? AND status='uploading'").bind(id).run();}catch{}
+    return fail('画像の受付を完了できませんでした。時間をおいて再度お試しください。',503);
+  }
+  return json({ok:true,id},201);
+}
+async function contributionAPI(req,env,url){
+  const db=env.DB,path=url.pathname,method=req.method;
+  if(path.startsWith('/api/admin/')&&!await auth(req,env))return fail('ログインが必要です。',401);
+  await contribSchema(db);
+  if(path==='/api/contributions/status'&&method==='GET'){
+    let bytes=await contributionUsage(db);const available=!!env.CONTRIBUTION_IMAGES;
+    if(available&&bytes>=CONTRIBUTION_LIMIT){try{await cleanupContributions(env);bytes=await contributionUsage(db);}catch{}}
+    return json({textAvailable:true,imagesAvailable:available&&bytes<CONTRIBUTION_LIMIT,reason:!available?'setup':bytes>=CONTRIBUTION_LIMIT?'full':null});
+  }
+  if(path==='/api/contributions'&&method==='POST')return contributionPost(req,env);
+  if(path==='/api/admin/contributions'&&method==='GET'){
+    try{await cleanupContributions(env);}catch{}
+    const filter=url.searchParams.get('status')||'open';
+    if(!['open','pending','hold','approved','rejected','duplicate','all'].includes(filter))return fail('状態が不明です。');
+    const before=url.searchParams.get('before');
+    if(before!==null&&!contribID(before))return fail('受付番号が不明です。');
+    let where="status NOT IN ('uploading','failed')",args=[];
+    if(filter==='open')where+=" AND status IN ('pending','hold')";
+    else if(filter!=='all'){where+=' AND status=?';args.push(filter);}
+    if(before){const row=await db.prepare('SELECT created_at,id FROM contributions WHERE id=?').bind(before).first();if(!row)return fail('受付番号が不明です。');where+=' AND (created_at<? OR (created_at=? AND id<?))';args.push(row.created_at,row.created_at,row.id);}
+    const {results}=await db.prepare('SELECT id,name,category,body,status,created_at,reviewed_at,review_note FROM contributions WHERE '+where+' ORDER BY created_at DESC,id DESC LIMIT 21').bind(...args).all();
+    const submissions=results.slice(0,20);
+    if(submissions.length){
+      const result=await db.prepare('SELECT id,contribution_id,mime,size,deleted_at FROM contribution_images WHERE contribution_id IN ('+submissions.map(()=>'?').join(',')+') ORDER BY rowid').bind(...submissions.map(c=>c.id)).all();
+      for(const c of submissions)c.images=result.results.filter(i=>i.contribution_id===c.id);
+    }
+    const counts=(await db.prepare("SELECT status,COUNT(*) AS count FROM contributions WHERE status IN ('pending','hold') GROUP BY status").all()).results;
+    return json({submissions,next:results.length>20?submissions[19].id:null,counts,bytes:await contributionUsage(db),limit:CONTRIBUTION_LIMIT,imagesConfigured:!!env.CONTRIBUTION_IMAGES});
+  }
+  if(path.startsWith('/api/admin/contributions/image/')&&method==='GET'){
+    const id=path.split('/').pop();
+    if(!contribID(id)||!env.CONTRIBUTION_IMAGES)return fail('画像がありません。',404);
+    const img=await db.prepare("SELECT i.object_key,i.mime FROM contribution_images i JOIN contributions c ON c.id=i.contribution_id WHERE i.id=? AND i.deleted_at IS NULL AND c.status NOT IN ('uploading','failed')").bind(id).first();
+    if(!img)return fail('画像がありません。',404);
+    const object=await env.CONTRIBUTION_IMAGES.get(img.object_key);
+    if(!object)return fail('画像がありません。',404);
+    return new Response(object.body,{headers:{'Content-Type':img.mime,'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; sandbox",'Cross-Origin-Resource-Policy':'same-origin'}});
+  }
+  if(path==='/api/admin/contributions/review'&&method==='POST'){
+    let b;try{b=await readJSON(req);}catch{return fail('入力をご確認ください。');}
+    if(!contribID(b.id)||!['pending','hold','approved','rejected','duplicate'].includes(b.status)||typeof b.note!=='string'||b.note.length>2000)return fail('入力をご確認ください。');
+    // Closing a submission does NOT publish anything or change a contributor's count.
+    const row=await db.prepare("UPDATE contributions SET status=?,review_note=?,reviewed_at=? WHERE id=? AND status IN ('pending','hold') RETURNING id").bind(b.status,normalize(b.note),['pending','hold'].includes(b.status)?null:contribNow(),b.id).first();
+    if(!row)return fail('受付済みの投稿が見つからないか、処理が完了しています。',409);
+    return json({ok:true});
+  }
+  return fail('ページが見つかりません。',404);
+}
+
 async function api(req,env,url){
   if(!configured(env))return fail('コメント機能の設定を確認中です。',503);
   const path=url.pathname,method=req.method;
   if(method==='POST'&&req.headers.get('Origin')!==url.origin)return fail('アクセス元が正しくありません。',403);
+  if(path==='/api/contributions'||path.startsWith('/api/contributions/')||path==='/api/admin/contributions'||path.startsWith('/api/admin/contributions/'))return contributionAPI(req,env,url);
   if(path==='/api/comments'&&method==='GET'){
     const page=url.searchParams.get('page')||'';
     if(!PAGE.test(page))return fail('ページが不明です。');
@@ -203,11 +353,11 @@ async function api(req,env,url){
 export default {async fetch(request,env){
   const url=new URL(request.url);
   if(url.pathname.startsWith('/api/')){
-    try{return await api(request,env,url);}catch(e){console.error('Comments API failure',e?.name||'Error');return fail('現在コメント機能を利用できません。時間をおいてお試しください。',503);}
+    try{return await api(request,env,url);}catch(e){console.error('API failure',e?.name||'Error');return fail('現在投稿機能を利用できません。時間をおいてお試しください。',503);}
   }
   const response=await env.ASSETS.fetch(request);
   if(request.method==='GET'&&['/cf3','/cf3.html','/cf3/'].includes(url.pathname)&&response.ok&&(response.headers.get('Content-Type')||'').includes('text/html')){
-    return new HTMLRewriter().on('body',{element(e){e.append('<script src="/comments.js?v=2" defer></script>',{html:true});}}).transform(response);
+    return new HTMLRewriter().on('body',{element(e){e.append('<script src="/comments.js?v=3" defer></script>',{html:true});}}).transform(response);
   }
   return response;
 }};
