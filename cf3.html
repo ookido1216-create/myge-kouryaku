@@ -2255,7 +2255,7 @@ for(const record of [{"id":"i147","name":"牧人の絹外套","equipmentVariants
 }
 // 2026-12-05 IMG_6546～6548: パンプンの進化と花蜜の小道の装備。
 {
- const record={"id":"pet-stage-m32","name":"パンプンP","level":18,"strength":63,"limitLevel":13,"battle":"剣","skill":"連撃","evolution":true,"fusion":false,"evolutionFrom":"pet-stage-m31","statSource":"IMG_6547.png"};
+ const record={"id":"pet-stage-m32","name":"パンプンP","level":18,"strength":63,"limitLevel":13,"battle":"剣","skill":"連撃","evolution":true,"fusion":false,"evolutionFrom":"pet-stage-m31","statSource":"IMG_6547.png","directRecruitConfirmed":true,"evolutionTo":"pet-stage-m33"};
  const from=d.pets.find(x=>x.id===record.evolutionFrom);
  if(from){from.evolution=true;from.evolutionLevel=18;from.evolutionTo=record.id;}
  let pet=d.pets.find(x=>x.id===record.id)||d.pets.find(x=>x.name===record.name);
@@ -2263,6 +2263,12 @@ for(const record of [{"id":"i147","name":"牧人の絹外套","equipmentVariants
  else Object.assign(pet,record);
  const monster=d.monsters.find(x=>x.id==="m32");
  if(!pet.image&&monster?.image)pet.image=monster.image;
+ // 利用者確認：パンプンPはかぼちゃ畑で直接勧誘でき、パンプンRへ進化する。進化Lvは未確認。
+ const nextRecord={"id":"pet-stage-m33","name":"パンプンR","evolutionFrom":"pet-stage-m32","directRecruitUnconfirmed":true};
+ let nextPet=d.pets.find(x=>x.id===nextRecord.id||x.name===nextRecord.name);
+ if(!nextPet){nextPet={...nextRecord};d.pets.push(nextPet);}else Object.assign(nextPet,nextRecord);
+ const nextMonster=d.monsters.find(x=>x.id==="m33");
+ if(!nextPet.image&&nextMonster?.image)nextPet.image=nextMonster.image;
  const itemData={"id":"observed-equipment-ビーストキラーナイフ","name":"ビーストキラーナイフ","detail":"性能・装備部位は未確認。"};
  let item=d.items.find(x=>equipmentImageKey(x.name)===equipmentImageKey(itemData.name));
  if(!item){item={...itemData};d.items.push(item);}
@@ -2676,10 +2682,12 @@ function renderPets(root){
  renderPetFusionRecipes(b,petFusionRecipes);
  const pets=d.pets||[];
  const rank=p=>d.stages.findIndex(s=>petMonsters(p).some(m=>s.monsters.includes(m.id)));
- const ordinary=p=>!p.gachaExclusive&&!p.fusionExclusive&&!p.evolutionFrom&&!pets.some(x=>x.evolutionTo===p.id);
+ const isEvolved=p=>Boolean(p.evolutionFrom||pets.some(x=>x.evolutionTo===p.id));
+ const ordinary=p=>!p.gachaExclusive&&!p.fusionExclusive&&(p.directRecruitConfirmed===true||!isEvolved(p));
  const normal=pets.filter(p=>ordinary(p)&&rank(p)>=0).sort((a,b)=>rank(a)-rank(b));
  const unknown=pets.filter(p=>ordinary(p)&&rank(p)<0);
- const evolved=pets.filter(p=>!p.gachaExclusive&&!p.fusionExclusive&&(p.evolutionFrom||pets.some(x=>x.evolutionTo===p.id)));
+ const evolved=pets.filter(p=>!p.gachaExclusive&&!p.fusionExclusive&&isEvolved(p)&&!p.directRecruitConfirmed&&!p.directRecruitUnconfirmed);
+ const evolvedUnconfirmed=pets.filter(p=>!p.gachaExclusive&&!p.fusionExclusive&&isEvolved(p)&&!p.directRecruitConfirmed&&p.directRecruitUnconfirmed===true);
  const fused=pets.filter(p=>p.fusionExclusive===true);
  const gacha=pets.filter(p=>p.gachaExclusive===true);
  b.append(el('h2','一覧（'+pets.length+'種類）'));
@@ -2693,6 +2701,7 @@ function renderPets(root){
  b.append(el('p','ステージ名を押すと対応するペットが表示されます。複数のステージに出現するペットはそれぞれに掲載しています。'));for(const stage of d.stages){const rows=normal.filter(p=>petStages(p).some(s=>s.id===stage.id));if(rows.length)section(stage.name,rows,'',stage);}
  section('その他・出現ステージ未確認',unknown,'該当するペットはありません。');
  section('進化でのみ入手',evolved,'該当するペットはありません。');
+ if(evolvedUnconfirmed.length)section('進化で入手（直接勧誘は未確認）',evolvedUnconfirmed,'');
  section('合成でのみ入手',fused,'該当するペットはありません。');
  section('ペットガチャ限定',gacha,'ガチャ限定と確認できたペットを順次追加します。');
  root.append(b);
@@ -2740,7 +2749,7 @@ function renderPet(p,root,embedded=false){
   evolutionNotes.push(petEvolutionText(p,evolutionTo,true));
  }
 
- [['ペットLv',p.level==null?'未確認':'Lv'+p.level],['強さ',p.strength==null?'未確認':String(p.strength)],['制限Lv',p.level==null?'未確認':p.limitLevel==null?'表示なし':'Lv'+p.limitLevel],['戦闘タイプ',p.battle||'未確認'],['特技',p.skill||'未確認'],['入手方法',null],['進化',p.evolution===false?'なし':'未確認'],['合成',p.fusion?(recipes.some(recipe=>recipe.result&&recipe.materials.includes(p.name))?'あり':'あり（相手未確認）'):p.fusion===false?'なし':'未確認']].forEach(([k,v])=>{const tr=el('tr'),th=el('th',k);th.scope='row';const td=el('td');if(k==='入手方法'){if(p.fusionExclusive||fusionSource){td.append(el('p',p.fusionExclusive?'合成でのみ入手':'合成で入手'));const sources=recipes.filter(r=>r.result===p.name);if(!sources.length)td.append(el('p','合成元：未確認'));for(const recipe of sources){const line=el('p');recipe.materials.forEach((name,i)=>{if(i)line.append(' ＋ ');const source=d.pets.find(x=>x.name===name);line.append(source?inlineDetailLink(source):name||'未確認');});if(recipe.minLevel)line.append('（全員Lv'+recipe.minLevel+'以上）');td.append(line);}}else if(p.gachaExclusive===true){td.append(el('p','ペットガチャ限定'));}else if(evolutionFrom){td.append(petEvolutionText(evolutionFrom,p));}else if(stages.length){td.append(stageSentence(stages,'に出現する。倒すと確率で仲間になる'));}else td.textContent='個別の入手先は未確認';}else if(k==='進化'&&evolutionNotes.length){td.append(...evolutionNotes);}else td.textContent=v;tr.append(th,td);table.append(tr)});
+ [['ペットLv',p.level==null?'未確認':'Lv'+p.level],['強さ',p.strength==null?'未確認':String(p.strength)],['制限Lv',p.level==null?'未確認':p.limitLevel==null?'表示なし':'Lv'+p.limitLevel],['戦闘タイプ',p.battle||'未確認'],['特技',p.skill||'未確認'],['入手方法',null],['進化',p.evolution===false?'なし':'未確認'],['合成',p.fusion?(recipes.some(recipe=>recipe.result&&recipe.materials.includes(p.name))?'あり':'あり（相手未確認）'):p.fusion===false?'なし':'未確認']].forEach(([k,v])=>{const tr=el('tr'),th=el('th',k);th.scope='row';const td=el('td');if(k==='入手方法'){if(p.fusionExclusive||fusionSource){td.append(el('p',p.fusionExclusive?'合成でのみ入手':'合成で入手'));const sources=recipes.filter(r=>r.result===p.name);if(!sources.length)td.append(el('p','合成元：未確認'));for(const recipe of sources){const line=el('p');recipe.materials.forEach((name,i)=>{if(i)line.append(' ＋ ');const source=d.pets.find(x=>x.name===name);line.append(source?inlineDetailLink(source):name||'未確認');});if(recipe.minLevel)line.append('（全員Lv'+recipe.minLevel+'以上）');td.append(line);}}else if(p.gachaExclusive===true){td.append(el('p','ペットガチャ限定'));}else if(evolutionFrom){td.append(petEvolutionText(evolutionFrom,p));if((p.directRecruitConfirmed===true||p.directRecruitUnconfirmed===true)&&stages.length){const direct=el('p');direct.append(stageSentence(stages,p.directRecruitConfirmed===true?'に出現する。倒すと確率で仲間になる':'に魔物として出現する。直接仲間にできるかは未確認。'));td.append(direct);}}else if(stages.length){td.append(stageSentence(stages,'に出現する。倒すと確率で仲間になる'));}else td.textContent='個別の入手先は未確認';}else if(k==='進化'&&evolutionNotes.length){td.append(...evolutionNotes);}else td.textContent=v;tr.append(th,td);table.append(tr)});
  b.append(table);renderPetFusionRecipes(b,recipes);b.append(links([{id:'pets',name:'ペット図鑑に戻る'}]));root.append(b);
 }
 
