@@ -50,6 +50,7 @@ async function load(append=false){
   const d=await call('/api/admin/contributions?'+q);if(v!==revision||!visible)return;
   const count=Object.fromEntries(d.counts.map(x=>[x.status,x.count]));
   summary.textContent='未確認 '+(count.pending||0)+'件／保留 '+(count.hold||0)+'件 · '+(d.imagesConfigured?'画像保管 '+(d.bytes/1e9).toFixed(3)+' / 8 GB':'画像保管先が未設定（文章のみ受付中）');
+  if(d.imagesConfigured&&d.r2Usage){const u=d.r2Usage;summary.textContent+=' · 本日の画像書き込み '+u.writes.toLocaleString('ja-JP')+' / '+u.writeLimit.toLocaleString('ja-JP')+'回、読み込み '+u.reads.toLocaleString('ja-JP')+' / '+u.readLimit.toLocaleString('ja-JP')+'回（日本時間9時リセット）';}
   if(!append)list.replaceChildren();for(const c of d.submissions)list.append(draw(c));
   if(!list.children.length)list.append(node('p','該当する投稿はありません。','muted'));
   next=d.next;more.hidden=!next;status.textContent='';

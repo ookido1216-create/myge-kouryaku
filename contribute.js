@@ -19,7 +19,7 @@ fileInput.addEventListener('change',()=>{
 });
 async function status(){
   try{const r=await fetch('/api/contributions/status',{cache:'no-store'});if(!r.ok)throw Error();const d=await r.json();ready=d.textAvailable===true;imagesAvailable=d.imagesAvailable===true;fileInput.disabled=!imagesAvailable||sending;send.disabled=!ready||sending;
-    $('upload-status').textContent=imagesAvailable?(files.length?files.length+'枚を選択しました。':'写真を選択できます。'):d.reason==='full'?'画像受付は容量上限のため一時停止中です。文章のみ送信できます。':'画像受付は準備中です。文章のみ送信できます。';
+    $('upload-status').textContent=imagesAvailable?(files.length?files.length+'枚を選択しました。':'写真を選択できます。'):d.reason==='full'?'画像受付は容量上限のため一時停止中です。文章のみ送信できます。':d.reason==='daily_limit'?'本日の画像受付上限に達しました。日本時間の午前9時に再開します。文章のみ送信できます。':'画像受付は準備中です。文章のみ送信できます。';
   }catch{ready=false;imagesAvailable=false;fileInput.disabled=true;send.disabled=true;$('upload-status').textContent='受付状態を確認できません。時間をおいて再読み込みしてください。';}
 }
 form.addEventListener('submit',async e=>{

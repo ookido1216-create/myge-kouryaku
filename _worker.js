@@ -119,6 +119,10 @@ function invalidText(s){
 function validID(v){return Number.isSafeInteger(v)&&v>0;}
 // Private information contributions. Images are never served by ASSETS.
 const CONTRIBUTION_LIMIT=8_000_000_000, MAX_IMAGE=5_000_000, MAX_UPLOAD=25_000_000;
+// Conservative daily ceilings stay well below either R2 monthly free allowance,
+// including billing cycles that span UTC date boundaries. All R2 put/get attempts
+// must reserve their units in D1 before calling R2. Deletions are free.
+const R2_WRITE_DAILY_LIMIT=5_000, R2_READ_DAILY_LIMIT=50_000;
 const CONTRIB_CATEGORIES=['未選択','装備・アイテム','魔物・ペット','進化・合成','ステージ・周回','施設・作成','釣り・その他','間違いの報告'];
 let contribSchemaReady;
 async function contribSchema(db){
@@ -127,11 +131,28 @@ async function contribSchema(db){
     db.prepare("CREATE TABLE IF NOT EXISTS contribution_images (id TEXT PRIMARY KEY, contribution_id TEXT NOT NULL REFERENCES contributions(id), sha256 TEXT NOT NULL UNIQUE, object_key TEXT NOT NULL UNIQUE, mime TEXT NOT NULL, size INTEGER NOT NULL, deleted_at INTEGER)"),
     db.prepare("CREATE INDEX IF NOT EXISTS contributions_review ON contributions(status,created_at)"),
     db.prepare("CREATE INDEX IF NOT EXISTS contribution_images_parent ON contribution_images(contribution_id)"),
-    db.prepare("CREATE INDEX IF NOT EXISTS contributions_storage ON contributions(reserved_bytes) WHERE reserved_bytes>0")
+    db.prepare("CREATE INDEX IF NOT EXISTS contributions_storage ON contributions(reserved_bytes) WHERE reserved_bytes>0"),
+    db.prepare("CREATE TABLE IF NOT EXISTS contribution_r2_usage (utc_day INTEGER PRIMARY KEY, write_attempts INTEGER NOT NULL DEFAULT 0, read_attempts INTEGER NOT NULL DEFAULT 0)")
   ]).catch(e=>{contribSchemaReady=undefined;throw e;});
   await contribSchemaReady;
 }
 const contribNow=()=>Math.floor(Date.now()/1000);
+const r2Day=()=>Math.floor(Date.now()/86400000);
+async function r2Usage(db){
+  const day=r2Day(),row=await db.prepare('SELECT write_attempts,read_attempts FROM contribution_r2_usage WHERE utc_day=?').bind(day).first();
+  return {writes:Number(row?.write_attempts??0),reads:Number(row?.read_attempts??0),writeLimit:R2_WRITE_DAILY_LIMIT,readLimit:R2_READ_DAILY_LIMIT,resetAt:(day+1)*86400};
+}
+async function reserveR2Ops(db,kind,count){
+  // A single serialized SQLite upsert ensures concurrent submissions cannot exceed
+  // the ceiling. Never refund attempts: a failed operation can still be billable.
+  const isWrite=kind==='write';
+  if(!isWrite&&kind!=='read')throw Error('invalid operation');
+  const limit=isWrite?R2_WRITE_DAILY_LIMIT:R2_READ_DAILY_LIMIT;
+  if(!Number.isSafeInteger(count)||count<1||count>limit)return false;
+  const column=isWrite?'write_attempts':'read_attempts';
+  const row=await db.prepare('INSERT INTO contribution_r2_usage(utc_day,write_attempts,read_attempts) VALUES (?,?,?) ON CONFLICT(utc_day) DO UPDATE SET '+column+'='+column+'+excluded.'+column+' WHERE '+column+'+excluded.'+column+'<=? RETURNING utc_day').bind(r2Day(),isWrite?count:0,isWrite?0:count,limit).first();
+  return !!row;
+}
 const randomID=()=>hex(crypto.getRandomValues(new Uint8Array(16)));
 const contribID=v=>typeof v==='string'&&/^[a-f0-9]{32}$/.test(v);
 function imageMime(bytes){
@@ -205,6 +226,12 @@ async function contributionPost(req,env){
   if(!row)return fail('画像保管容量の上限に達したため、画像受付を一時停止しています。',507);
   if(!images.length)return json({ok:true,id},201);
   try{
+    // Reserve all image write attempts before uploading anything to R2.
+    // An over-limit submission has no manifest or objects, so release only its capacity.
+    if(!await reserveR2Ops(db,'write',images.length)){
+      await db.prepare("DELETE FROM contributions WHERE id=? AND status='uploading'").bind(id).run();
+      return fail('本日の画像受付上限に達しています。日本時間の午前9時以降に再度お試しください。文章だけの投稿は引き続きご利用いただけます。',429);
+    }
     // Record the complete manifest before writing an object, so failures can be cleaned safely.
     await db.batch(images.map(i=>db.prepare('INSERT INTO contribution_images(id,contribution_id,sha256,object_key,mime,size) VALUES(?,?,?,?,?,?)').bind(i.id,id,i.hash,i.key,i.mime,i.file.size)));
     for(const i of images)await env.CONTRIBUTION_IMAGES.put(i.key,i.file.stream(),{httpMetadata:{contentType:i.mime}});
@@ -224,7 +251,9 @@ async function contributionAPI(req,env,url){
   if(path==='/api/contributions/status'&&method==='GET'){
     let bytes=await contributionUsage(db);const available=!!env.CONTRIBUTION_IMAGES;
     if(available&&bytes>=CONTRIBUTION_LIMIT){try{await cleanupContributions(env);bytes=await contributionUsage(db);}catch{}}
-    return json({textAvailable:true,imagesAvailable:available&&bytes<CONTRIBUTION_LIMIT,reason:!available?'setup':bytes>=CONTRIBUTION_LIMIT?'full':null});
+    const usage=available?await r2Usage(db):null;
+    const reason=!available?'setup':bytes>=CONTRIBUTION_LIMIT?'full':usage.writes>=usage.writeLimit?'daily_limit':null;
+    return json({textAvailable:true,imagesAvailable:reason===null,reason});
   }
   if(path==='/api/contributions'&&method==='POST')return contributionPost(req,env);
   if(path==='/api/admin/contributions'&&method==='GET'){
@@ -244,13 +273,14 @@ async function contributionAPI(req,env,url){
       for(const c of submissions)c.images=result.results.filter(i=>i.contribution_id===c.id);
     }
     const counts=(await db.prepare("SELECT status,COUNT(*) AS count FROM contributions WHERE status IN ('pending','hold') GROUP BY status").all()).results;
-    return json({submissions,next:results.length>20?submissions[19].id:null,counts,bytes:await contributionUsage(db),limit:CONTRIBUTION_LIMIT,imagesConfigured:!!env.CONTRIBUTION_IMAGES});
+    return json({submissions,next:results.length>20?submissions[19].id:null,counts,bytes:await contributionUsage(db),limit:CONTRIBUTION_LIMIT,imagesConfigured:!!env.CONTRIBUTION_IMAGES,r2Usage:await r2Usage(db)});
   }
   if(path.startsWith('/api/admin/contributions/image/')&&method==='GET'){
     const id=path.split('/').pop();
     if(!contribID(id)||!env.CONTRIBUTION_IMAGES)return fail('画像がありません。',404);
     const img=await db.prepare("SELECT i.object_key,i.mime FROM contribution_images i JOIN contributions c ON c.id=i.contribution_id WHERE i.id=? AND i.deleted_at IS NULL AND c.status NOT IN ('uploading','failed')").bind(id).first();
     if(!img)return fail('画像がありません。',404);
+    if(!await reserveR2Ops(db,'read',1))return fail('安全のため本日の画像読み込み上限に達しました。日本時間の午前9時以降に再度お試しください。',429);
     const object=await env.CONTRIBUTION_IMAGES.get(img.object_key);
     if(!object)return fail('画像がありません。',404);
     return new Response(object.body,{headers:{'Content-Type':img.mime,'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; sandbox",'Cross-Origin-Resource-Policy':'same-origin'}});
