@@ -27,7 +27,10 @@
     for (const item of data.items || []) {
       if (!item.id || !item.name || /^未確認(?:アイテム|装備|武器)/.test(item.name.trim())) continue;
       const stages = [...new Set(dropStages.get(item.id)||[])];
-      const gachaLevel = item.royalGachaRate ? 100 : (item.costumeGachaLevel || item.gachaLevel || null);
+      const permanentSources = item.permanentGachaSources || [];
+      const facilityLevel = item.royalGachaRate ? 100 : (item.costumeGachaLevel || item.gachaLevel || null);
+      const gachaLevel = [facilityLevel,...permanentSources.map(s=>s.level)].filter(Boolean).sort((a,b)=>a-b)[0] || null;
+      const gachaSourceLabels = [...(facilityLevel ? ['福引き館（Lv'+facilityLevel+'〜）'] : []),...permanentSources.map(s=>s.name+'（Lv'+s.level+'〜'+(s.seasonal?'・'+s.confirmedMonth.replace('-','年')+'月確認':'')+'）')];
       const acquisition = [item.acquisition,item.observedRecipe?.facility ? item.observedRecipe.facility+'で作成' : null]
         .filter(v=>typeof v==='string' && v.trim() && !/未確認|不明/.test(v)).join('・');
       const gacha = Boolean(gachaLevel || item.gachaExclusive || item.royalGachaRate);
@@ -44,7 +47,7 @@
         if (!stat && !luck && !charm) continue;
         const suffix=v.variant&&v.variant!=='通常'&&!item.name.endsWith(v.variant)?v.variant:'';
         const name=item.name+suffix;
-        const r={id:item.id,base:item.name,name,part,weapon,lv:v.level,stat,strength,guard,hp,luck,charm,effects,stages,acquisition,gacha,gachaOnly,gachaLevel,image:item.image,appearance:Boolean(item.appearanceOnly||effects.includes('見た目用'))};
+        const r={id:item.id,base:item.name,name,part,weapon,lv:v.level,stat,strength,guard,hp,luck,charm,effects,stages,acquisition,gacha,gachaOnly,gachaLevel,gachaSourceLabels,image:item.image,appearance:Boolean(item.appearanceOnly||effects.includes('見た目用'))};
         const key=JSON.stringify([r.id,r.name,r.lv,r.part,r.weapon,r.stat,r.effects]);
         if (!seen.has(key)) {seen.add(key);rows.push(r);}
       }
@@ -80,7 +83,7 @@
     },{strength:0,guard:0,luck:0,charm:0,hp:0});
   }
   function source(r) {
-    return [...r.stages,r.acquisition,r.gacha?(r.gachaLevel?'福引き館（Lv'+r.gachaLevel+'〜）':'ガチャ限定'):''].filter(Boolean).join('・')||'入手先未確認';
+    return [...r.stages,r.acquisition,...(r.gacha?(r.gachaSourceLabels.length?r.gachaSourceLabels:['ガチャ限定']):[])].filter(Boolean).join('・')||'入手先未確認';
   }
   function statText(r) {
     return [r.stat.replace(/\s/g,''),r.luck?'運＋'+r.luck:'',r.charm?'魅力＋'+r.charm:'',...r.effects.filter(x=>['根性','会心','連撃'].includes(x)),r.appearance?'見た目用':''].filter(Boolean).join(' · ')||'性能の一部のみ確認';

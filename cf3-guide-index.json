@@ -3,8 +3,8 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "008bfb1bdb8de485d5c1d33cbfa11ba15108f3d0",
-    "cf3-recommend.js": "f5bc27132dce69665079a5714152360201d46aad",
+    "cf3.html": "fe950ed31c892053824767d7b20e0ff94b5428c6",
+    "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
     "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -91,7 +91,8 @@
     "cf3-inventory-dec52-images.js": "a98dd010eda10754879a7dbac8859c5eb61646a3",
     "cf3-inventory-dec53-images.js": "996e3dbd9040986afff0286d6c010b3ea51b584b",
     "cf3-inventory-dec54-images.js": "a74c6136fd4c96a8658caf0ce1aba485578f13f5",
-    "cf3-inventory-dec55-images.js": "e4431ebf8dac83182179a015e0ee4f502fb46047"
+    "cf3-inventory-dec55-images.js": "e4431ebf8dac83182179a015e0ee4f502fb46047",
+    "cf3-inventory-dec56-images.js": "32706830244a1af3383248d78a2b9390a1d349d0"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -15954,6 +15955,1579 @@
           }
         ],
         "image": true
+      },
+      {
+        "id": "permanent-gacha-にゃんこはんでゅα",
+        "name": "にゃんこはんでゅα",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 43",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +3",
+              "運 +3"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "1.00%",
+            "jackpot": true
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-にゃんこメニュー",
+        "name": "にゃんこメニュー",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 43",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +2"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-ロボハンブルーα",
+        "name": "ロボハンブルーα",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 43",
+            "level": 1,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-しろねこパンチα",
+        "name": "しろねこパンチα",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（斧）",
+            "stat": "強さ 42",
+            "level": 1,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-わら人形",
+        "name": "わら人形",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（斧）",
+            "stat": "強さ 42",
+            "level": 1,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-サラダ巻きセット",
+        "name": "サラダ巻きセット",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（斧）",
+            "stat": "強さ 42",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-ちゃとらにゃんこ",
+        "name": "ちゃとらにゃんこ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 43",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-ロボハンドレッドα",
+        "name": "ロボハンドレッドα",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 43",
+            "level": 1,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-クリスマスレター1",
+        "name": "クリスマスレター1",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 43",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-巫女棒",
+        "name": "巫女棒",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（杖）",
+            "stat": "強さ 44",
+            "level": 1,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-クリスマスカード1",
+        "name": "クリスマスカード1",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（杖）",
+            "stat": "強さ 44",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-クリスマスレター2",
+        "name": "クリスマスレター2",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（杖）",
+            "stat": "強さ 44",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-ナースハット",
+        "name": "ナースハット",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +3"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-グレーナース帽",
+        "name": "グレーナース帽",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +2"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-メイドカチューシャ",
+        "name": "メイドカチューシャ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-Sメイドバンド",
+        "name": "Sメイドバンド",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-冬学生帽",
+        "name": "冬学生帽",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-レトロナース緑上",
+        "name": "レトロナース緑上",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +25",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +3"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-ドクロナースピンク",
+        "name": "ドクロナースピンク",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +25",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +3"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-レトロナース緑短上",
+        "name": "レトロナース緑短上",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +25",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +4"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-ハートナースレッド",
+        "name": "ハートナースレッド",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +25",
+            "level": 1,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-メイド服黒",
+        "name": "メイド服黒",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +25",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +2"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-レトロナース緑白下",
+        "name": "レトロナース緑白下",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +2"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-レトロナース緑下",
+        "name": "レトロナース緑下",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +3"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-にゃんこメイド靴黒",
+        "name": "にゃんこメイド靴黒",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +2"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-Sメイド靴",
+        "name": "Sメイド靴",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-カプセルナースA",
+        "name": "カプセルナースA",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +2"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-メイドティー",
+        "name": "メイドティー",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-和装学生鞄",
+        "name": "和装学生鞄",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +2",
+              "運 +5"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-にゃんこパフェ",
+        "name": "にゃんこパフェ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +13",
+            "level": 1,
+            "element": null,
+            "effects": [
+              "魅力 +2"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "start-dash",
+            "name": "スタートダッシュガチャ",
+            "level": 1,
+            "seasonal": false,
+            "confirmedMonth": "2026-12",
+            "rate": "3.41%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-アイドルサンタロッド",
+        "name": "アイドルサンタロッド",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（杖）",
+            "stat": "強さ 120",
+            "level": 100,
+            "element": null,
+            "effects": [
+              "魅力 +3",
+              "運 +3"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "1.00%",
+            "jackpot": true
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-サンタ靴β",
+        "name": "サンタ靴β",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": [
+              "運 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-キャンペーンサンタ靴",
+        "name": "キャンペーンサンタ靴",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-キャンペーンサンタ服",
+        "name": "キャンペーンサンタ服",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +69",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-キャンペーンサンタ帽",
+        "name": "キャンペーンサンタ帽",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-クリスマドレス緑",
+        "name": "クリスマドレス緑",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +69",
+            "level": 100,
+            "element": null,
+            "effects": [
+              "運 +2"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-アイドルサンタの靴",
+        "name": "アイドルサンタの靴",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-アイドルサンタの帽子",
+        "name": "アイドルサンタの帽子",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-サンタちゃんスカート",
+        "name": "サンタちゃんスカート",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-サンタちゃん帽子",
+        "name": "サンタちゃん帽子",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-トナカイ風船α",
+        "name": "トナカイ風船α",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 120",
+            "level": 100,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-トナカイ風船β",
+        "name": "トナカイ風船β",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-サンタース拳α",
+        "name": "サンタース拳α",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（斧）",
+            "stat": "強さ 118",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-サンタース拳β",
+        "name": "サンタース拳β",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-サンタちゃんパンツ",
+        "name": "サンタちゃんパンツ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-サンタひげ帽子",
+        "name": "サンタひげ帽子",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-サンタのベルβ",
+        "name": "サンタのベルβ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-エルダーサンタ袋",
+        "name": "エルダーサンタ袋",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 120",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-空舞うサンタ服",
+        "name": "空舞うサンタ服",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +69",
+            "level": 100,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-クリスマスソード",
+        "name": "クリスマスソード",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 120",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-ツリーヘッド",
+        "name": "ツリーヘッド",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +34",
+            "level": 100,
+            "element": null,
+            "effects": [
+              "魅力 +2"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-ツリー服",
+        "name": "ツリー服",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +69",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-星降る聖夜の剣",
+        "name": "星降る聖夜の剣",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 120",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-雪夜のツリー斧",
+        "name": "雪夜のツリー斧",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（斧）",
+            "stat": "強さ 118",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-オーロラの聖弓",
+        "name": "オーロラの聖弓",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 120",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-キャンドルの聖杖",
+        "name": "キャンドルの聖杖",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（杖）",
+            "stat": "強さ 120",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-星空のサンタコート",
+        "name": "星空のサンタコート",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +69",
+            "level": 100,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "permanent-gacha-北極星のペンダント",
+        "name": "北極星のペンダント",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "アクセサリー",
+            "stat": "体力 +93",
+            "level": 100,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "permanentGachaSources": [
+          {
+            "id": "holy-night-2026-12",
+            "name": "聖夜ガチャ",
+            "level": 100,
+            "seasonal": true,
+            "confirmedMonth": "2026-12",
+            "rate": "3.67%",
+            "jackpot": false
+          }
+        ],
+        "image": true
       }
     ],
     "facility": [
@@ -19504,6 +21078,84 @@
       "title": "勧誘・全滅時の注意",
       "paragraphs": [
         "隊の最高Lvが30未満の場合、全滅してもアイテムは保護されます。ただし、この場合でもペットは全滅すると去りそうになるため、注意してください。"
+      ]
+    }
+  ],
+  "permanentGachaPools": [
+    {
+      "id": "start-dash",
+      "name": "スタートダッシュガチャ",
+      "level": 1,
+      "seasonal": false,
+      "confirmedMonth": "2026-12",
+      "itemIds": [
+        "permanent-gacha-にゃんこはんでゅα",
+        "permanent-gacha-にゃんこメニュー",
+        "permanent-gacha-ロボハンブルーα",
+        "permanent-gacha-しろねこパンチα",
+        "permanent-gacha-わら人形",
+        "permanent-gacha-サラダ巻きセット",
+        "permanent-gacha-ちゃとらにゃんこ",
+        "permanent-gacha-ロボハンドレッドα",
+        "permanent-gacha-クリスマスレター1",
+        "permanent-gacha-巫女棒",
+        "permanent-gacha-クリスマスカード1",
+        "permanent-gacha-クリスマスレター2",
+        "permanent-gacha-ナースハット",
+        "permanent-gacha-グレーナース帽",
+        "permanent-gacha-メイドカチューシャ",
+        "permanent-gacha-Sメイドバンド",
+        "permanent-gacha-冬学生帽",
+        "permanent-gacha-レトロナース緑上",
+        "permanent-gacha-ドクロナースピンク",
+        "permanent-gacha-レトロナース緑短上",
+        "permanent-gacha-ハートナースレッド",
+        "permanent-gacha-メイド服黒",
+        "permanent-gacha-レトロナース緑白下",
+        "permanent-gacha-レトロナース緑下",
+        "permanent-gacha-にゃんこメイド靴黒",
+        "permanent-gacha-Sメイド靴",
+        "permanent-gacha-カプセルナースA",
+        "permanent-gacha-メイドティー",
+        "permanent-gacha-和装学生鞄",
+        "permanent-gacha-にゃんこパフェ"
+      ]
+    },
+    {
+      "id": "holy-night-2026-12",
+      "name": "聖夜ガチャ",
+      "level": 100,
+      "seasonal": true,
+      "confirmedMonth": "2026-12",
+      "itemIds": [
+        "permanent-gacha-アイドルサンタロッド",
+        "permanent-gacha-サンタ靴β",
+        "permanent-gacha-キャンペーンサンタ靴",
+        "permanent-gacha-キャンペーンサンタ服",
+        "permanent-gacha-キャンペーンサンタ帽",
+        "permanent-gacha-クリスマドレス緑",
+        "permanent-gacha-アイドルサンタの靴",
+        "permanent-gacha-アイドルサンタの帽子",
+        "permanent-gacha-サンタちゃんスカート",
+        "permanent-gacha-サンタちゃん帽子",
+        "permanent-gacha-トナカイ風船α",
+        "permanent-gacha-トナカイ風船β",
+        "permanent-gacha-サンタース拳α",
+        "permanent-gacha-サンタース拳β",
+        "permanent-gacha-サンタちゃんパンツ",
+        "permanent-gacha-サンタひげ帽子",
+        "permanent-gacha-サンタのベルβ",
+        "permanent-gacha-エルダーサンタ袋",
+        "permanent-gacha-空舞うサンタ服",
+        "permanent-gacha-クリスマスソード",
+        "permanent-gacha-ツリーヘッド",
+        "permanent-gacha-ツリー服",
+        "permanent-gacha-星降る聖夜の剣",
+        "permanent-gacha-雪夜のツリー斧",
+        "permanent-gacha-オーロラの聖弓",
+        "permanent-gacha-キャンドルの聖杖",
+        "permanent-gacha-星空のサンタコート",
+        "permanent-gacha-北極星のペンダント"
       ]
     }
   ]
