@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "2d9cd7504e7b087f3a70abc96300f13c953a0e07",
+    "cf3.html": "d2e54c82ec6d40d69dbc42903dd57ffe73009acd",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -17737,7 +17737,8 @@
           }
         ],
         "recruitNote": "仲間の見た目は一度決めると、後から変更できません。見た目を重視する方は決定前によく確認しましょう。",
-        "facilityListGroup": "仲間を増やす施設"
+        "facilityListGroup": "仲間を増やす施設",
+        "blueprintLowDrop": true
       },
       {
         "id": "f3",
@@ -18040,7 +18041,8 @@
           "s5"
         ],
         "image": true,
-        "facilityListGroup": "仲間を増やす施設"
+        "facilityListGroup": "仲間を増やす施設",
+        "blueprintLowDrop": true
       },
       {
         "id": "race-facility-森の庵",
@@ -18054,7 +18056,8 @@
           "s7"
         ],
         "image": true,
-        "facilityListGroup": "仲間を増やす施設"
+        "facilityListGroup": "仲間を増やす施設",
+        "blueprintLowDrop": true
       },
       {
         "id": "race-facility-気球の発着場",
@@ -18068,7 +18071,8 @@
           "s13"
         ],
         "image": true,
-        "facilityListGroup": "仲間を増やす施設"
+        "facilityListGroup": "仲間を増やす施設",
+        "blueprintLowDrop": true
       },
       {
         "id": "race-facility-妖精の花かご",
@@ -18080,7 +18084,8 @@
         ],
         "blueprintStages": [],
         "image": true,
-        "facilityListGroup": "仲間を増やす施設"
+        "facilityListGroup": "仲間を増やす施設",
+        "blueprintLowDrop": true
       },
       {
         "id": "race-facility-うさぎの家",
@@ -18094,7 +18099,8 @@
           "stage-confirmed-15"
         ],
         "image": true,
-        "facilityListGroup": "仲間を増やす施設"
+        "facilityListGroup": "仲間を増やす施設",
+        "blueprintLowDrop": true
       },
       {
         "id": "facility-royal-gacha",
@@ -18209,7 +18215,8 @@
           }
         ],
         "buildSeconds": 100,
-        "facilityListGroup": "仲間を増やす施設"
+        "facilityListGroup": "仲間を増やす施設",
+        "blueprintLowDrop": true
       },
       {
         "id": "facility-pet-ranch",
@@ -21302,13 +21309,6 @@
         "ギルドの目標が「装備を納める」になっている場合は、目標から奉納画面を開けます。",
         "または、ギルドメニュー右上の「庭」から「庭を見る」を選択し、画面中央の右寄りにある「奉納」を押すと、装備を納められます。",
         "ただし、周回中の持ち物の空き数は、周回開始時点の空き数を基準に判定されます。周回中に奉納して空きを作っても、その分は反映されません。アイテムを拾って開始時点の空き数を使い切ると、その時点で周回を終了して街へ帰ります。"
-      ]
-    },
-    {
-      "title": "7. 仲間を増やす施設の設計図を集める",
-      "paragraphs": [
-        "仲間を増やす施設の設計図は、管理人のプレイ経験ではドロップ率がかなり低く、入手までに多くの周回が必要になることがあります。",
-        "なかなか入手できなくても、設計図がドロップするステージを根気よく周回しましょう。正確なドロップ率は未確認です。"
       ]
     }
   ]
