@@ -1,0 +1,98 @@
+/* マイゲ攻略 — illustrated fantasy guide theme. Keep data and navigation independent. */
+:root{
+  --navy:#234a35; --blue:#315d38; --bg:#f8f2df; --ink:#203b2b; --muted:#5e6b55; --line:#d4cfb2;
+  --forest:#234a35; --forest-dark:#173725; --leaf:#557b44; --gold:#d5ae57; --gold-dark:#84652e;
+  --paper:#faf5e5; --panel:#fffdf5; --soft:#f2efd9; --green-soft:#e9eed9;
+}
+body.guide-page,body.site-info-page{background:var(--bg);color:var(--ink)}
+body.guide-page [hidden],body.site-info-page [hidden]{display:none!important}
+.theme-masthead{background:linear-gradient(115deg,#173725,#2b563a 58%,#173725);border-bottom:3px solid var(--gold);padding:11px 14px;color:white}
+.theme-masthead .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.theme-masthead .brand,.theme-masthead .brand a{display:flex;align-items:center;gap:7px;white-space:nowrap;color:#fff;text-decoration:none;font-size:clamp(19px,5.6vw,27px);font-weight:850;letter-spacing:.025em}
+.theme-compass{display:inline-flex;flex:none;color:#f6ce70}
+.theme-compass svg{width:30px;height:30px}
+.theme-masthead .tag{margin:0;text-align:center;border:1px solid #e5c47c;border-radius:999px;background:#fff6d8;color:var(--forest-dark);font-weight:800;padding:4px 10px;font-size:clamp(10px,2.8vw,12px);line-height:1.35}
+.guide-page main,.site-info-page main{max-width:980px;margin:16px auto;padding:0 12px;min-width:0}
+.guide-page #search{position:relative;display:flex;gap:8px;margin:0 0 13px;padding:9px;background:linear-gradient(115deg,#28543a,#183f2b);border:1px solid #4d6c42;border-radius:13px;box-shadow:0 2px 0 #c9c2a6}
+.guide-search-icon{position:absolute;left:21px;top:50%;transform:translateY(-50%);color:#637563;display:flex;pointer-events:none}
+.guide-page #search input{flex:1;min-width:0;background:#fff;color:var(--ink);padding:11px 10px 11px 38px;border:1px solid #d7decf;min-height:46px;border-radius:10px;font-size:16px}
+.guide-page #search button{flex:none;min-height:46px;padding:0 17px;border:2px solid #ebcb7b;border-radius:10px;background:linear-gradient(#326643,#1a422c);box-shadow:0 2px 0 #142b1c;color:white;font-size:15px;font-weight:800;cursor:pointer}
+.guide-page .guide-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0 0 18px}
+.guide-page .guide-nav a{min-width:0;min-height:47px;display:flex;align-items:center;gap:5px;border:1px solid #aab88a;background:linear-gradient(135deg,#fffdf4,#f8f0d9);border-radius:10px;padding:6px 5px;color:var(--forest-dark);font-size:12px;line-height:1.3;font-weight:800;text-decoration:none;box-shadow:0 1px 0 #d9cfad}
+.guide-nav-icon{width:28px;height:28px;flex:none;display:grid;place-items:center}
+.guide-nav-icon img{width:100%;height:100%;object-fit:contain}
+.guide-nav-icon.has-art .guide-nav-fallback{display:none}
+.guide-nav-fallback{font-size:20px;line-height:1}
+.guide-nav-label{overflow-wrap:anywhere;min-width:0}
+.guide-page .guide-nav .home-nav{background:linear-gradient(#326643,#234a35);border-color:#234a35;color:white}
+.guide-page .guide-nav a[href="#beginner"]{background:linear-gradient(120deg,#ffe7a3,#eac465);border-color:#cf9e3b;color:#543d13}
+.guide-page .guide-nav a:hover,.guide-page .pill:hover,.guide-page .pet-card:hover{border-color:var(--leaf);filter:brightness(1.02)}
+.guide-page a:focus-visible,.guide-page button:focus-visible,.guide-page input:focus-visible,.guide-page summary:focus-visible,.site-info-page a:focus-visible,.site-info-page button:focus-visible{outline:3px solid #c58b1d;outline-offset:2px}
+.guide-page #content{min-width:0}
+.guide-page #content h1{font-size:clamp(22px,5.9vw,30px);font-weight:900;color:var(--forest-dark);line-height:1.3;letter-spacing:.015em;margin:18px 0 14px;padding:10px 10px 10px 16px;border-left:5px solid var(--gold);border-bottom:1px solid var(--gold);background:linear-gradient(100deg,#f7ebc8,transparent);border-radius:6px 0 0 6px;overflow-wrap:anywhere}
+.guide-page #content h2{color:var(--forest-dark);font-size:clamp(17px,4.7vw,22px);line-height:1.4;overflow-wrap:anywhere}
+.guide-page #content h3{color:var(--forest-dark);overflow-wrap:anywhere}
+.guide-page #content h4{color:var(--muted)}
+.guide-page .entry,.site-info-page .policy{background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 2px 0 #dfd6b9;overflow-wrap:anywhere}
+.guide-page .entry{padding:15px;margin:10px 0}
+.guide-page .entry h2{border-bottom:1px solid #e1d7b5;padding-bottom:7px}
+.guide-page .pill,.guide-page .pet-card,.guide-page .result{background:#fffdf5;border-color:var(--line);color:#315d38;border-radius:10px}
+.guide-page .pill{max-width:100%;overflow-wrap:anywhere}
+.guide-page .links{min-width:0}
+.guide-page .placeholder,.guide-page .search-kind{background:var(--soft);color:var(--muted)}
+.guide-page .detail-image,.guide-page .facility-image,.guide-page .pet-card img,.guide-page .fortune-pet-image{background:#fffdf8;border:1px solid #eee5ce;border-radius:12px}
+.guide-page .pet-card small,.guide-page .facility-material-links small{color:var(--muted)}
+.guide-page .facility-table th,.guide-page .facility-table td{border-bottom-color:#ded8bd}
+.guide-page .detail-info-table th,.guide-page .facility-recipe-table thead th,.guide-page .material-average-table thead th{background:#f2efd9;color:#3f5737}
+.guide-page .detail-info-table td{background:#fffdf8}
+.guide-page .facility-appearance-card{background:#f7f4e6;border-color:var(--line)}
+.guide-page .material-average-value strong,.guide-page .material-rank-number{color:var(--forest-dark)}
+.guide-page .guide-cycle strong,.guide-page .stage-exp,.guide-page .guide-slot{background:var(--green-soft);border-color:#cbd7b4;color:var(--forest-dark)}
+.guide-page .page-actions button{background:#e9eed9;color:var(--forest-dark);border-color:#bccba1}
+.guide-page .page-actions .comment-jump{background:var(--panel);border-color:var(--line);color:var(--forest)}
+.guide-page .stage-item-list,.guide-page .stage-switcher{background:#faf6e7;border-color:#c9c8a3;border-radius:11px}
+.guide-page .stage-item-list summary,.guide-page .stage-switcher summary{color:var(--forest-dark);background:#e9edd8;border-radius:10px;min-height:44px}
+.guide-page .stage-item-list summary::marker,.guide-page .stage-switcher summary::marker{color:var(--leaf)}
+.guide-page .stage-item-list[open] summary,.guide-page .stage-switcher[open] summary{border-bottom:1px solid var(--line);border-radius:10px 10px 0 0}
+.guide-page #content [aria-current="page"]{background:#315b38!important;color:white!important;border-color:#315b38!important;font-weight:800}
+.guide-page .notice,.site-info-page .notice{background:#f9efcf;border-color:#ddcca2;color:#6a562d}
+.guide-page .fortune-panel{background:linear-gradient(160deg,#faf4de,#fffdf5 58%,#e9eed9);border-color:#d5ae57}
+.guide-page .fortune-panel h2,.guide-page .fortune-name{color:var(--forest-dark);border-bottom:0}
+.guide-page .fortune-eyebrow{background:#e9eed9;color:#315b38}
+.guide-page .fortune-intro,.guide-page .fortune-tip,.guide-page .fortune-status{color:#4b6745}
+.guide-page .fortune-orb{background:radial-gradient(circle at 30% 25%,#fffdf6,#f3df9b 63%,#d4b465);border-color:#d7b55d;box-shadow:0 12px 30px #82652e26}
+.guide-page .fortune-draw{background:linear-gradient(135deg,#557b44,#234a35);border:1px solid #bd9b4c;box-shadow:0 5px 15px #234a352b}
+.guide-page .fortune-result{background:#fffdf5;border-color:#c9cda9}
+.guide-page .fortune-result.fortune-lucky{background:linear-gradient(160deg,#fff4ce,#fffdf5 70%);border-color:#ebc570}
+.guide-page .fortune-rank{color:#315b38}
+.guide-page .fortune-lucky .fortune-rank{color:#96620b}
+body.guide-page #myge-comments{background:var(--panel);border-color:var(--line);color:var(--ink);box-shadow:0 2px 0 #dfd6b9}
+body.guide-page #myge-comments h2{color:var(--forest-dark)}
+body.guide-page #myge-comments .mc-muted,body.guide-page #myge-comments .mc-meta,body.guide-page #myge-comments details{color:var(--muted)}
+body.guide-page #myge-comments .mc-entry{background:var(--soft)}
+body.guide-page #myge-comments input:not([type=checkbox]),body.guide-page #myge-comments textarea,body.guide-page #myge-comments select{background:#fffdf8;color:var(--ink);border-color:#c9c8a3}
+body.guide-page #myge-comments button{background:#315b38;color:white}
+body.guide-page #myge-comments button.mc-report{background:transparent;color:var(--muted)}
+.site-info-page .policy h1{color:var(--forest-dark);border-bottom:2px solid var(--gold);padding:0 0 10px}
+.site-info-page .policy h2{color:var(--forest-dark)}
+.site-info-page .policy a{color:#315b38}
+.site-info-page .policy .action{background:#315b38;color:#fff;border:1px solid #b99b4a}
+.guide-page footer,.site-info-page footer{border-top:1px solid #dcd5b9;color:var(--muted);padding:18px 15px 26px}
+.guide-page footer .site-links a,.site-info-page footer .site-links a{background:transparent;border:0;color:#315b38}
+@media(min-width:600px){
+  .theme-masthead{padding:14px 20px}
+  .guide-page main,.site-info-page main{padding:0 20px;margin:20px auto}
+  .guide-page .guide-nav{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+  .guide-page .guide-nav a{font-size:13px;min-height:48px;padding:6px 8px;gap:7px}
+  .guide-nav-icon{width:30px;height:30px}
+  .guide-page .entry{padding:18px}
+}
+@media(min-width:900px){.guide-page .guide-nav{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media(max-width:360px){
+  .theme-masthead{padding:10px 8px}.theme-compass svg{width:26px;height:26px}
+  .theme-masthead .tag{padding:4px 7px}
+  .guide-page main,.site-info-page main{padding:0 8px}
+  .guide-page .guide-nav{gap:5px}.guide-page .guide-nav a{font-size:11px;padding:5px 4px;gap:4px}
+  .guide-nav-icon{width:23px;height:23px}.guide-nav-fallback{font-size:18px}
+  .guide-page #search button{padding:0 11px}.guide-page .entry{padding:12px}
+}
