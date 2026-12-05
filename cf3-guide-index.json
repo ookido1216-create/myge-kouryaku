@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "c8b6883cb9b783385655fc8054dc6518d82a0614",
+    "cf3.html": "9633484fdeef13047d79894409e31d7ee42e52f9",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -2501,12 +2501,17 @@
           "r18"
         ],
         "pending": true,
-        "experiencePerRun": 36063.333333333336,
+        "experiencePerRun": 35872,
         "experienceObservations": [
           {
             "source": "IMG_6396.png",
             "runs": 3,
             "experience": 108190
+          },
+          {
+            "source": "IMG_6651.png",
+            "runs": 5,
+            "experience": 178786
           }
         ],
         "previousExperiencePerRun": 33803,
@@ -2523,8 +2528,22 @@
               "r12": 2
             },
             "materialsComplete": true
+          },
+          {
+            "source": "IMG_6651.png",
+            "runs": 5,
+            "materialCounts": {
+              "r6": 8,
+              "r12": 5,
+              "r8": 5,
+              "material-confirmed-竹": 4,
+              "r18": 2,
+              "material-confirmed-笹の葉": 3
+            },
+            "materialsComplete": true
           }
-        ]
+        ],
+        "battlesPerRun": 5
       },
       {
         "id": "stage-confirmed-17",
@@ -2556,7 +2575,7 @@
           "r15"
         ],
         "pending": true,
-        "experiencePerRun": 51012.166666666664,
+        "experiencePerRun": 50260.64705882353,
         "experienceObservations": [
           {
             "source": "IMG_6390.webp",
@@ -2577,6 +2596,11 @@
             "source": "IMG_6393.png",
             "runs": 3,
             "experience": 148686
+          },
+          {
+            "source": "IMG_6652.png",
+            "runs": 5,
+            "experience": 242285
           }
         ],
         "previousExperiencePerRun": 51516,
@@ -2635,8 +2659,23 @@
               "r11": 1
             },
             "materialsComplete": true
+          },
+          {
+            "source": "IMG_6652.png",
+            "runs": 5,
+            "materialCounts": {
+              "material-confirmed-竹": 11,
+              "r8": 3,
+              "r17": 3,
+              "r6": 4,
+              "r11": 5,
+              "material-confirmed-笹の葉": 6,
+              "r12": 3
+            },
+            "materialsComplete": true
           }
-        ]
+        ],
+        "battlesPerRun": 7
       },
       {
         "id": "stage-confirmed-18",
