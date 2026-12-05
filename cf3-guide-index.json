@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "fe950ed31c892053824767d7b20e0ff94b5428c6",
+    "cf3.html": "4dd5430b9e0477000591a0522087f5d9a60bd718",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -92,7 +92,8 @@
     "cf3-inventory-dec53-images.js": "996e3dbd9040986afff0286d6c010b3ea51b584b",
     "cf3-inventory-dec54-images.js": "a74c6136fd4c96a8658caf0ce1aba485578f13f5",
     "cf3-inventory-dec55-images.js": "e4431ebf8dac83182179a015e0ee4f502fb46047",
-    "cf3-inventory-dec56-images.js": "32706830244a1af3383248d78a2b9390a1d349d0"
+    "cf3-inventory-dec56-images.js": "32706830244a1af3383248d78a2b9390a1d349d0",
+    "cf3-inventory-dec57-images.js": "fd3d3f6b2094be413eb0891f8971ee64e1a16c0f"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -14613,7 +14614,8 @@
             "element": "水",
             "effects": [],
             "observedRaces": [
-              "星の民"
+              "星の民",
+              "巨人族"
             ]
           }
         ]
@@ -17525,6 +17527,46 @@
             "confirmedMonth": "2026-12",
             "rate": "3.67%",
             "jackpot": false
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-蛙斬り",
+        "name": "蛙斬り",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 41",
+            "level": 99,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ],
+            "observedRaces": [
+              "獣人"
+            ]
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-カエルゴーグル2",
+        "name": "カエルゴーグル2",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +8",
+            "level": 99,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ]
           }
         ],
         "image": true
