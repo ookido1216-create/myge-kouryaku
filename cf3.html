@@ -2594,11 +2594,13 @@ function renderTips(root){
  ]);
 }
 
+const petRecruitmentWipeNotice={"title":"勧誘・全滅時の注意","paragraphs":["隊の最高Lvが30未満の場合、全滅してもアイテムは保護されます。ただし、この場合でもペットは全滅すると去りそうになるため、注意してください。"]};
 function renderPets(root){
  root.append(el('h1','ペット図鑑'));
  const b=el('section','','entry');
  b.append(el('p','ペットとして性能・進化・合成・ガチャでの入手のいずれかを確認できたものを掲載しています。性能は確認時のレベルと強さを掲載します。ゴブリンはLv2で確認しました。'));
  b.append(el('p','合成には通常、素材にするペット全員がLv25以上必要です。素材が2体のレシピと3体のレシピを確認しています。'));
+ b.append(el('h2',petRecruitmentWipeNotice.title));petRecruitmentWipeNotice.paragraphs.forEach(p=>b.append(el('p',p)));
  renderPetFusionRecipes(b,petFusionRecipes);
  const pets=d.pets||[];
  const rank=p=>d.stages.findIndex(s=>petMonsters(p).some(m=>s.monsters.includes(m.id)));
