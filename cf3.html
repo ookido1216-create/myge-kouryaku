@@ -106,6 +106,7 @@ main nav .home-nav{background:#25385f;color:#fff;border-color:#25385f;font-weigh
 .detail-info-table .equipment-effect-list{margin:0}
 @media(max-width:420px){.detail-info-table th,.detail-info-table td{padding:9px 5px}.detail-info-table th{font-size:13px}.detail-info-table td{font-size:14px}.detail-info-table .pill{font-size:13px}.detail-info-table .item-thumb{width:28px;height:28px}}
 
+.pet-info-credit{font-size:13px;color:var(--muted);margin:8px 0 12px;overflow-wrap:anywhere}
 .facility-appearance-caption{font-size:13px;color:var(--muted);margin:0 0 10px}
 .facility-appearance-title{margin-top:24px!important}
 .facility-appearance-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0 18px}
@@ -2255,7 +2256,7 @@ for(const record of [{"id":"i147","name":"牧人の絹外套","equipmentVariants
 }
 // 2026-12-05 IMG_6546～6548: パンプンの進化と花蜜の小道の装備。
 {
- const record={"id":"pet-stage-m32","name":"パンプンP","level":18,"strength":63,"limitLevel":13,"battle":"剣","skill":"連撃","evolution":true,"fusion":false,"evolutionFrom":"pet-stage-m31","statSource":"IMG_6547.png","directRecruitConfirmed":true,"evolutionTo":"pet-stage-m33"};
+ const record={"id":"pet-stage-m32","name":"パンプンP","level":18,"strength":63,"limitLevel":13,"battle":"剣","skill":"連撃","evolution":true,"fusion":false,"evolutionFrom":"pet-stage-m31","statSource":"IMG_6547.png","directRecruitConfirmed":true,"evolutionTo":"pet-stage-m33","informationCredits":[{"name":"真夜中さん","scope":"かぼちゃ畑での直接入手・パンプンRへの進化"}]};
  const from=d.pets.find(x=>x.id===record.evolutionFrom);
  if(from){from.evolution=true;from.evolutionLevel=18;from.evolutionTo=record.id;}
  let pet=d.pets.find(x=>x.id===record.id)||d.pets.find(x=>x.name===record.name);
@@ -2263,8 +2264,8 @@ for(const record of [{"id":"i147","name":"牧人の絹外套","equipmentVariants
  else Object.assign(pet,record);
  const monster=d.monsters.find(x=>x.id==="m32");
  if(!pet.image&&monster?.image)pet.image=monster.image;
- // 利用者確認：パンプンPはかぼちゃ畑で直接勧誘でき、パンプンRへ進化する。進化Lvは未確認。
- const nextRecord={"id":"pet-stage-m33","name":"パンプンR","evolutionFrom":"pet-stage-m32","directRecruitUnconfirmed":true};
+ // 真夜中さんからの情報提供：パンプンPはかぼちゃ畑で直接勧誘でき、パンプンRへ進化する。進化Lvは未確認。
+ const nextRecord={"id":"pet-stage-m33","name":"パンプンR","evolutionFrom":"pet-stage-m32","directRecruitUnconfirmed":true,"informationCredits":[{"name":"真夜中さん","scope":"パンプンPからの進化"}]};
  let nextPet=d.pets.find(x=>x.id===nextRecord.id||x.name===nextRecord.name);
  if(!nextPet){nextPet={...nextRecord};d.pets.push(nextPet);}else Object.assign(nextPet,nextRecord);
  const nextMonster=d.monsters.find(x=>x.id==="m33");
@@ -2750,7 +2751,9 @@ function renderPet(p,root,embedded=false){
  }
 
  [['ペットLv',p.level==null?'未確認':'Lv'+p.level],['強さ',p.strength==null?'未確認':String(p.strength)],['制限Lv',p.level==null?'未確認':p.limitLevel==null?'表示なし':'Lv'+p.limitLevel],['戦闘タイプ',p.battle||'未確認'],['特技',p.skill||'未確認'],['入手方法',null],['進化',p.evolution===false?'なし':'未確認'],['合成',p.fusion?(recipes.some(recipe=>recipe.result&&recipe.materials.includes(p.name))?'あり':'あり（相手未確認）'):p.fusion===false?'なし':'未確認']].forEach(([k,v])=>{const tr=el('tr'),th=el('th',k);th.scope='row';const td=el('td');if(k==='入手方法'){if(p.fusionExclusive||fusionSource){td.append(el('p',p.fusionExclusive?'合成でのみ入手':'合成で入手'));const sources=recipes.filter(r=>r.result===p.name);if(!sources.length)td.append(el('p','合成元：未確認'));for(const recipe of sources){const line=el('p');recipe.materials.forEach((name,i)=>{if(i)line.append(' ＋ ');const source=d.pets.find(x=>x.name===name);line.append(source?inlineDetailLink(source):name||'未確認');});if(recipe.minLevel)line.append('（全員Lv'+recipe.minLevel+'以上）');td.append(line);}}else if(p.gachaExclusive===true){td.append(el('p','ペットガチャ限定'));}else if(evolutionFrom){td.append(petEvolutionText(evolutionFrom,p));if((p.directRecruitConfirmed===true||p.directRecruitUnconfirmed===true)&&stages.length){const direct=el('p');direct.append(stageSentence(stages,p.directRecruitConfirmed===true?'に出現する。倒すと確率で仲間になる':'に魔物として出現する。直接仲間にできるかは未確認。'));td.append(direct);}}else if(stages.length){td.append(stageSentence(stages,'に出現する。倒すと確率で仲間になる'));}else td.textContent='個別の入手先は未確認';}else if(k==='進化'&&evolutionNotes.length){td.append(...evolutionNotes);}else td.textContent=v;tr.append(th,td);table.append(tr)});
- b.append(table);renderPetFusionRecipes(b,recipes);b.append(links([{id:'pets',name:'ペット図鑑に戻る'}]));root.append(b);
+ b.append(table);
+ for(const credit of p.informationCredits||[]){if(credit.name)b.append(el('p','情報提供：'+credit.name+(credit.scope?'（'+credit.scope+'）':''),'pet-info-credit'));}
+ renderPetFusionRecipes(b,recipes);b.append(links([{id:'pets',name:'ペット図鑑に戻る'}]));root.append(b);
 }
 
 function readPageKey(){
