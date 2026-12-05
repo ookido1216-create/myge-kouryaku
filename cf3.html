@@ -2404,6 +2404,8 @@ for(const id of ["facility-item-storage","facility-pet-storage"]){
   if(inlet&&["observed-equipment-サギカモオーラ","observed-equipment-スワンうきわ1","observed-equipment-水のローブ","observed-equipment-銀女神の盾"].includes(record.id))inlet.items=[...new Set([...(inlet.items||[]),item.id])];
  }
 }
+// 2026-12-05: 利用者の実測報告により麦畑の小道の解放Lvを確認。
+{const stage=d.stages.find(x=>x.id==="s12"&&x.name==="麦畑の小道");if(stage)stage.unlockLevel=25;}
 // レア・特殊素材は入手可能ステージのみ掲載し、周回の実測値は内部に保持する。
 for(const material of d.materials||[]){
  if(["きらめくねばねば","金の牙","人形の心石","金の麦穂","琥珀","ほら穴の水晶","金のきのこ","金の竹","湖の真珠","黄金のもみじ","古い櫂"].includes(material.name))material.dropStageOnly=true;
