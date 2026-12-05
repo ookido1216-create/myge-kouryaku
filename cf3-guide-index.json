@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "45f9753b22f8ca32c2c546ee28195d00a8852a0c",
+    "cf3.html": "b0ccaa53eb5b4a8de1eeac88a45e87c8c95ccbbc",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -5015,6 +5015,452 @@
         "name": "ハンバーガエル",
         "imageNeedsCleanReplacement": true,
         "image": true
+      },
+      {
+        "id": "shared-monster-241",
+        "name": "ガルガルミカン",
+        "referenceStageName": "ぶどう棚の坂",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-242",
+        "name": "豆",
+        "referenceStageName": "ぶどう棚の坂",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-243",
+        "name": "人参うさほ",
+        "referenceStageName": "ぶどう棚の坂",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-244",
+        "name": "牛タン",
+        "referenceStageName": "ぶどう棚の坂",
+        "stageUnconfirmed": true,
+        "image": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-245",
+        "name": "ブドウウサギ",
+        "referenceStageName": "ぶどう棚の坂",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-246",
+        "name": "ブドウあめ",
+        "referenceStageName": "ぶどう棚の坂",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-247",
+        "name": "とりぷるブドウ",
+        "referenceStageName": "ぶどう棚の坂",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-248",
+        "name": "人参うさぶ",
+        "referenceStageName": "果樹の谷",
+        "stageUnconfirmed": true,
+        "image": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-249",
+        "name": "爆裂チェリー",
+        "referenceStageName": "果樹の谷",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-250",
+        "name": "豆鬼赤",
+        "referenceStageName": "果樹の谷",
+        "stageUnconfirmed": true,
+        "image": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-251",
+        "name": "チビぶた",
+        "referenceStageName": "果樹の谷",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-252",
+        "name": "祭ぶた",
+        "referenceStageName": "果樹の谷",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-253",
+        "name": "青ハラペコぶた",
+        "referenceStageName": "果樹の谷",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-254",
+        "name": "ニンジン戦士",
+        "referenceStageName": "つる草の迷路",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-255",
+        "name": "抹茶マスカット",
+        "referenceStageName": "つる草の迷路",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-256",
+        "name": "お豆さん",
+        "referenceStageName": "つる草の迷路",
+        "stageUnconfirmed": true,
+        "image": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-257",
+        "name": "うすぃ苺ヨーヨン",
+        "referenceStageName": "つる草の迷路",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-258",
+        "name": "新撰組ぶた",
+        "referenceStageName": "つる草の迷路",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-259",
+        "name": "討死殿和牛",
+        "referenceStageName": "つる草の迷路",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-260",
+        "name": "末武者和牛",
+        "referenceStageName": "つる草の迷路",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-261",
+        "name": "リンゴあめ",
+        "referenceStageName": "収穫の広場",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-262",
+        "name": "パイナポー",
+        "referenceStageName": "収穫の広場",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-263",
+        "name": "赤ワイン",
+        "referenceStageName": "収穫の広場",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-264",
+        "name": "いちご牛にゅ",
+        "referenceStageName": "収穫の広場",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-265",
+        "name": "ファイアクリオ",
+        "referenceStageName": "収穫の広場",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-266",
+        "name": "ウォータメロロン",
+        "referenceStageName": "収穫の広場",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-267",
+        "name": "ビビリぶた",
+        "referenceStageName": "収穫の広場",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-268",
+        "name": "チェリッシュ",
+        "referenceStageName": "古いしぼり小屋",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-269",
+        "name": "大豆くん",
+        "referenceStageName": "古いしぼり小屋",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-270",
+        "name": "豆鬼緑",
+        "referenceStageName": "古いしぼり小屋",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-271",
+        "name": "ミカンスキー",
+        "referenceStageName": "古いしぼり小屋",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-272",
+        "name": "バナナウッキー緑",
+        "referenceStageName": "古いしぼり小屋",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-273",
+        "name": "オレはメロンマン",
+        "referenceStageName": "古いしぼり小屋",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
+      },
+      {
+        "id": "shared-monster-274",
+        "name": "ラヴ姫りんご",
+        "referenceStageName": "古いしぼり小屋",
+        "stageUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "魔物名"
+          }
+        ]
       }
     ],
     "items": [
@@ -18836,7 +19282,15 @@
         "evolution": true,
         "evolutionLevel": 15,
         "evolutionTo": "p19",
-        "image": true
+        "image": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "合成の可否"
+          }
+        ]
       },
       {
         "id": "p19",
@@ -18848,7 +19302,16 @@
         "skill": "ぬしに強い",
         "fusion": true,
         "evolutionFrom": "p18",
-        "image": true
+        "image": true,
+        "evolution": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否"
+          }
+        ],
+        "directRecruitUnconfirmed": true
       },
       {
         "id": "p20",
@@ -18860,9 +19323,22 @@
         "battle": "剣",
         "evolution": true,
         "fusion": true,
-        "evolutionLevel": 18,
+        "evolutionLevel": 17,
         "evolutionTo": "pet-queen-bee",
-        "image": true
+        "image": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "Lv17で女王ビーへ進化"
+          }
+        ],
+        "referenceEvolutionLevel": {
+          "reportedLevel": 17,
+          "previousSiteLevel": 18,
+          "adoptedLevel": 17,
+          "source": "真夜中さん（チビ3.xlsx）"
+        }
       },
       {
         "id": "pet-queen-bee",
@@ -18875,7 +19351,15 @@
         "evolution": false,
         "evolutionFrom": "p20",
         "fusion": true,
-        "image": true
+        "image": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "ビーからLv17で進化"
+          }
+        ],
+        "directRecruitUnconfirmed": true
       },
       {
         "id": "p01",
@@ -18888,7 +19372,21 @@
         "battle": "杖",
         "evolution": true,
         "evolutionLevel": 14,
-        "evolutionTo": "pet-momopoyo-mother"
+        "evolutionTo": "pet-momopoyo-mother",
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "合成の可否"
+          }
+        ],
+        "referenceEvolutionLevel": {
+          "reportedLevel": 15,
+          "previousSiteLevel": 14,
+          "adoptedLevel": 14,
+          "source": "真夜中さん（チビ3.xlsx）"
+        }
       },
       {
         "id": "p14",
@@ -18918,7 +19416,16 @@
         "level": 1,
         "strength": 38,
         "limitLevel": 49,
-        "image": true
+        "image": true,
+        "evolution": false,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "p10",
@@ -18958,7 +19465,15 @@
         "strength": 126,
         "limitLevel": 60,
         "image": true,
-        "fusion": true
+        "fusion": true,
+        "evolution": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否"
+          }
+        ]
       },
       {
         "id": "p12",
@@ -19037,7 +19552,15 @@
         "limitLevel": 91,
         "image": true,
         "battle": "剣",
-        "fusion": true
+        "fusion": true,
+        "evolution": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否"
+          }
+        ]
       },
       {
         "id": "p04",
@@ -19077,8 +19600,21 @@
         "evolution": true,
         "fusion": false,
         "image": true,
-        "evolutionLevel": 12,
-        "evolutionTo": "pet-hora-koumori"
+        "evolutionLevel": 10,
+        "evolutionTo": "pet-hora-koumori",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "Lv10でほらこうもりへ進化"
+          }
+        ],
+        "referenceEvolutionLevel": {
+          "reportedLevel": 10,
+          "previousSiteLevel": 12,
+          "adoptedLevel": 10,
+          "source": "真夜中さん（チビ3.xlsx）"
+        }
       },
       {
         "id": "p24",
@@ -19091,8 +19627,21 @@
         "evolution": true,
         "fusion": false,
         "image": true,
-        "evolutionLevel": 12,
-        "evolutionTo": "p-wolf-evolved"
+        "evolutionLevel": 10,
+        "evolutionTo": "p-wolf-evolved",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "Lv10でオオカミへ進化"
+          }
+        ],
+        "referenceEvolutionLevel": {
+          "reportedLevel": 10,
+          "previousSiteLevel": 12,
+          "adoptedLevel": 10,
+          "source": "真夜中さん（チビ3.xlsx）"
+        }
       },
       {
         "id": "p25",
@@ -19124,7 +19673,16 @@
         "level": null,
         "strength": null,
         "limitLevel": null,
-        "gachaExclusive": true
+        "gachaExclusive": true,
+        "evolution": false,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "p29",
@@ -19221,7 +19779,16 @@
         "gachaExclusive": true,
         "statSource": "IMG_6544.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": false,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "p38",
@@ -19428,7 +19995,15 @@
         "limitLevel": 37,
         "battle": "剣",
         "evolution": true,
-        "image": true
+        "image": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-ozeki-bear",
@@ -19447,7 +20022,16 @@
         "skill": "会心",
         "evolutionFrom": "p01",
         "fusion": true,
-        "image": true
+        "image": true,
+        "evolution": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否"
+          }
+        ],
+        "directRecruitUnconfirmed": true
       },
       {
         "id": "p-wolf-evolved",
@@ -19459,7 +20043,16 @@
         "skill": "会心",
         "fusion": true,
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・スピードウルフからLv10で進化"
+          }
+        ],
+        "evolutionFrom": "p24"
       },
       {
         "id": "p-jankoala",
@@ -19552,7 +20145,16 @@
         "id": "pet-hora-koumori",
         "name": "ほらこうもり",
         "evolutionFrom": "p23",
-        "image": false
+        "image": false,
+        "evolution": false,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否・ピカバットからLv10で進化"
+          }
+        ]
       },
       {
         "id": "pet-stage-m9",
@@ -19564,7 +20166,16 @@
         "fusion": true,
         "battle": "剣",
         "skill": "なし",
-        "evolution": true
+        "evolution": true,
+        "evolutionLevel": 17,
+        "evolutionTo": "pet-m27",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "Lv17でブルースラッグへ進化"
+          }
+        ]
       },
       {
         "id": "pet-stage-confirmed-extra-m-2-3",
@@ -19597,7 +20208,15 @@
         "strength": null,
         "limitLevel": null,
         "image": true,
-        "fusion": true
+        "fusion": true,
+        "evolution": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-reed-m-1-2",
@@ -19860,7 +20479,16 @@
         "strength": 76,
         "limitLevel": 29,
         "statSource": "IMG_6540.png",
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-bamboo-m-1-1",
@@ -19869,7 +20497,16 @@
         "strength": 131,
         "limitLevel": 74,
         "statSource": "IMG_6540.png",
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-honey-m-2-0",
@@ -19878,7 +20515,16 @@
         "strength": 153,
         "limitLevel": 59,
         "statSource": "IMG_6540.png",
-        "image": true
+        "image": true,
+        "evolution": false,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-bamboo-m-3-4",
@@ -19887,7 +20533,16 @@
         "strength": 173,
         "limitLevel": 86,
         "statSource": "IMG_6540.png",
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-bamboo-m-3-5",
@@ -19896,7 +20551,16 @@
         "strength": 240,
         "limitLevel": 87,
         "statSource": "IMG_6540.png",
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-reed-m-0-5",
@@ -19905,7 +20569,16 @@
         "strength": 155,
         "limitLevel": 92,
         "statSource": "IMG_6540.png",
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-market-6541-0",
@@ -19915,7 +20588,16 @@
         "limitLevel": 120,
         "statSource": "IMG_6541.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": false,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-market-6541-1",
@@ -19925,7 +20607,16 @@
         "limitLevel": 140,
         "statSource": "IMG_6541.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-market-6541-2",
@@ -19935,7 +20626,16 @@
         "limitLevel": 142,
         "statSource": "IMG_6541.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-market-6541-3",
@@ -19945,7 +20645,16 @@
         "limitLevel": 39,
         "statSource": "IMG_6541.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": false,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-honey-m-2-4",
@@ -19954,7 +20663,16 @@
         "strength": 153,
         "limitLevel": 59,
         "statSource": "IMG_6541.png",
-        "image": true
+        "image": true,
+        "evolution": false,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-honey-m-2-2",
@@ -19963,7 +20681,16 @@
         "strength": 141,
         "limitLevel": 59,
         "statSource": "IMG_6541.png",
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-market-6541-8",
@@ -19973,7 +20700,16 @@
         "limitLevel": 70,
         "statSource": "IMG_6541.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": false,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-market-6542-0",
@@ -19983,7 +20719,16 @@
         "limitLevel": 59,
         "statSource": "IMG_6542.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": false,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-market-6542-1",
@@ -19993,7 +20738,17 @@
         "limitLevel": 152,
         "statSource": "IMG_6542.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": false,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否・お豆さんからLv35で進化"
+          }
+        ],
+        "evolutionFrom": "pet-market-6542-2"
       },
       {
         "id": "pet-market-6542-2",
@@ -20003,7 +20758,18 @@
         "limitLevel": 152,
         "statSource": "IMG_6542.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否・Lv35でふらふらビンへ進化"
+          }
+        ],
+        "evolutionLevel": 35,
+        "evolutionTo": "pet-market-6542-1"
       },
       {
         "id": "pet-market-6542-3",
@@ -20013,7 +20779,17 @@
         "limitLevel": 116,
         "statSource": "IMG_6542.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": false,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否・伝説の白いカエルからLv35で進化"
+          }
+        ],
+        "evolutionFrom": "pet-lake-island-m-0"
       },
       {
         "id": "pet-market-6543-2",
@@ -20023,7 +20799,17 @@
         "limitLevel": 29,
         "statSource": "IMG_6543.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": false,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否・チッキンからLv25で進化"
+          }
+        ],
+        "evolutionFrom": "pet-m59"
       },
       {
         "id": "pet-stage-bamboo-m-1-2",
@@ -20032,7 +20818,16 @@
         "strength": 163,
         "limitLevel": 75,
         "statSource": "IMG_6543.png",
-        "image": true
+        "image": true,
+        "evolution": false,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-bamboo-m-1-0",
@@ -20041,7 +20836,16 @@
         "strength": 131,
         "limitLevel": 74,
         "statSource": "IMG_6543.png",
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-market-6544-1",
@@ -20051,7 +20855,15 @@
         "limitLevel": 13,
         "statSource": "IMG_6544.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolutionFrom": "pet-m27",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "ブルースラッグからLv30で進化"
+          }
+        ]
       },
       {
         "id": "pet-stage-honey-m-1-1",
@@ -20060,7 +20872,16 @@
         "strength": 136,
         "limitLevel": 54,
         "statSource": "IMG_6544.png",
-        "image": true
+        "image": true,
+        "evolution": false,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-honey-m-1-3",
@@ -20069,7 +20890,16 @@
         "strength": 123,
         "limitLevel": 54,
         "statSource": "IMG_6544.png",
-        "image": true
+        "image": true,
+        "evolution": false,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-m63",
@@ -20078,7 +20908,16 @@
         "strength": 27,
         "limitLevel": 29,
         "statSource": "IMG_6544.png",
-        "image": true
+        "image": true,
+        "evolution": false,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-market-6544-7",
@@ -20088,7 +20927,16 @@
         "limitLevel": 133,
         "statSource": "IMG_6544.png",
         "image": true,
-        "petImage": true
+        "petImage": true,
+        "evolution": false,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-confirmed-extra-m-0-3",
@@ -20097,7 +20945,16 @@
         "strength": 120,
         "limitLevel": 37,
         "statSource": "IMG_6545.png",
-        "image": true
+        "image": true,
+        "evolution": false,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-m50",
@@ -20106,7 +20963,16 @@
         "strength": 30,
         "limitLevel": 25,
         "statSource": "IMG_6545.png",
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": false,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-m52",
@@ -20115,7 +20981,16 @@
         "strength": 71,
         "limitLevel": 25,
         "statSource": "IMG_6545.png",
-        "image": true
+        "image": true,
+        "evolution": false,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-m51",
@@ -20124,7 +20999,16 @@
         "strength": 65,
         "limitLevel": 25,
         "statSource": "IMG_6545.png",
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-m32",
@@ -20152,14 +21036,15 @@
         "id": "pet-stage-m33",
         "name": "パンプンR",
         "evolutionFrom": "pet-stage-m32",
-        "directRecruitUnconfirmed": true,
+        "directRecruitUnconfirmed": false,
         "image": true,
         "informationCredits": [
           {
             "name": "真夜中さん",
-            "scope": "パンプンPからの進化"
+            "scope": "パンプンPからの進化・かぼちゃ畑での直接入手"
           }
-        ]
+        ],
+        "directRecruitConfirmed": true
       },
       {
         "id": "pet-nobori-gerog",
@@ -20197,7 +21082,16 @@
         "limitLevel": null,
         "directRecruitConfirmed": true,
         "recruitDetailsUnconfirmed": true,
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-m38",
@@ -20207,7 +21101,16 @@
         "limitLevel": null,
         "directRecruitConfirmed": true,
         "recruitDetailsUnconfirmed": true,
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-m39",
@@ -20217,7 +21120,16 @@
         "limitLevel": null,
         "directRecruitConfirmed": true,
         "recruitDetailsUnconfirmed": true,
-        "image": true
+        "image": true,
+        "evolution": true,
+        "fusion": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       },
       {
         "id": "pet-stage-m40",
@@ -20228,6 +21140,727 @@
         "directRecruitConfirmed": true,
         "recruitDetailsUnconfirmed": true,
         "image": true
+      },
+      {
+        "id": "pet-m7",
+        "name": "ファウン",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否・Lv19でグリーンファウンへ進化"
+          }
+        ],
+        "evolutionLevel": 19,
+        "evolutionTo": "pet-m15"
+      },
+      {
+        "id": "pet-m15",
+        "name": "グリーンファウン",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否・ファウンからLv19で進化"
+          }
+        ],
+        "evolutionFrom": "pet-m7",
+        "directRecruitUnconfirmed": true
+      },
+      {
+        "id": "pet-m27",
+        "name": "ブルースラッグ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否・ケイブスラッグからLv17で進化・Lv30でファイアフライへ進化"
+          }
+        ],
+        "evolutionFrom": "pet-stage-m9",
+        "directRecruitUnconfirmed": true,
+        "evolutionLevel": 30,
+        "evolutionTo": "pet-market-6544-1"
+      },
+      {
+        "id": "pet-m28",
+        "name": "みどへび",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-m43",
+        "name": "ミイラ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-m49",
+        "name": "浮き輪ぶーぶー",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-m53",
+        "name": "幸運鳩",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-m59",
+        "name": "チッキン",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否・Lv25でかしわおやどりへ進化"
+          }
+        ],
+        "evolutionLevel": 25,
+        "evolutionTo": "pet-market-6543-2"
+      },
+      {
+        "id": "pet-m60",
+        "name": "黒メーメー",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-m62",
+        "name": "雲ウルフ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-m67",
+        "name": "グレイウルフ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-m68",
+        "name": "ウルフ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-0-2",
+        "name": "チュン",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-2-4",
+        "name": "バナナムシ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-2-5",
+        "name": "クマさん",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-2-6",
+        "name": "マシュルワーム",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-2-12",
+        "name": "九尾弟",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-3-0",
+        "name": "のんばけ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-3-1",
+        "name": "ぽつぽっつん",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-3-2",
+        "name": "のんばけにゃ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-3-3",
+        "name": "プリおにいえろー",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-3-5",
+        "name": "トホホひまわり",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-3-9",
+        "name": "はなぎんちゃん",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-3-10",
+        "name": "緑ハチっこ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-3-13",
+        "name": "ハジョーツイ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-honey-m-0-0",
+        "name": "浴衣蜜柑犬",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-honey-m-2-8",
+        "name": "ジャンボヒドーα",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-honey-m-2-11",
+        "name": "殴りはむ仮面",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-bamboo-m-0-4",
+        "name": "迷彩ココアラ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-reed-m-0-2",
+        "name": "ミニうさくん",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-mist-lake-m-2",
+        "name": "河童",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-mist-lake-m-3",
+        "name": "マッスルゲロッグ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-lake-island-m-0",
+        "name": "伝説の白いカエル",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否・Lv35でカエルんレッドへ進化"
+          }
+        ],
+        "evolutionLevel": 35,
+        "evolutionTo": "pet-market-6542-3"
+      },
+      {
+        "id": "pet-lake-island-m-1",
+        "name": "うさかめランナー",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-lake-island-m-2",
+        "name": "シュウマイカエル",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-lake-island-m-3",
+        "name": "キングゲロッグ",
+        "image": true,
+        "recruitDetailsUnconfirmed": true,
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-monster-241",
+        "name": "ガルガルミカン",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-monster-242",
+        "name": "豆",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-monster-243",
+        "name": "人参うさほ",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-monster-249",
+        "name": "爆裂チェリー",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-monster-268",
+        "name": "チェリッシュ",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-マミー",
+        "name": "マミー",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-カラフリ",
+        "name": "カラフリ",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-ファイアビートル",
+        "name": "ファイアビートル",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-アゲタンマン",
+        "name": "アゲタンマン",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-でかぴのこ",
+        "name": "でかぴのこ",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-スカルファイター",
+        "name": "スカルファイター",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": false,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-甘栗くん",
+        "name": "甘栗くん",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
+      },
+      {
+        "id": "pet-shared-おそうじいか",
+        "name": "おそうじいか",
+        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "evolution": true,
+        "fusion": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "進化の可否・合成の可否"
+          }
+        ]
       }
     ],
     "petFusionRecipes": [
@@ -21487,5 +23120,144 @@
       ]
     }
   ],
-  "stageUnlockLevelRule": "主人公を含む仲間のいずれかが指定Lvに達すると解放される。"
+  "stageUnlockLevelRule": "主人公を含む仲間のいずれかが指定Lvに達すると解放される。",
+  "sharedPetReference20261206": {
+    "provider": "真夜中さん",
+    "source": "チビ3.xlsx",
+    "numericalEvolutionRows": [
+      {
+        "name": "ぽよ",
+        "level": 15,
+        "target": "でかぽよ"
+      },
+      {
+        "name": "ももぽよ",
+        "level": 15,
+        "target": "ももぽよ母"
+      },
+      {
+        "name": "ビー",
+        "level": 17,
+        "target": "女王ビー"
+      },
+      {
+        "name": "スピードウルフ",
+        "level": 10,
+        "target": "オオカミ"
+      },
+      {
+        "name": "ファウン",
+        "level": 19,
+        "target": "グリーンファウン"
+      },
+      {
+        "name": "ケイブスラッグ",
+        "level": 17,
+        "target": "ブルースラッグ"
+      },
+      {
+        "name": "ピカバット",
+        "level": 10,
+        "target": "ほらこうもり"
+      },
+      {
+        "name": "ブルースラッグ",
+        "level": 30,
+        "target": "ファイアフライ"
+      },
+      {
+        "name": "チッキン",
+        "level": 25,
+        "target": "かしわおやどり"
+      },
+      {
+        "name": "小結くま",
+        "level": 20,
+        "target": "大関くま"
+      },
+      {
+        "name": "小結パンダ",
+        "level": 20,
+        "target": "大関パンダ"
+      },
+      {
+        "name": "伝説の白いカエル",
+        "level": 35,
+        "target": "カエルんレッド"
+      },
+      {
+        "name": "お豆さん",
+        "level": 35,
+        "target": "ふらふらビン"
+      }
+    ],
+    "levelChanges": [
+      {
+        "name": "ビー",
+        "previous": 18,
+        "new": 17,
+        "target": "女王ビー"
+      },
+      {
+        "name": "スピードウルフ",
+        "previous": 12,
+        "new": 10,
+        "target": "オオカミ"
+      },
+      {
+        "name": "ファウン",
+        "previous": null,
+        "new": 19,
+        "target": "グリーンファウン"
+      },
+      {
+        "name": "ケイブスラッグ",
+        "previous": null,
+        "new": 17,
+        "target": "ブルースラッグ"
+      },
+      {
+        "name": "ピカバット",
+        "previous": 12,
+        "new": 10,
+        "target": "ほらこうもり"
+      },
+      {
+        "name": "ブルースラッグ",
+        "previous": null,
+        "new": 30,
+        "target": "ファイアフライ"
+      },
+      {
+        "name": "チッキン",
+        "previous": null,
+        "new": 25,
+        "target": "かしわおやどり"
+      },
+      {
+        "name": "伝説の白いカエル",
+        "previous": null,
+        "new": 35,
+        "target": "カエルんレッド"
+      },
+      {
+        "name": "お豆さん",
+        "previous": null,
+        "new": 35,
+        "target": "ふらふらビン"
+      }
+    ],
+    "statusConflictsRetained": [],
+    "unregisteredStageNames": [
+      "ぶどう棚の坂",
+      "果樹の谷",
+      "つる草の迷路",
+      "収穫の広場",
+      "古いしぼり小屋"
+    ],
+    "unregisteredStagePolicy": "ステージ解放確認・登録までは公開用の出現ステージを不明とする。",
+    "directRecruitConfirmed": [
+      "パンプンR"
+    ]
+  }
 }
