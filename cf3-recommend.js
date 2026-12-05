@@ -94,6 +94,40 @@
   function button(text,callback) {
     const b=node('button',text);b.type='button';b.addEventListener('click',callback);return b;
   }
+  // Keep ordinary clicks and keyboard activation; repeat only while a pointer is held.
+  function holdButton(text,step) {
+    let pointer=null,timer=null,repeated=false,started=0;
+    const b=button(text,event=>{
+      if(repeated&&(event.detail>0||event.pointerType)){repeated=false;return;}
+      repeated=false;step();
+    });
+    const stop=()=>{
+      if(timer!==null)clearTimeout(timer);
+      timer=null;pointer=null;
+      window.removeEventListener('blur',stop);
+    };
+    const repeat=()=>{
+      timer=null;
+      if(pointer===null||!b.isConnected||document.hidden){stop();return;}
+      repeated=true;
+      if(!step()){stop();return;}
+      const elapsed=performance.now()-started;
+      timer=setTimeout(repeat,Math.max(45,200-(elapsed-350)*0.06));
+    };
+    b.addEventListener('pointerdown',event=>{
+      if(event.button!==0||!event.isPrimary||pointer!==null)return;
+      pointer=event.pointerId;repeated=false;started=performance.now();
+      b.setPointerCapture(event.pointerId);
+      window.addEventListener('blur',stop);
+      timer=setTimeout(repeat,350);
+    });
+    for(const type of ['pointerup','pointercancel','lostpointercapture']){
+      b.addEventListener(type,event=>{if(event.pointerId===pointer)stop();});
+    }
+    b.addEventListener('blur',stop);
+    b.addEventListener('contextmenu',event=>event.preventDefault());
+    return b;
+  }
   function gear(r,cls='rec-gear') {
     const a=node('a','',cls);a.href='#'+encodeURIComponent(r.id);
     if(typeof r.image==='string'&&r.image){
@@ -122,7 +156,11 @@
     const stepper=node('div','','rec-stepper'),lvl=node('input');
     lvl.id='rec-lvl';lvl.type='number';lvl.min='1';lvl.max='999';lvl.step='1';lvl.inputMode='numeric';lvl.value=String(config.level);
     const changeLevel=v=>{config.level=levelOf(v);lvl.value=String(config.level);update();};
-    const minus=button('−',()=>changeLevel(Number(lvl.value)-1)),plus=button('＋',()=>changeLevel(Number(lvl.value)+1));
+    const stepBy=delta=>{
+      changeLevel(Number(lvl.value)+delta);
+      return delta>0?config.level<999:config.level>1;
+    };
+    const minus=holdButton('−',()=>stepBy(-1)),plus=holdButton('＋',()=>stepBy(1));
     minus.setAttribute('aria-label','レベルを1下げる');plus.setAttribute('aria-label','レベルを1上げる');
     stepper.append(minus,node('span','Lv','rec-unit'),lvl,plus);
     const presets=node('div','','rec-presets');
@@ -143,7 +181,7 @@
       input.addEventListener('change',()=>{config[key]=input.checked;update();});
       l.append(input,document.createTextNode(label));checks.append(l);
     }
-    settings.append(levelLabel,stepper,presets,node('span','周回の目的','rec-label'),modes,explain,weaponLabel,weapon,checks);
+    settings.append(levelLabel,stepper,node('p','＋・−は長押しで加速します。数値の直接入力もできます。','rec-levelhint'),presets,node('span','周回の目的','rec-label'),modes,explain,weaponLabel,weapon,checks);
     const result=node('section','','rec-panel'),head=node('div','','rec-resulthead');
     const title=node('h2'),sub=node('div','','rec-muted'),stats=node('div','','rec-stats'),statNote=node('div','','rec-statnote');
     sub.setAttribute('role','status');
