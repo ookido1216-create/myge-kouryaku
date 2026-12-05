@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "45619ab3b70d793030352e84330d033b683e2caa",
+    "cf3.html": "66a27e2bb2a3a1869b0dbe51190c0bb013dc82bf",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
     "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -84,7 +84,8 @@
     "cf3-inventory-dec46-images.js": "c0fce9894e97a3526fb2d342959910f364ecaa7e",
     "cf3-inventory-dec47-images.js": "fd4b559443fd5ce6d7fd9064d1dd58de42d5560b",
     "cf3-inventory-dec48-images.js": "d9ff7698cec030dcaec98ca007954bbe30ffd101",
-    "cf3-inventory-dec49-images.js": "ab1b5b67c7cad01baf7aa3c17c1e130fa330410b"
+    "cf3-inventory-dec49-images.js": "ab1b5b67c7cad01baf7aa3c17c1e130fa330410b",
+    "cf3-inventory-dec50-images.js": "1a41a1bc57d7f4961a77808eedb3d63a71bdc704"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -2739,7 +2740,8 @@
         "items": [
           "observed-equipment-水のサークレット",
           "observed-equipment-水のサークレット∞",
-          "observed-equipment-九天玄女の冠"
+          "observed-equipment-九天玄女の冠",
+          "observed-equipment-浮遊する金魚"
         ],
         "materials": [
           "r5",
@@ -15758,6 +15760,25 @@
             ]
           }
         ]
+      },
+      {
+        "id": "observed-equipment-浮遊する金魚",
+        "name": "浮遊する金魚",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +8",
+            "level": 99,
+            "element": "水",
+            "effects": [
+              "見た目用",
+              "運 +2"
+            ]
+          }
+        ],
+        "image": true
       }
     ],
     "facility": [
