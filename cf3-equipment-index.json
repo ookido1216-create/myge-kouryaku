@@ -4,7 +4,8 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "66a27e2bb2a3a1869b0dbe51190c0bb013dc82bf",
+    "cf3.html": "f199b63580f8dbac2ac6bdfd52aefcc304e7b17d",
+    "cf3-recommend.js": "e6967b252d2d56ae3e0f9b96f60b850186aaaeae",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
     "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
