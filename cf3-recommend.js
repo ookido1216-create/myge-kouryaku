@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const parts = ['武器','頭','体','足','盾','アクセサリー'];
-  const modeLabels = {balance:'安定周回',luck:'運重視',charm:'魅力重視'};
+  const modeLabels = {balance:'最強装備',luck:'運重視',charm:'魅力重視'};
   const modeNotes = {
     balance:'武器は強さ、防具は守り、アクセサリーは体力を優先します。',
     luck:'武器は強さ、防具・アクセサリーは運を優先します。',
