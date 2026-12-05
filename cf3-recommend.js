@@ -4,7 +4,7 @@
   const parts = ['武器','頭','体','足','盾','アクセサリー'];
   const modeLabels = {balance:'最強装備',luck:'運重視',charm:'魅力重視'};
   const modeNotes = {
-    balance:'武器は強さ、防具は守り、アクセサリーは体力を優先します。',
+    balance:'武器は強さ、防具は守り、アクセサリーは根性を優先し、同じ条件では体力を重視します。',
     luck:'武器は強さ、防具・アクセサリーは運を優先します。',
     charm:'武器は強さ、防具・アクセサリーは魅力を優先します。'
   };
@@ -55,7 +55,7 @@
     const primary=mode==='luck'?r.luck:mode==='charm'?r.charm:0;
     const secondary=mode==='charm'?r.luck:mode==='luck'?r.charm:r.luck;
     if (r.part==='武器') return [r.strength,primary,secondary,r.charm];
-    if (r.part==='アクセサリー') return mode==='balance'?[r.hp,r.guard,r.luck,r.charm]:[primary,r.hp,r.guard,secondary];
+    if (r.part==='アクセサリー') return mode==='balance'?[Number(r.effects.includes('根性')),r.hp,r.guard,r.luck,r.charm]:[primary,r.hp,r.guard,secondary];
     return mode==='balance'?[r.guard,r.luck,r.charm,r.hp]:[primary,r.guard,secondary,r.hp];
   }
   function recommend(rows,opts) {
@@ -108,7 +108,7 @@
     if(r.part==='武器')return '確認済みの強さを優先';
     if(mode==='luck')return r.luck?'運＋'+r.luck+'を優先':'運補正の候補なし・性能を優先';
     if(mode==='charm')return r.charm?'魅力＋'+r.charm+'を優先':'魅力補正の候補なし・性能を優先';
-    return r.part==='アクセサリー'?'体力・守りを優先':'守りを優先';
+    return r.part==='アクセサリー'?(r.effects.includes('根性')?'根性を優先・体力重視':'根性付きの候補なし・体力を優先'):'守りを優先';
   }
   function render(root,data) {
     const rows=makeCandidates(data);
