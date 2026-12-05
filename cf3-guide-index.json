@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "59d64c98db8dc386b2dd0529a6bc2b6564f44b33",
+    "cf3.html": "31a9fc1b47ff75b90f85207d7601c7500aab817a",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -2812,10 +2812,11 @@
           "r8",
           "r21",
           "r12",
-          "r14"
+          "r14",
+          "material-confirmed-湖の真珠"
         ],
         "pending": true,
-        "experiencePerRun": 69506.525,
+        "experiencePerRun": 69904.37209302325,
         "previousExperiencePerRun": 67112,
         "experienceObservations": [
           {
@@ -2897,6 +2898,11 @@
             "source": "IMG_6648.png",
             "runs": 3,
             "experience": 218352
+          },
+          {
+            "source": "IMG_6658.png",
+            "runs": 3,
+            "experience": 225627
           }
         ],
         "materialObservations": [
@@ -3114,6 +3120,21 @@
               "r21": 1,
               "r12": 1,
               "r14": 1
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6658.png",
+            "runs": 3,
+            "materialCounts": {
+              "material-confirmed-葦": 5,
+              "r6": 3,
+              "r14": 3,
+              "r8": 3,
+              "material-confirmed-川魚": 3,
+              "r21": 2,
+              "material-confirmed-湖の真珠": 1,
+              "r5": 1
             },
             "materialsComplete": true
           }
