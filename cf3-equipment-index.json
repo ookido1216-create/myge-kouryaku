@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "cdfdf433ca9d1b6b32b747b0ea70a8027a27d21c",
+    "cf3.html": "b6441f7a6bdb0c50812fc939c440922b7edc1088",
     "cf3-recommend.js": "f5bc27132dce69665079a5714152360201d46aad",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -88,7 +88,8 @@
     "cf3-inventory-dec50-images.js": "1a41a1bc57d7f4961a77808eedb3d63a71bdc704",
     "cf3-inventory-dec51-images.js": "898db1050f3104184687259bde5c4f84a7077c2e",
     "cf3-inventory-dec52-images.js": "a98dd010eda10754879a7dbac8859c5eb61646a3",
-    "cf3-inventory-dec53-images.js": "996e3dbd9040986afff0286d6c010b3ea51b584b"
+    "cf3-inventory-dec53-images.js": "996e3dbd9040986afff0286d6c010b3ea51b584b",
+    "cf3-inventory-dec54-images.js": "a74c6136fd4c96a8658caf0ce1aba485578f13f5"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -10811,7 +10812,9 @@
     },
     {
       "name": "水渡りのスカート",
-      "stages": [],
+      "stages": [
+        "小舟の入江"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -10825,6 +10828,17 @@
           "observedRaces": [
             "狐族"
           ]
+        },
+        {
+          "variant": "＋",
+          "slot": "足",
+          "stat": "守り +25",
+          "level": 99,
+          "element": null,
+          "effects": [
+            "魅力 +1"
+          ],
+          "observedRaces": []
         }
       ],
       "imageRegistered": true
@@ -11189,6 +11203,28 @@
           "element": null,
           "effects": [
             "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true
+    },
+    {
+      "name": "くまはな",
+      "stages": [
+        "小舟の入江"
+      ],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +8",
+          "level": 99,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "魅力 +1"
           ],
           "observedRaces": []
         }
