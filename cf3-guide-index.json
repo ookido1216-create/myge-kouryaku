@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "9fc1999c2622c9c16df9b3ec9cee764fae54a46e",
+    "cf3.html": "59d64c98db8dc386b2dd0529a6bc2b6564f44b33",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -17995,10 +17995,31 @@
       {
         "id": "facility-observed-2",
         "name": "シール交換所",
-        "detail": "シールを交換する施設。",
-        "conditions": [],
+        "detail": "シール帳を開いてシールを貼ったり、掲示板でシールを交換したりできる施設です。",
+        "conditions": [
+          "Lv30から建設可能"
+        ],
         "image": true,
-        "facilityListGroup": "新しい機能・アクションが増える施設"
+        "facilityListGroup": "新しい機能・アクションが増える施設",
+        "category": "特別な建物",
+        "materials": [
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 10
+          },
+          {
+            "id": "r5",
+            "name": "石",
+            "count": 8
+          },
+          {
+            "id": "r6",
+            "name": "毛皮",
+            "count": 3
+          }
+        ],
+        "buildSeconds": 60
       },
       {
         "id": "facility-observed-3",
