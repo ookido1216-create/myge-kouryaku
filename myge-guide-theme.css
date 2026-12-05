@@ -56,7 +56,7 @@ body.guide-page [hidden],body.site-info-page [hidden]{display:none!important}
 .guide-page .stage-item-list[open] summary,.guide-page .stage-switcher[open] summary{border-bottom:1px solid var(--line);border-radius:10px 10px 0 0}
 .guide-page #content [aria-current="page"]{background:#315b38!important;color:white!important;border-color:#315b38!important;font-weight:800}
 .guide-page .notice,.site-info-page .notice{background:#f9efcf;border-color:#ddcca2;color:#6a562d}
-.guide-page .fortune-panel{background:linear-gradient(160deg,#faf4de,#fffdf5 58%,#e9eed9);border-color:#d5ae57}
+.guide-page .fortune-panel{margin:14px auto;padding:24px 18px;background:linear-gradient(160deg,#faf4de,#fffdf5 58%,#e9eed9);border-color:#d5ae57}
 .guide-page .fortune-panel h2,.guide-page .fortune-name{color:var(--forest-dark);border-bottom:0}
 .guide-page .fortune-eyebrow{background:#e9eed9;color:#315b38}
 .guide-page .fortune-intro,.guide-page .fortune-tip,.guide-page .fortune-status{color:#4b6745}
@@ -87,7 +87,6 @@ body.guide-page #myge-comments button.mc-report{background:transparent;color:var
   .guide-nav-icon{width:30px;height:30px}
   .guide-page .entry{padding:18px}
 }
-@media(min-width:900px){.guide-page .guide-nav{grid-template-columns:repeat(7,minmax(0,1fr))}}
 @media(max-width:360px){
   .theme-masthead{padding:10px 8px}.theme-compass svg{width:26px;height:26px}
   .theme-masthead .tag{padding:4px 7px}
