@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "2836ba5a152dcbe43c7e87a93e5dc420060916c0",
+    "cf3.html": "45f9753b22f8ca32c2c546ee28195d00a8852a0c",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -27,7 +27,7 @@
     "cf3-inlet-images.js": "4401b9e6d2b287ec38425f6263884a31c02b6e35",
     "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
     "cf3-pet-dec-images.js": "deadacd63f386b3286890b458157dfbb3c831524",
-    "cf3-pets.js": "1387766889c55260be87ff110fd6022402ff96dd",
+    "cf3-pets.js": "0c4bb5ddb0ec725788b1d9c163485a5187958c0f",
     "cf3-observed-equipment.js": "b03afc23c51956c28f87d8c8863ec6c743b3e0ad",
     "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
     "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
@@ -20187,6 +20187,46 @@
         "evolution": false,
         "fusion": false,
         "statSource": "IMG_6576(1).png",
+        "image": true
+      },
+      {
+        "id": "pet-stage-m37",
+        "name": "ゆきたるま",
+        "level": null,
+        "strength": null,
+        "limitLevel": null,
+        "directRecruitConfirmed": true,
+        "recruitDetailsUnconfirmed": true,
+        "image": true
+      },
+      {
+        "id": "pet-stage-m38",
+        "name": "リトルすのーる",
+        "level": null,
+        "strength": null,
+        "limitLevel": null,
+        "directRecruitConfirmed": true,
+        "recruitDetailsUnconfirmed": true,
+        "image": true
+      },
+      {
+        "id": "pet-stage-m39",
+        "name": "トナカイ",
+        "level": null,
+        "strength": null,
+        "limitLevel": null,
+        "directRecruitConfirmed": true,
+        "recruitDetailsUnconfirmed": true,
+        "image": true
+      },
+      {
+        "id": "pet-stage-m40",
+        "name": "雪んこ",
+        "level": null,
+        "strength": null,
+        "limitLevel": null,
+        "directRecruitConfirmed": true,
+        "recruitDetailsUnconfirmed": true,
         "image": true
       }
     ],

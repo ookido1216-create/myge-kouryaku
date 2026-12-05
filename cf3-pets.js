@@ -617,3 +617,10 @@ for(const data of [
 for(const p of window.CF3.pets)if(['美白ぽよ','大関さる'].includes(p.name))p.fusionExclusive=true;
 
 {const from=window.CF3.pets.find(p=>p.name==='ピカバット');let to=window.CF3.pets.find(p=>p.name==='ほらこうもり');if(!to){to={id:'pet-hora-koumori',name:'ほらこうもり'};window.CF3.pets.push(to);}Object.assign(from,{evolution:true,evolutionLevel:12,evolutionTo:to.id});to.evolutionFrom=from.id;const m=window.CF3.monsters.find(x=>x.name===to.name);if(m?.image&&!to.image)to.image=m.image;}
+
+// 2026-12-05 ペット図鑑コメント No.8：雪の村で仲間にできることのみ確認。
+for(const [id,name] of [['m37','ゆきたるま'],['m38','リトルすのーる'],['m39','トナカイ'],['m40','雪んこ']]){
+ let pet=window.CF3.pets.find(p=>p.name===name&&!p.gachaExclusive);
+ if(!pet){pet={id:'pet-stage-'+id,name,level:null,strength:null,limitLevel:null};window.CF3.pets.push(pet);}
+ Object.assign(pet,{directRecruitConfirmed:true,recruitDetailsUnconfirmed:true});
+}
