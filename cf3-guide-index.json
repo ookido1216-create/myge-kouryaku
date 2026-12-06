@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "ceefd1660678a639373764df35edb43f4e4b2e4f",
+    "cf3.html": "347f275d2b54cceb5803299d0c440a6144644acc",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -99,7 +99,9 @@
     "cf3-inventory-dec60-images.js": "5e3074bf035348f8a177f18d9e16c7417c58ab54",
     "cf3-inventory-dec61-images.js": "d3bf5063156af2b358eb9d4f3ba18f7b86b05ae5",
     "cf3-inventory-dec62-images.js": "58b12f834447fdf53525555224e5ebf6ab566856",
-    "cf3-inventory-dec63-images.js": "d3c53c633d72dd31a5f18a7434dd7fbef908aad0"
+    "cf3-inventory-dec63-images.js": "d3c53c633d72dd31a5f18a7434dd7fbef908aad0",
+    "cf3-fishing-dec2-images.js": "440eab64b438b1a5326fda9912bb2eed7e2bd7df",
+    "cf3-inventory-dec64-images.js": "9f474b7f8cfbb53144b1ac458506f96d0a6efed5"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -7418,13 +7420,23 @@
       },
       {
         "id": "i144",
-        "name": "未確認アイテム（古い遺跡・1）",
-        "detail": "古い遺跡の全16種のうち残り2種。名称・性能・入手条件は未確認。"
+        "name": "宝剣雷鳴",
+        "equipmentVariants": [
+          {
+            "variant": "＋",
+            "slot": "武器（剣）",
+            "stat": "強さ 24",
+            "level": 24,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "image": true
       },
       {
         "id": "i145",
         "name": "未確認アイテム（古い遺跡・2）",
-        "detail": "古い遺跡の全16種のうち残り2種。名称・性能・入手条件は未確認。"
+        "detail": "古い遺跡の全16種のうち残り1種。名称・性能・入手条件は未確認。"
       },
       {
         "id": "i146",
@@ -15431,6 +15443,24 @@
         "detail": "ホシイワナを焼いて作れる回復アイテム。体力＋960。"
       },
       {
+        "id": "cooked-fish-イワシ",
+        "name": "焼きイワシ",
+        "category": "魚系",
+        "detail": "イワシを焼いて作れる回復アイテム。回復量は未確認。"
+      },
+      {
+        "id": "cooked-fish-サバ",
+        "name": "焼きサバ",
+        "category": "魚系",
+        "detail": "サバを焼いて作れる回復アイテム。回復量は未確認。"
+      },
+      {
+        "id": "cooked-fish-アジ",
+        "name": "焼きアジ",
+        "category": "魚系",
+        "detail": "アジを焼いて作れる回復アイテム。回復量は未確認。"
+      },
+      {
         "id": "observed-equipment-皐月兜",
         "name": "皐月兜",
         "detail": "性能・装備部位は未確認。",
@@ -18311,6 +18341,24 @@
             ]
           }
         ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-かえる帽子",
+        "name": "かえる帽子",
+        "equipmentVariants": [
+          {
+            "variant": "＋",
+            "slot": "頭",
+            "stat": "守り +9",
+            "level": 99,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ]
+          }
+        ],
+        "appearanceOnly": true,
         "image": true
       }
     ],
@@ -23199,6 +23247,23 @@
           true
         ]
       ]
+    ],
+    [
+      "くじら岬の堤防",
+      [
+        [
+          "イワシ",
+          "昼"
+        ],
+        [
+          "サバ",
+          "昼"
+        ],
+        [
+          "アジ",
+          "昼"
+        ]
+      ]
     ]
   ],
   "fishingTimes": [
@@ -23283,7 +23348,10 @@
     "コオリハゼ": "冷たい底でじっとしている",
     "ユキワカサギ": "氷の下で群れになって泳ぐ",
     "シロマス": "冬の氷の穴に集まる銀白の魚",
-    "ホシイワナ": "冬の夜、星のような白い点を光らせる"
+    "ホシイワナ": "冬の夜、星のような白い点を光らせる",
+    "イワシ": "きらきら光る小さな魚",
+    "サバ": "背中のしまもようが目じるし",
+    "アジ": "堤防の足もとに群れて来る"
   },
   "fishingImageRegistered": {
     "花びらメダカ": true,
@@ -23303,7 +23371,10 @@
     "コオリハゼ": true,
     "ユキワカサギ": true,
     "シロマス": true,
-    "ホシイワナ": true
+    "ホシイワナ": true,
+    "イワシ": true,
+    "サバ": true,
+    "アジ": true
   },
   "equipmentRaceBonus": {
     "condition": "「〜向け」が付いた装備を該当する種族に装備させる",
