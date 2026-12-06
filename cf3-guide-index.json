@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "4a64aa136b308ae27be001c3354a33eb14618b0e",
+    "cf3.html": "e27313df48a22585b5805e8031564a3aa241eee3",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -97,7 +97,8 @@
     "cf3-inventory-dec58-images.js": "439ec32cc053723f61df7749659e458048f95b2a",
     "cf3-inventory-dec59-images.js": "6aa6e47814e0ac500421a5b6e6162240fbf7ea37",
     "cf3-inventory-dec60-images.js": "5e3074bf035348f8a177f18d9e16c7417c58ab54",
-    "cf3-inventory-dec61-images.js": "d3bf5063156af2b358eb9d4f3ba18f7b86b05ae5"
+    "cf3-inventory-dec61-images.js": "d3bf5063156af2b358eb9d4f3ba18f7b86b05ae5",
+    "cf3-inventory-dec62-images.js": "58b12f834447fdf53525555224e5ebf6ab566856"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -9899,6 +9900,9 @@
               "魔から守る",
               "魅力 +1",
               "運 +1"
+            ],
+            "observedRaces": [
+              "獣人"
             ]
           }
         ]
@@ -10302,6 +10306,9 @@
               "見た目用",
               "魚から守る",
               "魅力 +2"
+            ],
+            "observedRaces": [
+              "ドワーフ"
             ]
           }
         ],
@@ -13169,7 +13176,8 @@
               "魅力 +1"
             ]
           }
-        ]
+        ],
+        "appearanceOnly": true
       },
       {
         "id": "observed-equipment-ミルクベッチミニ",
@@ -16527,6 +16535,16 @@
         "appearanceOnly": true,
         "equipmentVariants": [
           {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +15",
+            "level": 99,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ]
+          },
+          {
             "variant": "＋",
             "slot": "体",
             "stat": "守り +17",
@@ -18240,6 +18258,46 @@
             "element": "水",
             "effects": [
               "見た目用"
+            ]
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-フィロラステッキα",
+        "name": "フィロラステッキα",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +4",
+            "level": 45,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +5"
+            ]
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-牡鹿の角",
+        "name": "牡鹿の角",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "＋",
+            "slot": "頭",
+            "stat": "守り +4",
+            "level": 35,
+            "element": "土",
+            "effects": [
+              "見た目用"
+            ],
+            "observedRaces": [
+              "狐族"
             ]
           }
         ],
@@ -21970,6 +22028,20 @@
         "statSource": "IMG_6703.png",
         "image": true,
         "petImage": true
+      },
+      {
+        "id": "pet-honey-m-0-1",
+        "name": "チキンのせ",
+        "level": 1,
+        "strength": 124,
+        "limitLevel": 51,
+        "battle": "弓",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "recruitDetailsUnconfirmed": true,
+        "statSource": "IMG_6706.webp",
+        "image": true
       }
     ],
     "petFusionRecipes": [
