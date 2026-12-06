@@ -37,27 +37,4 @@ form.addEventListener('submit',async e=>{
   }catch(error){message(error.message||'通信に失敗しました。内容はそのまま残っています。');}
   finally{sending=false;renderFiles();await status();}
 });
-const levels=n=>n>=100?['👑','伝説の開拓者']:n>=30?['📚','攻略の賢者']:n>=10?['🧭','熟練調査員']:['🌱','駆け出し冒険者'];
-async function directory(){
-  const list=$('contributors-list');
-  try{
-    const r=await fetch('/cf3-guide-index.json',{cache:'no-cache'});if(!r.ok)throw Error();const {d}=await r.json();if(!d)throw Error();
-    const people=new Map();
-    for(const [group,records] of Object.entries(d)){
-      if(!Array.isArray(records))continue;
-      for(const item of records){
-        if(!item||typeof item.name!=='string'||!Array.isArray(item.informationCredits))continue;
-        for(const c of item.informationCredits){
-          if(typeof c.name!=='string'||typeof c.scope!=='string'||!c.name.trim()||!c.scope.trim()||c.name.trim()==='匿名')continue;
-          const name=c.name.trim();if(!people.has(name))people.set(name,new Set());
-          const kind=['monsters','pets'].includes(group)?'monster-pet':group;
-          people.get(name).add(JSON.stringify([kind,item.name,c.scope.trim()]));
-        }
-      }
-    }
-    list.replaceChildren();
-    for(const [name,facts] of [...people].sort((a,b)=>a[0].localeCompare(b[0],'ja'))){const [icon,rank]=levels(facts.size),card=document.createElement('article');card.className='contributor';const who=document.createElement('div');who.className='who';const title=document.createElement('strong');title.textContent=name;const count=document.createElement('small');count.textContent='採用された情報：'+facts.size+'件';who.append(title,count);const badge=document.createElement('span');badge.className='rank';badge.textContent=icon+' '+rank;card.append(who,badge);list.append(card);}
-    if(!people.size)list.textContent='採用された情報の提供者を、順次掲載していきます。';
-  }catch{list.textContent='協力者名鑑を読み込めませんでした。時間をおいて再読み込みしてください。';}
-}
-status();directory();
+status();

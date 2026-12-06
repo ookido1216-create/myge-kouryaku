@@ -2,10 +2,10 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#234a35"><meta name="description" content="チビファンタジー3の攻略情報やスクリーンショットを募集しています。攻略協力者名鑑と撮影ガイド。">
-<title>情報提供・攻略協力者名鑑｜マイゲ攻略</title>
+<meta name="theme-color" content="#234a35"><meta name="description" content="チビファンタジー3の攻略情報やスクリーンショットを募集しています。撮影ガイドもご用意しています。">
+<title>情報提供｜マイゲ攻略</title>
 <link rel="canonical" href="https://myge-kouryaku.pages.dev/contribute">
-<link rel="stylesheet" href="/contribute.css?v=20261206-simple"><script defer src="/contribute.js"></script>
+<link rel="stylesheet" href="/contribute.css?v=20261206-credits"><script defer src="/contribute.js?v=20261206-credits"></script>
 <script defer src="/cf3-contribution-example-images.js?v=20261206-8"></script>
 <script defer src="/contribute-examples.js"></script>
 </head>
@@ -16,7 +16,7 @@
     <span class="kicker">チビファンタジー3 攻略情報募集</span>
     <h1>一緒に作る、<br>みんなの攻略サイト。</h1>
     <p>あなたの発見が、次の冒険者の道しるべになります。<br>スクリーンショット1枚から、お気軽にご協力ください！</p>
-    <div class="hero-links"><a class="primary" href="#form">📨 情報提供する</a><a class="outline" href="#guide">📷 撮影ガイド</a><a class="outline" href="#contributors">🏅 攻略協力者名鑑</a></div>
+    <div class="hero-links"><a class="primary" href="#form">📨 情報提供する</a><a class="outline" href="#guide">📷 撮影ガイド</a></div>
   </section>
   <section class="panel" id="guide">
     <h2>📷 どんな画像を送ればいい？</h2>
@@ -74,7 +74,7 @@
     <form id="contribution-form" action="/api/contributions" method="post" enctype="multipart/form-data">
       <fieldset><legend>掲載名 <span class="required">必須</span></legend>
         <div class="radios"><label><input type="radio" name="visibility" value="nickname" checked> ニックネームで掲載</label><label><input type="radio" name="visibility" value="anonymous"> 匿名で掲載</label></div>
-        <div id="nickname-wrap"><label for="nickname">ニックネーム（30文字以内）</label><input id="nickname" name="name" maxlength="30" placeholder="ゲーム内のプレイヤー名など" autocomplete="off" required><p class="muted">採用された情報にニックネームを掲載します。</p></div>
+        <div id="nickname-wrap"><label for="nickname">ニックネーム（30文字以内）</label><input id="nickname" name="name" maxlength="30" placeholder="ゲーム内のプレイヤー名など" autocomplete="off" required><p class="muted">採用された攻略情報の情報提供者欄にのみニックネームを掲載します。</p></div>
         <p id="anonymous-info" class="note" hidden>匿名で受け付けます。ニックネームの送信・公開は行いません。</p>
       </fieldset>
       <label for="category">情報の種類 <span class="optional">任意</span></label>
@@ -90,11 +90,6 @@
       <p id="result" role="status" aria-live="polite"></p>
       <noscript>情報提供フォームの利用にはJavaScriptが必要です。</noscript>
     </form>
-  </section>
-  <section class="panel" id="contributors"><h2>🏅 攻略協力者名鑑</h2><p>実際に攻略サイトへ採用された情報を提供してくださった皆さまです。ご協力ありがとうございます！</p>
-    <div class="ranks"><div>🌱 <strong>駆け出し冒険者</strong><small>1件〜</small></div><div>🧭 <strong>熟練調査員</strong><small>10件〜</small></div><div>📚 <strong>攻略の賢者</strong><small>30件〜</small></div><div>👑 <strong>伝説の開拓者</strong><small>100件〜</small></div></div>
-    <p class="muted">採用された新しい情報を対象項目と提供内容ごとに数えます。同じ情報や未確認の投稿は加算しません。匿名での協力も歓迎しています。順位は設けていません。ニックネームは本人確認済みのアカウント名ではありません。</p>
-    <div id="contributors-list" aria-live="polite"><p class="muted">協力者名鑑を読み込んでいます…</p></div>
   </section>
 </main>
 <footer><a href="/">トップ</a> ・ <a href="/cf3">攻略ガイド</a> ・ <a href="/privacy">プライバシーポリシー</a> ・ <a href="/contact">お問い合わせ</a><p>© マイゲ攻略</p></footer>
