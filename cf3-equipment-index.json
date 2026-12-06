@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "94bc704d80fa2990eb12ec1da53a1ea0903ab952",
+    "cf3.html": "1f3add87e7f8b01d488d6124174615bba582c823",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -2426,7 +2426,9 @@
     },
     {
       "name": "フラワーセリス",
-      "stages": [],
+      "stages": [
+        "花蜜の小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -2443,7 +2445,8 @@
           ]
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "appearanceOnly": true
     },
     {
       "name": "フラワーソード",
@@ -3269,7 +3272,8 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "appearanceOnly": true
     },
     {
       "name": "羽かざりのブーツ",
@@ -7474,7 +7478,9 @@
     },
     {
       "name": "蜂と蜜",
-      "stages": [],
+      "stages": [
+        "花蜜の小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -7490,7 +7496,7 @@
         }
       ],
       "imageRegistered": true,
-      "imagePendingFile": "cf3-inventory-dec8-images.js"
+      "appearanceOnly": true
     },
     {
       "name": "風車の銀具足",
@@ -7699,7 +7705,9 @@
     },
     {
       "name": "パープルバタフリ",
-      "stages": [],
+      "stages": [
+        "花蜜の小道"
+      ],
       "imageRegistered": true,
       "variants": [
         {
@@ -9727,7 +9735,9 @@
     },
     {
       "name": "桃花烏帽子",
-      "stages": [],
+      "stages": [
+        "花蜜の小道"
+      ],
       "variants": [
         {
           "variant": "＋",
@@ -11024,7 +11034,9 @@
     },
     {
       "name": "黄金ロッド",
-      "stages": [],
+      "stages": [
+        "花蜜の小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -11057,7 +11069,9 @@
     },
     {
       "name": "ユリベール",
-      "stages": [],
+      "stages": [
+        "花蜜の小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -13031,7 +13045,9 @@
     },
     {
       "name": "フィロラステッキα",
-      "stages": [],
+      "stages": [
+        "花蜜の小道"
+      ],
       "variants": [
         {
           "variant": "通常",

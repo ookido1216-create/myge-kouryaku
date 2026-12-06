@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "94bc704d80fa2990eb12ec1da53a1ea0903ab952",
+    "cf3.html": "1f3add87e7f8b01d488d6124174615bba582c823",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -1438,7 +1438,14 @@
           "confirmed-extra-e-2-4",
           "confirmed-extra-e-2-5",
           "confirmed-extra-e-2-6",
-          "observed-equipment-ビーストキラーナイフ"
+          "observed-equipment-ビーストキラーナイフ",
+          "observed-equipment-桃花烏帽子",
+          "observed-equipment-黄金ロッド",
+          "observed-equipment-蜂と蜜",
+          "observed-equipment-パープルバタフリ",
+          "observed-equipment-フラワーセリス",
+          "observed-equipment-フィロラステッキα",
+          "observed-equipment-ユリベール"
         ],
         "materials": [
           "r6",
@@ -10289,7 +10296,8 @@
               "見た目用"
             ]
           }
-        ]
+        ],
+        "appearanceOnly": true
       },
       {
         "id": "confirmed-extra-e-2-6",
@@ -11233,7 +11241,7 @@
           }
         ],
         "image": true,
-        "imagePendingFile": "cf3-inventory-dec8-images.js"
+        "appearanceOnly": true
       },
       {
         "id": "observed-equipment-カインの鎧",
@@ -12993,7 +13001,8 @@
               "翼人族"
             ]
           }
-        ]
+        ],
+        "appearanceOnly": true
       },
       {
         "id": "observed-equipment-迷彩服男上",
@@ -21544,8 +21553,18 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "真夜中さん",
+            "scope": "Lv1の強さ・制限Lv・戦闘タイプ・特技の情報"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 115,
+        "limitLevel": 46,
+        "battle": "剣",
+        "skill": "未確認（なし、または未解禁）",
+        "statSource": "コメント No.14（2026-12-06・真夜中さん）"
       },
       {
         "id": "pet-confirmed-extra-m-3-0",
