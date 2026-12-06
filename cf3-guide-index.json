@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "1f3add87e7f8b01d488d6124174615bba582c823",
+    "cf3.html": "96d9819761ca9e36742c8d9beead9878bc009891",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -18311,6 +18311,36 @@
           }
         ],
         "image": true
+      },
+      {
+        "id": "observed-recipe-queen-mark",
+        "name": "女王のしるし",
+        "observedRecipe": {
+          "name": "女王のしるし",
+          "facility": "養蜂の巣箱",
+          "effect": "未確認",
+          "ingredients": [
+            [
+              "丸太",
+              17
+            ],
+            [
+              "はちみつ",
+              17
+            ],
+            [
+              "蜜ろう",
+              9
+            ]
+          ]
+        },
+        "image": false,
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "作成レシピ・必要素材"
+          }
+        ]
       }
     ],
     "facility": [
@@ -18650,7 +18680,7 @@
       {
         "id": "facility-observed-5",
         "name": "養蜂の巣箱",
-        "detail": "ロイヤルゼリーを作成できる。",
+        "detail": "ロイヤルゼリー、女王のしるしを作成できる。",
         "conditions": [],
         "image": true,
         "upgrades": [
@@ -18686,7 +18716,13 @@
             "source": "IMG_6416.png"
           }
         ],
-        "facilityListGroup": "アイテムを作る施設"
+        "facilityListGroup": "アイテムを作る施設",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "女王のしるしの作成レシピ"
+          }
+        ]
       },
       {
         "id": "facility-observed-6",
@@ -22933,6 +22969,25 @@
         [
           "川魚",
           3
+        ]
+      ]
+    },
+    {
+      "name": "女王のしるし",
+      "facility": "養蜂の巣箱",
+      "effect": "未確認",
+      "ingredients": [
+        [
+          "丸太",
+          17
+        ],
+        [
+          "はちみつ",
+          17
+        ],
+        [
+          "蜜ろう",
+          9
         ]
       ]
     }
