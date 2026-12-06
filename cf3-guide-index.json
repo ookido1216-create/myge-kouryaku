@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "4f241df7c5a3ff84e1777fc6c4826b4f7e1508a2",
+    "cf3.html": "ceefd1660678a639373764df35edb43f4e4b2e4f",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -98,7 +98,8 @@
     "cf3-inventory-dec59-images.js": "6aa6e47814e0ac500421a5b6e6162240fbf7ea37",
     "cf3-inventory-dec60-images.js": "5e3074bf035348f8a177f18d9e16c7417c58ab54",
     "cf3-inventory-dec61-images.js": "d3bf5063156af2b358eb9d4f3ba18f7b86b05ae5",
-    "cf3-inventory-dec62-images.js": "58b12f834447fdf53525555224e5ebf6ab566856"
+    "cf3-inventory-dec62-images.js": "58b12f834447fdf53525555224e5ebf6ab566856",
+    "cf3-inventory-dec63-images.js": "d3c53c633d72dd31a5f18a7434dd7fbef908aad0"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -21284,6 +21285,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "真夜中さん",
+            "scope": "Lv15以上でのユッキーの合成レシピ"
           }
         ]
       },
@@ -21303,6 +21308,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "真夜中さん",
+            "scope": "Lv15以上でのユッキーの合成レシピ"
           }
         ]
       },
@@ -22112,6 +22121,18 @@
         "evolutionFrom": "pet-stage-m11",
         "image": true,
         "directRecruitUnconfirmed": true
+      },
+      {
+        "id": "pet-fusion-yukkii",
+        "name": "ユッキー",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "合成レシピ・必要Lv・画像"
+          }
+        ],
+        "image": true,
+        "imageNeedsCleanReplacement": true
       }
     ],
     "petFusionRecipes": [
@@ -22258,6 +22279,21 @@
         ],
         "result": "オオカミおとこ",
         "source": "2026-12-06 利用者報告"
+      },
+      {
+        "materials": [
+          "ゆきたるま",
+          "リトルすのーる"
+        ],
+        "result": "ユッキー",
+        "minLevel": 15,
+        "source": "IMG_6716.png（2026-12-06・真夜中さん）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "Lv15以上でのユッキーの合成レシピ"
+          }
+        ]
       }
     ]
   },
