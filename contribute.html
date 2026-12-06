@@ -5,7 +5,9 @@
 <meta name="theme-color" content="#234a35"><meta name="description" content="チビファンタジー3の攻略情報やスクリーンショットを募集しています。攻略協力者名鑑と撮影ガイド。">
 <title>情報提供・攻略協力者名鑑｜マイゲ攻略</title>
 <link rel="canonical" href="https://myge-kouryaku.pages.dev/contribute">
-<link rel="stylesheet" href="/contribute.css"><script defer src="/contribute.js"></script>
+<link rel="stylesheet" href="/contribute.css?v=20261206-examples"><script defer src="/contribute.js"></script>
+<script defer src="/cf3-contribution-example-images.js"></script>
+<script defer src="/contribute-examples.js"></script>
 </head>
 <body>
 <header><div class="wrap mast"><a class="brand" href="/">✦ マイゲ攻略</a><a class="home" href="/cf3">攻略ガイドへ ›</a></div></header>
@@ -19,17 +21,52 @@
   <section class="panel" id="guide">
     <h2>📷 どんな画像を送ればいい？</h2>
     <p>ゲーム画面の<strong>名前・数値・説明が読める、編集していないスクリーンショット</strong>が特に役立ちます。画面に入りきらない場合は複数枚で大丈夫です。</p>
+    <p class="muted">実際のゲーム画面を使った撮影例です。画像をタップすると拡大できます。</p>
     <div class="guides">
-      <article><div class="sample"><span>⚔️ 装備・アイテム</span><div>アイテム名<br><small>種類 / 強さ・守り / Lv / 効果</small></div></div><h3>装備・アイテム詳細</h3><p>アイテム名、絵、種類、強さ・守り、制限Lv、属性や追加効果が分かる画面。入手したステージも分かると助かります。</p></article>
-      <article><div class="sample"><span>🐾 魔物・ペット</span><div>ペット名<br><small>Lv / 強さ / 戦闘タイプ / 特技</small></div></div><h3>魔物・ペット詳細</h3><p>魔物名やペット名、全身の絵、現在Lv、強さ、「〇〇のように戦う」、特技、制限Lv、進化・合成の気配が見える画面。</p></article>
-      <article><div class="sample"><span>✨ 進化・合成</span><div>進化前・合成元 → 結果<br><small>条件 / 現在Lv / 進化した名前</small></div></div><h3>進化・合成したとき</h3><p>進化・合成前の詳細、結果画面、進化・合成後の詳細をセットで。進化したLvや合成相手を補足すると確認しやすくなります。</p></article>
-      <article><div class="sample"><span>🗺️ ステージ・周回</span><div>ステージ名 / 周回数<br><small>経験値 / 戦った数 / ドロップ</small></div></div><h3>解放画面・周回結果</h3><p>ステージ名と解放時の隊の最高Lvが分かる画面、周回数・戦った数・経験値・素材が写った周回結果、装備の入手画面。</p></article>
-      <article><div class="sample"><span>🏠 施設・レシピ</span><div>施設名 / 作成する物<br><small>必要素材 / 個数 / 効果</small></div></div><h3>施設・作成・レシピ</h3><p>施設名・作成物の名前・必要な素材と個数・効果が見える画面。施設の解放条件も大歓迎です。</p></article>
-      <article><div class="sample"><span>🎣 釣り・その他</span><div>魚の名前 / 釣り場<br><small>竿 / えさ / 時間帯</small></div></div><h3>釣り・小技・新発見</h3><p>魚の名前や釣り場、竿・えさ・時間帯、その他の発見や誤りの箇所が分かる画面。画像がない場合は文章だけでも歓迎です。</p></article>
+      <article class="example-card">
+        <h3>⚔️ 装備・アイテム詳細</h3>
+        <button class="example-image" type="button" data-example="equipment" aria-label="持ち物一覧の撮影例を拡大" disabled><img alt="持ち物一覧の撮影例" width="810" height="1655" decoding="async" loading="lazy"><span>🔍 タップして拡大</span></button>
+        <p>装備名・画像・強さや守り・制限Lv・属性・追加効果が読める持ち物画面。入手場所も分かると助かります。</p>
+      </article>
+      <article class="example-card">
+        <h3>🐾 ペット詳細</h3>
+        <button class="example-image" type="button" data-example="pet" aria-label="ペット詳細の撮影例を拡大" disabled><img alt="ペット詳細の撮影例" width="810" height="1655" decoding="async" loading="lazy"><span>🔍 タップして拡大</span></button>
+        <p>ペットの種類・現在Lv・強さ・制限Lv・戦闘タイプ・特技、進化・合成の気配が分かる詳細画面。</p>
+      </article>
+      <article class="example-card">
+        <h3>👾 魔物詳細</h3>
+        <button class="example-image" type="button" data-example="monster" aria-label="魔物一覧と見破った情報の撮影例を拡大" disabled><img alt="魔物一覧と見破った情報の撮影例" width="810" height="1655" decoding="async" loading="lazy"><span>🔍 タップして拡大</span></button>
+        <p>ステージ名・魔物名・画像・種族・属性・弱点などが分かる「見破った」画面。</p>
+      </article>
+      <article class="example-card">
+        <h3>🎁 ステージの入手装備</h3>
+        <button class="example-image" type="button" data-example="drops" aria-label="ステージの入手装備一覧の撮影例を拡大" disabled><img alt="ステージの入手装備一覧の撮影例" width="810" height="1655" decoding="async" loading="lazy"><span>🔍 タップして拡大</span></button>
+        <p>ステージ名と入手できる装備・アイテム名が分かる、プレゼントマークの一覧画面。</p>
+      </article>
+      <article class="example-card">
+        <h3>🔁 周回結果（レアドロップ時のみ）</h3>
+        <button class="example-image" type="button" data-example="lap" aria-label="周回結果の画面例（通常の周回結果）を拡大" disabled><img alt="周回結果の画面例（通常の周回結果）" width="810" height="1655" decoding="async" loading="lazy"><span>🔍 タップして拡大</span></button>
+        <p>レアドロップがあった場合のみ、ステージ名・周回数・入手品が読める結果画面をお願いします。通常の周回結果は送らなくて大丈夫です。</p><p class="example-caveat">※ 画像は画面の見本です。実際のレアドロップ例ではありません。</p>
+      </article>
+      <article class="example-card">
+        <h3>🏠 施設・作成・レシピ</h3>
+        <button class="example-image" type="button" data-example="facility" aria-label="施設と建築に必要な素材の撮影例を拡大" disabled><img alt="施設と建築に必要な素材の撮影例" width="810" height="1655" decoding="async" loading="lazy"><span>🔍 タップして拡大</span></button>
+        <p>施設名・作成物・必要素材と個数・効果・解放条件が確認できる画面。</p>
+      </article>
+      <article class="example-card">
+        <h3>🎣 釣り図鑑</h3>
+        <button class="example-image" type="button" data-example="fishing" aria-label="釣り図鑑の撮影例を拡大" disabled><img alt="釣り図鑑の撮影例" width="810" height="1655" decoding="async" loading="lazy"><span>🔍 タップして拡大</span></button>
+        <p>魚の名前・釣り場・時間帯が分かる図鑑画面。竿・えさなどの情報も歓迎です。</p>
+      </article>
+      <article class="example-card example-text"><h3>✨ 進化・合成したとき</h3><div class="sample"><span>撮影してほしい画面</span><div>進化・合成前 → 結果 → 進化・合成後</div></div><p>前後の詳細と結果画面をセットで。進化したLvや合成相手も分かると確認しやすくなります。</p><p>ステージを新たに解放した際は、ステージ名と隊の最高Lvが分かる画面も歓迎です。</p><p>その他の発見や誤りの報告は文章だけでも大丈夫です。</p></article>
     </div>
-    <p class="note">上の図は撮影箇所を示す説明用のイメージです。スクリーンショットを加工・合成したり、数値を変更したりせずに送ってください。通知・本名など、個人情報が写らない状態で撮影してください。</p>
+    <p class="note">掲載用の撮影例は、名前や装備の個体番号などをぼかしています。送信する画像は数値・内容を加工せず、通知・本名などの個人情報が写らない状態で撮影してください。</p>
+    <dialog id="example-dialog" class="example-dialog" aria-labelledby="example-dialog-title">
+      <div class="example-dialog-head"><h3 id="example-dialog-title">撮影例</h3><button type="button" id="example-dialog-close">閉じる ×</button></div>
+      <img id="example-dialog-image" alt="" width="810" height="1655">
+    </dialog>
   </section>
-  <section class="panel request"><h2>🔎 こんな情報を募集中です！</h2><ul><li>ペットの進化先・進化するLv・合成相手</li><li>装備の入手場所や追加効果</li><li>ステージ解放時の隊の最高Lv、周回結果・ドロップ素材</li><li>図鑑に未掲載の魔物・アイテムや、誤っている情報</li></ul><p class="muted">登録済みと思われる情報でも、不足している項目が分かる画像は歓迎です。</p></section>
+  <section class="panel request"><h2>🔎 こんな情報を募集中です！</h2><ul><li>ペットの進化先・進化するLv・合成相手</li><li>装備の入手場所や追加効果</li><li>ステージ解放時の隊の最高Lv、レアドロップ情報（通常の周回結果は不要）</li><li>図鑑に未掲載の魔物・アイテムや、誤っている情報</li></ul><p class="muted">登録済みと思われる情報でも、不足している項目が分かる画像は歓迎です。</p></section>
   <section class="panel" id="form">
     <h2>📨 攻略情報を送る</h2>
     <p>送信された内容と画像は確認用です。投稿そのものは一般公開されません。</p>
