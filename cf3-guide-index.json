@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "e27313df48a22585b5805e8031564a3aa241eee3",
+    "cf3.html": "94bc704d80fa2990eb12ec1da53a1ea0903ab952",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -5028,10 +5028,10 @@
         "name": "ガルガルミカン",
         "referenceStageName": "ぶどう棚の坂",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5041,10 +5041,10 @@
         "name": "豆",
         "referenceStageName": "ぶどう棚の坂",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5054,10 +5054,10 @@
         "name": "人参うさほ",
         "referenceStageName": "ぶどう棚の坂",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5068,10 +5068,10 @@
         "referenceStageName": "ぶどう棚の坂",
         "stageUnconfirmed": true,
         "image": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5081,10 +5081,10 @@
         "name": "ブドウウサギ",
         "referenceStageName": "ぶどう棚の坂",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5094,10 +5094,10 @@
         "name": "ブドウあめ",
         "referenceStageName": "ぶどう棚の坂",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5107,10 +5107,10 @@
         "name": "とりぷるブドウ",
         "referenceStageName": "ぶどう棚の坂",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5121,10 +5121,10 @@
         "referenceStageName": "果樹の谷",
         "stageUnconfirmed": true,
         "image": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5134,10 +5134,10 @@
         "name": "爆裂チェリー",
         "referenceStageName": "果樹の谷",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5148,10 +5148,10 @@
         "referenceStageName": "果樹の谷",
         "stageUnconfirmed": true,
         "image": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5161,10 +5161,10 @@
         "name": "チビぶた",
         "referenceStageName": "果樹の谷",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5174,10 +5174,10 @@
         "name": "祭ぶた",
         "referenceStageName": "果樹の谷",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5187,10 +5187,10 @@
         "name": "青ハラペコぶた",
         "referenceStageName": "果樹の谷",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5200,10 +5200,10 @@
         "name": "ニンジン戦士",
         "referenceStageName": "つる草の迷路",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5213,10 +5213,10 @@
         "name": "抹茶マスカット",
         "referenceStageName": "つる草の迷路",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5227,10 +5227,10 @@
         "referenceStageName": "つる草の迷路",
         "stageUnconfirmed": true,
         "image": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5240,10 +5240,10 @@
         "name": "うすぃ苺ヨーヨン",
         "referenceStageName": "つる草の迷路",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5253,10 +5253,10 @@
         "name": "新撰組ぶた",
         "referenceStageName": "つる草の迷路",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5266,10 +5266,10 @@
         "name": "討死殿和牛",
         "referenceStageName": "つる草の迷路",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5279,10 +5279,10 @@
         "name": "末武者和牛",
         "referenceStageName": "つる草の迷路",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5292,10 +5292,10 @@
         "name": "リンゴあめ",
         "referenceStageName": "収穫の広場",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5305,10 +5305,10 @@
         "name": "パイナポー",
         "referenceStageName": "収穫の広場",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5318,10 +5318,10 @@
         "name": "赤ワイン",
         "referenceStageName": "収穫の広場",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5331,10 +5331,10 @@
         "name": "いちご牛にゅ",
         "referenceStageName": "収穫の広場",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5344,10 +5344,10 @@
         "name": "ファイアクリオ",
         "referenceStageName": "収穫の広場",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5357,10 +5357,10 @@
         "name": "ウォータメロロン",
         "referenceStageName": "収穫の広場",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5370,10 +5370,10 @@
         "name": "ビビリぶた",
         "referenceStageName": "収穫の広場",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5383,10 +5383,10 @@
         "name": "チェリッシュ",
         "referenceStageName": "古いしぼり小屋",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5396,10 +5396,10 @@
         "name": "大豆くん",
         "referenceStageName": "古いしぼり小屋",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5409,10 +5409,10 @@
         "name": "豆鬼緑",
         "referenceStageName": "古いしぼり小屋",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5422,10 +5422,10 @@
         "name": "ミカンスキー",
         "referenceStageName": "古いしぼり小屋",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5435,10 +5435,10 @@
         "name": "バナナウッキー緑",
         "referenceStageName": "古いしぼり小屋",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5448,10 +5448,10 @@
         "name": "オレはメロンマン",
         "referenceStageName": "古いしぼり小屋",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -5461,10 +5461,10 @@
         "name": "ラヴ姫りんご",
         "referenceStageName": "古いしぼり小屋",
         "stageUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "魔物名"
           }
         ]
@@ -19417,10 +19417,10 @@
         "evolutionTo": "p19",
         "image": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "合成の可否"
           }
         ]
@@ -19437,10 +19437,10 @@
         "evolutionFrom": "p18",
         "image": true,
         "evolution": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否"
           }
         ],
@@ -19459,10 +19459,10 @@
         "evolutionLevel": 17,
         "evolutionTo": "pet-queen-bee",
         "image": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "Lv17で女王ビーへ進化"
           }
         ],
@@ -19470,7 +19470,7 @@
           "reportedLevel": 17,
           "previousSiteLevel": 18,
           "adoptedLevel": 17,
-          "source": "真夜中さん（チビ3.xlsx）"
+          "source": "あきおうさん（チビ3.xlsx）"
         }
       },
       {
@@ -19485,10 +19485,10 @@
         "evolutionFrom": "p20",
         "fusion": true,
         "image": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "ビーからLv17で進化"
           }
         ],
@@ -19507,10 +19507,10 @@
         "evolutionLevel": 14,
         "evolutionTo": "pet-momopoyo-mother",
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "合成の可否"
           }
         ],
@@ -19518,7 +19518,7 @@
           "reportedLevel": 15,
           "previousSiteLevel": 14,
           "adoptedLevel": 14,
-          "source": "真夜中さん（チビ3.xlsx）"
+          "source": "あきおうさん（チビ3.xlsx）"
         }
       },
       {
@@ -19552,10 +19552,10 @@
         "image": true,
         "evolution": false,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -19600,10 +19600,10 @@
         "image": true,
         "fusion": true,
         "evolution": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否"
           }
         ]
@@ -19687,10 +19687,10 @@
         "battle": "剣",
         "fusion": true,
         "evolution": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否"
           }
         ]
@@ -19735,10 +19735,10 @@
         "image": true,
         "evolutionLevel": 10,
         "evolutionTo": "pet-hora-koumori",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "Lv10でほらこうもりへ進化"
           }
         ],
@@ -19746,7 +19746,7 @@
           "reportedLevel": 10,
           "previousSiteLevel": 12,
           "adoptedLevel": 10,
-          "source": "真夜中さん（チビ3.xlsx）"
+          "source": "あきおうさん（チビ3.xlsx）"
         }
       },
       {
@@ -19762,10 +19762,10 @@
         "image": true,
         "evolutionLevel": 10,
         "evolutionTo": "p-wolf-evolved",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "Lv10でオオカミへ進化"
           }
         ],
@@ -19773,7 +19773,7 @@
           "reportedLevel": 10,
           "previousSiteLevel": 12,
           "adoptedLevel": 10,
-          "source": "真夜中さん（チビ3.xlsx）"
+          "source": "あきおうさん（チビ3.xlsx）"
         }
       },
       {
@@ -19809,10 +19809,10 @@
         "gachaExclusive": true,
         "evolution": false,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -19915,10 +19915,10 @@
         "petImage": true,
         "evolution": false,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20136,10 +20136,10 @@
         "evolution": true,
         "image": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "合成の可否"
           }
         ]
@@ -20163,10 +20163,10 @@
         "fusion": true,
         "image": true,
         "evolution": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否"
           }
         ],
@@ -20184,10 +20184,10 @@
         "image": true,
         "petImage": true,
         "evolution": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・スピードウルフからLv10で進化"
           }
         ],
@@ -20289,10 +20289,10 @@
         "image": false,
         "evolution": false,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・ピカバットからLv10で進化"
           }
         ]
@@ -20310,10 +20310,10 @@
         "evolution": true,
         "evolutionLevel": 17,
         "evolutionTo": "pet-m27",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "Lv17でブルースラッグへ進化"
           }
         ]
@@ -20351,10 +20351,10 @@
         "image": true,
         "fusion": true,
         "evolution": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否"
           }
         ]
@@ -20623,10 +20623,10 @@
         "image": true,
         "evolution": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20641,10 +20641,10 @@
         "image": true,
         "evolution": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20659,10 +20659,10 @@
         "image": true,
         "evolution": false,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20677,10 +20677,10 @@
         "image": true,
         "evolution": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20695,10 +20695,10 @@
         "image": true,
         "evolution": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20713,10 +20713,10 @@
         "image": true,
         "evolution": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20732,10 +20732,10 @@
         "petImage": true,
         "evolution": false,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20751,10 +20751,10 @@
         "petImage": true,
         "evolution": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20770,10 +20770,10 @@
         "petImage": true,
         "evolution": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20789,10 +20789,10 @@
         "petImage": true,
         "evolution": false,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20807,10 +20807,10 @@
         "image": true,
         "evolution": false,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20825,10 +20825,10 @@
         "image": true,
         "evolution": true,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20844,10 +20844,10 @@
         "petImage": true,
         "evolution": false,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20863,10 +20863,10 @@
         "petImage": true,
         "evolution": false,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20882,10 +20882,10 @@
         "petImage": true,
         "evolution": false,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・お豆さんからLv35で進化"
           }
         ],
@@ -20902,10 +20902,10 @@
         "petImage": true,
         "evolution": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・Lv35でふらふらビンへ進化"
           }
         ],
@@ -20923,10 +20923,10 @@
         "petImage": true,
         "evolution": false,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・伝説の白いカエルからLv35で進化"
           }
         ],
@@ -20943,10 +20943,10 @@
         "petImage": true,
         "evolution": false,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・チッキンからLv25で進化"
           }
         ],
@@ -20962,10 +20962,10 @@
         "image": true,
         "evolution": false,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20980,10 +20980,10 @@
         "image": true,
         "evolution": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -20998,10 +20998,10 @@
         "image": true,
         "petImage": true,
         "evolutionFrom": "pet-m27",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "ブルースラッグからLv30で進化"
           }
         ]
@@ -21016,10 +21016,10 @@
         "image": true,
         "evolution": false,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21034,10 +21034,10 @@
         "image": true,
         "evolution": false,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21052,10 +21052,10 @@
         "image": true,
         "evolution": false,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21071,10 +21071,10 @@
         "petImage": true,
         "evolution": false,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21089,10 +21089,10 @@
         "image": true,
         "evolution": false,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21107,10 +21107,10 @@
         "image": true,
         "evolution": true,
         "fusion": false,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21125,10 +21125,10 @@
         "image": true,
         "evolution": false,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21143,10 +21143,10 @@
         "image": true,
         "evolution": true,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21226,10 +21226,10 @@
         "image": true,
         "evolution": true,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21245,10 +21245,10 @@
         "image": true,
         "evolution": true,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21264,10 +21264,10 @@
         "image": true,
         "evolution": true,
         "fusion": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21287,12 +21287,12 @@
         "name": "ファウン",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・Lv19でグリーンファウンへ進化"
           }
         ],
@@ -21304,12 +21304,12 @@
         "name": "グリーンファウン",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・ファウンからLv19で進化"
           }
         ],
@@ -21321,12 +21321,12 @@
         "name": "ブルースラッグ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・ケイブスラッグからLv17で進化・Lv30でファイアフライへ進化"
           }
         ],
@@ -21340,12 +21340,12 @@
         "name": "みどへび",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21355,12 +21355,12 @@
         "name": "ミイラ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21370,12 +21370,12 @@
         "name": "浮き輪ぶーぶー",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21385,12 +21385,12 @@
         "name": "幸運鳩",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21400,12 +21400,12 @@
         "name": "チッキン",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・Lv25でかしわおやどりへ進化"
           }
         ],
@@ -21417,12 +21417,12 @@
         "name": "黒メーメー",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21432,12 +21432,12 @@
         "name": "雲ウルフ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21447,12 +21447,12 @@
         "name": "グレイウルフ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21462,12 +21462,12 @@
         "name": "ウルフ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21477,12 +21477,12 @@
         "name": "チュン",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21492,12 +21492,12 @@
         "name": "バナナムシ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21507,12 +21507,12 @@
         "name": "クマさん",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21522,12 +21522,12 @@
         "name": "マシュルワーム",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21537,12 +21537,12 @@
         "name": "九尾弟",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21552,12 +21552,12 @@
         "name": "のんばけ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21567,12 +21567,12 @@
         "name": "ぽつぽっつん",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21582,12 +21582,12 @@
         "name": "のんばけにゃ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21597,12 +21597,12 @@
         "name": "プリおにいえろー",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21612,12 +21612,12 @@
         "name": "トホホひまわり",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21627,12 +21627,12 @@
         "name": "はなぎんちゃん",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21642,12 +21642,12 @@
         "name": "緑ハチっこ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21657,12 +21657,12 @@
         "name": "ハジョーツイ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21672,12 +21672,12 @@
         "name": "浴衣蜜柑犬",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21687,12 +21687,12 @@
         "name": "ジャンボヒドーα",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21702,12 +21702,12 @@
         "name": "殴りはむ仮面",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21717,12 +21717,12 @@
         "name": "迷彩ココアラ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21732,12 +21732,12 @@
         "name": "ミニうさくん",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21747,12 +21747,12 @@
         "name": "河童",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21762,12 +21762,12 @@
         "name": "マッスルゲロッグ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21777,12 +21777,12 @@
         "name": "伝説の白いカエル",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・Lv35でカエルんレッドへ進化"
           }
         ],
@@ -21794,12 +21794,12 @@
         "name": "うさかめランナー",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21809,12 +21809,12 @@
         "name": "シュウマイカエル",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21824,12 +21824,12 @@
         "name": "キングゲロッグ",
         "image": true,
         "recruitDetailsUnconfirmed": true,
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21837,12 +21837,12 @@
       {
         "id": "pet-shared-monster-241",
         "name": "ガルガルミカン",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21850,12 +21850,12 @@
       {
         "id": "pet-shared-monster-242",
         "name": "豆",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21863,12 +21863,12 @@
       {
         "id": "pet-shared-monster-243",
         "name": "人参うさほ",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21876,12 +21876,12 @@
       {
         "id": "pet-shared-monster-249",
         "name": "爆裂チェリー",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21889,12 +21889,12 @@
       {
         "id": "pet-shared-monster-268",
         "name": "チェリッシュ",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21902,12 +21902,12 @@
       {
         "id": "pet-shared-マミー",
         "name": "マミー",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21915,12 +21915,12 @@
       {
         "id": "pet-shared-カラフリ",
         "name": "カラフリ",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21928,12 +21928,12 @@
       {
         "id": "pet-shared-ファイアビートル",
         "name": "ファイアビートル",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21941,12 +21941,12 @@
       {
         "id": "pet-shared-アゲタンマン",
         "name": "アゲタンマン",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21954,12 +21954,12 @@
       {
         "id": "pet-shared-でかぴのこ",
         "name": "でかぴのこ",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21967,12 +21967,12 @@
       {
         "id": "pet-shared-スカルファイター",
         "name": "スカルファイター",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21980,12 +21980,12 @@
       {
         "id": "pet-shared-甘栗くん",
         "name": "甘栗くん",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": true,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -21993,12 +21993,12 @@
       {
         "id": "pet-shared-おそうじいか",
         "name": "おそうじいか",
-        "sharedReference": "チビ3.xlsx（2026-12-06・真夜中さん）",
+        "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": true,
         "fusion": false,
         "informationCredits": [
           {
-            "name": "真夜中さん",
+            "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
         ]
@@ -23311,7 +23311,7 @@
   ],
   "stageUnlockLevelRule": "主人公を含む仲間のいずれかが指定Lvに達すると解放される。",
   "sharedPetReference20261206": {
-    "provider": "真夜中さん",
+    "provider": "あきおうさん",
     "source": "チビ3.xlsx",
     "numericalEvolutionRows": [
       {
@@ -23447,6 +23447,7 @@
     "unregisteredStagePolicy": "ステージ解放確認・登録までは公開用の出現ステージを不明とする。",
     "directRecruitConfirmed": [
       "パンプンR"
-    ]
+    ],
+    "directRecruitProvider": "真夜中さん"
   }
 }
