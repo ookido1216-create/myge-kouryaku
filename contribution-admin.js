@@ -12,7 +12,7 @@ function reset(){revision++;loading=false;next=null;list.replaceChildren();summa
 function controls(){refresh.disabled=loading;filter.disabled=loading;more.disabled=loading;for(const b of list.querySelectorAll('button,select,textarea'))b.disabled=loading;}
 const stamp=t=>new Date(t*1000).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo'});
 function draw(c){
- const card=node('article',undefined,'card');const row=node('div',undefined,'row');row.append(node('strong',c.name===null?'匿名':c.name),node('span',labels[c.status]||c.status,'badge'));card.append(row,node('p',c.category+' ・ '+stamp(c.created_at),'muted'),node('p','受付番号：'+c.id,'muted'));
+ const card=node('article',undefined,'card');const row=node('div',undefined,'row');row.append(node('strong',c.name===null?'匿名':c.name),node('span',labels[c.status]||c.status,'badge'));card.append(row,node('p',(c.category&&c.category!=='未選択'?c.category+' ・ ':'')+stamp(c.created_at),'muted'),node('p','受付番号：'+c.id,'muted'));
  if(c.body)card.append(node('p',c.body,'body'));
  const files=c.images||[],active=files.filter(i=>i.deleted_at===null);
  if(files.length){

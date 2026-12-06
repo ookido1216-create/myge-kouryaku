@@ -195,7 +195,7 @@ async function contributionPost(req,env){
   if(!r.allowed||!await take(db,'contribution-day',r.actor,86400,12)||!await take(db,'contribution-global','all',600,40))return fail('投稿が混み合っています。時間をおいてお試しください。',429);
   let f;try{f=await multipartBounded(req);}catch{return fail('入力内容と画像の容量（合計25MB以内）をご確認ください。',400);}
   if(f.get('website')||f.get('agree')!=='yes')return fail('投稿ルールをご確認ください。');
-  const anonymous=f.get('visibility'),category=f.get('category'),raw=f.get('body'),rawName=f.get('name');
+  const anonymous=f.get('visibility'),category=f.get('category')??'未選択',raw=f.get('body'),rawName=f.get('name');
   if(!['nickname','anonymous'].includes(anonymous)||!CONTRIB_CATEGORIES.includes(category)||typeof raw!=='string'||(anonymous==='nickname'&&typeof rawName!=='string'))return fail('入力内容をご確認ください。');
   const name=anonymous==='anonymous'?null:normalize(rawName),body=normalize(raw);
   if(name!==null&&(!name||Array.from(name).length>30||invalidText(name)))return fail('ニックネームは30文字以内で、個人情報・URLを含めず入力してください。');
