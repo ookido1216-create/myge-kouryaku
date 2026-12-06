@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "10e0ff27ca478daa964e4e4cd88872ef4fcdd8a6",
+    "cf3.html": "4a64aa136b308ae27be001c3354a33eb14618b0e",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -96,7 +96,8 @@
     "cf3-inventory-dec57-images.js": "fd3d3f6b2094be413eb0891f8971ee64e1a16c0f",
     "cf3-inventory-dec58-images.js": "439ec32cc053723f61df7749659e458048f95b2a",
     "cf3-inventory-dec59-images.js": "6aa6e47814e0ac500421a5b6e6162240fbf7ea37",
-    "cf3-inventory-dec60-images.js": "5e3074bf035348f8a177f18d9e16c7417c58ab54"
+    "cf3-inventory-dec60-images.js": "5e3074bf035348f8a177f18d9e16c7417c58ab54",
+    "cf3-inventory-dec61-images.js": "d3bf5063156af2b358eb9d4f3ba18f7b86b05ae5"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -18686,7 +18687,34 @@
         "blueprintStages": [],
         "image": true,
         "facilityListGroup": "仲間を増やす施設",
-        "blueprintLowDrop": true
+        "blueprintLowDrop": true,
+        "materials": [
+          {
+            "id": "material-confirmed-はちみつ",
+            "name": "はちみつ",
+            "count": 10
+          },
+          {
+            "id": "material-confirmed-蜜ろう",
+            "name": "蜜ろう",
+            "count": 5
+          },
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 10
+          },
+          {
+            "name": "金貨",
+            "count": 4000
+          }
+        ],
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "必要素材"
+          }
+        ]
       },
       {
         "id": "race-facility-うさぎの家",
@@ -20178,7 +20206,9 @@
         "evolution": true,
         "fusion": true,
         "evolutionFrom": "p22",
-        "image": true
+        "image": true,
+        "evolutionLevel": 30,
+        "evolutionTo": "pet-yellow-mushroom-dog"
       },
       {
         "id": "pet-bihaku-poyo",
@@ -21925,6 +21955,21 @@
       {
         "id": "pet-fusion-オオカミおとこ",
         "name": "オオカミおとこ"
+      },
+      {
+        "id": "pet-yellow-mushroom-dog",
+        "name": "黄きのこ犬",
+        "level": 30,
+        "strength": 59,
+        "limitLevel": 10,
+        "battle": "斧",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": true,
+        "evolutionFrom": "pet-stage-m21",
+        "statSource": "IMG_6703.png",
+        "image": true,
+        "petImage": true
       }
     ],
     "petFusionRecipes": [
