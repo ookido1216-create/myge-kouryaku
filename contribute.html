@@ -26,7 +26,7 @@
       <article class="example-card">
         <h3>⚔️ 装備・アイテム</h3>
         <button class="example-image" type="button" data-example="equipment" aria-label="持ち物一覧の撮影例を拡大" disabled><img alt="持ち物一覧の撮影例" width="810" height="1655" decoding="async" loading="lazy"><span>🔍 タップして拡大</span></button>
-        <p>補足：入手場所（分かれば）</p>
+        <p>入手場所も分かれば入れてください。</p>
       </article>
       <article class="example-card">
         <h3>🐾 ペット詳細・進化</h3>
@@ -71,6 +71,7 @@
   <section class="panel" id="form">
     <h2>📨 攻略情報を送る</h2>
     <p>送信された内容と画像は確認用です。投稿そのものは一般公開されません。</p>
+    <p class="note">※すでに掲載されている情報の場合は、情報提供者として掲載されない場合があります。</p>
     <form id="contribution-form" action="/api/contributions" method="post" enctype="multipart/form-data">
       <fieldset><legend>掲載名 <span class="required">必須</span></legend>
         <div class="radios"><label><input type="radio" name="visibility" value="nickname" checked> ニックネームで掲載</label><label><input type="radio" name="visibility" value="anonymous"> 匿名で掲載</label></div>
