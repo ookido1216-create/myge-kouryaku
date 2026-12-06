@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "21f9a2538efd4f01b2202a66dc6ba0245320a3ed",
+    "cf3.html": "10e0ff27ca478daa964e4e4cd88872ef4fcdd8a6",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -95,7 +95,8 @@
     "cf3-inventory-dec56-images.js": "32706830244a1af3383248d78a2b9390a1d349d0",
     "cf3-inventory-dec57-images.js": "fd3d3f6b2094be413eb0891f8971ee64e1a16c0f",
     "cf3-inventory-dec58-images.js": "439ec32cc053723f61df7749659e458048f95b2a",
-    "cf3-inventory-dec59-images.js": "6aa6e47814e0ac500421a5b6e6162240fbf7ea37"
+    "cf3-inventory-dec59-images.js": "6aa6e47814e0ac500421a5b6e6162240fbf7ea37",
+    "cf3-inventory-dec60-images.js": "5e3074bf035348f8a177f18d9e16c7417c58ab54"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -2804,7 +2805,9 @@
           "observed-equipment-水渡りのスカート",
           "observed-equipment-旅行者のジャケット",
           "observed-equipment-蛙斬り",
-          "observed-equipment-カエルゴーグル2"
+          "observed-equipment-カエルゴーグル2",
+          "observed-equipment-蛙のイヤリング",
+          "observed-equipment-水草トップ"
         ],
         "materials": [
           "r5",
@@ -18200,6 +18203,42 @@
             "element": "水",
             "effects": [
               "アイスの一式"
+            ]
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-蛙のイヤリング",
+        "name": "蛙のイヤリング",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "アクセサリー",
+            "stat": "体力 +147",
+            "level": 105,
+            "element": "水",
+            "effects": [
+              "連撃",
+              "魅力 +1"
+            ]
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-水草トップ",
+        "name": "水草トップ",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +15",
+            "level": 99,
+            "element": "水",
+            "effects": [
+              "見た目用"
             ]
           }
         ],
