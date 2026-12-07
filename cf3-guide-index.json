@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "fac31d442d9e941702a265e6ab798220abc36103",
+    "cf3.html": "f885448b53794a0bead5f0492c64ba2fef130a18",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -20157,7 +20157,11 @@
         "level": 1,
         "strength": 28,
         "limitLevel": 35,
-        "image": true
+        "image": true,
+        "battle": "杖",
+        "evolution": false,
+        "fusion": false,
+        "statSource": "IMG_6774.png"
       },
       {
         "id": "p09",
@@ -21735,7 +21739,7 @@
         "level": 1,
         "strength": 30,
         "limitLevel": 25,
-        "statSource": "IMG_6545.png",
+        "statSource": "IMG_6778.png",
         "image": true,
         "evolution": true,
         "fusion": false,
@@ -21745,7 +21749,9 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "battle": "杖",
+        "skill": "なし"
       },
       {
         "id": "pet-stage-m52",
@@ -21771,7 +21777,7 @@
         "level": 1,
         "strength": 65,
         "limitLevel": 25,
-        "statSource": "IMG_6545.png",
+        "statSource": "IMG_6776.png",
         "image": true,
         "evolution": true,
         "fusion": true,
@@ -21781,7 +21787,9 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "battle": "弓",
+        "skill": "なし"
       },
       {
         "id": "pet-stage-m32",
@@ -22690,7 +22698,14 @@
         "name": "フォレストウルフ",
         "recruitDetailsUnconfirmed": true,
         "image": true,
-        "fusion": true
+        "fusion": true,
+        "level": 1,
+        "strength": 82,
+        "limitLevel": 25,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "statSource": "IMG_6775.png"
       },
       {
         "id": "pet-fusion-オオカミおとこ",
@@ -22799,6 +22814,34 @@
         "skillSource": "IMG_6762.webp",
         "image": true,
         "petImage": true
+      },
+      {
+        "id": "pet-m56",
+        "name": "レイサカッター",
+        "level": 1,
+        "strength": 55,
+        "limitLevel": 25,
+        "battle": "剣",
+        "skill": "かたい敵にも効く",
+        "evolution": false,
+        "fusion": true,
+        "statSource": "IMG_6777.png",
+        "recruitDetailsUnconfirmed": true,
+        "image": true
+      },
+      {
+        "id": "pet-m55",
+        "name": "メーメー",
+        "level": 1,
+        "strength": 84,
+        "limitLevel": 25,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": true,
+        "statSource": "IMG_6780.png",
+        "recruitDetailsUnconfirmed": true,
+        "image": true
       }
     ],
     "petFusionRecipes": [
@@ -23955,12 +23998,23 @@
         "rewardGold": 40,
         "attemptsPerDay": 1,
         "imageRegistered": true
+      },
+      {
+        "stage": 2,
+        "monsterId": "honey-m-2-14",
+        "name": "チビとら",
+        "maxHp": 97950,
+        "rewardGold": 50,
+        "attemptsPerDay": 1,
+        "imageRegistered": true,
+        "source": "IMG_6758.png"
       }
     ],
     "nextStage": "討伐した翌週",
-    "stage2GuildLevel": 2
+    "stage2GuildLevel": 2,
+    "stage4GuildLevel": 5
   },
-  "guildSourceBlob": "070f7e70bac684ecbecf376f3b23d73153df9c5a",
+  "guildSourceBlob": "f885448b53794a0bead5f0492c64ba2fef130a18",
   "pendingImageFiles": {},
   "fishingDescriptions": {
     "花びらメダカ": "花びらが流れてきたのかと思うほど小さい",
