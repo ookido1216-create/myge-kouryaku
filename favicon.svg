@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="マイゲ攻略：冒険の書">
+  <rect width="120" height="120" rx="26" fill="#234a35"/>
+  <rect x="5" y="5" width="110" height="110" rx="22" fill="none" stroke="#d5ae57" stroke-width="2"/>
+  <path d="M16 35Q38 27 60 39Q82 27 104 35V90Q82 82 60 96Q38 82 16 90Z" fill="#b88d43" stroke="#132f20" stroke-width="3"/>
+  <path d="M21 28Q40 21 60 34Q80 21 99 28V83Q80 76 60 89Q40 76 21 83Z" fill="#ffefd0" stroke="#d5ae57" stroke-width="2"/>
+  <path d="M60 34V89" stroke="#b88d43" stroke-width="2"/>
+  <path d="M28 40Q44 37 53 44M28 50Q44 47 53 54M28 60Q44 57 53 64" stroke="#a99b70" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="81" cy="57" r="15" fill="#315d38" stroke="#b88d43" stroke-width="2"/>
+  <path d="M81 43 85 53 95 57 85 61 81 71 77 61 67 57 77 53Z" fill="#f6ce70"/>
+  <circle cx="81" cy="57" r="2" fill="#234a35"/>
+  <path d="M77 19 80 11 83 19 91 22 83 25 80 33 77 25 69 22Z" fill="#f6ce70"/>
+</svg>
