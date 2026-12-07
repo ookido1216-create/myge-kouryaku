@@ -966,3 +966,12 @@ window.CF3ObservedEquipment.push(
   ["イチゴリボン","通常","頭","守り +11",143,null,["見た目用","魅力 +1"],null,null],
   ["はなぽよフレーム","通常","頭","守り +13",160,"火",["見た目用","魅力 +1"],null,null]
 );
+
+window.CF3ObservedEquipment.push(
+  ["カッパα", "通常", "武器（杖）", "強さ 44", 107, null, ["見た目用", "魅力 +1"], null, window.CF3InventoryDec65Images?.["カッパα"]],
+  ["ターキーβ", "通常", "盾", "守り +3", 33, null, ["見た目用", "魅力 +1"], null, window.CF3InventoryDec65Images?.["ターキーβ"]],
+  ["ミルクで元気！", "通常", "武器（弓）", "強さ 16", 37, null, ["見た目用", "魅力 +1"], null, window.CF3InventoryDec65Images?.["ミルクで元気！"]],
+  ["麦穂の銀糸具足", "通常", "足", "守り +11", 42, null, [], null, window.CF3InventoryDec65Images?.["麦穂の銀糸具足"]],
+  ["ぴこぴこ触覚", "通常", "頭", "守り +4", 49, null, ["見た目用", "獣から守る", "運 +1"], null, null],
+  ["幸運のクローバーα", "通常", "武器（杖）", "強さ 16", 37, null, ["見た目用", "運 +1"], null, null]
+);
