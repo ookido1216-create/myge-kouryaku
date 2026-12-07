@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "0f0429350ca9415adc2b83c8554b2f30811faaff",
+    "cf3.html": "9e032f5d54aa48157beeddd456ae82befcfb2568",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -106,7 +106,8 @@
     "cf3-inventory-dec66-images.js": "b19998ee1486ce843447e1c4bda598bf6c0013d6",
     "cf3-inventory-dec67-images.js": "ec9d31216edc66176a21993700353efa5dae9126",
     "cf3-inventory-dec68-images.js": "e9e76c3939e773277f040f6be62b6c6892df8bdd",
-    "cf3-inventory-dec69-images.js": "6a0be40cf3059056740a499f1825870719a911be"
+    "cf3-inventory-dec69-images.js": "6a0be40cf3059056740a499f1825870719a911be",
+    "cf3-inventory-dec70-images.js": "e800885830acc283213426d058c7600385dff45f"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -3789,6 +3790,26 @@
           }
         ],
         "experiencePerRun": 134597
+      },
+      {
+        "id": "stage-vineyard-slope",
+        "name": "ぶどう棚の坂",
+        "unlockLevel": 130,
+        "monsters": [
+          "shared-monster-241",
+          "shared-monster-242",
+          "shared-monster-243",
+          "shared-monster-244",
+          "shared-monster-245",
+          "shared-monster-246",
+          "shared-monster-247"
+        ],
+        "items": [
+          "grape-aged-elixir"
+        ],
+        "materials": [],
+        "pending": true,
+        "itemTotalUnknown": true
       }
     ],
     "monsters": [
@@ -5082,46 +5103,48 @@
         "id": "shared-monster-241",
         "name": "ガルガルミカン",
         "referenceStageName": "ぶどう棚の坂",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "detail": "種族：獣。「獣から守る」防具で受ける痛手が減ります。特性：未確認。",
+        "image": true
       },
       {
         "id": "shared-monster-242",
         "name": "豆",
         "referenceStageName": "ぶどう棚の坂",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "imageNeedsCleanReplacement": true,
+        "image": true
       },
       {
         "id": "shared-monster-243",
         "name": "人参うさほ",
         "referenceStageName": "ぶどう棚の坂",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "imageNeedsCleanReplacement": true,
+        "image": true
       },
       {
         "id": "shared-monster-244",
         "name": "牛タン",
         "referenceStageName": "ぶどう棚の坂",
-        "stageUnconfirmed": true,
         "image": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
@@ -5135,40 +5158,42 @@
         "id": "shared-monster-245",
         "name": "ブドウウサギ",
         "referenceStageName": "ぶどう棚の坂",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "imageNeedsCleanReplacement": true,
+        "image": true
       },
       {
         "id": "shared-monster-246",
         "name": "ブドウあめ",
         "referenceStageName": "ぶどう棚の坂",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "image": true
       },
       {
         "id": "shared-monster-247",
         "name": "とりぷるブドウ",
         "referenceStageName": "ぶどう棚の坂",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "imageNeedsCleanReplacement": true,
+        "image": true
       },
       {
         "id": "shared-monster-248",
@@ -11382,7 +11407,7 @@
         ],
         "recipeIcon": "🛡️",
         "acquisition": "ログインボーナス",
-        "image": false
+        "image": true
       },
       {
         "id": "observed-equipment-流れ星のペンダント",
@@ -18611,6 +18636,28 @@
         ],
         "appearanceOnly": true,
         "image": true
+      },
+      {
+        "id": "grape-aged-elixir",
+        "name": "熟成ぶどうの霊薬",
+        "category": "回復アイテム",
+        "detail": "隊のみんなの体力＋3692。市場での購入はLv122から。入手済みならLv122未満でも使用できます。",
+        "image": true
+      },
+      {
+        "id": "observed-equipment-竹の古桜弓",
+        "name": "竹の古桜弓",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 68",
+            "level": 82,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "image": true
       }
     ],
     "facility": [
@@ -22261,7 +22308,8 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "image": true
       },
       {
         "id": "pet-shared-monster-242",
@@ -22274,7 +22322,8 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "image": true
       },
       {
         "id": "pet-shared-monster-243",
@@ -22287,7 +22336,8 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "image": true
       },
       {
         "id": "pet-shared-monster-249",
@@ -23957,7 +24007,6 @@
     ],
     "statusConflictsRetained": [],
     "unregisteredStageNames": [
-      "ぶどう棚の坂",
       "果樹の谷",
       "つる草の迷路",
       "収穫の広場",
