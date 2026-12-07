@@ -2853,6 +2853,11 @@ for(const item of [{"id": "observed-equipment-ソルマリルロッド", "name":
   if(!item.image&&images[name])item.image=images[name];
  }
 }
+// 2026-12-08 IMG_6772・IMG_6773：既存装備の性能を補完（画像と入手先は維持）。
+for(const {id,v} of [{"id":"i140","v":{"variant":"通常","slot":"足","stat":"守り +7","level":24,"element":null,"effects":[]}},{"id":"i130","v":{"variant":"＋","slot":"武器（斧）","stat":"強さ 20","level":20,"element":null,"effects":[]}}]){
+ const item=d.items.find(x=>x.id===id);
+ if(item)item.equipmentVariants=uniqueEquipmentVariants([...(item.equipmentVariants||[]),v]);
+}
 const all=[...d.stages,...d.monsters,...d.items,...(d.facility||[]),...(d.materials||[]),...(d.pets||[])];const names={guild:'ギルド',stages:'ステージ攻略',monsters:'モンスター図鑑',pets:'ペット図鑑',fortune:'魔物占い',items:'アイテム図鑑',equipment:'装備・武器',recommend:'レベル別おすすめ周回装備',materials:'素材一覧',evolve:'進化一覧',facility:'施設一覧',beginner:'初心者ガイド',tips:'お役立ち情報・小技',fishing:'釣り図鑑'};function dedupeEmoji(value){
  const s=String(value), pattern=/\p{Regional_Indicator}{2}|[#*0-9]\uFE0F?\u20E3|\p{Extended_Pictographic}[\uFE0E\uFE0F]?\p{Emoji_Modifier}?(?:\u200D\p{Extended_Pictographic}[\uFE0E\uFE0F]?\p{Emoji_Modifier}?)*/gu;
  let result='',end=0,previous='';
