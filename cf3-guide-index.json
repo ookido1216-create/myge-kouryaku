@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "0741a37d5bb80979f642877c6ca187b653b9424d",
+    "cf3.html": "c1e995a6a50ae78a8402ee06a5b7f621112f9ada",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -103,7 +103,8 @@
     "cf3-fishing-dec2-images.js": "440eab64b438b1a5326fda9912bb2eed7e2bd7df",
     "cf3-inventory-dec64-images.js": "9f474b7f8cfbb53144b1ac458506f96d0a6efed5",
     "cf3-inventory-dec65-images.js": "cae620cf1b701f59e8c6a9defa09a2ecd4c52e2f",
-    "cf3-inventory-dec66-images.js": "b19998ee1486ce843447e1c4bda598bf6c0013d6"
+    "cf3-inventory-dec66-images.js": "b19998ee1486ce843447e1c4bda598bf6c0013d6",
+    "cf3-inventory-dec67-images.js": "ec9d31216edc66176a21993700353efa5dae9126"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -7065,8 +7066,17 @@
       {
         "id": "i116",
         "name": "アイスソード",
-        "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 20",
+            "level": 20,
+            "element": "水",
+            "effects": []
+          }
+        ]
       },
       {
         "id": "i117",
@@ -19181,7 +19191,18 @@
         ],
         "buildSeconds": 100,
         "facilityListGroup": "仲間を増やす施設",
-        "blueprintLowDrop": true
+        "blueprintLowDrop": true,
+        "image": true,
+        "recruitMaterials": [
+          {
+            "name": "木の実",
+            "count": 5
+          },
+          {
+            "name": "毛皮",
+            "count": 1
+          }
+        ]
       },
       {
         "id": "facility-pet-ranch",
@@ -22408,6 +22429,19 @@
             "scope": "パンプンRからの進化・強さ・制限Lv"
           }
         ]
+      },
+      {
+        "id": "pet-honey-m-1-5",
+        "name": "チビとらみ",
+        "level": 1,
+        "strength": 144,
+        "limitLevel": 55,
+        "battle": "剣",
+        "skill": "なし",
+        "fusion": false,
+        "evolution": false,
+        "statSource": "IMG_6739.png",
+        "image": true
       }
     ],
     "petFusionRecipes": [
@@ -22608,6 +22642,12 @@
       "うさぎの家",
       "斧",
       "根性"
+    ],
+    [
+      "カエル族",
+      "カエルの雨やどり",
+      "剣",
+      "守り"
     ]
   ],
   "observedRecipes": [
