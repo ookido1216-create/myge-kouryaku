@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "c1e995a6a50ae78a8402ee06a5b7f621112f9ada",
+    "cf3.html": "f2ce06820a98d76d848f899abb0c03aac9a06d50",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -104,7 +104,8 @@
     "cf3-inventory-dec64-images.js": "9f474b7f8cfbb53144b1ac458506f96d0a6efed5",
     "cf3-inventory-dec65-images.js": "cae620cf1b701f59e8c6a9defa09a2ecd4c52e2f",
     "cf3-inventory-dec66-images.js": "b19998ee1486ce843447e1c4bda598bf6c0013d6",
-    "cf3-inventory-dec67-images.js": "ec9d31216edc66176a21993700353efa5dae9126"
+    "cf3-inventory-dec67-images.js": "ec9d31216edc66176a21993700353efa5dae9126",
+    "cf3-inventory-dec68-images.js": "e9e76c3939e773277f040f6be62b6c6892df8bdd"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -5056,7 +5057,6 @@
       {
         "id": "lake-island-m-2",
         "name": "シュウマイカエル",
-        "imageNeedsCleanReplacement": true,
         "image": true
       },
       {
@@ -13299,7 +13299,17 @@
       {
         "id": "honey-primrose-coat",
         "name": "プリムローズコート",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +30",
+            "level": 61,
+            "element": null,
+            "effects": []
+          }
+        ]
       },
       {
         "id": "observed-equipment-旅行者のカバン",
@@ -22118,7 +22128,13 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 198,
+        "limitLevel": 106,
+        "battle": "剣",
+        "skill": "なし",
+        "statSource": "IMG_6742.webp"
       },
       {
         "id": "pet-lake-island-m-0",
@@ -22171,7 +22187,14 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 223,
+        "limitLevel": 118,
+        "battle": "剣",
+        "skill": "なし",
+        "statSource": "IMG_6744.webp",
+        "petImage": true
       },
       {
         "id": "pet-lake-island-m-3",
@@ -22441,6 +22464,19 @@
         "fusion": false,
         "evolution": false,
         "statSource": "IMG_6739.png",
+        "image": true
+      },
+      {
+        "id": "pet-mist-lake-m-1",
+        "name": "ピッツァガエル",
+        "level": 1,
+        "strength": 212,
+        "limitLevel": 104,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "statSource": "IMG_6743.webp",
         "image": true
       }
     ],
