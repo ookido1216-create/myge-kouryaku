@@ -2264,7 +2264,7 @@ for(const record of [{"id":"i147","name":"牧人の絹外套","equipmentVariants
 }
 // 2026-12-05 IMG_6546～6548: パンプンの進化と花蜜の小道の装備。
 {
- const record={"id":"pet-stage-m32","name":"パンプンP","level":18,"strength":63,"limitLevel":13,"battle":"剣","skill":"連撃","evolution":true,"fusion":false,"evolutionFrom":"pet-stage-m31","statSource":"IMG_6547.png","directRecruitConfirmed":true,"evolutionTo":"pet-stage-m33","informationCredits":[{"name":"真夜中さん","scope":"かぼちゃ畑での直接入手・パンプンRへの進化"}]};
+ const record={"id":"pet-stage-m32","name":"パンプンP","level":18,"strength":63,"limitLevel":13,"battle":"剣","skill":"連撃","evolution":true,"fusion":false,"evolutionFrom":"pet-stage-m31","statSource":"IMG_6547.png","directRecruitConfirmed":true,"evolutionTo":"pet-stage-m33","evolutionLevel":24,"informationCredits":[{"name":"真夜中さん","scope":"かぼちゃ畑での直接入手・Lv24でパンプンRへ進化"}]};
  const from=d.pets.find(x=>x.id===record.evolutionFrom);
  if(from){from.evolution=true;from.evolutionLevel=18;from.evolutionTo=record.id;}
  let pet=d.pets.find(x=>x.id===record.id)||d.pets.find(x=>x.name===record.name);
@@ -2272,7 +2272,7 @@ for(const record of [{"id":"i147","name":"牧人の絹外套","equipmentVariants
  else Object.assign(pet,record);
  const monster=d.monsters.find(x=>x.id==="m32");
  if(!pet.image&&monster?.image)pet.image=monster.image;
- // 真夜中さんからの情報提供：パンプンPはかぼちゃ畑で直接勧誘でき、パンプンRへ進化する。進化Lvは未確認。
+ // 真夜中さんからの情報提供：パンプンPはかぼちゃ畑で直接勧誘可能。2026-12-07 コメントNo.19でLv23→Lv24時にパンプンRへ進化することを確認。
  const nextRecord={"id":"pet-stage-m33","name":"パンプンR","evolutionFrom":"pet-stage-m32","directRecruitUnconfirmed":true,"informationCredits":[{"name":"真夜中さん","scope":"パンプンPからの進化"}]};
  let nextPet=d.pets.find(x=>x.id===nextRecord.id||x.name===nextRecord.name);
  if(!nextPet){nextPet={...nextRecord};d.pets.push(nextPet);}else Object.assign(nextPet,nextRecord);
@@ -2718,7 +2718,7 @@ for(const item of [{"id": "observed-equipment-日傘(青)α", "name": "日傘(�
 }
 d.stages.find(s=>s.id==="stage-confirmed-12").items.push(...["observed-equipment-無念の足鎧", "observed-equipment-カグヤ百花繚乱", "observed-equipment-おかめん", "observed-equipment-妻岩", "observed-equipment-黒幟", "observed-equipment-ぽよやきβ", "observed-equipment-業物一都β", "observed-equipment-流浪人アンダー", "observed-equipment-お壱の腰打ち掛け", "observed-equipment-紅と桃", "observed-equipment-童子抱安綱"]);
 Object.assign(d.pets.find(p=>p.name==='伝説の白いカエル'),{"level": 1, "strength": 293, "limitLevel": 116, "battle": "剣", "skill": "なし", "statSource": "IMG_6722.png"});
-Object.assign(d.pets.find(p=>p.name==='パンプンR'),{"evolution": true, "evolutionLevel": 35, "evolutionTo": "pet-evolved-pan", "informationCredits": [{"name": "真夜中さん", "scope": "パンプンPからの進化・かぼちゃ畑での直接入手・Lv35でパンへ進化"}]});
+Object.assign(d.pets.find(p=>p.name==='パンプンR'),{"evolution": true, "evolutionLevel": 35, "evolutionTo": "pet-evolved-pan", "informationCredits": [{"name": "真夜中さん", "scope": "パンプンPからLv24で進化・かぼちゃ畑での直接入手・Lv35でパンへ進化"}]});
 d.pets.push({"id": "pet-evolved-pan", "name": "パン", "evolutionFrom": "pet-stage-m33", "strength": 111, "limitLevel": 14, "directRecruitUnconfirmed": true, "informationCredits": [{"name": "真夜中さん", "scope": "パンプンRからの進化・強さ・制限Lv"}]});
 // IMG_6736–6739
 {
