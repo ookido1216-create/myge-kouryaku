@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "1a13ba7652802cdff2f0df44f4b84eb4043a769a",
+    "cf3.html": "0741a37d5bb80979f642877c6ca187b653b9424d",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -101,7 +101,8 @@
     "cf3-inventory-dec63-images.js": "d3c53c633d72dd31a5f18a7434dd7fbef908aad0",
     "cf3-fishing-dec2-images.js": "440eab64b438b1a5326fda9912bb2eed7e2bd7df",
     "cf3-inventory-dec64-images.js": "9f474b7f8cfbb53144b1ac458506f96d0a6efed5",
-    "cf3-inventory-dec65-images.js": "cae620cf1b701f59e8c6a9defa09a2ecd4c52e2f"
+    "cf3-inventory-dec65-images.js": "cae620cf1b701f59e8c6a9defa09a2ecd4c52e2f",
+    "cf3-inventory-dec66-images.js": "b19998ee1486ce843447e1c4bda598bf6c0013d6"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -8347,7 +8348,9 @@
     },
     {
       "name": "お壱の腰打ち掛け",
-      "stages": [],
+      "stages": [
+        "竹やぶの小道"
+      ],
       "variants": [
         {
           "variant": "＋",
@@ -8365,7 +8368,9 @@
     },
     {
       "name": "童子抱安綱",
-      "stages": [],
+      "stages": [
+        "竹やぶの小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -8384,7 +8389,9 @@
     },
     {
       "name": "業物一都β",
-      "stages": [],
+      "stages": [
+        "竹やぶの小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -8402,7 +8409,9 @@
     },
     {
       "name": "黒幟",
-      "stages": [],
+      "stages": [
+        "竹やぶの小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -8421,7 +8430,9 @@
     },
     {
       "name": "おかめん",
-      "stages": [],
+      "stages": [
+        "竹やぶの小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -8441,7 +8452,9 @@
     },
     {
       "name": "妻岩",
-      "stages": [],
+      "stages": [
+        "竹やぶの小道"
+      ],
       "variants": [
         {
           "variant": "＋",
@@ -8600,7 +8613,9 @@
     },
     {
       "name": "ぽよやきβ",
-      "stages": [],
+      "stages": [
+        "竹やぶの小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -10121,7 +10136,9 @@
     },
     {
       "name": "カグヤ百花繚乱",
-      "stages": [],
+      "stages": [
+        "竹やぶの小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -10141,7 +10158,9 @@
     },
     {
       "name": "紅と桃",
-      "stages": [],
+      "stages": [
+        "竹やぶの小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -10160,7 +10179,9 @@
     },
     {
       "name": "流浪人アンダー",
-      "stages": [],
+      "stages": [
+        "竹やぶの小道"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -13240,6 +13261,62 @@
           "slot": "足",
           "stat": "守り +11",
           "level": 42,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true
+    },
+    {
+      "name": "日傘(青)α",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（剣）",
+          "stat": "強さ 33",
+          "level": 79,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true
+    },
+    {
+      "name": "藍染Tシャツ",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +12",
+          "level": 79,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true
+    },
+    {
+      "name": "無念の足鎧",
+      "stages": [
+        "竹やぶの小道"
+      ],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +17",
+          "level": 72,
           "element": null,
           "effects": [],
           "observedRaces": []
