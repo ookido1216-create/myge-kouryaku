@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "dc069e724e7e20779cdaeda6ff593e45fa1a5d6f",
+    "cf3.html": "069b2b0a88daae66dd5dbd752c03275a41a5819b",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -107,7 +107,8 @@
     "cf3-inventory-dec68-images.js": "e9e76c3939e773277f040f6be62b6c6892df8bdd",
     "cf3-inventory-dec69-images.js": "6a0be40cf3059056740a499f1825870719a911be",
     "cf3-inventory-dec70-images.js": "e800885830acc283213426d058c7600385dff45f",
-    "cf3-inventory-dec71-images.js": "8d1a51f4332b0a07d10cc74bd7d3781040a7878c"
+    "cf3-inventory-dec71-images.js": "8d1a51f4332b0a07d10cc74bd7d3781040a7878c",
+    "cf3-inventory-dec72-images.js": "8a80290708bc49904db5e4f2603963ed71c3e5ee"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -3257,7 +3258,19 @@
       "stages": [
         "風車の丘"
       ],
-      "variants": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +3",
+          "level": 29,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
       "imageRegistered": true,
       "appearanceOnly": true
     },
@@ -7269,8 +7282,21 @@
       "stages": [
         "ヒツジの牧場"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +3",
+          "level": 33,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true
     },
     {
       "name": "檜扇",
@@ -7286,7 +7312,19 @@
       "stages": [
         "女王蜂の花園"
       ],
-      "variants": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +26",
+          "level": 51,
+          "element": null,
+          "effects": [
+            "精から守る"
+          ],
+          "observedRaces": []
+        }
+      ],
       "imageRegistered": true
     },
     {
@@ -7460,8 +7498,23 @@
       "stages": [
         "迷いヒツジの林"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（弓）",
+          "stat": "強さ 15",
+          "level": 35,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": [
+            "星の民"
+          ]
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true
     },
     {
       "name": "流れ星のペンダント",
@@ -8073,7 +8126,9 @@
           "level": 51,
           "element": null,
           "effects": [],
-          "observedRaces": []
+          "observedRaces": [
+            "翼人族"
+          ]
         }
       ],
       "imageRegistered": true
@@ -13466,6 +13521,74 @@
           "effects": [
             "見た目用",
             "運 +1"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true
+    },
+    {
+      "name": "焼きクロソイ",
+      "stages": [],
+      "variants": [],
+      "imageRegistered": null
+    },
+    {
+      "name": "はっぱ頭",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +5",
+          "level": 54,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "魅力 +1"
+          ],
+          "observedRaces": [
+            "うさぎ族"
+          ]
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true
+    },
+    {
+      "name": "シルフィントップ",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "＋",
+          "slot": "体",
+          "stat": "守り +8",
+          "level": 45,
+          "element": "風",
+          "effects": [
+            "見た目用",
+            "運 +5"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true
+    },
+    {
+      "name": "ようちゅ詰合せβ",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +5",
+          "level": 51,
+          "element": "火",
+          "effects": [
+            "見た目用",
+            "獣から守る"
           ],
           "observedRaces": []
         }
