@@ -2928,6 +2928,7 @@ function renderBeginner(root){
  const farm=card('3. 序盤の3ステージを周回する',['休み小屋の建設に必要な枝・つる草・毛皮を集めるには、基本的に序盤の3ステージを周回します。','素材集めと同時にペットのレベル上げもできるので、コツコツ周回を頑張りましょう。']);farm.append(guideLinks(['s1','s2','s3']));
  const pet=card('4. 無課金ならペット枠を1つ空けておく',['ペットを1体育成する枠と、依頼に必要なペットを確保するための空き枠1つを用意しておくのがおすすめです。','依頼に対応しやすくするため、序盤は育成枠と依頼用の枠を分けて使いましょう。']);
  const slots=el('div','','guide-slots');[['育成枠','ペット1体を育てる'],['依頼用の枠','空けておく']].forEach(([title,desc])=>{const b=el('div','','guide-slot');b.append(el('strong',title),el('small',desc));slots.append(b)});pet.append(slots);
+ const wipe=card("5. 全滅時のペットの離脱に注意する",["隊の最高Lvが30未満の場合、全滅してもアイテムは保護されます。ただし、Lv30未満でも全滅すると連れているペットは去りそうになるため、注意が必要です。","全滅する可能性があるステージに挑戦する際は、大切なペットを事前にペット小屋へ預けておくことをおすすめします。"]);wipe.append(guideLinks(['facility-pet-storage']));
 }
 
 function renderTips(root){
