@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "16993ccc972eed32e0dbff50345450c72b77f29b",
+    "cf3.html": "644087f2f6787b834babd8ba0c95dc3a56f50a97",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -110,7 +110,8 @@
     "cf3-inventory-dec70-images.js": "e800885830acc283213426d058c7600385dff45f",
     "cf3-inventory-dec71-images.js": "8d1a51f4332b0a07d10cc74bd7d3781040a7878c",
     "cf3-inventory-dec72-images.js": "8a80290708bc49904db5e4f2603963ed71c3e5ee",
-    "cf3-inventory-dec73-images.js": "4f12304ab07f8f6e911776b764ba00851c420b60"
+    "cf3-inventory-dec73-images.js": "4f12304ab07f8f6e911776b764ba00851c420b60",
+    "cf3-inventory-dec74-images.js": "1190de2e0fc45e4284374240d58470f504da9f86"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -18904,6 +18905,45 @@
         "name": "風車の白樺錫杖",
         "detail": "性能・個別のドロップ条件は未確認。",
         "image": true
+      },
+      {
+        "id": "observed-equipment-シルフィンワンド",
+        "name": "シルフィンワンド",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +5",
+            "level": 54,
+            "element": "風",
+            "effects": [
+              "見た目用",
+              "虫から守る",
+              "運 +5"
+            ]
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-シルフィンワンドα",
+        "name": "シルフィンワンドα",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +5",
+            "level": 59,
+            "element": "風",
+            "effects": [
+              "見た目用",
+              "運 +5"
+            ]
+          }
+        ],
+        "image": true
       }
     ],
     "facility": [
@@ -22162,7 +22202,13 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 107,
+        "limitLevel": 33,
+        "battle": "剣",
+        "skill": "なし",
+        "statSource": "IMG_6781.png"
       },
       {
         "id": "pet-confirmed-extra-m-0-2",
@@ -22881,6 +22927,20 @@
         "fusion": true,
         "statSource": "IMG_6780.png",
         "recruitDetailsUnconfirmed": true,
+        "image": true
+      },
+      {
+        "id": "pet-stage-honey-m-3-2",
+        "name": "みみーみゃ",
+        "level": 1,
+        "strength": 135,
+        "limitLevel": 65,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": true,
+        "fusion": false,
+        "recruitDetailsUnconfirmed": true,
+        "statSource": "IMG_6794.png",
         "image": true
       }
     ],
