@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "14072bb007d8b7da112c2d79440b40b5c730f10b",
+    "cf3.html": "5d57c71d0fc808f67096eed155a809099498213a",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -19142,17 +19142,13 @@
         "id": "race-facility-鉱山小屋",
         "name": "鉱山小屋",
         "detail": "ドワーフを仲間にできる施設。",
-        "conditions": [
-          "鉱山小屋の設計図を入手",
-          "古い坑道で設計図を入手可能"
-        ],
-        "blueprintStages": [
-          "s6"
-        ],
+        "conditions": [],
         "image": true,
         "facilityListGroup": "仲間を増やす施設",
-        "blueprintLowDrop": true,
-        "blueprintConditionNote": "設計図のドロップには、別途条件を満たす必要がある可能性があります（検証中）。"
+        "facilityUnlockStages": [
+          "s6"
+        ],
+        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。"
       },
       {
         "id": "race-facility-森の庵",
