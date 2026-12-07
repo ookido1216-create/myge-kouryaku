@@ -120,6 +120,15 @@ main nav .home-nav{background:#25385f;color:#fff;border-color:#25385f;font-weigh
 .facility-appearance-card img{display:block;width:100%;max-width:132px;aspect-ratio:132/127;object-fit:contain}
 .facility-appearance-card figcaption{font-size:14px;font-weight:600;line-height:1.45;margin-top:6px;overflow-wrap:anywhere}
 @media(max-width:600px){.facility-appearance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Page-specific corrections: outside the collapsible guide body */
+.guide-page #content .page-correction-notices{display:grid;gap:8px;margin:0 0 14px;min-width:0}
+.guide-page #content .page-correction-card{border:1px solid #c58a72;border-left:4px solid #a24532;border-radius:10px;background:#fffdfa;padding:10px 13px;color:#513528;overflow-wrap:anywhere}
+.guide-page #content .page-correction-card h2{font-size:clamp(16px,4.6vw,20px);line-height:1.35;margin:0 0 3px;color:#923d2c;font-weight:850}
+.guide-page #content .page-correction-card time{display:block;font-size:12px;font-weight:700;color:#82604f;margin-bottom:5px}
+.guide-page #content .page-correction-card p{font-size:13px;line-height:1.6;margin:0 0 5px}
+.guide-page #content .page-correction-card p:last-child{margin-bottom:0}
+@media(min-width:600px){.guide-page #content .page-correction-card p{font-size:14px}}
 </style><link rel="stylesheet" href="myge-guide-theme.css"><script defer src="myge-home-art.js"></script></head><body class="guide-page"><header class="theme-masthead"><div class="wrap"><a class="brand" href="index.html"><span class="theme-compass" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="13" stroke="currentColor" stroke-width="1.7"/><path d="M18 1v5m0 24v5M1 18h5m24 0h5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><path d="m18 7 3.4 7.6 7.6 3.4-7.6 3.4-3.4 7.6-3.4-7.6L7 18l7.6-3.4Z" fill="currentColor"/><circle cx="18" cy="18" r="2" fill="#234a35"/></svg></span>マイゲ攻略</a><div class="tag">チビファンタジー3 攻略</div></div></header><main><form class="search" id="search" action="cf3.html"><span class="guide-search-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></span><input id="q" name="q" placeholder="攻略情報を検索" type="search" aria-label="攻略情報を検索" required><button type="submit">検索</button></form><nav class="guide-nav" aria-label="攻略メニュー"><a class="home-nav" href="index.html"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">🏠</span></span><span class="guide-nav-label">トップに戻る</span></a><a href="#stages"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">🗺️</span><img data-home-art="stages" alt="" width="132" height="127" hidden></span><span class="guide-nav-label">ステージ</span></a><a href="#monsters"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">👾</span><img data-home-art="monsters" alt="" width="132" height="127" hidden></span><span class="guide-nav-label">魔物図鑑</span></a><a href="#pets"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">🐾</span><img data-home-art="pets" alt="" width="132" height="127" hidden></span><span class="guide-nav-label">ペット図鑑</span></a><a href="#fortune"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">🔮</span></span><span class="guide-nav-label">魔物占い</span></a><a href="#companions"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">👥</span></span><span class="guide-nav-label">仲間図鑑</span></a><a href="#visitors"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">🎁</span></span><span class="guide-nav-label">訪問者</span></a><a href="#equipment"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">⚔️</span><img data-home-art="equipment" alt="" width="132" height="127" hidden></span><span class="guide-nav-label">装備・武器</span></a><a href="#recommend"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">⭐</span></span><span class="guide-nav-label">おすすめ装備</span></a><a href="#items"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">🎒</span><img data-home-art="items" alt="" width="132" height="127" hidden></span><span class="guide-nav-label">アイテム</span></a><a href="#materials"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">💎</span></span><span class="guide-nav-label">素材</span></a><a href="#facility"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">🏠</span><img data-home-art="facility" alt="" width="132" height="127" hidden></span><span class="guide-nav-label">施設</span></a><a href="#fishing"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">🎣</span></span><span class="guide-nav-label">釣り図鑑</span></a><a href="#guild"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">🏳️</span></span><span class="guide-nav-label">ギルド</span></a><a href="#beginner"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">🔰</span></span><span class="guide-nav-label">初心者ガイド</span></a><a href="#tips"><span class="guide-nav-icon" aria-hidden="true"><span class="guide-nav-fallback">💡</span></span><span class="guide-nav-label">お役立ち情報・小技</span></a></nav><div id="content"></div><div class="notice">ゲーム内で確認した情報を掲載しています。攻略情報・画像は随時更新しています。</div></main><footer><nav class="site-links" aria-label="サイト案内"><a href="/">トップ</a><a href="/about">サイトについて</a><a href="/privacy">プライバシーポリシー</a><a href="/contact">お問い合わせ</a></nav><p>© マイゲ攻略</p></footer><script src="cf3-data.js"></script><script src="cf3-fishing-dec-images.js"></script>
 <script src="cf3-fishing-dec2-images.js"></script><script src="cf3-inventory-dec7-images.js"></script><script src="cf3-inventory-dec8-images.js"></script><script src="cf3-inventory-dec9-images.js"></script><script src="cf3-inventory-dec10-images.js"></script><script src="cf3-inventory-dec11-images.js"></script><script src="cf3-inventory-dec12-images.js"></script><script src="cf3-inventory-dec13-images.js"></script><script src="cf3-inventory-dec14-images.js"></script><script src="cf3-inventory-dec15-images.js"></script><script src="cf3-inventory-dec16-images.js"></script><script src="cf3-inventory-dec17-images.js"></script><script src="cf3-inventory-dec18-images.js"></script><script src="cf3-inventory-dec19-images.js"></script><script src="cf3-inventory-dec20-images.js"></script><script src="cf3-pier-images.js"></script><script src="cf3-waterwheel-village-images.js"></script><script src="cf3-inventory-dec21-images.js"></script><script src="cf3-inventory-dec22-images.js"></script><script src="cf3-inventory-dec23-images.js"></script><script src="cf3-inventory-dec24-images.js"></script><script src="cf3-inventory-dec25-images.js"></script>
 <script src="cf3-inventory-dec26-images.js"></script><script src="cf3-inventory-dec27-images.js"></script><script src="cf3-inventory-dec28-images.js"></script><script src="cf3-inventory-dec29-images.js"></script><script src="cf3-inventory-dec30-images.js"></script><script src="cf3-inventory-dec31-images.js"></script><script src="cf3-inventory-dec32-images.js"></script><script src="cf3-inventory-dec33-images.js"></script><script src="cf3-inventory-dec34-images.js"></script><script src="cf3-inventory-dec35-images.js"></script><script src="cf3-inventory-dec36-images.js"></script><script src="cf3-inventory-dec37-images.js"></script><script src="cf3-inventory-dec38-images.js"></script><script src="cf3-inventory-dec39-images.js"></script><script src="cf3-inventory-dec40-images.js"></script>
@@ -3249,7 +3258,55 @@ const raceInfo={'旅人の宿':['人間',null],'鉱山小屋':['ドワーフ','�
  addGroup('その他の施設',d.facility.filter(f=>!shown.has(f.id)));
  root.append(b);
 }else if(d[key])root.append(links(d[key]));else root.append(el('p','確認できた情報から順次追加予定です。'));}
+// 訂正とお詫び：トップと同じ本文・期限を、該当ページだけに表示する。
+const pageCorrections=[
+  {
+    "id": "correction-20261207-mine",
+    "pages": [
+      "facility",
+      "race-facility-鉱山小屋"
+    ],
+    "date": "2026-12-07",
+    "dateLabel": "2026.12.07",
+    "until": "2026-12-14T00:00:00+09:00",
+    "paragraphs": [
+      "以前は鉱山小屋の解放先として「ドワーフの石切り場」を掲載していましたが、「古い坑道」の周回中に鉱山小屋が解放されたことを確認したため、掲載情報を訂正しました。",
+      "誤った情報をもとに周回されていた皆さまには、ご迷惑をおかけし申し訳ございません。",
+      "今後も検証を重ね、より正確な攻略情報をお届けできるよう努めてまいります。"
+    ]
+  }
+];
+let pageCorrectionTimer;
+function mountPageCorrections(key,parent,before){
+ const active=pageCorrections.filter(n=>n.pages.includes(key)&&Date.now()<Date.parse(n.until));
+ if(!active.length)return;
+ const box=el('section','','page-correction-notices');
+ box.setAttribute('aria-label','訂正とお詫び');
+ const displayed=active.map(n=>{
+  const card=el('article','','page-correction-card');
+  const heading=el('h2','⚠️ 訂正とお詫び');
+  const time=el('time',n.dateLabel);time.dateTime=n.date;
+  card.append(heading,time,...n.paragraphs.map(p=>el('p',p)));
+  box.append(card);
+  return {card,until:Date.parse(n.until)};
+ });
+ parent.insertBefore(box,before);
+ function refresh(){
+  clearTimeout(pageCorrectionTimer);
+  if(!box.isConnected)return;
+  let next=Infinity;
+  const now=Date.now();
+  for(const {card,until} of displayed){
+   if(now>=until)card.remove();
+   else next=Math.min(next,until-now);
+  }
+  if(!box.children.length){box.remove();return;}
+  if(Number.isFinite(next))pageCorrectionTimer=setTimeout(refresh,Math.min(next+50,2147483647));
+ }
+ refresh();
+}
 function render(){
+ clearTimeout(pageCorrectionTimer);
  const page=readPageKey();
  const [sectionKey]=page.split('~monster~');
  const section=names[sectionKey] || (d.stages.some(stage=>stage.id===sectionKey)?names.stages:null);
@@ -3283,6 +3340,7 @@ function render(){
  });
  if(d.stages.some(s=>s.id===key))actions.append(jump);else actions.append(toggle,jump);
  root.append(actions,status,body);
+ mountPageCorrections(key,root,actions);
  if(d.stages.some(s=>s.id===key)){
   const menu=el('section','','entry stage-switcher');
   menu.append(el('h2','ステージを選択（'+d.stages.length+'件）'));
