@@ -31,6 +31,8 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:16px 15px 26p
 @media(min-width:600px){main{padding:0 20px 30px}.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{min-height:100px;padding:12px;gap:10px}.card strong{font-size:17px}.card small{font-size:12px}.card-art{width:74px}.secondary .card-art{width:50px}.masthead{padding:14px 20px}.search-band{padding:15px 20px}.section-title{margin-top:27px}.beginner-link{margin-bottom:16px}.secondary .card{min-height:88px}}
 @media(max-width:350px){main{padding-left:8px;padding-right:8px}.cards{gap:7px}.card{gap:5px;padding:7px 5px}.card-art{width:40px}.chevron{font-size:18px}.card small{font-size:9px}.search button{padding:0 12px}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}}
+.correction-band{padding:10px 12px;background:#fff6ec}.correction-card{max-width:956px;margin:auto;border:1px solid #c58a72;border-left:4px solid #a24532;border-radius:10px;background:#fffdfa;padding:10px 13px;color:#513528;overflow-wrap:anywhere}.correction-card h2{font-size:clamp(16px,4.6vw,20px);line-height:1.35;margin:0 0 3px;color:#923d2c;font-weight:850}.correction-card time{display:block;font-size:12px;font-weight:700;color:#82604f;margin-bottom:5px}.correction-card p{font-size:13px;line-height:1.6;margin:0 0 5px}.correction-card p:last-child{margin-bottom:0}
+@media(min-width:600px){.correction-band{padding:12px 20px}.correction-card p{font-size:14px}}
 </style>
 </head>
 <body>
@@ -39,6 +41,15 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:16px 15px 26p
     <a class="brand" href="index.html"><span class="compass" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="13" stroke="currentColor" stroke-width="1.7"/><path d="M18 1v5m0 24v5M1 18h5m24 0h5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><path d="m18 7 3.4 7.6 7.6 3.4-7.6 3.4-3.4 7.6-3.4-7.6L7 18l7.6-3.4Z" fill="currentColor"/><circle cx="18" cy="18" r="2" fill="#234a35"/></svg></span>マイゲ攻略</a>
     <span class="guide-badge">攻略図鑑</span>
   </div></div>
+  <section class="correction-band" id="corrections" aria-labelledby="correction-title">
+    <div class="correction-card">
+      <h2 id="correction-title"><span aria-hidden="true">⚠️</span> 訂正とお詫び</h2>
+      <time datetime="2026-12-07">2026.12.07</time>
+      <p>鉱山小屋の設計図の入手先を「ドワーフの石切り場」から「古い坑道」に訂正しました。</p>
+      <p>誤った情報をもとに周回されていた皆さまには、ご迷惑をおかけし申し訳ございません。</p>
+      <p>今後も検証を重ね、より正確な攻略情報をお届けできるよう努めてまいります。</p>
+    </div>
+  </section>
   <div class="hero wrap">
     <img data-home-art="hero" width="941" height="380" alt="" fetchpriority="high" hidden>
     <div class="hero-copy"><h1>チビファンタジー3 攻略</h1><p>冒険の答えが、ここにある。</p></div>
@@ -76,7 +87,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:16px 15px 26p
     <a class="card" href="/contribute#form"><span class="card-art" aria-hidden="true"><span class="emoji">📨</span></span><span class="card-copy"><strong>攻略情報を提供する</strong><small>撮影ガイド・匿名投稿にも対応</small></span><span class="chevron" aria-hidden="true">›</span></a>
   </section>
   <h2 class="section-title"><span class="ornament" aria-hidden="true">✦</span>最新の更新情報<span class="ornament" aria-hidden="true">✦</span></h2>
-  <section class="updates" aria-label="最新の更新情報"><time datetime="2026-12-07">2026.12.07</time><p><strong>攻略情報の訂正とお詫び</strong></p><p>鉱山小屋の設計図の入手先を「ドワーフの石切り場」から「古い坑道」に訂正しました。</p><p>誤った情報をもとに周回されていた皆さまには、ご迷惑をおかけし申し訳ございません。</p><p>今後も検証を重ね、より正確な攻略情報をお届けできるよう努めてまいります。</p><hr style="border:0;border-top:1px solid #ded7ba;margin:10px 0"><time datetime="2026-12-06">2026.12.06</time><p><a href="/contribute"><strong>📨 情報提供フォーム</strong></a>を追加しました。撮影ガイドもご用意しています。</p><hr style="border:0;border-top:1px solid #ded7ba;margin:10px 0"><time datetime="2026-12-05">2026.12.05</time><p><a href="cf3.html#recommend"><strong>⭐ レベル別おすすめ周回装備</strong></a>を追加しました。レベルや周回の目的に合わせて、おすすめの装備を探せます。</p><p>トップページのデザインをリニューアルしました。</p><p><a href="cf3.html#stages">攻略ページのコメント欄</a>で、管理人からの返信を確認できるようになりました。</p></section>
+  <section class="updates" aria-label="最新の更新情報"><time datetime="2026-12-07">2026.12.07</time><p><a href="#corrections"><strong>訂正とお詫び：鉱山小屋の設計図の入手先</strong></a>を掲載しました。</p><hr style="border:0;border-top:1px solid #ded7ba;margin:10px 0"><time datetime="2026-12-06">2026.12.06</time><p><a href="/contribute"><strong>📨 情報提供フォーム</strong></a>を追加しました。撮影ガイドもご用意しています。</p><hr style="border:0;border-top:1px solid #ded7ba;margin:10px 0"><time datetime="2026-12-05">2026.12.05</time><p><a href="cf3.html#recommend"><strong>⭐ レベル別おすすめ周回装備</strong></a>を追加しました。レベルや周回の目的に合わせて、おすすめの装備を探せます。</p><p>トップページのデザインをリニューアルしました。</p><p><a href="cf3.html#stages">攻略ページのコメント欄</a>で、管理人からの返信を確認できるようになりました。</p></section>
   <div class="notice"><strong>情報の追加について</strong><p>ゲーム内で確認できた情報を中心に、攻略情報を随時更新しています。未確認の部分は明記しています。</p></div>
 </main>
 <footer><nav class="site-links" aria-label="サイト案内"><a href="/">トップ</a><a href="/about">サイトについて</a><a href="/privacy">プライバシーポリシー</a><a href="/contribute">情報提供</a><a href="/contact">お問い合わせ</a></nav><p>© マイゲ攻略</p></footer>
