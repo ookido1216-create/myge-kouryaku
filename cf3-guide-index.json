@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "e1234d64448f0f4451defbcaa0ea62728bac6449",
+    "cf3.html": "1a10d80945de6c19a70ff5d2e91185a4624460b8",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -2867,7 +2867,8 @@
           "observed-equipment-ソルマリルロッド",
           "observed-equipment-小鷺エグレッタ",
           "observed-equipment-ゲロッグフラッグ",
-          "observed-equipment-かえる帽子"
+          "observed-equipment-かえる帽子",
+          "observed-equipment-ゲロッグシールド"
         ],
         "materials": [
           "r5",
@@ -2882,7 +2883,6 @@
         ],
         "pending": true,
         "experiencePerRun": 69904.37209302325,
-        "previousExperiencePerRun": 67112,
         "experienceObservations": [
           {
             "source": "IMG_6382.png",
@@ -2970,6 +2970,7 @@
             "experience": 225627
           }
         ],
+        "previousExperiencePerRun": 67112,
         "materialObservations": [
           {
             "source": "IMG_6382.png",
@@ -19260,12 +19261,26 @@
       {
         "id": "observed-equipment-ゲロッグシールド",
         "name": "ゲロッグシールド",
-        "detail": "河童の依頼品です。性能・必要Lv・入手先は未確認です。",
+        "detail": "河童の依頼品です。",
         "equipmentObservationSources": [
-          "IMG_6846.png"
+          "IMG_6846.png",
+          "IMG_6847.png"
         ],
         "imageSource": "IMG_6846.png（訪問者の依頼品一覧）",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +25",
+            "level": 105,
+            "element": null,
+            "effects": [
+              "ゲロッグの一式",
+              "鳥から守る"
+            ]
+          }
+        ]
       }
     ],
     "facility": [
@@ -20251,6 +20266,20 @@
         "category": "灯り",
         "image": true,
         "facilityListGroup": "装飾施設"
+      },
+      {
+        "id": "facility-firefly-basket",
+        "name": "ほたるかご",
+        "detail": "ほたるがふわふわ明滅する",
+        "visitorReward": "河童",
+        "category": "灯り",
+        "facilityListGroup": "装飾施設",
+        "materials": [],
+        "buildSeconds": 3,
+        "observationSources": [
+          "IMG_6848.png",
+          "IMG_6849.png"
+        ]
       }
     ],
     "materials": [
@@ -24566,7 +24595,7 @@
         "ゲロッグシールド",
         "ケロンレインコート"
       ],
-      null
+      "ほたるかご"
     ]
   ],
   "guild": {
