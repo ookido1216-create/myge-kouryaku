@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "3c02ba79c35333fc101b43e1c91b4becb24f574c",
+    "cf3.html": "4a5e5e335e49be1c6729f5d8814967d28d2cf942",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -112,7 +112,8 @@
     "cf3-inventory-dec72-images.js": "8a80290708bc49904db5e4f2603963ed71c3e5ee",
     "cf3-inventory-dec73-images.js": "4f12304ab07f8f6e911776b764ba00851c420b60",
     "cf3-inventory-dec74-images.js": "1190de2e0fc45e4284374240d58470f504da9f86",
-    "cf3-inventory-dec75-images.js": "496aded3b016f8e1f088182a8f03080f1c30db0d"
+    "cf3-inventory-dec75-images.js": "496aded3b016f8e1f088182a8f03080f1c30db0d",
+    "cf3-inventory-dec76-images.js": "08d4e030cc1e29e4151513128ada496c6f147472"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -20149,12 +20150,14 @@
       {
         "id": "material-confirmed-茶葉",
         "name": "茶葉",
-        "image": true
+        "image": true,
+        "imageSource": "IMG_6802.png"
       },
       {
         "id": "material-confirmed-ぶどう",
         "name": "ぶどう",
-        "image": true
+        "image": true,
+        "imageSource": "IMG_6801.png"
       }
     ],
     "pets": [
