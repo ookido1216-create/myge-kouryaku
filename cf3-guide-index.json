@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "d21a6b0663ea3532394490eba9f0a5c3c6383221",
+    "cf3.html": "62ec40656376e6fc20ed0713b800d779fa03095e",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -114,7 +114,8 @@
     "cf3-inventory-dec74-images.js": "1190de2e0fc45e4284374240d58470f504da9f86",
     "cf3-inventory-dec75-images.js": "496aded3b016f8e1f088182a8f03080f1c30db0d",
     "cf3-inventory-dec76-images.js": "08d4e030cc1e29e4151513128ada496c6f147472",
-    "cf3-inventory-dec77-images.js": "c16fbd440e557e5f07eb30bddfc5fe531949a65a"
+    "cf3-inventory-dec77-images.js": "c16fbd440e557e5f07eb30bddfc5fe531949a65a",
+    "cf3-inventory-dec78-images.js": "82eaf51395e4ce827f1f4434ea58e7ea1f0be286"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -5751,9 +5752,22 @@
             ],
             "level": null,
             "element": null
+          },
+          {
+            "variant": "＋",
+            "slot": "アクセサリー",
+            "stat": "体力 +1",
+            "level": null,
+            "element": null,
+            "effects": [
+              "根性"
+            ]
           }
         ],
-        "image": true
+        "image": true,
+        "equipmentObservationSources": [
+          "IMG_0100(1).png"
+        ]
       },
       {
         "id": "i16",
@@ -5899,7 +5913,20 @@
         "id": "i24",
         "name": "手斧",
         "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（斧）",
+            "stat": "強さ 6",
+            "level": 4,
+            "element": null,
+            "effects": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6807(1).png"
+        ]
       },
       {
         "id": "i25",
@@ -5952,7 +5979,18 @@
             "level": 6,
             "element": null,
             "effects": []
+          },
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +5",
+            "level": 6,
+            "element": null,
+            "effects": []
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6807(1).png"
         ]
       },
       {
@@ -5971,7 +6009,21 @@
               "むー木の一式",
               "魔から守る"
             ]
+          },
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +3",
+            "level": 3,
+            "element": null,
+            "effects": [
+              "むー木の一式",
+              "魔から守る"
+            ]
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6807(1).png"
         ]
       },
       {
@@ -7332,9 +7384,13 @@
             "effects": [],
             "observedRaces": [
               "カエル族",
-              "ドワーフ"
+              "ドワーフ",
+              "風の民"
             ]
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6807(1).png"
         ]
       },
       {
@@ -11584,12 +11640,17 @@
             "stat": "守り +8",
             "level": null,
             "element": null,
-            "effects": []
+            "effects": [
+              "売れない"
+            ]
           }
         ],
         "recipeIcon": "🛡️",
         "acquisition": "ログインボーナス",
-        "image": true
+        "image": true,
+        "equipmentObservationSources": [
+          "IMG_0099(1).png"
+        ]
       },
       {
         "id": "observed-equipment-流れ星のペンダント",
@@ -11602,12 +11663,16 @@
             "level": null,
             "element": null,
             "effects": [
-              "魅力 +1"
+              "魅力 +1",
+              "売れない"
             ]
           }
         ],
         "recipeIcon": "💍",
-        "image": false
+        "image": false,
+        "equipmentObservationSources": [
+          "IMG_0099(1).png"
+        ]
       },
       {
         "id": "observed-equipment-紅竜のよろい",
@@ -11619,12 +11684,17 @@
             "stat": "守り +19",
             "level": null,
             "element": null,
-            "effects": []
+            "effects": [
+              "売れない"
+            ]
           }
         ],
         "recipeIcon": "👕",
         "acquisition": "ログインボーナス",
-        "image": false
+        "image": false,
+        "equipmentObservationSources": [
+          "IMG_0099(1).png"
+        ]
       },
       {
         "id": "observed-equipment-蜜ろうの古桜小盾",
@@ -17681,7 +17751,7 @@
             "slot": "盾",
             "stat": "守り +13",
             "level": 1,
-            "element": null,
+            "element": "水",
             "effects": [
               "魅力 +2"
             ]
@@ -17698,7 +17768,10 @@
             "jackpot": false
           }
         ],
-        "image": true
+        "image": true,
+        "equipmentObservationSources": [
+          "IMG_0100(1).png"
+        ]
       },
       {
         "id": "permanent-gacha-メイドティー",
@@ -19017,6 +19090,49 @@
           }
         ],
         "image": true
+      },
+      {
+        "id": "observed-equipment-うさみみ当て",
+        "name": "うさみみ当て",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +4",
+            "level": 37,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ]
+          }
+        ],
+        "image": true,
+        "equipmentObservationSources": [
+          "IMG_0099(1).png"
+        ]
+      },
+      {
+        "id": "observed-equipment-バラのケープドレス",
+        "name": "バラのケープドレス",
+        "recipeIcon": "👕",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +11",
+            "level": null,
+            "element": null,
+            "effects": [
+              "売れない"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0100(1).png"
+        ],
+        "image": false
       }
     ],
     "facility": [
@@ -19443,7 +19559,58 @@
         "facilityUnlockStages": [
           "s6"
         ],
-        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。"
+        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。",
+        "population": 6,
+        "materials": [
+          {
+            "id": "r5",
+            "name": "石",
+            "count": 12
+          },
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 8
+          },
+          {
+            "id": "r17",
+            "name": "鉄鉱石",
+            "count": 4
+          },
+          {
+            "name": "金貨",
+            "count": 1000
+          }
+        ],
+        "buildSeconds": 90,
+        "recruitMaterials": [
+          {
+            "id": "r9",
+            "name": "木の実",
+            "count": 5
+          },
+          {
+            "id": "r6",
+            "name": "毛皮",
+            "count": 1
+          }
+        ],
+        "buildSource": "IMG_0095(1).png・IMG_0096(1).png",
+        "recruitSource": "IMG_0097(1).png",
+        "companionAppearances": [
+          {
+            "name": "ドワーフ1",
+            "image": true
+          },
+          {
+            "name": "ドワーフ2",
+            "image": true
+          },
+          {
+            "name": "ドワーフ3",
+            "image": true
+          }
+        ]
       },
       {
         "id": "race-facility-森の庵",
@@ -21087,7 +21254,7 @@
         "id": "pet-hora-koumori",
         "name": "ほらこうもり",
         "evolutionFrom": "p23",
-        "image": false,
+        "image": true,
         "evolution": false,
         "fusion": false,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
@@ -21096,7 +21263,13 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・ピカバットからLv10で進化"
           }
-        ]
+        ],
+        "level": 12,
+        "strength": 45,
+        "limitLevel": 5,
+        "battle": "弓",
+        "skill": "飛ぶ敵に強い",
+        "statSource": "IMG_0093(1).png"
       },
       {
         "id": "pet-stage-m9",
