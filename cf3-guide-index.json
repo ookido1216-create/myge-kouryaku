@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "b79081cded3108cf65c9d24f4f9ba9e798cf1c54",
+    "cf3.html": "e1234d64448f0f4451defbcaa0ea62728bac6449",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -118,7 +118,8 @@
     "cf3-inventory-dec78-images.js": "82eaf51395e4ce827f1f4434ea58e7ea1f0be286",
     "cf3-inventory-dec79-images.js": "c6d45831b7d59c11d14831e1cc431a87f70a3e0b",
     "cf3-inventory-dec80-images.js": "3f2aee4fa5e472002b5f0b2922640e8257019d93",
-    "cf3-inventory-dec81-images.js": "84655bcf97253159a245ecb083350320e1f639da"
+    "cf3-inventory-dec81-images.js": "84655bcf97253159a245ecb083350320e1f639da",
+    "cf3-inventory-dec82-images.js": "8c7e1fda2f10324cb94d19d43572f2ddd9527ebd"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -19245,6 +19246,26 @@
         "equipmentObservationSources": [
           "IMG_6830.png"
         ]
+      },
+      {
+        "id": "observed-equipment-備前長船",
+        "name": "備前長船",
+        "detail": "小結パンダの依頼品です。性能・必要Lv・入手先は未確認です。",
+        "equipmentObservationSources": [
+          "IMG_6845.png"
+        ],
+        "imageSource": "IMG_6845.png（訪問者の依頼品一覧）",
+        "image": true
+      },
+      {
+        "id": "observed-equipment-ゲロッグシールド",
+        "name": "ゲロッグシールド",
+        "detail": "河童の依頼品です。性能・必要Lv・入手先は未確認です。",
+        "equipmentObservationSources": [
+          "IMG_6846.png"
+        ],
+        "imageSource": "IMG_6846.png（訪問者の依頼品一覧）",
+        "image": true
       }
     ],
     "facility": [
