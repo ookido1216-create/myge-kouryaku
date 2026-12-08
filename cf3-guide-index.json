@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "c7ce90c4a8f5b345f8f3f4708d30e9c9649271f7",
+    "cf3.html": "181ae14198d2f1715676ff7502a3079478d6633d",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -1616,7 +1616,9 @@
             "materialsComplete": true
           }
         ],
-        "battlesPerRun": 7
+        "battlesPerRun": 7,
+        "unlockLevelObserved": 45,
+        "unlockLevelObservedSource": "2026-12-08 利用者の出現確認報告"
       },
       {
         "id": "stage-confirmed-7",
@@ -5675,7 +5677,7 @@
             "variant": "通常",
             "slot": "武器（杖）",
             "stat": "強さ 3",
-            "level": null,
+            "level": 1,
             "element": null,
             "effects": []
           }
@@ -5753,14 +5755,14 @@
             "effects": [
               "根性"
             ],
-            "level": null,
+            "level": 1,
             "element": null
           },
           {
             "variant": "＋",
             "slot": "アクセサリー",
             "stat": "体力 +1",
-            "level": null,
+            "level": 1,
             "element": null,
             "effects": [
               "根性"
@@ -11697,7 +11699,7 @@
             "variant": "通常",
             "slot": "盾",
             "stat": "守り +8",
-            "level": null,
+            "level": 1,
             "element": null,
             "effects": [
               "売れない"
@@ -11719,7 +11721,7 @@
             "variant": "通常",
             "slot": "アクセサリー",
             "stat": null,
-            "level": null,
+            "level": 1,
             "element": null,
             "effects": [
               "魅力 +1",
@@ -11741,7 +11743,7 @@
             "variant": "通常",
             "slot": "体",
             "stat": "守り +19",
-            "level": null,
+            "level": 1,
             "element": null,
             "effects": [
               "売れない"
@@ -15738,7 +15740,7 @@
             "variant": "通常",
             "slot": "頭",
             "stat": "守り +3",
-            "level": null,
+            "level": 1,
             "element": null,
             "effects": [
               "売れない"
@@ -15757,7 +15759,7 @@
             "variant": "通常",
             "slot": "武器（剣）",
             "stat": "強さ 11",
-            "level": null,
+            "level": 1,
             "element": null,
             "effects": [
               "売れない"
@@ -15776,7 +15778,7 @@
             "variant": "通常",
             "slot": "足",
             "stat": "守り +5",
-            "level": null,
+            "level": 1,
             "element": null,
             "effects": [
               "売れない"
@@ -19181,7 +19183,7 @@
             "variant": "通常",
             "slot": "体",
             "stat": "守り +11",
-            "level": null,
+            "level": 1,
             "element": null,
             "effects": [
               "売れない"
@@ -24656,7 +24658,7 @@
       ]
     }
   ],
-  "stageUnlockLevelRule": "主人公を含む仲間のいずれかが指定Lvに達すると解放される。",
+  "stageUnlockLevelRule": "主人公を含む仲間のいずれかが指定Lvに達すると解放される。 正確な解放Lvが不明で、あるLv時点の出現のみ確認した場合は unlockLevelObserved として区別する。",
   "sharedPetReference20261206": {
     "provider": "あきおうさん",
     "source": "チビ3.xlsx",
