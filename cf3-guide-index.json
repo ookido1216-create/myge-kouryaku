@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "7662a1331135f71f658f5a46d3d7ee1b3da8ac3b",
+    "cf3.html": "b79081cded3108cf65c9d24f4f9ba9e798cf1c54",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -117,7 +117,8 @@
     "cf3-inventory-dec77-images.js": "c16fbd440e557e5f07eb30bddfc5fe531949a65a",
     "cf3-inventory-dec78-images.js": "82eaf51395e4ce827f1f4434ea58e7ea1f0be286",
     "cf3-inventory-dec79-images.js": "c6d45831b7d59c11d14831e1cc431a87f70a3e0b",
-    "cf3-inventory-dec80-images.js": "3f2aee4fa5e472002b5f0b2922640e8257019d93"
+    "cf3-inventory-dec80-images.js": "3f2aee4fa5e472002b5f0b2922640e8257019d93",
+    "cf3-inventory-dec81-images.js": "84655bcf97253159a245ecb083350320e1f639da"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -16639,9 +16640,20 @@
             "level": 102,
             "element": "水",
             "effects": []
+          },
+          {
+            "variant": "＋",
+            "slot": "体",
+            "stat": "守り +52",
+            "level": 102,
+            "element": "水",
+            "effects": []
           }
         ],
-        "image": true
+        "image": true,
+        "equipmentObservationSources": [
+          "IMG_6830.png"
+        ]
       },
       {
         "id": "observed-equipment-水精霊の帽子",
@@ -19212,6 +19224,27 @@
         "equipmentObservationSources": [
           "IMG_0102.png"
         ]
+      },
+      {
+        "id": "observed-equipment-ピクニックバスケ",
+        "name": "ピクニックバスケ",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +3",
+            "level": 33,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ]
+          }
+        ],
+        "image": true,
+        "equipmentObservationSources": [
+          "IMG_6830.png"
+        ]
       }
     ],
     "facility": [
@@ -19742,7 +19775,34 @@
           }
         ],
         "buildSeconds": 90,
-        "buildSource": "IMG_0104.png"
+        "buildSource": "IMG_0104.png",
+        "recruitMaterials": [
+          {
+            "id": "r9",
+            "name": "木の実",
+            "count": 5
+          },
+          {
+            "id": "r6",
+            "name": "毛皮",
+            "count": 1
+          }
+        ],
+        "recruitSource": "IMG_0112.png",
+        "companionAppearances": [
+          {
+            "name": "獣人1",
+            "image": true
+          },
+          {
+            "name": "獣人2",
+            "image": true
+          },
+          {
+            "name": "獣人3",
+            "image": true
+          }
+        ]
       },
       {
         "id": "race-facility-気球の発着場",
@@ -19763,12 +19823,7 @@
         "conditions": [],
         "image": true,
         "facilityListGroup": "仲間を増やす施設",
-        "facilityUnlockCandidateStages": [
-          "stage-confirmed-6",
-          "stage-confirmed-7",
-          "stage-confirmed-8"
-        ],
-        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。",
+        "facilityUnlockConditionNote": "ぬしのペアやどかりを倒した際に解放を確認しました。解放の詳しい条件は検証中です。",
         "materials": [
           {
             "id": "material-confirmed-はちみつ",
@@ -19795,7 +19850,11 @@
             "name": "真夜中さん",
             "scope": "必要素材"
           }
-        ]
+        ],
+        "facilityUnlockStages": [
+          "stage-confirmed-6"
+        ],
+        "facilityUnlockEvidence": "IMG_0114.png：花蜜の小道のぬし・ペアやどかり撃破後、妖精の花かごの設計図を発見。"
       },
       {
         "id": "race-facility-うさぎの家",
@@ -20464,7 +20523,7 @@
         "name": "羊飼いの笛",
         "detail": "羊小屋の建設に使用する素材です。",
         "dropStageOnly": true,
-        "dropSource": "2026-12-08 利用者のヒツジの牧場でのドロップ確認",
+        "dropSource": "2026-12-08 利用者のヒツジの牧場でのドロップ確認・IMG_0108.png（最近拾った所）",
         "imageSource": "IMG_0105.png（建設素材のアイコン）",
         "image": true
       }
@@ -22460,7 +22519,6 @@
       {
         "id": "pet-m43",
         "name": "ミイラ",
-        "image": true,
         "recruitDetailsUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "evolution": false,
@@ -22470,7 +22528,14 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "image": true,
+        "level": 1,
+        "strength": 52,
+        "limitLevel": 19,
+        "battle": "剣",
+        "skill": "なし",
+        "statSource": "IMG_0109.png"
       },
       {
         "id": "pet-m49",
@@ -23322,6 +23387,20 @@
         "fusion": false,
         "recruitDetailsUnconfirmed": true,
         "statSource": "IMG_6794.png",
+        "image": true
+      },
+      {
+        "id": "pet-m71",
+        "name": "迷い祭りぶた",
+        "level": 1,
+        "strength": 67,
+        "limitLevel": 34,
+        "battle": "剣",
+        "skill": "連撃",
+        "evolution": false,
+        "fusion": false,
+        "recruitDetailsUnconfirmed": true,
+        "statSource": "IMG_6831.png",
         "image": true
       }
     ],
