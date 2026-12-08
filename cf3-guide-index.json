@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "b24eb01825bf0c8e2af5590ded2a860b2787a5e3",
+    "cf3.html": "6b17a82d3051747b6370336eb6b970313345c3db",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -116,7 +116,8 @@
     "cf3-inventory-dec76-images.js": "08d4e030cc1e29e4151513128ada496c6f147472",
     "cf3-inventory-dec77-images.js": "c16fbd440e557e5f07eb30bddfc5fe531949a65a",
     "cf3-inventory-dec78-images.js": "82eaf51395e4ce827f1f4434ea58e7ea1f0be286",
-    "cf3-inventory-dec79-images.js": "c6d45831b7d59c11d14831e1cc431a87f70a3e0b"
+    "cf3-inventory-dec79-images.js": "c6d45831b7d59c11d14831e1cc431a87f70a3e0b",
+    "cf3-inventory-dec80-images.js": "3f2aee4fa5e472002b5f0b2922640e8257019d93"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -1107,7 +1108,8 @@
           "r18",
           "r20",
           "r21",
-          "r22"
+          "r22",
+          "material-confirmed-羊飼いの笛"
         ],
         "experienceObservations": [
           {
@@ -7154,7 +7156,32 @@
         "id": "i110",
         "name": "ティングの羽帽子",
         "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +5",
+            "level": 15,
+            "element": null,
+            "effects": [
+              "魅力 +2"
+            ]
+          },
+          {
+            "variant": "＋",
+            "slot": "頭",
+            "stat": "守り +6",
+            "level": 15,
+            "element": null,
+            "effects": [
+              "魅力 +2"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0103.png"
+        ]
       },
       {
         "id": "i111",
@@ -8116,7 +8143,22 @@
         "id": "i182",
         "name": "緑の羽根",
         "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "＋",
+            "slot": "盾",
+            "stat": "守り +9",
+            "level": 29,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0103.png"
+        ]
       },
       {
         "id": "i183",
@@ -19500,10 +19542,30 @@
       {
         "id": "facility-observed-4",
         "name": "羊小屋",
-        "detail": "羊毛の毛布を作成できる。",
+        "detail": "羊毛の毛布を作成できます。街にいる間は体力の回復が早くなります。",
         "conditions": [],
         "image": true,
-        "facilityListGroup": "アイテムを作る施設"
+        "facilityListGroup": "アイテムを作る施設",
+        "population": 6,
+        "materials": [
+          {
+            "id": "material-confirmed-羊飼いの笛",
+            "name": "羊飼いの笛",
+            "count": 1
+          },
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 12
+          },
+          {
+            "id": "r22",
+            "name": "羊毛",
+            "count": 10
+          }
+        ],
+        "buildSeconds": 120,
+        "buildSource": "IMG_0105.png"
       },
       {
         "id": "facility-observed-5",
@@ -19661,7 +19723,31 @@
         "image": true,
         "facilityListGroup": "仲間を増やす施設",
         "blueprintLowDrop": true,
-        "blueprintConditionNote": "設計図のドロップには、別途条件を満たす必要がある可能性があります（検証中）。"
+        "blueprintConditionNote": "設計図のドロップには、別途条件を満たす必要がある可能性があります（検証中）。",
+        "population": 5,
+        "materials": [
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 10
+          },
+          {
+            "id": "r2",
+            "name": "つる草",
+            "count": 8
+          },
+          {
+            "id": "r6",
+            "name": "毛皮",
+            "count": 4
+          },
+          {
+            "name": "金貨",
+            "count": 2000
+          }
+        ],
+        "buildSeconds": 90,
+        "buildSource": "IMG_0104.png"
       },
       {
         "id": "race-facility-気球の発着場",
@@ -20385,6 +20471,15 @@
         "name": "ぶどう",
         "image": true,
         "imageSource": "IMG_6801.png"
+      },
+      {
+        "id": "material-confirmed-羊飼いの笛",
+        "name": "羊飼いの笛",
+        "detail": "羊小屋の建設に使用する素材です。",
+        "dropStageOnly": true,
+        "dropSource": "2026-12-08 利用者のヒツジの牧場でのドロップ確認",
+        "imageSource": "IMG_0105.png（建設素材のアイコン）",
+        "image": true
       }
     ],
     "pets": [

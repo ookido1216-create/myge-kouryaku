@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "b24eb01825bf0c8e2af5590ded2a860b2787a5e3",
+    "cf3.html": "6b17a82d3051747b6370336eb6b970313345c3db",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -115,7 +115,8 @@
     "cf3-inventory-dec76-images.js": "08d4e030cc1e29e4151513128ada496c6f147472",
     "cf3-inventory-dec77-images.js": "c16fbd440e557e5f07eb30bddfc5fe531949a65a",
     "cf3-inventory-dec78-images.js": "82eaf51395e4ce827f1f4434ea58e7ea1f0be286",
-    "cf3-inventory-dec79-images.js": "c6d45831b7d59c11d14831e1cc431a87f70a3e0b"
+    "cf3-inventory-dec79-images.js": "c6d45831b7d59c11d14831e1cc431a87f70a3e0b",
+    "cf3-inventory-dec80-images.js": "3f2aee4fa5e472002b5f0b2922640e8257019d93"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -1719,8 +1720,34 @@
       "stages": [
         "かぼちゃ畑"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +5",
+          "level": 15,
+          "element": null,
+          "effects": [
+            "魅力 +2"
+          ],
+          "observedRaces": []
+        },
+        {
+          "variant": "＋",
+          "slot": "頭",
+          "stat": "守り +6",
+          "level": 15,
+          "element": null,
+          "effects": [
+            "魅力 +2"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_0103.png"
+      ]
     },
     {
       "name": "どんぐりのブローチ",
@@ -7287,8 +7314,23 @@
       "stages": [
         "風車の丘"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "＋",
+          "slot": "盾",
+          "stat": "守り +9",
+          "level": 29,
+          "element": null,
+          "effects": [
+            "魅力 +1"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_0103.png"
+      ]
     },
     {
       "name": "霊感の腕輪",
