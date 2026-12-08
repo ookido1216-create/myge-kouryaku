@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "6b17a82d3051747b6370336eb6b970313345c3db",
+    "cf3.html": "c7ce90c4a8f5b345f8f3f4708d30e9c9649271f7",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -19246,12 +19246,7 @@
         "category": "仲間",
         "detail": "旅の人間が訪れ、1人雇うことができます。街にいる間は体力の回復が早くなります。",
         "population": 4,
-        "conditions": [
-          "旅人の宿の設計図を入手"
-        ],
-        "blueprintStages": [
-          "s5"
-        ],
+        "conditions": [],
         "materials": [
           {
             "id": "r4",
@@ -19285,8 +19280,10 @@
         ],
         "recruitNote": "仲間の見た目は一度決めると、後から変更できません。見た目を重視する方は決定前によく確認しましょう。",
         "facilityListGroup": "仲間を増やす施設",
-        "blueprintLowDrop": true,
-        "blueprintConditionNote": "設計図のドロップには、別途条件を満たす必要がある可能性があります（検証中）。"
+        "facilityUnlockStages": [
+          "s5"
+        ],
+        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。"
       },
       {
         "id": "f3",
@@ -19651,12 +19648,12 @@
         "name": "鉱山小屋",
         "detail": "ドワーフを仲間にできる施設。",
         "conditions": [],
-        "image": true,
-        "facilityListGroup": "仲間を増やす施設",
         "facilityUnlockStages": [
           "s6"
         ],
         "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。",
+        "image": true,
+        "facilityListGroup": "仲間を増やす施設",
         "population": 6,
         "materials": [
           {
@@ -19713,17 +19710,13 @@
         "id": "race-facility-森の庵",
         "name": "森の庵",
         "detail": "獣人を仲間にできる施設。",
-        "conditions": [
-          "森の庵の設計図を入手",
-          "きのこの森で設計図を入手可能"
-        ],
-        "blueprintStages": [
-          "s7"
-        ],
+        "conditions": [],
         "image": true,
         "facilityListGroup": "仲間を増やす施設",
-        "blueprintLowDrop": true,
-        "blueprintConditionNote": "設計図のドロップには、別途条件を満たす必要がある可能性があります（検証中）。",
+        "facilityUnlockStages": [
+          "s7"
+        ],
+        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。",
         "population": 5,
         "materials": [
           {
@@ -19753,30 +19746,27 @@
         "id": "race-facility-気球の発着場",
         "name": "気球の発着場",
         "detail": "風の民を仲間にできる施設。",
-        "conditions": [
-          "気球の発着場の設計図を入手",
-          "風車の丘で設計図を入手可能"
-        ],
-        "blueprintStages": [
-          "s13"
-        ],
+        "conditions": [],
         "image": true,
         "facilityListGroup": "仲間を増やす施設",
-        "blueprintLowDrop": true,
-        "blueprintConditionNote": "設計図のドロップには、別途条件を満たす必要がある可能性があります（検証中）。"
+        "facilityUnlockStages": [
+          "s13"
+        ],
+        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。"
       },
       {
         "id": "race-facility-妖精の花かご",
         "name": "妖精の花かご",
         "detail": "妖精族を仲間にできる施設。",
-        "conditions": [
-          "妖精の花かごの設計図を入手",
-          "花蜜の小道・ミツバチの巣箱・女王蜂の花園のいずれかで設計図を入手可能（詳細未確認）"
-        ],
-        "blueprintStages": [],
+        "conditions": [],
         "image": true,
         "facilityListGroup": "仲間を増やす施設",
-        "blueprintLowDrop": true,
+        "facilityUnlockCandidateStages": [
+          "stage-confirmed-6",
+          "stage-confirmed-7",
+          "stage-confirmed-8"
+        ],
+        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。",
         "materials": [
           {
             "id": "material-confirmed-はちみつ",
@@ -19803,24 +19793,19 @@
             "name": "真夜中さん",
             "scope": "必要素材"
           }
-        ],
-        "blueprintConditionNote": "設計図のドロップには、別途条件を満たす必要がある可能性があります（検証中）。"
+        ]
       },
       {
         "id": "race-facility-うさぎの家",
         "name": "うさぎの家",
         "detail": "うさぎ族を仲間にできる施設。",
-        "conditions": [
-          "うさぎの家の設計図を入手",
-          "月夜の竹林で設計図を入手可能"
-        ],
-        "blueprintStages": [
-          "stage-confirmed-15"
-        ],
+        "conditions": [],
         "image": true,
         "facilityListGroup": "仲間を増やす施設",
-        "blueprintLowDrop": true,
-        "blueprintConditionNote": "設計図のドロップには、別途条件を満たす必要がある可能性があります（検証中）。"
+        "facilityUnlockStages": [
+          "stage-confirmed-15"
+        ],
+        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。"
       },
       {
         "id": "facility-royal-gacha",
@@ -19913,9 +19898,6 @@
         "name": "カエルの雨やどり",
         "detail": "カエル族がやってきて、1人仲間にできる施設です。",
         "population": 6,
-        "blueprintStages": [
-          "stage-mist-lake"
-        ],
         "materials": [
           {
             "name": "丸太",
@@ -19936,7 +19918,11 @@
         ],
         "buildSeconds": 100,
         "facilityListGroup": "仲間を増やす施設",
-        "blueprintLowDrop": true,
+        "facilityUnlockStages": [
+          "stage-mist-lake"
+        ],
+        "conditions": [],
+        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。",
         "image": true,
         "recruitMaterials": [
           {
@@ -19947,8 +19933,7 @@
             "name": "毛皮",
             "count": 1
           }
-        ],
-        "blueprintConditionNote": "設計図のドロップには、別途条件を満たす必要がある可能性があります（検証中）。"
+        ]
       },
       {
         "id": "facility-pet-ranch",
