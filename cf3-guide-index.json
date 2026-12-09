@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "1a10d80945de6c19a70ff5d2e91185a4624460b8",
+    "cf3.html": "551c657f99d18d19a78ef7a09d8ab2ee2a45e021",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -1756,7 +1756,9 @@
           }
         ],
         "battlesPerRun": 7,
-        "itemTotal": 30
+        "itemTotal": 30,
+        "unlockLevelObserved": 49,
+        "unlockLevelObservedSource": "2026-12-09 利用者の出現確認報告"
       },
       {
         "id": "stage-confirmed-8",

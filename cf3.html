@@ -3083,6 +3083,11 @@ for(const record of [{"id":"p02","name":"くちなし妖精","level":1,"strength
  const firefly={id:'facility-firefly-basket',name:'ほたるかご',detail:'ほたるがふわふわ明滅する',visitorReward:'河童',category:'灯り',facilityListGroup:'装飾施設',materials:[],buildSeconds:3,observationSources:['IMG_6848.png','IMG_6849.png']};
  if(!d.facility.some(f=>f.name===firefly.name))d.facility.push(firefly);
 }
+// 2026-12-09: ミツバチの巣箱はLv49時点で出現を確認（正確な解放Lvは未確認）。
+{
+ const stage=d.stages.find(s=>s.id==='stage-confirmed-7');
+ if(stage){stage.unlockLevelObserved=49;stage.unlockLevelObservedSource='2026-12-09 利用者の出現確認報告';}
+}
 const all=[...d.stages,...d.monsters,...d.items,...(d.facility||[]),...(d.materials||[]),...(d.pets||[])];const names={guild:'ギルド',stages:'ステージ攻略',monsters:'モンスター図鑑',pets:'ペット図鑑',fortune:'魔物占い',items:'アイテム図鑑',equipment:'装備・武器',recommend:'レベル別おすすめ周回装備',materials:'素材一覧',evolve:'進化一覧',facility:'施設一覧',beginner:'初心者ガイド',tips:'お役立ち情報・小技',fishing:'釣り図鑑'};function dedupeEmoji(value){
  const s=String(value), pattern=/\p{Regional_Indicator}{2}|[#*0-9]\uFE0F?\u20E3|\p{Extended_Pictographic}[\uFE0E\uFE0F]?\p{Emoji_Modifier}?(?:\u200D\p{Extended_Pictographic}[\uFE0E\uFE0F]?\p{Emoji_Modifier}?)*/gu;
  let result='',end=0,previous='';
