@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "8d81e40dd979e151e1f70ed2fa8a59904c53403e",
+    "cf3.html": "ea58ec5e94c18b362a10b506f0f113edc35f3ba3",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -1472,10 +1472,24 @@
           "observedRaces": [
             "カエル族"
           ]
+        },
+        {
+          "variant": "＋",
+          "slot": "盾",
+          "stat": "守り +7",
+          "level": 69,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
         }
       ],
       "imageRegistered": true,
-      "appearanceOnly": true
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6853.png"
+      ]
     },
     {
       "name": "シルフィントップα",
@@ -4269,8 +4283,24 @@
       "stages": [
         "霧の沼"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（剣）",
+          "stat": "強さ 13",
+          "level": 13,
+          "element": "火",
+          "effects": [
+            "魅力 +1",
+            "運 +1"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_6854.png"
+      ]
     },
     {
       "name": "古代のティアラ",
@@ -7399,9 +7429,21 @@
           "observedRaces": [
             "うさぎ族"
           ]
+        },
+        {
+          "variant": "＋",
+          "slot": "足",
+          "stat": "守り +5",
+          "level": 13,
+          "element": "水",
+          "effects": [],
+          "observedRaces": []
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_6853.png"
+      ]
     },
     {
       "name": "六白黒豚ボディ",
@@ -10330,9 +10372,21 @@
           "element": null,
           "effects": [],
           "observedRaces": []
+        },
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +5",
+          "level": 13,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_6854.png"
+      ]
     },
     {
       "name": "ぴよふく",
