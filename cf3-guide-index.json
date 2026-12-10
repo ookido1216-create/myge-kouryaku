@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "9bbf2f54d675de742e35ff24d9d839984dbaf841",
+    "cf3.html": "424ce9dc6ceaf4754c472a830dfbaa7acf67f3c1",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -19419,6 +19419,15 @@
           "IMG_6852.png"
         ],
         "image": true
+      },
+      {
+        "id": "observed-equipment-ぶどうのミスリル刀",
+        "name": "ぶどうのミスリル刀",
+        "detail": "祭ぶたの依頼品です。性能・必要Lv・入手先は未確認です。",
+        "equipmentObservationSources": [
+          "IMG_6860.png"
+        ],
+        "imageSource": "IMG_6860.png（訪問者の依頼品一覧）"
       }
     ],
     "facility": [
@@ -24737,6 +24746,16 @@
         "ケロンレインコート"
       ],
       "ほたるかご"
+    ],
+    [
+      "祭ぶた",
+      "果樹の谷",
+      [
+        "ぶどうのミスリル刀",
+        "熟成ぶどうの霊薬"
+      ],
+      null,
+      "クリア時点で訪問を確認"
     ]
   ],
   "guild": {
@@ -24773,6 +24792,10 @@
       "チビぶた",
       "祭ぶた",
       "青ハラペコぶた"
+    ],
+    "cf3-inventory-dec85-images.js": [
+      "祭ぶた",
+      "ぶどうのミスリル刀"
     ]
   },
   "fishingDescriptions": {
