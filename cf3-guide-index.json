@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "0c522352947d32e2d74577d3126cc6656e502814",
+    "cf3.html": "746fdef94b285466fc153b21e96104cf1e6d7375",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -9475,7 +9475,8 @@
               1
             ]
           ]
-        }
+        },
+        "imageSource": "IMG_6883.png"
       },
       {
         "id": "observed-recipe-6",
@@ -17042,8 +17043,23 @@
       {
         "id": "observed-equipment-はちみつの黒檀短弓",
         "name": "はちみつの黒檀短弓",
-        "detail": "性能・装備部位は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 44",
+            "level": 52,
+            "element": null,
+            "effects": [],
+            "observedRaces": [
+              "獣人"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6883.png"
+        ]
       },
       {
         "id": "observed-equipment-ビーストキラーナイフ",
@@ -19686,6 +19702,27 @@
             "observedRaces": []
           }
         ]
+      },
+      {
+        "id": "observed-equipment-マリアのコルセット",
+        "name": "マリアのコルセット",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +8",
+            "level": 49,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6883.png"
+        ],
+        "imageSource": "IMG_6883.png"
       }
     ],
     "facility": [
@@ -24043,7 +24080,8 @@
         "level": 1,
         "strength": 78,
         "statSource": "IMG_6880.png",
-        "limitLevel": 85
+        "limitLevel": 85,
+        "image": true
       },
       {
         "id": "pet-confirmed-extra-m-1-0",
@@ -24052,7 +24090,8 @@
         "level": 1,
         "strength": 85,
         "statSource": "IMG_6880.png",
-        "limitLevel": 41
+        "limitLevel": 41,
+        "image": true
       },
       {
         "id": "pet-mayoi-monster-0",
@@ -24061,11 +24100,12 @@
         "level": 1,
         "strength": 84,
         "statSource": "IMG_6881.png",
-        "limitLevel": 35
+        "limitLevel": 35,
+        "image": true
       },
       {
         "id": "pet-market-オニャンマ",
-        "name": "オニャンマ",
+        "name": "オニヤンマ",
         "recruitDetailsUnconfirmed": true,
         "level": 1,
         "strength": 45,
@@ -24100,7 +24140,8 @@
         "level": 1,
         "strength": 48,
         "statSource": "IMG_6881.png",
-        "limitLevel": 46
+        "limitLevel": 46,
+        "image": true
       },
       {
         "id": "pet-market-ぬいぐるラビット",
@@ -25369,6 +25410,10 @@
     "cf3-inventory-dec85-images.js": [
       "祭ぶた",
       "ぶどうのミスリル刀"
+    ],
+    "cf3-inventory-dec90-images.js": [
+      "マリアのコルセット",
+      "笹だんご"
     ]
   },
   "fishingDescriptions": {
