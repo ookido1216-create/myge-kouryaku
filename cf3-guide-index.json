@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "424ce9dc6ceaf4754c472a830dfbaa7acf67f3c1",
+    "cf3.html": "d9f30f102f05b93d3ee45d5643737b3a7a57e516",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -3863,9 +3863,14 @@
             "source": "IMG_6796.webp",
             "runs": 1,
             "experience": 178414
+          },
+          {
+            "source": "IMG_6861(1).webp",
+            "runs": 1,
+            "experience": 180570
           }
         ],
-        "experiencePerRun": 179595,
+        "experiencePerRun": 179920,
         "materialObservations": [
           {
             "source": "IMG_6795.png",
@@ -3887,6 +3892,17 @@
               "material-confirmed-ぶどう": 1,
               "r12": 1,
               "material-confirmed-茶葉": 2
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6861(1).webp",
+            "runs": 1,
+            "materialCounts": {
+              "material-confirmed-ぶどう": 3,
+              "r6": 1,
+              "r12": 1,
+              "r8": 3
             },
             "materialsComplete": true
           }
@@ -19691,7 +19707,26 @@
           "Lv50から建設可能"
         ],
         "image": true,
-        "facilityListGroup": "新しい機能・アクションが増える施設"
+        "facilityListGroup": "新しい機能・アクションが増える施設",
+        "materials": [
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 12
+          },
+          {
+            "id": "r5",
+            "name": "石",
+            "count": 10
+          },
+          {
+            "id": "r6",
+            "name": "毛皮",
+            "count": 4
+          }
+        ],
+        "buildSeconds": 60,
+        "buildSource": "IMG_0118(1).png・IMG_0119(1).png"
       },
       {
         "id": "facility-observed-2",
@@ -19859,7 +19894,26 @@
           "仲間の誰かがLv50に達する、またはCPを一度でも購入する（購入した時点で解放）"
         ],
         "image": true,
-        "facilityListGroup": "新しい機能・アクションが増える施設"
+        "facilityListGroup": "新しい機能・アクションが増える施設",
+        "materials": [
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 300
+          },
+          {
+            "id": "r5",
+            "name": "石",
+            "count": 300
+          },
+          {
+            "id": "material-confirmed-布",
+            "name": "布",
+            "count": 30
+          }
+        ],
+        "buildSeconds": 1800,
+        "buildSource": "IMG_0118(1).png・IMG_0119(1).png"
       },
       {
         "id": "race-facility-鉱山小屋",
@@ -20037,7 +20091,10 @@
         "facilityUnlockStages": [
           "stage-confirmed-6"
         ],
-        "facilityUnlockEvidence": "IMG_0114.png：花蜜の小道のぬし・ペアやどかり撃破後、妖精の花かごの設計図を発見。"
+        "facilityUnlockEvidence": "IMG_0114.png：花蜜の小道のぬし・ペアやどかり撃破後、妖精の花かごの設計図を発見。",
+        "population": 5,
+        "buildSeconds": 95,
+        "buildSource": "IMG_0115(1).png"
       },
       {
         "id": "race-facility-うさぎの家",
@@ -22899,7 +22956,13 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 122,
+        "limitLevel": 45,
+        "battle": "剣",
+        "skill": "なし",
+        "statSource": "IMG_0117(1).png"
       },
       {
         "id": "pet-confirmed-extra-m-2-6",
@@ -23601,6 +23664,33 @@
         "fusion": false,
         "recruitDetailsUnconfirmed": true,
         "statSource": "IMG_6831.png",
+        "image": true
+      },
+      {
+        "id": "pet-m44",
+        "name": "スカルヘッド",
+        "directRecruitConfirmed": true,
+        "recruitSource": "コメント No.20（2026-12-09）",
+        "informationCredits": [
+          {
+            "name": "匿名",
+            "scope": "古い遺跡での直接入手"
+          }
+        ],
+        "image": true
+      },
+      {
+        "id": "pet-honey-m-1-2",
+        "name": "うさぶ",
+        "level": 1,
+        "strength": 136,
+        "limitLevel": 54,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": true,
+        "fusion": true,
+        "statSource": "IMG_0121(1).png",
+        "recruitDetailsUnconfirmed": true,
         "image": true
       }
     ],
@@ -25107,5 +25197,24 @@
       "relatedFacilityId": "facility-pet-storage",
       "source": "2026-12-07 利用者確認"
     }
-  ]
+  ],
+  "fishingRodRecipes": {
+    "枝の竿": {
+      "materials": [
+        [
+          "枝",
+          40
+        ],
+        [
+          "つる草",
+          60
+        ],
+        [
+          "ほそい糸",
+          30
+        ]
+      ],
+      "source": "IMG_0122(1).png"
+    }
+  }
 }
