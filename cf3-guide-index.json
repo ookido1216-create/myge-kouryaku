@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "ed1e6356a6acebe3c598640e63fcac23479b9745",
+    "cf3.html": "0c522352947d32e2d74577d3126cc6656e502814",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -3945,7 +3945,9 @@
           "r15",
           "r12",
           "r6",
-          "material-confirmed-茶葉"
+          "material-confirmed-茶葉",
+          "material-confirmed-ぶどう",
+          "r8"
         ],
         "pending": true,
         "itemTotalUnknown": true,
@@ -3954,9 +3956,19 @@
             "source": "IMG_6859.png",
             "runs": 1,
             "experience": 243684
+          },
+          {
+            "source": "IMG_6907.png",
+            "runs": 1,
+            "experience": 245661
+          },
+          {
+            "source": "IMG_6908.png",
+            "runs": 1,
+            "experience": 255121
           }
         ],
-        "experiencePerRun": 243684,
+        "experiencePerRun": 248155.33333333334,
         "materialObservations": [
           {
             "source": "IMG_6859.png",
@@ -3966,6 +3978,29 @@
               "r12": 2,
               "r6": 3,
               "material-confirmed-茶葉": 1
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6907.png",
+            "runs": 1,
+            "materialCounts": {
+              "r6": 3,
+              "material-confirmed-ぶどう": 2,
+              "r8": 1,
+              "r15": 1,
+              "material-confirmed-茶葉": 1
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_6908.png",
+            "runs": 1,
+            "materialCounts": {
+              "r6": 2,
+              "material-confirmed-茶葉": 3,
+              "material-confirmed-ぶどう": 2,
+              "r12": 1
             },
             "materialsComplete": true
           }
@@ -24125,6 +24160,20 @@
         "strength": 258,
         "statSource": "IMG_6882.png",
         "limitLevel": 99,
+        "image": true
+      },
+      {
+        "id": "pet-honey-m-3-0",
+        "name": "プリおにぶるー",
+        "level": 1,
+        "strength": 138,
+        "limitLevel": 64,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": true,
+        "fusion": false,
+        "statSource": "IMG_0128.png",
+        "recruitDetailsUnconfirmed": true,
         "image": true
       }
     ],
