@@ -11,6 +11,11 @@
     #myge-comments .mc-muted{font-size:13px;color:#667085}
     #myge-comments .mc-list{display:grid;gap:10px;margin:16px 0}
     #myge-comments .mc-entry{background:#f4f6fb;border-radius:10px;padding:12px}
+    #myge-comments .mc-entry-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+    #myge-comments .mc-badge{display:inline-block;padding:3px 8px;border-radius:7px;font-size:12px;font-weight:800;line-height:1.4}
+    #myge-comments .mc-confirmed{background:#fce4e2;color:#a51d19;border:1px solid #e7a29d}
+    #myge-comments .mc-updated{background:#e4f4e7;color:#176436;border:1px solid #a4cdb0}
+    #myge-comments .mc-notice{background:#f0f4e8;color:#39583e;border:1px solid #d2ddc5;border-radius:9px;padding:10px 12px;font-size:13px}
     #myge-comments .mc-meta{font-size:12px;color:#667085}
     #myge-comments .mc-body{white-space:pre-wrap;overflow-wrap:anywhere}
     #myge-comments .mc-admin-reply{margin:12px 0 6px;padding:12px;border-left:3px solid #b99a51;background:#fffdf5;border-radius:8px;color:#203b2b}
@@ -34,6 +39,7 @@
   panel.innerHTML=`
     <h2>攻略情報・コメント</h2>
     <p class="mc-muted">図鑑への情報提供は <a href="/contribute">情報提供フォーム・撮影ガイド</a> からも受け付けています。</p>
+    <p class="mc-notice">コメントは管理人が確認した後に公開されます。攻略サイトに反映された情報には「更新済み」が表示されます。個別の返信がない場合も、公開されたコメントは管理人が確認しております。</p>
     <p class="mc-muted" id="mc-target"></p>
     <div class="mc-list" id="mc-list" aria-live="polite"></div>
     <form id="mc-form">
@@ -83,7 +89,10 @@
       if(!d.comments.length){list.append(el('p','まだ公開されたコメントはありません。情報提供をお待ちしています。','mc-muted'));return;}
       for(const c of d.comments){
         const box=el('article',undefined,'mc-entry');
-        box.append(el('strong',c.name),el('p',c.category+' ・ No.'+c.id+' ・ '+formatDate(c.created_at),'mc-meta'),el('p',c.body,'mc-body'));
+        const head=el('div',undefined,'mc-entry-head');
+        head.append(el('strong',c.name),el('span','✓ 管理人確認済み','mc-badge mc-confirmed'));
+        if(Number(c.guide_updated)===1)head.append(el('span','✓ 更新済み','mc-badge mc-updated'));
+        box.append(head,el('p',c.category+' ・ No.'+c.id+' ・ '+formatDate(c.created_at),'mc-meta'),el('p',c.body,'mc-body'));
         if(typeof c.reply_body==='string'&&c.reply_body){
           const reply=el('section',undefined,'mc-admin-reply');
           reply.append(el('strong','管理人からの返信','mc-admin-label'),el('p',formatDate(c.reply_updated_at||c.reply_created_at),'mc-meta'),el('p',c.reply_body,'mc-body'));
