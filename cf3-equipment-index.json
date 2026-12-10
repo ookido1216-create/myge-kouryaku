@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "d1817203962217dd0327b07ceb938683f6ebe00e",
+    "cf3.html": "79ebe383e7f4471d186c63ea5b20276a162e7652",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -121,7 +121,8 @@
     "cf3-inventory-dec82-images.js": "8c7e1fda2f10324cb94d19d43572f2ddd9527ebd",
     "cf3-inventory-dec83-images.js": "5707e01fa2e2214cc055a37e4c44c673ca19e009",
     "cf3-inventory-dec86-images.js": "fd5d814c2ab27244841e8977c3a432b906e8c56e",
-    "cf3-inventory-dec87-images.js": "3a5f035a96e362163873b8c03de8ba0729a61807"
+    "cf3-inventory-dec87-images.js": "3a5f035a96e362163873b8c03de8ba0729a61807",
+    "fishing-challenge.js": "4f969d21e6f58cb37cdcb4538a86f359964737b4"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],

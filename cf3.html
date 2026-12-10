@@ -146,12 +146,37 @@ main nav .home-nav{background:#25385f;color:#fff;border-color:#25385f;font-weigh
 .poyo-peek .play-poyo{width:36px;height:36px}
 .search-play .fish-peek{margin-left:auto;min-width:52px;min-height:48px;padding:4px;background:transparent;border:0;box-shadow:none;line-height:1;-webkit-tap-highlight-color:transparent}
 .fish-peek .play-fish{display:block;width:48px;height:36px;object-fit:contain}
-.search-play.fishing-game{display:grid;justify-items:start;background:#fff8ea;padding:16px;border-radius:14px}
-.fishing-game p{margin:0}
-.guide-page #content .fishing-game .fish-cast{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 16px;border:2px solid #173a25;background:#245437;color:white;border-radius:11px;font-size:17px;font-weight:800;box-shadow:0 3px 0 #173a25}
-.fishing-game .fish-cast:active{transform:translateY(2px)}
-.fishing-game .fish-catch{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
-.fishing-game .fish-catch .play-fish{width:64px;height:44px;object-fit:contain}
+.search-play.fish-challenge{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;background:#faf6e9;color:#253d32;border:1px solid #d6c9a9;padding:16px;border-radius:16px;user-select:none;-webkit-user-select:none}
+.fish-challenge [hidden]{display:none!important}
+.fish-challenge .fc-pond{height:175px;background:linear-gradient(#d9efe5 0%,#d9efe5 29%,#83c6cd 30%,#3b929e 65%,#276777 100%);border-radius:13px;position:relative;overflow:hidden;border:1px solid #aac9be;width:100%}
+.fc-shore{position:absolute;left:0;bottom:0;height:72%;width:14%;background:#b4a77a;clip-path:polygon(0 0,100% 8%,70% 65%,100% 100%,0 100%)}
+.fc-wave{position:absolute;width:30px;height:5px;border-top:2px solid #e2f6ed99;border-radius:50%}
+.fc-angler{position:absolute;top:5%;left:5%;font-size:32px}
+.fc-swimmer{position:absolute;left:78%;top:60%;font-size:37px;line-height:1.2;transform:translate(-50%,-50%);filter:drop-shadow(0 3px 3px #0003)}
+.fc-time{position:absolute;right:9px;top:9px;font-size:12px;font-weight:800;color:#315b4c;background:#ffffffdf;padding:5px 9px;border-radius:8px}
+.fc-line{position:absolute;height:1px;background:#fff;transform-origin:left center;left:19%;top:24%}
+.fc-metrics{display:flex;justify-content:space-between;gap:6px;font-size:12px;font-weight:700;margin-top:6px}
+.fc-bar{height:20px;background:#e7dfce;border-radius:7px;overflow:hidden;border:1px solid #d5c9ae}
+.fc-fill{height:100%;display:block;width:0%;background:#3e8553}
+.fc-tension{height:27px;background:linear-gradient(to right,#cbdde2 0% 32%,#84bc7b 32% 73%,#f0cf82 73% 88%,#de8477 88% 100%);position:relative;border:1px solid #b7b29e;border-radius:7px}
+.fc-target{position:absolute;left:32%;width:41%;height:100%;display:flex;align-items:center;justify-content:center;font-size:10px;color:#214d30;font-weight:800}
+.fc-needle{position:absolute;top:-3px;height:31px;width:6px;border-radius:3px;background:#283a33;border:1px solid white;left:44%;transform:translateX(-50%);box-shadow:0 1px 3px #0004}
+.fc-ticks,.fc-count{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#596b5d}
+.fish-challenge .fc-message{font-size:14px;font-weight:700;text-align:center;min-height:38px;display:flex;align-items:center;justify-content:center;margin:0;color:#385b3d}
+.fish-challenge .fc-message:empty{display:none}
+.guide-page #content .fish-challenge .fc-primary{display:block;width:100%;min-height:56px;background:#28583b;color:white;border:2px solid #173b28;border-radius:11px;box-shadow:0 3px 0 #173b28;font-size:17px;font-weight:800;padding:12px 10px;line-height:1.4;touch-action:manipulation;-webkit-text-fill-color:#fff}
+.guide-page #content .fish-challenge .fc-reel{touch-action:none;-webkit-touch-callout:none;user-select:none}
+.guide-page #content .fish-challenge .fc-primary:active,.guide-page #content .fish-challenge .fc-reel.held{background:#1b402a;transform:translateY(2px);box-shadow:0 1px 0 #173b28}
+.fish-challenge .fc-help{font-size:12px;line-height:1.7;color:#596b5d;text-align:center;margin:8px 0 2px}
+.fc-result{background:#fffdf6;border:1px solid #d6c9a9;border-radius:12px;padding:14px;text-align:center;margin-top:5px}
+.fish-challenge .fc-rarity{font-size:12px;font-weight:800;color:#89651e;margin:0}
+.fc-prize{font-size:50px;line-height:1.2;margin:6px auto}
+.fc-fish-image{display:block;object-fit:contain;width:100%;height:100%}
+.fc-prize .fc-fish-image{width:132px;height:96px;margin:auto}
+.fc-swimmer .fc-fish-image{width:66px;height:48px}
+.fc-name{font-size:22px;font-weight:800}
+.fish-challenge .fc-desc{font-size:15px;line-height:1.7;margin:10px 0 14px;color:#46543c}
+.fc-count{border-top:1px solid #ded4ba;padding-top:8px;font-size:12px}
 @media(prefers-reduced-motion:no-preference){
  .fish-peek .play-fish{animation:fish-peek 4.8s ease-in-out infinite;transform-origin:center}
  @keyframes fish-peek{0%,54%,84%,100%{transform:none}61%{transform:translate(-4px,-2px) rotate(-5deg)}68%{transform:translate(4px,1px) rotate(5deg)}76%{transform:translate(-2px,-1px) rotate(-3deg)}}
@@ -177,7 +202,7 @@ main nav .home-nav{background:#25385f;color:#fff;border-color:#25385f;font-weigh
 <script src="cf3-inventory-dec74-images.js"></script>
 <script src="cf3-inventory-dec75-images.js"></script>
 <script src="cf3-inventory-dec76-images.js"></script>
-<script src="poyo-touch.js?v=3"></script><script src="cf3-inventory-dec89-images.js"></script><script src="cf3-inventory-dec88-images.js"></script><script src="cf3-inventory-dec87-images.js"></script><script src="cf3-inventory-dec86-images.js"></script><script src="cf3-inventory-dec85-images.js"></script><script src="cf3-inventory-dec84-images.js"></script><script src="cf3-inventory-dec83-images.js"></script><script src="cf3-inventory-dec82-images.js"></script><script src="cf3-inventory-dec81-images.js"></script><script src="cf3-inventory-dec80-images.js"></script><script src="cf3-inventory-dec79-images.js"></script><script src="cf3-inventory-dec78-images.js"></script><script src="cf3-inventory-dec77-images.js"></script><script src="cf3-inventory-dec71-images.js"></script><script src="cf3-inventory-dec70-images.js"></script><script src="cf3-inventory-dec69-images.js"></script><script src="cf3-inventory-dec68-images.js"></script><script src="cf3-inventory-dec67-images.js"></script><script src="cf3-inventory-dec66-images.js"></script><script src="cf3-inventory-dec65-images.js"></script><script src="cf3-inventory-dec64-images.js"></script><script src="cf3-material-dec-images.js"></script><script>window.CF3EquipmentArchive={};</script><script src="cf3-equipment-archive-0.js"></script><script>Object.assign(window.CF3EquipmentArchive,window.CF3EquipmentImages||{});</script><script src="cf3-equipment-archive-1.js"></script><script>Object.assign(window.CF3EquipmentArchive,window.CF3EquipmentImages||{});</script><script src="cf3-equipment-images.js?v=restore2"></script><script>window.CF3EquipmentImages={...window.CF3EquipmentArchive,...window.CF3EquipmentImages};</script><script>window.CF3LegacyMonsterImages={};</script><script src="cf3-monster-archive-2.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-archive-1.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-archive-0.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-images-legacy.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-archive-3.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-archive-4.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-images.js?v=20261201e"></script><script>window.CF3MonsterImages={...window.CF3LegacyMonsterImages,...window.CF3MonsterImages};</script><script src="cf3-facility-images.js?v=1"></script><script src="cf3-royal-gacha-image.js"></script><script src="cf3-event-plaza-image.js"></script><script src="cf3-race-facility-images.js"></script><script src="cf3-companion-images.js"></script><script src="cf3-visitor-images.js"></script><script src="cf3-reed-images.js"></script><script src="cf3-inlet-images.js"></script><script src="cf3-mist-lake-images.js?v=20261203-details"></script><script src="cf3-material-monster-fix.js?v=2"></script><script src="cf3-pet-dec-images.js"></script><script src="cf3-pets.js?v=20261203-hanayousei"></script><script src="cf3-observed-equipment.js?v=20261203-inventory20"></script><script src="cf3-market-extra-images.js"></script><script src="cf3-shepherd-images.js"></script><script src="cf3-inventory-dec-images.js"></script><script src="cf3-item-extra-images.js"></script><script src="cf3-inventory-dec2-images.js"></script><script src="cf3-inventory-dec3-images.js"></script><script src="cf3-inventory-dec4-images.js"></script><script src="cf3-inventory-dec5-images.js"></script><script src="cf3-inventory-dec6-images.js"></script><script src="cf3-guild-images.js"></script><script src="cf3-pet-ranch-images.js"></script><script src="cf3-analytics.js"></script><script src="cf3-fortune.js?v=analytics"></script><script src="cf3-recommend.js"></script><script>
+<script src="poyo-touch.js?v=3"></script><script src="fishing-challenge.js?v=1"></script><script src="cf3-inventory-dec89-images.js"></script><script src="cf3-inventory-dec88-images.js"></script><script src="cf3-inventory-dec87-images.js"></script><script src="cf3-inventory-dec86-images.js"></script><script src="cf3-inventory-dec85-images.js"></script><script src="cf3-inventory-dec84-images.js"></script><script src="cf3-inventory-dec83-images.js"></script><script src="cf3-inventory-dec82-images.js"></script><script src="cf3-inventory-dec81-images.js"></script><script src="cf3-inventory-dec80-images.js"></script><script src="cf3-inventory-dec79-images.js"></script><script src="cf3-inventory-dec78-images.js"></script><script src="cf3-inventory-dec77-images.js"></script><script src="cf3-inventory-dec71-images.js"></script><script src="cf3-inventory-dec70-images.js"></script><script src="cf3-inventory-dec69-images.js"></script><script src="cf3-inventory-dec68-images.js"></script><script src="cf3-inventory-dec67-images.js"></script><script src="cf3-inventory-dec66-images.js"></script><script src="cf3-inventory-dec65-images.js"></script><script src="cf3-inventory-dec64-images.js"></script><script src="cf3-material-dec-images.js"></script><script>window.CF3EquipmentArchive={};</script><script src="cf3-equipment-archive-0.js"></script><script>Object.assign(window.CF3EquipmentArchive,window.CF3EquipmentImages||{});</script><script src="cf3-equipment-archive-1.js"></script><script>Object.assign(window.CF3EquipmentArchive,window.CF3EquipmentImages||{});</script><script src="cf3-equipment-images.js?v=restore2"></script><script>window.CF3EquipmentImages={...window.CF3EquipmentArchive,...window.CF3EquipmentImages};</script><script>window.CF3LegacyMonsterImages={};</script><script src="cf3-monster-archive-2.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-archive-1.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-archive-0.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-images-legacy.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-archive-3.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-archive-4.js"></script><script>Object.assign(window.CF3LegacyMonsterImages,window.CF3MonsterImages||{});</script><script src="cf3-monster-images.js?v=20261201e"></script><script>window.CF3MonsterImages={...window.CF3LegacyMonsterImages,...window.CF3MonsterImages};</script><script src="cf3-facility-images.js?v=1"></script><script src="cf3-royal-gacha-image.js"></script><script src="cf3-event-plaza-image.js"></script><script src="cf3-race-facility-images.js"></script><script src="cf3-companion-images.js"></script><script src="cf3-visitor-images.js"></script><script src="cf3-reed-images.js"></script><script src="cf3-inlet-images.js"></script><script src="cf3-mist-lake-images.js?v=20261203-details"></script><script src="cf3-material-monster-fix.js?v=2"></script><script src="cf3-pet-dec-images.js"></script><script src="cf3-pets.js?v=20261203-hanayousei"></script><script src="cf3-observed-equipment.js?v=20261203-inventory20"></script><script src="cf3-market-extra-images.js"></script><script src="cf3-shepherd-images.js"></script><script src="cf3-inventory-dec-images.js"></script><script src="cf3-item-extra-images.js"></script><script src="cf3-inventory-dec2-images.js"></script><script src="cf3-inventory-dec3-images.js"></script><script src="cf3-inventory-dec4-images.js"></script><script src="cf3-inventory-dec5-images.js"></script><script src="cf3-inventory-dec6-images.js"></script><script src="cf3-guild-images.js"></script><script src="cf3-pet-ranch-images.js"></script><script src="cf3-analytics.js"></script><script src="cf3-fortune.js?v=analytics"></script><script src="cf3-recommend.js"></script><script>
 const root=document.getElementById('content'), d=window.CF3;for(const m of d.monsters){if(window.CF3MonsterImages?.[m.name])m.image=window.CF3MonsterImages[m.name];}const petMonsterNames={
  'テンスィWS(堕)':'テンスィＷＳ(堕)',
  'テンスィBT(堕)':'テンスィＢＴ(堕)',
@@ -3817,37 +3842,7 @@ function appendSearchGame(query){
  if(hiddenFish){const img=picture({name:hiddenFish,image:getFishingImage(hiddenFish)},'play-fish');img.alt='';peek.append(img);}
  else peek.textContent='🐟';
  panel.append(peek);
- peek.onclick=()=>{
-  panel.replaceChildren();
-  panel.classList.add('fishing-game');
-  panel.append(el('strong','釣りミニゲーム'),el('p','ウキを投げて、沈んだらすぐにタップ！ タイミングよく押すと魚が釣れます。'));
-  const button=el('button','🎣 スタート','fish-cast');button.type='button';
-  const message=el('p');message.setAttribute('role','status');
-  panel.append(button,message);
-  let state='ready',timer;
-  function reset(text){
-   clearTimeout(timer);
-   state='ready';button.textContent='🎣 もう一度釣る';message.textContent=text;
-  }
-  button.onclick=()=>{
-   if(state==='ready'){
-    state='waiting';message.textContent='ウキが沈むのを待ってください。';button.textContent='🔴 ウキを引く';
-    timer=setTimeout(()=>{
-     if(!panel.isConnected)return;
-     state='bite';button.textContent='💦 今だ！';message.textContent='ウキが沈みました！';
-     timer=setTimeout(()=>{if(panel.isConnected)reset('魚が逃げました。もう一度遊べます。');},1600);
-    },900+Math.random()*1800);
-   }else if(state==='waiting')reset('少し早かったようです。もう一度遊べます。');
-   else{
-    const name=randomFish(fishNames);
-    reset(name+'が釣れました！');
-    const result=el('span','','fish-catch');
-    const img=getFishingImage(name);if(img)result.append(picture({name,image:img},'play-fish'));
-    const a=el('a','図鑑で見る');a.href='#fish-entry/'+encodeURIComponent(name);result.append(a);message.append(result);
-   }
-  };
-  button.focus({preventScroll:true});
- };
+ peek.onclick=()=>{window.mountFishingChallenge(panel,fishingSpots.flatMap(([,rows])=>rows),getFishingImage);};
 }
 
 function renderSearch(query){
