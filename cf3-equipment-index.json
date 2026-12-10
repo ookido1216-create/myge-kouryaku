@@ -119,7 +119,8 @@
     "cf3-inventory-dec80-images.js": "3f2aee4fa5e472002b5f0b2922640e8257019d93",
     "cf3-inventory-dec81-images.js": "84655bcf97253159a245ecb083350320e1f639da",
     "cf3-inventory-dec82-images.js": "8c7e1fda2f10324cb94d19d43572f2ddd9527ebd",
-    "cf3-inventory-dec83-images.js": "5707e01fa2e2214cc055a37e4c44c673ca19e009"
+    "cf3-inventory-dec83-images.js": "5707e01fa2e2214cc055a37e4c44c673ca19e009",
+    "cf3-inventory-dec86-images.js": "fd5d814c2ab27244841e8977c3a432b906e8c56e"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -14160,7 +14161,7 @@
         "笹の谷"
       ],
       "variants": [],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "appearanceOnly": true,
       "observationSources": [
         "IMG_6869.jpeg"
@@ -14178,7 +14179,7 @@
         "笹の谷"
       ],
       "variants": [],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "appearanceOnly": true,
       "observationSources": [
         "IMG_6869.jpeg"
@@ -14196,7 +14197,7 @@
         "笹の谷"
       ],
       "variants": [],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "appearanceOnly": true,
       "observationSources": [
         "IMG_6869.jpeg"
@@ -14214,7 +14215,7 @@
         "笹の谷"
       ],
       "variants": [],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "appearanceOnly": true,
       "observationSources": [
         "IMG_6869.jpeg"
@@ -14232,7 +14233,7 @@
         "笹の谷"
       ],
       "variants": [],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "appearanceOnly": true,
       "observationSources": [
         "IMG_6869.jpeg"
@@ -14265,7 +14266,7 @@
           ]
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "appearanceOnly": true,
       "observationSources": [
         "IMG_6870.png"
@@ -14275,14 +14276,6 @@
   "pendingImageFiles": {
     "cf3-inventory-dec85-images.js": [
       "ぶどうのミスリル刀"
-    ],
-    "cf3-inventory-dec86-images.js": [
-      "タケバスター",
-      "蒔絵棚β",
-      "蝶々のかんざし",
-      "豪華フレーム抹茶",
-      "鳳凰のぼんぼん",
-      "ひまわりぼんぼん"
     ]
   },
   "equipmentRaceBonus": {
