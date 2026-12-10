@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "ea58ec5e94c18b362a10b506f0f113edc35f3ba3",
+    "cf3.html": "9bbf2f54d675de742e35ff24d9d839984dbaf841",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -3892,6 +3892,51 @@
           }
         ],
         "battlesPerRun": 7
+      },
+      {
+        "id": "stage-fruit-valley",
+        "name": "果樹の谷",
+        "unlockLevelObserved": 140,
+        "unlockLevelObservedSource": "2026-12-10 利用者の解放確認報告・IMG_6858.png・IMG_6859.png",
+        "battlesPerRun": 7,
+        "monsters": [
+          "shared-monster-248",
+          "shared-monster-249",
+          "shared-monster-250",
+          "shared-monster-251",
+          "shared-monster-252",
+          "shared-monster-253"
+        ],
+        "items": [],
+        "materials": [
+          "r15",
+          "r12",
+          "r6",
+          "material-confirmed-茶葉"
+        ],
+        "pending": true,
+        "itemTotalUnknown": true,
+        "experienceObservations": [
+          {
+            "source": "IMG_6859.png",
+            "runs": 1,
+            "experience": 243684
+          }
+        ],
+        "experiencePerRun": 243684,
+        "materialObservations": [
+          {
+            "source": "IMG_6859.png",
+            "runs": 1,
+            "materialCounts": {
+              "r15": 2,
+              "r12": 2,
+              "r6": 3,
+              "material-confirmed-茶葉": 1
+            },
+            "materialsComplete": true
+          }
+        ]
       }
     ],
     "monsters": [
@@ -5281,7 +5326,6 @@
         "id": "shared-monster-248",
         "name": "人参うさぶ",
         "referenceStageName": "果樹の谷",
-        "stageUnconfirmed": true,
         "image": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
@@ -5289,13 +5333,13 @@
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "detail": "種族：獣。「獣から守る」防具で受ける痛手が減ります。特性：未確認。"
       },
       {
         "id": "shared-monster-249",
         "name": "爆裂チェリー",
         "referenceStageName": "果樹の谷",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
@@ -5308,7 +5352,6 @@
         "id": "shared-monster-250",
         "name": "豆鬼赤",
         "referenceStageName": "果樹の谷",
-        "stageUnconfirmed": true,
         "image": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
@@ -5322,7 +5365,6 @@
         "id": "shared-monster-251",
         "name": "チビぶた",
         "referenceStageName": "果樹の谷",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
@@ -5335,7 +5377,6 @@
         "id": "shared-monster-252",
         "name": "祭ぶた",
         "referenceStageName": "果樹の谷",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
@@ -5348,7 +5389,6 @@
         "id": "shared-monster-253",
         "name": "青ハラペコぶた",
         "referenceStageName": "果樹の谷",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
@@ -24727,7 +24767,14 @@
     "stage4UnlockCondition": "不明"
   },
   "guildSourceBlob": "fbcc0405168df9663b582aebbf260cf00a3ee536",
-  "pendingImageFiles": {},
+  "pendingImageFiles": {
+    "cf3-inventory-dec84-images.js": [
+      "爆裂チェリー",
+      "チビぶた",
+      "祭ぶた",
+      "青ハラペコぶた"
+    ]
+  },
   "fishingDescriptions": {
     "花びらメダカ": "花びらが流れてきたのかと思うほど小さい",
     "オイカワ": "浅い瀬をすいすい泳ぐ",
@@ -25017,7 +25064,6 @@
     ],
     "statusConflictsRetained": [],
     "unregisteredStageNames": [
-      "果樹の谷",
       "つる草の迷路",
       "収穫の広場",
       "古いしぼり小屋"
