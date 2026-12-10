@@ -144,6 +144,18 @@ main nav .home-nav{background:#25385f;color:#fff;border-color:#25385f;font-weigh
 .search-play{display:flex;align-items:center;gap:12px;margin:10px 0}.search-play button{cursor:pointer;touch-action:manipulation;min-width:52px;min-height:52px;border:1px solid #d5c8ac;border-radius:14px;background:#fffcf2;font-size:24px}.play-poyo{width:48px;height:48px;object-fit:contain;vertical-align:middle}/* Hidden poyo at the end of the results. */
 .search-play .poyo-peek{margin-left:auto;min-width:48px;min-height:48px;padding:4px;background:transparent;border:0;box-shadow:none;line-height:1;-webkit-tap-highlight-color:transparent}
 .poyo-peek .play-poyo{width:36px;height:36px}
+.search-play .fish-peek{margin-left:auto;min-width:52px;min-height:48px;padding:4px;background:transparent;border:0;box-shadow:none;line-height:1;-webkit-tap-highlight-color:transparent}
+.fish-peek .play-fish{display:block;width:48px;height:36px;object-fit:contain}
+.search-play.fishing-game{display:grid;justify-items:start;background:#fff8ea;padding:16px;border-radius:14px}
+.fishing-game p{margin:0}
+.guide-page #content .fishing-game .fish-cast{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 16px;border:2px solid #173a25;background:#245437;color:white;border-radius:11px;font-size:17px;font-weight:800;box-shadow:0 3px 0 #173a25}
+.fishing-game .fish-cast:active{transform:translateY(2px)}
+.fishing-game .fish-catch{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fishing-game .fish-catch .play-fish{width:64px;height:44px;object-fit:contain}
+@media(prefers-reduced-motion:no-preference){
+ .fish-peek .play-fish{animation:fish-peek 4.8s ease-in-out infinite;transform-origin:center}
+ @keyframes fish-peek{0%,54%,84%,100%{transform:none}61%{transform:translate(-4px,-2px) rotate(-5deg)}68%{transform:translate(4px,1px) rotate(5deg)}76%{transform:translate(-2px,-1px) rotate(-3deg)}}
+}
 @media(prefers-reduced-motion:no-preference){
  .poyo-peek .play-poyo{animation:poyo-peek 4.8s ease-in-out infinite;transform-origin:center bottom}
  @keyframes poyo-peek{0%,57%,82%,100%{transform:none}63%{transform:translate(-2px,-5px) rotate(-6deg) scale(.96,1.04)}69%{transform:translate(2px,0) rotate(5deg) scale(1.06,.94)}75%{transform:translateY(-3px) rotate(-2deg)}}
@@ -592,6 +604,7 @@ const cookedFishItems=fishingSpots.flatMap(([spot,fish])=>fish.map(([fishName])=
  }
  return item;
 }));
+function getFishingImage(name){return fishingImages[name]?'data:image/webp;base64,'+fishingImages[name]:window.CF3FishingDecImages?.[name]||window.CF3FishingDec2Images?.[name]||window.CF3InventoryDec71Images?.[name]||window.CF3InventoryDec72Images?.[name];}
 function renderFishingGuide(parent,selected){
  parent.append(el('h1','釣り図鑑'),el('p','🌅 朝 ／ ☀️ 昼 ／ 🌇 夕 ／ 🌙 夜'));
  for(const [spot,fish] of fishingSpots){
@@ -604,7 +617,7 @@ function renderFishingGuide(parent,selected){
    const title=el('th');
    title.scope='row';
    const fishName=el('span','','fish-name');
-   const fishImage=fishingImages[name]?'data:image/webp;base64,'+fishingImages[name]:window.CF3FishingDecImages?.[name]||window.CF3FishingDec2Images?.[name]||window.CF3InventoryDec71Images?.[name]||window.CF3InventoryDec72Images?.[name];
+   const fishImage=getFishingImage(name);
    if(fishImage){
     const image=picture({name,image:fishImage},'fish-image');
     image.alt='';
@@ -3790,38 +3803,51 @@ const searchInput=document.getElementById('q');
 function appendSearchGame(query){
  if(query!=='ぽよ'&&query!=='釣り')return;
  const panel=el('div','','search-play');
- const button=el('button');
- button.type='button';
- const message=el('span');
- message.setAttribute('role','status');
- panel.append(button,message);
  root.append(panel);
  if(query==='ぽよ'){
   window.mountPoyoTouch(panel,picture(d.pets.find(p=>p.name==='ぽよ'),'play-poyo'));
- }else{
+  return;
+ }
+ const fishNames=[...new Set(fishingSpots.flatMap(([,rows])=>rows.map(([name])=>name)))];
+ const picturedFish=fishNames.filter(name=>getFishingImage(name));
+ const randomFish=names=>names[Math.floor(Math.random()*names.length)];
+ const hiddenFish=randomFish(picturedFish);
+ const peek=el('button','','fish-peek');peek.type='button';
+ peek.setAttribute('aria-label','釣りミニゲームの遊び方を見る');
+ if(hiddenFish){const img=picture({name:hiddenFish,image:getFishingImage(hiddenFish)},'play-fish');img.alt='';peek.append(img);}
+ else peek.textContent='🐟';
+ panel.append(peek);
+ peek.onclick=()=>{
+  panel.replaceChildren();
+  panel.classList.add('fishing-game');
+  panel.append(el('strong','釣りミニゲーム'),el('p','ウキを投げて、沈んだらすぐにタップ！ タイミングよく押すと魚が釣れます。'));
+  const button=el('button','🎣 スタート','fish-cast');button.type='button';
+  const message=el('p');message.setAttribute('role','status');
+  panel.append(button,message);
   let state='ready',timer;
-  button.textContent='🎣';
-  button.setAttribute('aria-label','ウキを投げる');
   function reset(text){
    clearTimeout(timer);
-   state='ready';button.textContent='🎣';button.setAttribute('aria-label','ウキを投げる');message.textContent=text;
+   state='ready';button.textContent='🎣 もう一度釣る';message.textContent=text;
   }
   button.onclick=()=>{
    if(state==='ready'){
-    state='waiting';message.textContent='ウキが沈んだらタップ！';button.textContent='🔴';button.setAttribute('aria-label','ウキを引く');
+    state='waiting';message.textContent='ウキが沈むのを待ってください。';button.textContent='🔴 ウキを引く';
     timer=setTimeout(()=>{
-     state='bite';button.textContent='💦';message.textContent='沈みました！';
-     timer=setTimeout(()=>reset('魚が逃げました。もう一度遊べます。'),1600);
+     if(!panel.isConnected)return;
+     state='bite';button.textContent='💦 今だ！';message.textContent='ウキが沈みました！';
+     timer=setTimeout(()=>{if(panel.isConnected)reset('魚が逃げました。もう一度遊べます。');},1600);
     },900+Math.random()*1800);
    }else if(state==='waiting')reset('少し早かったようです。もう一度遊べます。');
    else{
-    const fish=fishingSpots.flatMap(([,rows])=>rows);
-    const [name]=fish[Math.floor(Math.random()*fish.length)];
-    reset(name+'が釣れました！ ');
-    const a=el('a','図鑑で見る');a.href='#fish-entry/'+encodeURIComponent(name);message.append(a);
+    const name=randomFish(fishNames);
+    reset(name+'が釣れました！');
+    const result=el('span','','fish-catch');
+    const img=getFishingImage(name);if(img)result.append(picture({name,image:img},'play-fish'));
+    const a=el('a','図鑑で見る');a.href='#fish-entry/'+encodeURIComponent(name);result.append(a);message.append(result);
    }
   };
- }
+  button.focus({preventScroll:true});
+ };
 }
 
 function renderSearch(query){
@@ -3846,9 +3872,8 @@ function renderSearch(query){
  const summary=el('p','「'+query+'」の検索結果 '+hits.length+'件');
  summary.setAttribute('role','status');
  root.append(summary);
- if(query.trim()==='釣り')appendSearchGame('釣り');
  if(hits.length){const results=el('div','','links');for(const {item} of hits){const a=link(item);if(d.items.includes(item)||d.monsters.includes(item)||d.pets.includes(item)){a.addEventListener('click',()=>window.CF3Analytics?.event('search_result_open',{entry_name:item.name}));}if(d.items.includes(item)&&hits.some(other=>other.item!==item&&other.item.name===item.name&&d.monsters.includes(other.item))){a.append(el('small','装備','search-kind'));}results.append(a);}root.append(results);}else root.append(el('p','該当する情報はありません。'));
- if(query.trim()==='ぽよ')appendSearchGame('ぽよ');
+ if(query.trim()==='ぽよ'||query.trim()==='釣り')appendSearchGame(query.trim());
 }
 window.addEventListener('hashchange',render);
 document.getElementById('search').addEventListener('submit',event=>{
