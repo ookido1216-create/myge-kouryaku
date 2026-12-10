@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "bcc89778f9ddf1731c848686959c2acdf57c04c9",
+    "cf3.html": "04a375ec1401eb6d22e24dc6f9adf63ac571df90",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -123,7 +123,8 @@
     "cf3-inventory-dec83-images.js": "5707e01fa2e2214cc055a37e4c44c673ca19e009",
     "cf3-inventory-dec86-images.js": "fd5d814c2ab27244841e8977c3a432b906e8c56e",
     "cf3-inventory-dec87-images.js": "3a5f035a96e362163873b8c03de8ba0729a61807",
-    "cf3-inventory-dec88-images.js": "11247af9b7f3e804e705777d545908d28b69e176"
+    "cf3-inventory-dec88-images.js": "11247af9b7f3e804e705777d545908d28b69e176",
+    "cf3-inventory-dec89-images.js": "b6b585094cbe156a9a5e47b6e59ae975cf43bf42"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -23820,9 +23821,13 @@
         "informationCredits": [
           {
             "name": "真夜中さん",
-            "scope": "パンプンRからの進化・強さ・制限Lv"
+            "scope": "パンプンRからの進化・Lv35の強さ・制限Lv・戦闘タイプ・画像"
           }
-        ]
+        ],
+        "level": 35,
+        "battle": "剣",
+        "statSource": "IMG_6901.png",
+        "image": true
       },
       {
         "id": "pet-honey-m-1-5",
