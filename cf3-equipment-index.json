@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "4de2eb96fcfe26e029d91c793d4812edd4a0a66e",
+    "cf3.html": "4ca1a7b3710147cb9c15c7538aa22698013573c8",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -120,7 +120,8 @@
     "cf3-inventory-dec81-images.js": "84655bcf97253159a245ecb083350320e1f639da",
     "cf3-inventory-dec82-images.js": "8c7e1fda2f10324cb94d19d43572f2ddd9527ebd",
     "cf3-inventory-dec83-images.js": "5707e01fa2e2214cc055a37e4c44c673ca19e009",
-    "cf3-inventory-dec86-images.js": "fd5d814c2ab27244841e8977c3a432b906e8c56e"
+    "cf3-inventory-dec86-images.js": "fd5d814c2ab27244841e8977c3a432b906e8c56e",
+    "cf3-inventory-dec87-images.js": "3a5f035a96e362163873b8c03de8ba0729a61807"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -13005,6 +13006,19 @@
           "observedRaces": [
             "かぼちゃ族"
           ]
+        },
+        {
+          "variant": "＋",
+          "slot": "体",
+          "stat": "守り +12",
+          "level": 19,
+          "element": null,
+          "effects": [
+            "魅力 +1"
+          ],
+          "observedRaces": [
+            "妖精族"
+          ]
         }
       ],
       "imageRegistered": true
@@ -14270,6 +14284,43 @@
       "appearanceOnly": true,
       "observationSources": [
         "IMG_6870.png"
+      ]
+    },
+    {
+      "name": "六白黒豚ヘッド",
+      "stages": [],
+      "imageRegistered": true,
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +4",
+          "level": 41,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "appearanceOnly": true
+    },
+    {
+      "name": "牧人の銀すね当て",
+      "stages": [],
+      "imageRegistered": true,
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +11",
+          "level": 41,
+          "element": null,
+          "effects": [
+            "獣から守る"
+          ],
+          "observedRaces": []
+        }
       ]
     }
   ],
