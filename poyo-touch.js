@@ -25,7 +25,7 @@ window.mountPoyoTouch = function(panel, image){
   const form=add(panel,'form','');form.hidden=true;
   const field=add(form,'label','公開するニックネーム ');
   const name=add(field,'input','');name.maxLength=16;name.required=true;
-  const submit=add(form,'button','記録を送信');submit.type='submit';
+  const submit=add(form,'button','記録を送信する');submit.type='submit';submit.className='poyo-submit';
   const status=add(panel,'p','');status.setAttribute('role','status');
   add(panel,'strong','みんなのランキング TOP3');
   const list=add(panel,'ol','');
@@ -48,7 +48,7 @@ window.mountPoyoTouch = function(panel, image){
    clock.textContent='残り'+seconds+'秒　'+count+'回';
    if(!seconds||!panel.isConnected){
     clearInterval(timer);phase='done';form.hidden=!token;
-    status.textContent='終了！ 記録は'+count+'回です。'+(token?'':'今回は練習記録です。');
+    status.textContent='終了！ 記録は'+count+'回です。'+(token?'':'ランキングに接続できなかったため、今回は練習記録です。再スタートで再接続できます。');
     label.textContent='終了';tap.disabled=true;
     start.textContent='再スタート';start.disabled=false;
    }
@@ -70,12 +70,12 @@ window.mountPoyoTouch = function(panel, image){
   };
   form.onsubmit=async event=>{
    event.preventDefault();if(submit.disabled||phase!=='done')return;
-   submit.disabled=true;start.disabled=true;
+   submit.disabled=true;start.disabled=true;submit.textContent='送信中…';
    try{
     const data=await api('',{token,name:name.value.trim(),score:count});
     leaders(data.rows);form.hidden=true;status.textContent='記録を送信しました！';
    }catch(e){status.textContent=e.message;submit.disabled=false;}
-   finally{start.disabled=false;}
+   finally{start.disabled=false;submit.textContent='記録を送信する';}
   };
   start.focus({preventScroll:true});
  }
