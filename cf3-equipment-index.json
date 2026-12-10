@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "bc0b54833733540a117422fd3e8e3c61ab3c9f2a",
+    "cf3.html": "11ca9320364f86ef3344e2d503c308e7b195fa6f",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -14494,6 +14494,27 @@
       "appearanceOnly": true,
       "observationSources": [
         "IMG_6884.png"
+      ]
+    },
+    {
+      "name": "古いぶどう酒の剣",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（剣）",
+          "stat": "強さ 107",
+          "level": 127,
+          "effects": [
+            "会心"
+          ],
+          "element": null,
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": null,
+      "observationSources": [
+        "IMG_6914.png"
       ]
     }
   ],

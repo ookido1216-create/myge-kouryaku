@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "bc0b54833733540a117422fd3e8e3c61ab3c9f2a",
+    "cf3.html": "11ca9320364f86ef3344e2d503c308e7b195fa6f",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -3250,7 +3250,8 @@
           "r18",
           "r15",
           "material-confirmed-川魚",
-          "material-confirmed-古い櫂"
+          "material-confirmed-古い櫂",
+          "material-confirmed-湖の真珠"
         ],
         "pending": true,
         "experiencePerRun": 93047.92857142857,
@@ -19867,6 +19868,43 @@
           "IMG_6884.png"
         ],
         "imageSource": "IMG_6884.png"
+      },
+      {
+        "id": "smith-古いぶどう酒の剣",
+        "name": "古いぶどう酒の剣",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 107",
+            "level": 127,
+            "effects": [
+              "会心"
+            ]
+          }
+        ],
+        "observedRecipe": {
+          "facility": "鍛冶屋",
+          "name": "古いぶどう酒の剣",
+          "effect": "強さ 107 ／ Lv127から ／ 会心",
+          "ingredients": [
+            [
+              "古いぶどう酒",
+              1
+            ],
+            [
+              "鉄のかたまり",
+              36
+            ],
+            [
+              "ぶどう",
+              92
+            ]
+          ]
+        },
+        "equipmentObservationSources": [
+          "IMG_6914.png"
+        ]
       }
     ],
     "facility": [
@@ -21126,7 +21164,8 @@
         "id": "material-confirmed-琥珀",
         "name": "琥珀",
         "image": true,
-        "dropStageOnly": true
+        "dropStageOnly": true,
+        "dropSource": "IMG_6915.png（最近拾った所：ミツバチの巣箱・琥珀の木立）"
       },
       {
         "id": "material-confirmed-ほら穴の水晶",
@@ -21149,7 +21188,8 @@
         "id": "material-confirmed-湖の真珠",
         "name": "湖の真珠",
         "image": true,
-        "dropStageOnly": true
+        "dropStageOnly": true,
+        "dropSource": "IMG_6914.png（最近拾った所：霧の湖・小舟の入江）"
       },
       {
         "id": "material-confirmed-黄金のもみじ",
@@ -21203,6 +21243,13 @@
         "dropSource": "2026-12-08 利用者のヒツジの牧場でのドロップ確認・IMG_0108.png（最近拾った所）",
         "imageSource": "IMG_0105.png（建設素材のアイコン）",
         "image": true
+      },
+      {
+        "id": "material-confirmed-古いぶどう酒",
+        "name": "古いぶどう酒",
+        "dropStageOnly": true,
+        "detail": "古いぶどう酒の剣の作成に使用する素材です。",
+        "observationSource": "IMG_6914.png（鍛冶屋の必要素材）"
       }
     ],
     "pets": [
@@ -25260,6 +25307,25 @@
         [
           "川魚",
           3
+        ]
+      ]
+    },
+    {
+      "facility": "鍛冶屋",
+      "name": "古いぶどう酒の剣",
+      "effect": "強さ 107 ／ Lv127から ／ 会心",
+      "ingredients": [
+        [
+          "古いぶどう酒",
+          1
+        ],
+        [
+          "鉄のかたまり",
+          36
+        ],
+        [
+          "ぶどう",
+          92
         ]
       ]
     }
