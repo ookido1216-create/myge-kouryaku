@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "746fdef94b285466fc153b21e96104cf1e6d7375",
+    "cf3.html": "bc0b54833733540a117422fd3e8e3c61ab3c9f2a",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -6277,7 +6277,24 @@
         "id": "i40",
         "name": "鉄の兜",
         "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "★",
+            "slot": "頭",
+            "stat": "守り +7",
+            "level": 8,
+            "element": null,
+            "effects": [
+              "鉄のの一式",
+              "鳥から守る"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0126.png"
+        ]
       },
       {
         "id": "i41",
@@ -7035,7 +7052,25 @@
         "id": "i92",
         "name": "水風船緑α",
         "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 16",
+            "level": 15,
+            "element": null,
+            "effects": [
+              "魅力 +1"
+            ],
+            "observedRaces": [
+              "魔法族"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0131.png"
+        ]
       },
       {
         "id": "i93",
@@ -7427,7 +7462,21 @@
         "id": "i117",
         "name": "紅クリスタルダガー",
         "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 17",
+            "level": 16,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0126.png"
+        ]
       },
       {
         "id": "i118",
@@ -7589,7 +7638,25 @@
         "id": "i127",
         "name": "氷像ぽよ",
         "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +5",
+            "level": 16,
+            "element": "水",
+            "effects": [
+              "鳥から守る"
+            ],
+            "observedRaces": [
+              "ドワーフ"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0126.png"
+        ]
       },
       {
         "id": "i128",
@@ -7673,8 +7740,14 @@
             "element": null,
             "effects": [
               "魅力 +1"
+            ],
+            "observedRaces": [
+              "招き猫族"
             ]
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0126.png"
         ]
       },
       {
@@ -7763,7 +7836,21 @@
         "id": "i138",
         "name": "熱砂のファティーグ",
         "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +14",
+            "level": 24,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0126.png"
+        ]
       },
       {
         "id": "i139",
@@ -7986,7 +8073,22 @@
             "observedRaces": [
               "花の民"
             ]
+          },
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +7",
+            "level": 25,
+            "element": "火",
+            "effects": [
+              "茸から守る",
+              "魅力 +3"
+            ],
+            "observedRaces": []
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0131.png"
         ]
       },
       {
@@ -8609,9 +8711,23 @@
             "effects": [
               "見た目用"
             ]
+          },
+          {
+            "variant": "＋",
+            "slot": "足",
+            "stat": "守り +4",
+            "level": 33,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ],
+            "observedRaces": []
           }
         ],
-        "appearanceOnly": true
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_0131.png"
+        ]
       },
       {
         "id": "i212",
@@ -15199,8 +15315,14 @@
             "stat": "守り +14",
             "level": 55,
             "element": null,
-            "effects": []
+            "effects": [],
+            "observedRaces": [
+              "星の民"
+            ]
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0131.png"
         ]
       },
       {
@@ -19723,6 +19845,28 @@
           "IMG_6883.png"
         ],
         "imageSource": "IMG_6883.png"
+      },
+      {
+        "id": "observed-equipment-クリッドリング",
+        "name": "クリッドリング",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +11",
+            "level": 140,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6884.png"
+        ],
+        "imageSource": "IMG_6884.png"
       }
     ],
     "facility": [
@@ -21941,8 +22085,8 @@
       {
         "id": "pet-stage-m21",
         "name": "土ぴのこ",
-        "level": 16,
-        "strength": 44,
+        "level": 1,
+        "strength": 38,
         "limitLevel": 10,
         "battle": "斧",
         "skill": "かたい敵にも効く",
@@ -21951,7 +22095,8 @@
         "evolutionFrom": "p22",
         "image": true,
         "evolutionLevel": 30,
-        "evolutionTo": "pet-yellow-mushroom-dog"
+        "evolutionTo": "pet-yellow-mushroom-dog",
+        "statSource": "IMG_6888.png"
       },
       {
         "id": "pet-bihaku-poyo",
@@ -23350,7 +23495,13 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 40,
+        "limitLevel": 49,
+        "battle": "杖",
+        "skill": "なし",
+        "statSource": "IMG_0129.png"
       },
       {
         "id": "pet-confirmed-extra-m-3-3",
@@ -25414,6 +25565,9 @@
     "cf3-inventory-dec90-images.js": [
       "マリアのコルセット",
       "笹だんご"
+    ],
+    "cf3-inventory-dec91-images.js": [
+      "クリッドリング"
     ]
   },
   "fishingDescriptions": {

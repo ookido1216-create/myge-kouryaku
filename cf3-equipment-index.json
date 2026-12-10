@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "746fdef94b285466fc153b21e96104cf1e6d7375",
+    "cf3.html": "bc0b54833733540a117422fd3e8e3c61ab3c9f2a",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -6099,10 +6099,15 @@
           "level": 55,
           "element": null,
           "effects": [],
-          "observedRaces": []
+          "observedRaces": [
+            "星の民"
+          ]
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_0131.png"
+      ]
     },
     {
       "name": "ヘルメット",
@@ -8798,10 +8803,15 @@
           "effects": [
             "魅力 +1"
           ],
-          "observedRaces": []
+          "observedRaces": [
+            "招き猫族"
+          ]
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_0126.png"
+      ]
     },
     {
       "name": "原始の弓",
@@ -9048,9 +9058,24 @@
           "observedRaces": [
             "花の民"
           ]
+        },
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +7",
+          "level": 25,
+          "element": "火",
+          "effects": [
+            "茸から守る",
+            "魅力 +3"
+          ],
+          "observedRaces": []
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_0131.png"
+      ]
     },
     {
       "name": "幸運のクローバーα",
@@ -9115,8 +9140,21 @@
       "stages": [
         "雪の村"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（剣）",
+          "stat": "強さ 17",
+          "level": 16,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_0126.png"
+      ]
     },
     {
       "name": "紅と桃",
@@ -10909,8 +10947,25 @@
       "stages": [
         "霧の沼"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（弓）",
+          "stat": "強さ 16",
+          "level": 15,
+          "element": null,
+          "effects": [
+            "魅力 +1"
+          ],
+          "observedRaces": [
+            "魔法族"
+          ]
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_0131.png"
+      ]
     },
     {
       "name": "水風船緑β",
@@ -11831,8 +11886,24 @@
       "stages": [
         "ゴブリンの洞窟"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "★",
+          "slot": "頭",
+          "stat": "守り +7",
+          "level": 8,
+          "element": null,
+          "effects": [
+            "鉄のの一式",
+            "鳥から守る"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_0126.png"
+      ]
     },
     {
       "name": "鉄の剣",
@@ -12196,8 +12267,21 @@
       "stages": [
         "古い遺跡"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +14",
+          "level": 24,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_0126.png"
+      ]
     },
     {
       "name": "熱砂のブーツ",
@@ -12442,8 +12526,25 @@
       "stages": [
         "雪の村"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +5",
+          "level": 16,
+          "element": "水",
+          "effects": [
+            "鳥から守る"
+          ],
+          "observedRaces": [
+            "ドワーフ"
+          ]
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_0126.png"
+      ]
     },
     {
       "name": "夫岩",
@@ -13990,10 +14091,24 @@
             "見た目用"
           ],
           "observedRaces": []
+        },
+        {
+          "variant": "＋",
+          "slot": "足",
+          "stat": "守り +4",
+          "level": 33,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
         }
       ],
       "imageRegistered": true,
-      "appearanceOnly": true
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_0131.png"
+      ]
     },
     {
       "name": "和装学生鞄",
@@ -14358,6 +14473,28 @@
       "observationSources": [
         "IMG_6883.png"
       ]
+    },
+    {
+      "name": "クリッドリング",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +11",
+          "level": 140,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6884.png"
+      ]
     }
   ],
   "pendingImageFiles": {
@@ -14366,6 +14503,9 @@
     ],
     "cf3-inventory-dec90-images.js": [
       "マリアのコルセット"
+    ],
+    "cf3-inventory-dec91-images.js": [
+      "クリッドリング"
     ]
   },
   "equipmentRaceBonus": {
