@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "823717fdb77723b340c6521615375531f370b1f4",
+    "cf3.html": "4de2eb96fcfe26e029d91c793d4812edd4a0a66e",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -2225,7 +2225,15 @@
           "observed-equipment-桜舞のこてαIV",
           "observed-equipment-十二単ドレス抹茶",
           "observed-equipment-流浪人トップ",
-          "observed-equipment-落語家の服緑"
+          "observed-equipment-落語家の服緑",
+          "observed-equipment-タケバスター",
+          "observed-equipment-備前長船",
+          "observed-equipment-たこせんα",
+          "observed-equipment-蒔絵棚β",
+          "observed-equipment-蝶々のかんざし",
+          "observed-equipment-お壱の丈長",
+          "observed-equipment-豪華フレーム抹茶",
+          "observed-equipment-鳳凰のぼんぼん"
         ],
         "materials": [
           "r6",
@@ -14481,7 +14489,16 @@
           }
         ],
         "image": true,
-        "appearanceOnly": true
+        "appearanceOnly": true,
+        "informationCredits": [
+          {
+            "name": "あきおうさん",
+            "scope": "笹の谷での入手確認"
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6869.jpeg"
+        ]
       },
       {
         "id": "observed-equipment-たこせんα",
@@ -14503,7 +14520,17 @@
             ]
           }
         ],
-        "image": true
+        "image": true,
+        "appearanceOnly": true,
+        "informationCredits": [
+          {
+            "name": "あきおうさん",
+            "scope": "笹の谷での入手確認"
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6869.jpeg"
+        ]
       },
       {
         "id": "observed-equipment-座敷っ子人形",
@@ -19365,10 +19392,18 @@
         "name": "備前長船",
         "detail": "小結パンダの依頼品です。性能・必要Lv・入手先は未確認です。",
         "equipmentObservationSources": [
-          "IMG_6845.png"
+          "IMG_6845.png",
+          "IMG_6869.jpeg"
         ],
         "imageSource": "IMG_6845.png（訪問者の依頼品一覧）",
-        "image": true
+        "image": true,
+        "appearanceOnly": true,
+        "informationCredits": [
+          {
+            "name": "あきおうさん",
+            "scope": "笹の谷での入手確認"
+          }
+        ]
       },
       {
         "id": "observed-equipment-ゲロッグシールド",
@@ -19446,6 +19481,119 @@
           "IMG_6860.png"
         ],
         "imageSource": "IMG_6860.png（訪問者の依頼品一覧）"
+      },
+      {
+        "id": "observed-equipment-タケバスター",
+        "name": "タケバスター",
+        "appearanceOnly": true,
+        "informationCredits": [
+          {
+            "name": "あきおうさん",
+            "scope": "笹の谷での入手確認"
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6869.jpeg"
+        ],
+        "detail": "見た目用。性能・必要Lvは未確認です。",
+        "imageSource": "IMG_6869.jpeg（笹の谷の入手装備一覧）",
+        "image": false
+      },
+      {
+        "id": "observed-equipment-蒔絵棚β",
+        "name": "蒔絵棚β",
+        "appearanceOnly": true,
+        "informationCredits": [
+          {
+            "name": "あきおうさん",
+            "scope": "笹の谷での入手確認"
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6869.jpeg"
+        ],
+        "detail": "見た目用。性能・必要Lvは未確認です。",
+        "imageSource": "IMG_6869.jpeg（笹の谷の入手装備一覧）",
+        "image": false
+      },
+      {
+        "id": "observed-equipment-蝶々のかんざし",
+        "name": "蝶々のかんざし",
+        "appearanceOnly": true,
+        "informationCredits": [
+          {
+            "name": "あきおうさん",
+            "scope": "笹の谷での入手確認"
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6869.jpeg"
+        ],
+        "detail": "見た目用。性能・必要Lvは未確認です。",
+        "imageSource": "IMG_6869.jpeg（笹の谷の入手装備一覧）",
+        "image": false
+      },
+      {
+        "id": "observed-equipment-豪華フレーム抹茶",
+        "name": "豪華フレーム抹茶",
+        "appearanceOnly": true,
+        "informationCredits": [
+          {
+            "name": "あきおうさん",
+            "scope": "笹の谷での入手確認"
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6869.jpeg"
+        ],
+        "detail": "見た目用。性能・必要Lvは未確認です。",
+        "imageSource": "IMG_6869.jpeg（笹の谷の入手装備一覧）",
+        "image": false
+      },
+      {
+        "id": "observed-equipment-鳳凰のぼんぼん",
+        "name": "鳳凰のぼんぼん",
+        "appearanceOnly": true,
+        "informationCredits": [
+          {
+            "name": "あきおうさん",
+            "scope": "笹の谷での入手確認"
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6869.jpeg"
+        ],
+        "detail": "見た目用。性能・必要Lvは未確認です。",
+        "imageSource": "IMG_6869.jpeg（笹の谷の入手装備一覧）",
+        "image": false
+      },
+      {
+        "id": "observed-equipment-ひまわりぼんぼん",
+        "name": "ひまわりぼんぼん",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +3",
+            "level": 33,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "獣から守る",
+              "魅力 +1",
+              "運 +1"
+            ],
+            "observedRaces": [
+              "かぼちゃ族"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6870.png"
+        ],
+        "imageSource": "IMG_6870.png",
+        "image": false
       }
     ],
     "facility": [
@@ -21164,10 +21312,16 @@
       {
         "id": "p25",
         "name": "しずくん",
-        "level": null,
-        "strength": null,
+        "level": 1,
+        "strength": 8,
         "limitLevel": null,
-        "gachaExclusive": true
+        "gachaExclusive": true,
+        "battle": "杖",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "statSource": "IMG_0123.png",
+        "image": false
       },
       {
         "id": "p26",
@@ -22979,7 +23133,13 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 122,
+        "limitLevel": 45,
+        "battle": "剣",
+        "skill": "なし",
+        "statSource": "IMG_0125.png"
       },
       {
         "id": "pet-confirmed-extra-m-2-12",
@@ -23692,6 +23852,20 @@
         "evolution": true,
         "fusion": true,
         "statSource": "IMG_0121(1).png",
+        "recruitDetailsUnconfirmed": true,
+        "image": true
+      },
+      {
+        "id": "pet-confirmed-extra-m-2-11",
+        "name": "ベビーコアラ",
+        "level": 1,
+        "strength": 131,
+        "limitLevel": 46,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": true,
+        "fusion": true,
+        "statSource": "IMG_0124.png",
         "recruitDetailsUnconfirmed": true,
         "image": true
       }
@@ -24888,6 +25062,15 @@
     "cf3-inventory-dec85-images.js": [
       "祭ぶた",
       "ぶどうのミスリル刀"
+    ],
+    "cf3-inventory-dec86-images.js": [
+      "タケバスター",
+      "蒔絵棚β",
+      "蝶々のかんざし",
+      "豪華フレーム抹茶",
+      "鳳凰のぼんぼん",
+      "ひまわりぼんぼん",
+      "しずくん"
     ]
   },
   "fishingDescriptions": {

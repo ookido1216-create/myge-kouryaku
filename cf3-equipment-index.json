@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "823717fdb77723b340c6521615375531f370b1f4",
+    "cf3.html": "4de2eb96fcfe26e029d91c793d4812edd4a0a66e",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -998,7 +998,9 @@
     },
     {
       "name": "お壱の丈長",
-      "stages": [],
+      "stages": [
+        "笹の谷"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -1025,7 +1027,17 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6869.jpeg"
+      ],
+      "informationCredits": [
+        {
+          "name": "あきおうさん",
+          "scope": "笹の谷での入手確認"
+        }
+      ]
     },
     {
       "name": "お月見フレーム",
@@ -3556,7 +3568,9 @@
     },
     {
       "name": "たこせんα",
-      "stages": [],
+      "stages": [
+        "笹の谷"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -3574,7 +3588,17 @@
           ]
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6869.jpeg"
+      ],
+      "informationCredits": [
+        {
+          "name": "あきおうさん",
+          "scope": "笹の谷での入手確認"
+        }
+      ]
     },
     {
       "name": "たこせんβ",
@@ -12362,11 +12386,21 @@
     },
     {
       "name": "備前長船",
-      "stages": [],
+      "stages": [
+        "笹の谷"
+      ],
       "variants": [],
       "imageRegistered": true,
       "observationSources": [
-        "IMG_6845.png"
+        "IMG_6845.png",
+        "IMG_6869.jpeg"
+      ],
+      "appearanceOnly": true,
+      "informationCredits": [
+        {
+          "name": "あきおうさん",
+          "scope": "笹の谷での入手確認"
+        }
       ]
     },
     {
@@ -14119,11 +14153,136 @@
         }
       ],
       "imageRegistered": true
+    },
+    {
+      "name": "タケバスター",
+      "stages": [
+        "笹の谷"
+      ],
+      "variants": [],
+      "imageRegistered": false,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6869.jpeg"
+      ],
+      "informationCredits": [
+        {
+          "name": "あきおうさん",
+          "scope": "笹の谷での入手確認"
+        }
+      ]
+    },
+    {
+      "name": "蒔絵棚β",
+      "stages": [
+        "笹の谷"
+      ],
+      "variants": [],
+      "imageRegistered": false,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6869.jpeg"
+      ],
+      "informationCredits": [
+        {
+          "name": "あきおうさん",
+          "scope": "笹の谷での入手確認"
+        }
+      ]
+    },
+    {
+      "name": "蝶々のかんざし",
+      "stages": [
+        "笹の谷"
+      ],
+      "variants": [],
+      "imageRegistered": false,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6869.jpeg"
+      ],
+      "informationCredits": [
+        {
+          "name": "あきおうさん",
+          "scope": "笹の谷での入手確認"
+        }
+      ]
+    },
+    {
+      "name": "豪華フレーム抹茶",
+      "stages": [
+        "笹の谷"
+      ],
+      "variants": [],
+      "imageRegistered": false,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6869.jpeg"
+      ],
+      "informationCredits": [
+        {
+          "name": "あきおうさん",
+          "scope": "笹の谷での入手確認"
+        }
+      ]
+    },
+    {
+      "name": "鳳凰のぼんぼん",
+      "stages": [
+        "笹の谷"
+      ],
+      "variants": [],
+      "imageRegistered": false,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6869.jpeg"
+      ],
+      "informationCredits": [
+        {
+          "name": "あきおうさん",
+          "scope": "笹の谷での入手確認"
+        }
+      ]
+    },
+    {
+      "name": "ひまわりぼんぼん",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +3",
+          "level": 33,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "獣から守る",
+            "魅力 +1",
+            "運 +1"
+          ],
+          "observedRaces": [
+            "かぼちゃ族"
+          ]
+        }
+      ],
+      "imageRegistered": false,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6870.png"
+      ]
     }
   ],
   "pendingImageFiles": {
     "cf3-inventory-dec85-images.js": [
       "ぶどうのミスリル刀"
+    ],
+    "cf3-inventory-dec86-images.js": [
+      "タケバスター",
+      "蒔絵棚β",
+      "蝶々のかんざし",
+      "豪華フレーム抹茶",
+      "鳳凰のぼんぼん",
+      "ひまわりぼんぼん"
     ]
   },
   "equipmentRaceBonus": {
