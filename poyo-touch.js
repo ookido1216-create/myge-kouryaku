@@ -7,7 +7,7 @@ window.mountPoyoTouch = function(panel, image){
   return node;
  }
  const peek=add(panel,'button','');
- peek.type='button';
+ peek.type='button';peek.className='poyo-peek';
  peek.setAttribute('aria-label','ぽよタッチの遊び方を見る');
  peek.append(image);
  peek.onclick=()=>{
