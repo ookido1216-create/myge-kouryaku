@@ -302,10 +302,35 @@ async function contributionAPI(req,env,url){
   return fail('ページが見つかりません。',404);
 }
 
+async function poyoAPI(req,env,path){
+  if(path==='/api/poyo/start'&&req.method==='POST'){
+    const id=Date.now()+'.'+crypto.randomUUID();
+    return json({token:id+'.'+await sessionDigest('poyo:'+id,env)});
+  }
+  if(path!=='/api/poyo'||!['GET','POST'].includes(req.method))return fail('見つかりません。',404);
+  const db=env.DB;
+  await db.prepare('CREATE TABLE IF NOT EXISTS poyo_scores (id TEXT PRIMARY KEY,name TEXT NOT NULL,score INTEGER NOT NULL,submitted INTEGER NOT NULL)').run();
+  if(req.method==='POST'){
+    let b;try{b=await readJSON(req);}catch{return fail('入力を確認してください。');}
+    const name=typeof b?.name==='string'?normalize(b.name):'';
+    if(!name||name.length>16||invalidText(name)||/[\u0000-\u001f]/u.test(name))return fail('ニックネームは連絡先を含めず16文字以内で入力してください。');
+    if(!Number.isInteger(b.score)||b.score<0||b.score>300)return fail('記録を確認できませんでした。');
+    const parts=typeof b.token==='string'&&b.token.match(/^(\d{13})\.([a-f0-9-]{36})\.([a-f0-9]{64})$/);
+    if(!parts)return fail('もう一度遊んでください。');
+    const id=parts[1]+'.'+parts[2],age=Date.now()-Number(parts[1]);
+    if(age<10000||age>86400000||await sessionDigest('poyo:'+id,env)!==parts[3])return fail('もう一度遊んでください。');
+    if(!(await rate(req,env,'poyo-score',45)).allowed)return fail('少し時間をおいてください。',429);
+    await db.prepare('INSERT OR IGNORE INTO poyo_scores(id,name,score,submitted) VALUES(?,?,?,?)').bind(id,name,b.score,Date.now()).run();
+  }
+  const {results}=await db.prepare('SELECT name,score FROM poyo_scores ORDER BY score DESC,submitted ASC,id ASC LIMIT 3').all();
+  return json({rows:results});
+}
+
 async function api(req,env,url){
   if(!configured(env))return fail('コメント機能の設定を確認中です。',503);
   const path=url.pathname,method=req.method;
   if(method==='POST'&&req.headers.get('Origin')!==url.origin)return fail('アクセス元が正しくありません。',403);
+  if(path.startsWith('/api/poyo'))return poyoAPI(req,env,path);
   if(path==='/api/contributions'||path.startsWith('/api/contributions/')||path==='/api/admin/contributions'||path.startsWith('/api/admin/contributions/'))return contributionAPI(req,env,url);
   if(path==='/api/comments'&&method==='GET'){
     const page=url.searchParams.get('page')||'';
