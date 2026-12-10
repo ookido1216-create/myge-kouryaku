@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "4ca1a7b3710147cb9c15c7538aa22698013573c8",
+    "cf3.html": "bcc89778f9ddf1731c848686959c2acdf57c04c9",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -122,7 +122,8 @@
     "cf3-inventory-dec82-images.js": "8c7e1fda2f10324cb94d19d43572f2ddd9527ebd",
     "cf3-inventory-dec83-images.js": "5707e01fa2e2214cc055a37e4c44c673ca19e009",
     "cf3-inventory-dec86-images.js": "fd5d814c2ab27244841e8977c3a432b906e8c56e",
-    "cf3-inventory-dec87-images.js": "3a5f035a96e362163873b8c03de8ba0729a61807"
+    "cf3-inventory-dec87-images.js": "3a5f035a96e362163873b8c03de8ba0729a61807",
+    "cf3-inventory-dec88-images.js": "11247af9b7f3e804e705777d545908d28b69e176"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -21394,9 +21395,9 @@
       {
         "id": "p28",
         "name": "かっぱっぱ",
-        "level": null,
-        "strength": null,
-        "limitLevel": null,
+        "level": 1,
+        "strength": 45,
+        "limitLevel": 15,
         "gachaExclusive": true,
         "evolution": false,
         "fusion": false,
@@ -21406,7 +21407,9 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "statSource": "IMG_6880.png",
+        "image": true
       },
       {
         "id": "p29",
@@ -22262,7 +22265,9 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "battle": "剣",
+        "skill": "なし"
       },
       {
         "id": "pet-stage-honey-m-2-0",
@@ -23077,7 +23082,11 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 100,
+        "statSource": "IMG_6881.png",
+        "limitLevel": 29
       },
       {
         "id": "pet-m67",
@@ -23149,7 +23158,11 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 93,
+        "statSource": "IMG_6876.png",
+        "limitLevel": 45
       },
       {
         "id": "pet-confirmed-extra-m-2-5",
@@ -23291,7 +23304,11 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 57,
+        "statSource": "IMG_6878.png",
+        "limitLevel": 49
       },
       {
         "id": "pet-confirmed-extra-m-3-9",
@@ -23321,7 +23338,11 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 123,
+        "statSource": "IMG_6878.png",
+        "limitLevel": 50
       },
       {
         "id": "pet-confirmed-extra-m-3-13",
@@ -23387,7 +23408,11 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 132,
+        "statSource": "IMG_6880.png",
+        "limitLevel": 61
       },
       {
         "id": "pet-bamboo-m-0-4",
@@ -23491,7 +23516,11 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 205,
+        "statSource": "IMG_6878.png",
+        "limitLevel": 117
       },
       {
         "id": "pet-lake-island-m-2",
@@ -23542,7 +23571,11 @@
             "scope": "進化の可否・合成の可否"
           }
         ],
-        "image": true
+        "image": true,
+        "level": 1,
+        "strength": 310,
+        "statSource": "IMG_6880.png",
+        "limitLevel": 130
       },
       {
         "id": "pet-shared-monster-242",
@@ -23687,7 +23720,12 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 29,
+        "statSource": "IMG_6876.png",
+        "limitLevel": 33,
+        "image": true
       },
       {
         "id": "pet-shared-おそうじいか",
@@ -23754,7 +23792,11 @@
         "name": "よろいゴブリン",
         "evolutionFrom": "pet-stage-m11",
         "image": true,
-        "directRecruitUnconfirmed": true
+        "directRecruitUnconfirmed": true,
+        "level": 19,
+        "strength": 31,
+        "statSource": "IMG_6877.png",
+        "limitLevel": 5
       },
       {
         "id": "pet-fusion-yukkii",
@@ -23919,6 +23961,162 @@
         "fusion": true,
         "statSource": "IMG_0124.png",
         "recruitDetailsUnconfirmed": true,
+        "image": true
+      },
+      {
+        "id": "pet-market-豆バタフリー",
+        "name": "豆バタフリー",
+        "recruitDetailsUnconfirmed": true,
+        "level": 21,
+        "strength": 133,
+        "statSource": "IMG_6876.png",
+        "limitLevel": 29,
+        "image": true
+      },
+      {
+        "id": "pet-market-枕の精",
+        "name": "枕の精",
+        "recruitDetailsUnconfirmed": true,
+        "level": 25,
+        "strength": 48,
+        "statSource": "IMG_6877.png",
+        "limitLevel": 16,
+        "image": true
+      },
+      {
+        "id": "pet-market-人参団子うさほ",
+        "name": "人参団子うさほ",
+        "recruitDetailsUnconfirmed": true,
+        "level": 20,
+        "strength": 345,
+        "statSource": "IMG_6879.png",
+        "limitLevel": 132,
+        "image": true
+      },
+      {
+        "id": "pet-bamboo-m-3-2",
+        "name": "お立ち台ミラーさん",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 78,
+        "statSource": "IMG_6880.png",
+        "limitLevel": 85
+      },
+      {
+        "id": "pet-confirmed-extra-m-1-0",
+        "name": "ミドボウミウシ",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 85,
+        "statSource": "IMG_6880.png",
+        "limitLevel": 41
+      },
+      {
+        "id": "pet-mayoi-monster-0",
+        "name": "アロハぶーぶー",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 84,
+        "statSource": "IMG_6881.png",
+        "limitLevel": 35
+      },
+      {
+        "id": "pet-market-オニャンマ",
+        "name": "オニャンマ",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 45,
+        "statSource": "IMG_6881.png",
+        "limitLevel": 13,
+        "image": true
+      },
+      {
+        "id": "pet-market-クイーンゲロッグ",
+        "name": "クイーンゲロッグ",
+        "recruitDetailsUnconfirmed": true,
+        "level": 28,
+        "strength": 95,
+        "statSource": "IMG_6881.png",
+        "limitLevel": 13,
+        "image": true
+      },
+      {
+        "id": "pet-market-戦士ゲロッグ",
+        "name": "戦士ゲロッグ",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 54,
+        "statSource": "IMG_6881.png",
+        "limitLevel": 16,
+        "image": true
+      },
+      {
+        "id": "pet-confirmed-extra-m-2-8",
+        "name": "こたつん",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 48,
+        "statSource": "IMG_6881.png",
+        "limitLevel": 46
+      },
+      {
+        "id": "pet-market-ぬいぐるラビット",
+        "name": "ぬいぐるラビット",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 54,
+        "statSource": "IMG_6882.png",
+        "limitLevel": 50,
+        "image": true
+      },
+      {
+        "id": "pet-market-すだちの歌鳥",
+        "name": "すだちの歌鳥",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 119,
+        "statSource": "IMG_6882.png",
+        "limitLevel": 51,
+        "image": true
+      },
+      {
+        "id": "pet-market-とりゃぐる",
+        "name": "とりゃぐる",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 151,
+        "statSource": "IMG_6882.png",
+        "limitLevel": 51,
+        "image": true
+      },
+      {
+        "id": "pet-market-殿ぽよ",
+        "name": "殿ぽよ",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 49,
+        "statSource": "IMG_6882.png",
+        "limitLevel": 50,
+        "image": true
+      },
+      {
+        "id": "pet-market-ぽよベスぐるみガエル",
+        "name": "ぽよベスぐるみガエル",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 38,
+        "statSource": "IMG_6882.png",
+        "limitLevel": 50,
+        "image": true
+      },
+      {
+        "id": "pet-market-毒蜘蛛",
+        "name": "毒蜘蛛",
+        "recruitDetailsUnconfirmed": true,
+        "level": 1,
+        "strength": 258,
+        "statSource": "IMG_6882.png",
+        "limitLevel": 99,
         "image": true
       }
     ],
