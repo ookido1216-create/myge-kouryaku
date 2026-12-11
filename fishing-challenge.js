@@ -1,4 +1,4 @@
-/* Hidden fishing mini-game. Local session only; no guide data is changed. */
+/* Hidden fishing mini-game. Consecutive catch leaderboard; collection stays local. */
 window.mountFishingChallenge = function(panel, entries, getImage){
  'use strict';
  const comments={
@@ -48,16 +48,21 @@ window.mountFishingChallenge = function(panel, entries, getImage){
  const start=button(panel,'釣りを始める');const reel=button(panel,'長押しで引き寄せる');reel.classList.add('fc-reel');reel.hidden=true;
  const result=make(panel,'div','fc-result');result.hidden=true;
  const rarity=make(result,'p','fc-rarity');const prize=make(result,'div','fc-prize');const rname=make(result,'strong','fc-name');const desc=make(result,'p','fc-desc');const again=button(result,'もう一度釣る');
- const help=make(panel,'p','fc-help','長押しで糸を巻く・離して糸をゆるめる。緑の範囲を保ちながら100%まで引き寄せよう！');
+ const help=make(panel,'p','fc-help','長押しで糸を巻く・離して糸をゆるめる。緑の範囲を保ちながら100%まで引き寄せよう！ 連続で釣れた匹数を競い、失敗時にランキングへ記録を送れます。');
  const counts=make(panel,'div','fc-count');const stats=make(counts,'span','','釣果：0匹');const collection=make(counts,'span','','出会った魚：0 / '+fish.length+'種類');
  let phase='ready',held=false,tension=44,progress=0,elapsed=0,last=0,danger=0,raf=0,catches=0,lure=0,activePointer=null;
- const caught=new Set();const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const caught=new Set();let streak=0,lastWin=false;
+ const rankingHost=make(panel,'div','');const ranking=window.CF3MiniRanking?.(rankingHost,'fishing','匹');
+ const streakText=make(counts,'span','','連続釣果：0匹');const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  const pick=()=>{let n=Math.random()*fish.reduce((a,p)=>a+p.weight,0);for(const p of fish){n-=p.weight;if(n<0)return p;}return fish[0];};
  function setFish(target,name){target.replaceChildren();const src=getImage(name);if(src){const img=make(target,'img','fc-fish-image');img.src=src;img.alt=name;img.decoding='async';}else target.textContent='🐟';}
  function message(value){if(msg.textContent!==value)msg.textContent=value;}
  function press(v){held=phase==='play'&&v;reel.classList.toggle('held',held);reel.textContent=held?'巻き取り中… 離すとゆるむ':'長押しで引き寄せる';}
- function begin(){
-  if(phase==='play'||!panel.isConnected)return;
+ async function begin(){
+  if(phase==='play'||phase==='loading'||ranking?.isBusy()||!panel.isConnected)return;
+  phase='loading';rankingHost.hidden=true;start.disabled=again.disabled=true;
+  if(!lastWin){streak=0;streakText.textContent='連続釣果：0匹';if(ranking)await ranking.start();}
+  if(!panel.isConnected)return;start.disabled=again.disabled=false;
   cancelAnimationFrame(raf);phase='play';held=false;activePointer=null;tension=44;progress=0;elapsed=0;last=0;danger=0;lure=Math.random()*6.28;
   result.hidden=true;start.hidden=true;reel.hidden=false;swimmer.hidden=false;swimmer.textContent='🐟';swimmer.style.left='78%';swimmer.style.top='60%';swimmer.style.transform='translate(-50%,-50%)';line.hidden=false;press(false);
   fill.style.width='0%';progressText.textContent='0%';bar.setAttribute('aria-valuenow','0');needle.style.left='44%';time.textContent='残り 25秒';tensionText.textContent='ちょうどいい';tensionText.style.color='#28713d';
@@ -65,9 +70,11 @@ window.mountFishingChallenge = function(panel, entries, getImage){
  }
  function finish(win,reason,detail){
   phase='done';activePointer=null;press(false);cancelAnimationFrame(raf);reel.hidden=true;line.hidden=true;result.hidden=false;
-  if(win){catches++;const p=pick();const first=!caught.has(p.name);caught.add(p.name);setFish(swimmer,p.name);swimmer.style.left='22%';swimmer.style.top='48%';swimmer.style.transform='translate(-50%,-50%)';rarity.textContent=(p.rare?'👑 レアな魚！':'釣り上げました！')+(first?' ・ 初めての釣果':'');setFish(prize,p.name);rname.textContent=p.name;desc.textContent=comments[p.name]||p.name+'が釣れました！';message('大成功！');}
+  lastWin=win;
+  if(win){catches++;streak++;const p=pick();const first=!caught.has(p.name);caught.add(p.name);setFish(swimmer,p.name);swimmer.style.left='22%';swimmer.style.top='48%';swimmer.style.transform='translate(-50%,-50%)';rarity.textContent=(p.rare?'👑 レアな魚！':'釣り上げました！')+(first?' ・ 初めての釣果':'');setFish(prize,p.name);rname.textContent=p.name;desc.textContent=comments[p.name]||p.name+'が釣れました！';message('大成功！');}
   else{swimmer.hidden=true;rarity.textContent='釣果なし';prize.textContent='💦';rname.textContent=reason;desc.textContent=detail;message('次こそは！');}
-  stats.textContent='釣果：'+catches+'匹';collection.textContent='出会った魚：'+caught.size+' / '+fish.length+'種類';again.focus({preventScroll:true});
+  stats.textContent='釣果：'+catches+'匹';streakText.textContent='連続釣果：'+streak+'匹';collection.textContent='出会った魚：'+caught.size+' / '+fish.length+'種類';
+  rankingHost.hidden=false;if(!win)ranking?.finish(streak);again.focus({preventScroll:true});
  }
  function tick(now){
   if(phase!=='play')return;

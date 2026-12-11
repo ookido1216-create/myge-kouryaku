@@ -1,107 +1,68 @@
-/* Hidden wolf race: guide images only; local high score. */
+/* Wolf race v2: 1000m three-lane course. */
+function wolfCourse(rng=Math.random){
+ const zones=[{at:0,name:'草原',rank:'入門',speed:12,gap:24,density:.1,wall:0,heal:.18,power:.09},{at:150,name:'森林',rank:'普通',speed:17,gap:21,density:.55,wall:.05,heal:.12,power:.07},{at:350,name:'雪原',rank:'難関',speed:23,gap:19,density:.85,wall:.16,heal:.09,power:.05},{at:600,name:'暗黒の森',rank:'地獄',speed:30,gap:16,density:1,wall:.28,heal:.06,power:.04},{at:800,name:'魔物の谷',rank:'鬼畜',speed:38,gap:14,density:1,wall:.38,heal:.035,power:.025}];
+ const pick=a=>a[Math.floor(rng()*a.length)],zone=d=>zones.filter(z=>z.at<=d).at(-1)||zones[0];
+ function speed(d){const z=zone(d),n=zones[zones.indexOf(z)+1];return n?z.speed+(n.speed-z.speed)*(d-z.at)/(n.at-z.at):z.speed+Math.min(6,(d-800)*.03);}
+ let pos=20,safe=1,lastWall=-100,lastHeal=-100;
+ function next(){
+  if(pos>985)return null;
+  const at=pos,z=zone(at),wall=at-lastWall>=34&&rng()<z.wall,blocks=[null,null,null];
+  if(wall){blocks.fill('low');lastWall=at;}
+  else{safe=pick([0,1,2].filter(i=>Math.abs(i-safe)<=1));const others=[0,1,2].filter(i=>i!==safe),first=pick(others);blocks[first]=rng()<.6?'low':'high';if(rng()<z.density)blocks[others.find(i=>i!==first)]=rng()<.5?'low':'high';}
+  const free=[0,1,2].filter(i=>!blocks[i]),low=[0,1,2].filter(i=>blocks[i]==='low');let reward=null;
+  if(!wall&&at-lastHeal>=40&&rng()<z.heal){reward={kind:'heal',lane:pick(free)};lastHeal=at;}
+  else if(!wall&&rng()<z.power)reward={kind:rng()<.5?'shield':'magnet',lane:pick(free)};
+  else if(rng()<.9)reward={kind:'coin',lane:pick(low.length&&(!free.length||rng()<.35)?low:free)};
+  pos+=z.gap*(.96+rng()*.12);return {at,blocks,reward,safe,wall};
+ }
+ return {zones,zone,speed,next};
+};
 window.mountWolfRace = function mountWolfRace(panel,wolves,items){
  'use strict';
- if(!wolves.length||!items.some(x=>!x.heal))return;
- const make=(parent,tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;parent.append(n);return n;};
- const button=(parent,txt,cls='wr-button')=>{const n=make(parent,'button',cls,txt);n.type='button';return n;};
- const img=(parent,entry,cls)=>{const n=make(parent,'img',cls);n.src=entry.image;n.alt=entry.name;n.draggable=false;return n;};
- const choose=a=>a[Math.floor(Math.random()*a.length)];
+ const obstacles=items.filter(x=>!x.heal),heals=items.filter(x=>x.heal);if(!wolves.length||!obstacles.length)return;
+ const make=(p,t,c,txt)=>{const n=document.createElement(t);if(c)n.className=c;if(txt!==undefined)n.textContent=txt;p.append(n);return n;};
+ const btn=(p,t,c='wr-button')=>{const n=make(p,'button',c,t);n.type='button';return n;};
+ const pic=(p,e,c)=>{const n=make(p,'img',c);n.src=e.image;n.alt=e.name;n.draggable=false;return n;};
+ const pick=a=>a[Math.floor(Math.random()*a.length)];
  if(!document.getElementById('wolf-race-style')){
-  const style=document.createElement('style');style.id='wolf-race-style';
-  style.textContent=`
-  .search-play .wolf-peek{margin-left:auto;border:0;background:transparent;box-shadow:none;padding:4px;min-width:48px;min-height:48px}
-  .wolf-peek img{display:block;width:42px;height:40px;object-fit:contain}
-  @media(prefers-reduced-motion:no-preference){.wolf-peek img{animation:wr-peek 4.7s ease-in-out infinite}@keyframes wr-peek{0%,65%,100%{transform:none}72%{transform:translateX(-5px)}79%{transform:translateX(4px)}86%{transform:none}}}
-  .search-play.wolf-race{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:14px;background:#faf6e9;color:#263b30;border:1px solid #d5c8ac;border-radius:16px}
-  .wolf-race [hidden]{display:none!important}.wolf-race p{margin:0;font-size:14px}.wr-title{font-size:20px;font-weight:800}.wr-info,.wr-choice,.wr-score{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.wr-info{justify-content:space-between}.wr-choice img{width:56px;height:54px;object-fit:contain}.wr-choice strong{flex:1;min-width:90px}.wr-hp{color:#bf313d;font-size:22px;letter-spacing:3px;white-space:nowrap}.wr-score{font-variant-numeric:tabular-nums;justify-content:space-between;font-size:14px}
-  .wolf-race .wr-button{font-size:15px;font-weight:700;padding:8px 14px;background:#315e43;color:white;border:1px solid #244b34;min-height:46px;border-radius:10px}.wolf-race .wr-secondary{background:#fffdf4;color:#315e43;border:1px solid #b6c4ac;font-size:14px;min-height:44px;padding:6px 12px}.wolf-race .wr-jump{font-size:20px;min-height:58px;touch-action:manipulation;width:100%}
-  .wr-track{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:640/260;min-height:140px;border:1px solid #a6b894;border-radius:12px;background:linear-gradient(#dceee9 0%,#edf5de 57%,#b4d18e 58%,#8fb66b 78%,#b99a65 79%,#d4b986 100%);touch-action:manipulation;user-select:none;-webkit-user-select:none}
-  .wr-track:before{content:'';position:absolute;left:0;right:0;top:78%;height:2px;background:#867347}.wr-track:after{content:'';position:absolute;left:0;right:0;top:85%;height:2px;background:repeating-linear-gradient(90deg,transparent 0 26px,#9e835a 26px 36px,transparent 36px 64px);opacity:.65}
-  .wr-sprite{position:absolute;object-fit:contain;pointer-events:none;z-index:2;width:8.5%;height:22%;transform:translateX(-50%)}.wr-player{z-index:3;width:10%;height:26%}.wr-heal{filter:drop-shadow(0 0 3px #2a9f54)}.wr-result{background:#fffdf4;border:1px solid #d5c8ac;border-radius:12px;padding:12px;display:grid;gap:9px}.wr-result-title{color:#9c3038;font-size:21px;text-align:center}.wr-result-distance{text-align:center;font-size:22px;font-weight:bold}.wr-cause{display:flex;gap:10px;align-items:center}.wr-cause img{width:58px;height:56px;object-fit:contain}.wr-cause p{margin-top:3px}.wr-result button{width:100%}
-  `;
-  document.head.append(style);
- }
- panel.replaceChildren();
- const peek=button(panel,'','wolf-peek');peek.setAttribute('aria-label','ウルフの障害物レースを開く');img(peek,choose(wolves),'').alt='';
- peek.onclick=show;
+ const s=document.createElement('style');s.id='wolf-race-style';s.textContent=`
+.search-play .wolf-peek{margin-left:auto;border:0;background:transparent;box-shadow:none;padding:4px;min-width:48px;min-height:48px}.wolf-peek img{width:42px;height:40px;object-fit:contain}
+@media(prefers-reduced-motion:no-preference){.wolf-peek img{animation:wr-peek 4.7s infinite}@keyframes wr-peek{0%,65%,100%{transform:none}72%{transform:translateX(-5px)}79%{transform:translateX(4px)}86%{transform:none}}}
+.search-play.wolf-race{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:12px;background:#faf6e9;color:#263b30;border:1px solid #d5c8ac;border-radius:14px;max-width:540px;margin:10px auto}.wolf-race [hidden],.mini-ranking [hidden]{display:none!important}.wolf-race p{margin:0;font-size:13px}.wr-title{font-size:20px}.wr-choice,.wr-hud,.wr-status{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}.wr-choice img{width:52px;height:50px;object-fit:contain}.wr-choice strong{flex:1}.wr-hp{font-size:21px;color:#c73b42;letter-spacing:2px}.wr-hud,.wr-status{font-size:13px;font-variant-numeric:tabular-nums;font-weight:700}.wr-zone{padding:3px 8px;border-radius:7px;background:#283c2e;color:#fff}.wr-power{font-size:12px;color:#315b47}.wr-progress{height:7px;background:#ded6bc;border-radius:8px;overflow:hidden}.wr-progress span{display:block;height:100%;background:#47734c;width:0}
+.wolf-race .wr-button{min-height:46px;font-size:15px;font-weight:800;background:#315e43;color:white;border:1px solid #244b34;border-radius:9px;padding:7px 10px;touch-action:manipulation;-webkit-text-fill-color:#fff}.wolf-race .wr-secondary{background:#fdfbf0;color:#315e43;-webkit-text-fill-color:#315e43;border-color:#b6c4ac}.wr-controls{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:6px}.wolf-race .wr-control{font-size:18px;min-height:54px;user-select:none;-webkit-user-select:none}.wr-track{position:relative;overflow:hidden;isolation:isolate;height:clamp(250px,41vh,380px);border:2px solid #667b4e;border-radius:12px;background:#789d55;touch-action:none;user-select:none;-webkit-user-select:none;--road:#cbb28a;--stripe:#a28b66}
+.wr-track[data-zone="1"]{background:#315b3c;--road:#a79067;--stripe:#756343}.wr-track[data-zone="2"]{background:#b7d7df;--road:#e6edf0;--stripe:#a6bec8}.wr-track[data-zone="3"]{background:#293b30;--road:#777269;--stripe:#484945}.wr-track[data-zone="4"]{background:#4c2638;--road:#9b6c69;--stripe:#603b41;border-color:#b33b38}.wr-road{position:absolute;inset:0 6%;background:var(--road);border-left:3px solid var(--stripe);border-right:3px solid var(--stripe)}.wr-divider{position:absolute;top:0;bottom:0;width:2px;background:repeating-linear-gradient(to bottom,var(--stripe) 0 12px,transparent 12px 24px);background-position:0 var(--scroll,0px);z-index:1}.wr-line{position:absolute;left:6%;right:6%;height:2px;background:#fff9;top:82%;z-index:1}.wr-entity{position:absolute;z-index:2;transform:translate(-50%,-50%);width:18%;max-width:60px;aspect-ratio:1;display:grid;place-items:center;pointer-events:none}.wr-entity img{width:100%;height:100%;object-fit:contain;grid-area:1/1}.wr-low{border:2px solid #efba48;border-radius:10px;background:#fff9}.wr-high{border:3px solid #b92131;border-radius:10px;background:#fff9}.wr-high:after{content:'×';position:absolute;top:-8px;right:-5px;background:#b92131;color:white;border-radius:50%;width:18px;height:18px;line-height:16px;text-align:center;font-weight:900}.wr-reward{z-index:3;width:10%;max-width:36px;font-size:24px;color:#8f5900;text-shadow:0 1px #fff}.wr-coin{width:24px;height:24px;aspect-ratio:auto;border:2px solid #a66c0d;border-radius:50%;background:#ffda65;font-size:13px;font-weight:bold;color:#82500b}.wr-heal{background:#d1ffe5;border:2px solid #2d9b58;border-radius:50%}.wr-player{z-index:5;width:21%;max-width:70px;filter:drop-shadow(0 3px 2px #0007)}.wr-player.wr-protected{filter:drop-shadow(0 0 5px #71dfff)}.wr-shadow{position:absolute;top:85%;width:14%;height:9px;background:#0004;border-radius:50%;transform:translateX(-50%);z-index:2}
+.wr-result{padding:10px;background:#fffdf4;border:1px solid #d5c8ac;border-radius:12px;display:grid;gap:8px}.wr-result-title{font-size:24px;text-align:center;color:#9a2534}.wr-result-title.win{color:#2d7040}.wr-result-distance{font-size:20px;font-weight:bold;text-align:center}.wr-cause{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.wr-cause img{width:58px;height:56px;object-fit:contain}.wr-result button{width:100%}.wr-legend{display:flex;gap:10px;flex-wrap:wrap;font-size:12px}.wr-legend b:first-child{color:#8d650b}.wr-legend b:last-child{color:#b92131}
+`;document.head.append(s);}
+ panel.replaceChildren();const peek=btn(panel,'','wolf-peek');peek.setAttribute('aria-label','ウルフの障害物レースを開く');pic(peek,pick(wolves),'').alt='';peek.onclick=show;
  function show(){
-  panel.replaceChildren();panel.classList.add('wolf-race');
-  make(panel,'strong','wr-title','ウルフの障害物レース');
-  const help=make(panel,'p','','タップでジャンプ！ 障害物を避け、回復アイテムを拾いながら遠くまで走ろう。体力は最大3、ウルフの性能は全員同じです。');
-  const selection=make(panel,'div','wr-choice');
-  let wolf=choose(wolves),phase='ready',hp=3,distance=0,best=0,elapsed=0,jumpAge=-1,inv=0,spawnIn=0,last=0,raf=0,objects=[];
-  try{best=Math.max(0,Math.floor(Number(localStorage.getItem('cf3-wolf-race-best'))||0));}catch{}
-  const selected=img(selection,wolf,'');const selectedName=make(selection,'strong','',wolf.name);
-  const change=button(selection,'交代','wr-button wr-secondary');
-  const hud=make(panel,'div','wr-info');const hearts=make(hud,'strong','wr-hp','♥♥♥');hearts.setAttribute('role','status');const score=make(hud,'span','wr-score','0 m');
-  const bestText=make(panel,'p','','最高記録：'+best+' m');
-  const track=make(panel,'div','wr-track');track.setAttribute('aria-label','走行コース。タップしてジャンプ');
-  const player=img(track,wolf,'wr-sprite wr-player');player.style.left='17%';player.style.bottom='22%';
-  const start=button(panel,'スタート');
-  const jumpButton=button(panel,'ジャンプ！','wr-button wr-jump');jumpButton.hidden=true;
-  const result=make(panel,'div','wr-result');result.hidden=true;
-  make(result,'strong','wr-result-title','GAME OVER');
-  const finalDistance=make(result,'div','wr-result-distance');
-  const cause=make(result,'div','wr-cause');
-  const again=button(result,'もう一度遊ぶ');
-  const obstacles=items.filter(x=>!x.heal),recoveries=items.filter(x=>x.heal);
-  const comments={
-   '小石':'小さな石に大きな敗北。足元にはご注意を！',
-   '丸太':'木を飛び越えるはずが、木に行く手を阻まれました。',
-   '竹':'竹のようにしなやかに跳ぶには、まだ修行が必要そうです。',
-   '古い骨':'ウルフも骨には目がないようです。今度は避けましょう！',
-   'かたいこうら':'名前どおり、想像以上にかたかったようです。',
-   'きのこ':'きのこに負けてしまいました。今日はきのこの勝ちです。'
-  };
-  function refresh(){hearts.textContent='♥'.repeat(hp)+'♡'.repeat(3-hp);hearts.setAttribute('aria-label','体力 '+hp+' / 3');score.textContent=Math.floor(distance)+' m';bestText.textContent='最高記録：'+best+' m';}
-  function setWolf(){selected.src=player.src=wolf.image;selected.alt=player.alt=wolf.name;selectedName.textContent=wolf.name;}
-  change.onclick=()=>{if(phase==='play'||wolves.length<2)return;wolf=choose(wolves.filter(x=>x.name!==wolf.name));setWolf();};
-  change.disabled=wolves.length<2;
-  function clearObjects(){for(const o of objects)o.node.remove();objects=[];}
-  function begin(){
-   if(phase==='play'||!panel.isConnected)return;
-   cancelAnimationFrame(raf);clearObjects();phase='play';hp=3;distance=elapsed=inv=last=0;jumpAge=-1;spawnIn=.95;
-   result.hidden=true;start.hidden=true;help.hidden=true;selection.hidden=true;jumpButton.hidden=false;player.style.opacity='1';player.style.bottom='22%';refresh();
-   jumpButton.focus({preventScroll:true});raf=requestAnimationFrame(tick);
-  }
-  function jump(){if(phase==='play'&&jumpAge<0)jumpAge=0;}
-  function spawn(){
-   const entry=recoveries.length&&Math.random()<.23?choose(recoveries):choose(obstacles);
-   const node=img(track,entry,'wr-sprite'+(entry.heal?' wr-heal':''));
-   node.style.bottom='22%';node.style.left='108%';
-   objects.push({entry,node,x:690,resolved:false});
-  }
-  function finish(entry){
-   phase='done';cancelAnimationFrame(raf);jumpButton.hidden=true;selection.hidden=false;result.hidden=false;player.style.opacity='1';
-   const n=Math.floor(distance),record=n>best;if(record){best=n;try{localStorage.setItem('cf3-wolf-race-best',String(best));}catch{}}
-   refresh();finalDistance.textContent=n+' m'+(record?'　新記録！':'');
-   cause.replaceChildren();img(cause,entry,'');const info=make(cause,'div');make(info,'strong','',entry.name);make(info,'p','',comments[entry.name]||entry.name+'にぶつかってしまいました。次こそは！');
-   again.focus({preventScroll:true});
-  }
-  function tick(now){
-   if(phase!=='play')return;
-   if(!panel.isConnected){phase='closed';return;}
-   if(document.hidden){last=now;raf=requestAnimationFrame(tick);return;}
-   if(!last)last=now;const dt=Math.min(.05,(now-last)/1000);last=now;
-   elapsed+=dt;const speed=Math.min(430,220+elapsed*2.6);distance+=speed*dt/20;
-   inv=Math.max(0,inv-dt);
-   let height=0;if(jumpAge>=0){jumpAge+=dt;if(jumpAge>=.72)jumpAge=-1;else height=112*Math.sin(Math.PI*jumpAge/.72);}
-   player.style.bottom=(22+height/260*100)+'%';player.style.opacity=inv>0?'.55':'1';
-   spawnIn-=dt;if(spawnIn<=0){spawn();spawnIn=1.05+Math.random()*.55;}
-   for(const o of objects){
-    o.x-=speed*dt;o.node.style.left=(o.x/640*100)+'%';
-    if(!o.resolved&&Math.abs(o.x-108.8)<32&&height<37){
-     o.resolved=true;
-     if(o.entry.heal){hp=Math.min(3,hp+1);o.node.remove();o.collected=true;}
-     else if(inv<=0){hp--;inv=1.2;if(hp===0){refresh();finish(o.entry);return;}}
-    }
-   }
-   objects=objects.filter(o=>{if(o.collected||o.x<-45){o.node.remove();return false;}return true;});
-   refresh();raf=requestAnimationFrame(tick);
-  }
-  start.onclick=again.onclick=begin;
-  jumpButton.onclick=jump;track.addEventListener('pointerdown',e=>{if(phase==='play'&&e.isPrimary){e.preventDefault();jump();}});
-  jumpButton.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();jump();}});
-  start.focus({preventScroll:true});
+ panel.replaceChildren();panel.classList.add('wolf-race');make(panel,'strong','wr-title','ウルフの障害物レース');
+ const help=make(panel,'p','','目指せ1,000m！ 左右移動とジャンプで障害物を回避。黄色はジャンプ可能、赤色は左右移動で回避。体力3、後半は鬼畜難易度！');
+ const choice=make(panel,'div','wr-choice');let wolf=pick(wolves);const portrait=pic(choice,wolf,''),wolfName=make(choice,'strong','',wolf.name),change=btn(choice,'交代','wr-button wr-secondary');change.disabled=wolves.length<2;
+ const hud=make(panel,'div','wr-hud'),hearts=make(hud,'strong','wr-hp'),dist=make(hud,'span',''),coinText=make(hud,'span','');
+ const status=make(panel,'div','wr-status'),zoneText=make(status,'span','wr-zone'),comboText=make(status,'span',''),pointsText=make(status,'span','');
+ const progress=make(panel,'div','wr-progress'),fill=make(progress,'span',''),powerText=make(panel,'p','wr-power'),bestText=make(panel,'p','');
+ const track=make(panel,'div','wr-track');track.setAttribute('aria-label','3レーンの障害物コース');make(track,'div','wr-road');for(const x of [35.33,64.67]){const v=make(track,'div','wr-divider');v.style.left=x+'%';}make(track,'div','wr-line');
+ const shadow=make(track,'div','wr-shadow'),player=make(track,'div','wr-entity wr-player'),playerImg=pic(player,wolf,'');
+ const legend=make(panel,'div','wr-legend');make(legend,'b','','🟨 ジャンプ可');make(legend,'b','','🟥 左右で回避');
+ const start=btn(panel,'スタート'),controls=make(panel,'div','wr-controls');controls.hidden=true;const left=btn(controls,'←','wr-button wr-control'),jumpBtn=btn(controls,'↑ ジャンプ','wr-button wr-control'),right=btn(controls,'→','wr-button wr-control');left.setAttribute('aria-label','左へ');right.setAttribute('aria-label','右へ');
+ const result=make(panel,'div','wr-result');result.hidden=true;const resultTitle=make(result,'strong','wr-result-title'),resultScore=make(result,'div','wr-result-distance'),cause=make(result,'div','wr-cause'),again=btn(result,'もう一度遊ぶ');
+ const rankingHost=make(panel,'div',''),ranking=window.CF3MiniRanking?.(rankingHost,'wolf','点');
+ const comments={'小石':'小さな石に大きな敗北。足元にはご注意を！','丸太':'木を飛び越えるはずが、木に行く手を阻まれました。','竹':'竹のようにしなやかに跳ぶには、まだ修行が必要そうです。','古い骨':'ウルフも骨には目がないようです。今度は避けましょう！','かたいこうら':'名前どおり、想像以上にかたかったようです。','きのこ':'きのこに負けてしまいました。今日はきのこの勝ちです。'};
+ const goal=1000,look=52,laneX=[20.67,50,79.33];let phase='ready',course=wolfCourse(),rows=[],next=null,raf=0,last=0,lane=1,hp=3,distance=0,coins=0,combo=0,maxCombo=0,bonus=0,jumpAge=-1,inv=0,shield=0,magnet=0,best=0,bestPoints=0,clears=0;
+ try{const s=JSON.parse(localStorage.getItem('cf3-wolf-race-v2')||'{}');best=Math.max(0,Math.min(goal,Number(s.distance)||0));bestPoints=Math.max(0,Number(s.points)||0);clears=Math.max(0,Number(s.clears)||0);}catch{}
+ const mult=()=>Math.min(5,1+Math.floor(combo/5)),points=()=>Math.floor(distance)+bonus+(distance>=goal?1000:0);
+ function refresh(){const z=course.zone(distance);track.dataset.zone=String(course.zones.indexOf(z));zoneText.textContent=z.name+'｜'+z.rank;hearts.textContent='♥'.repeat(hp)+'♡'.repeat(3-hp);hearts.setAttribute('aria-label','体力 '+hp+' / 3');dist.textContent=Math.floor(distance)+' / 1000 m';coinText.textContent='金貨 '+coins;comboText.textContent='コンボ '+combo+'（×'+mult()+'）';pointsText.textContent=points()+' 点';fill.style.width=distance/goal*100+'%';powerText.textContent='特殊効果：'+([shield>0?'無敵 '+Math.ceil(shield)+'秒':'',magnet>0?'磁石 '+Math.ceil(magnet)+'秒':''].filter(Boolean).join(' ／ ')||'なし');bestText.textContent='端末内記録：'+Math.floor(best)+'m ／ '+Math.floor(bestPoints)+'点 ／ クリア '+clears+'回';const y=jumpAge<0?0:Math.sin(Math.PI*jumpAge/.56)*16;player.style.left=shadow.style.left=laneX[lane]+'%';player.style.top=(82-y)+'%';player.style.opacity=inv>0&&shield<=0?'.55':'1';player.classList.toggle('wr-protected',shield>0);track.style.setProperty('--scroll',(distance*5%24)+'px');}
+ refresh();
+ change.onclick=()=>{if(phase==='play'||phase==='loading'||wolves.length<2)return;wolf=pick(wolves.filter(x=>x.name!==wolf.name));portrait.src=playerImg.src=wolf.image;portrait.alt=playerImg.alt=wolf.name;wolfName.textContent=wolf.name;};
+ async function begin(){if(phase==='play'||phase==='loading'||ranking?.isBusy()||!panel.isConnected)return;phase='loading';start.disabled=again.disabled=true;rankingHost.hidden=true;if(ranking)await ranking.start();if(!panel.isConnected)return;cancelAnimationFrame(raf);for(const r of rows)for(const n of r.nodes)n.node.remove();rows=[];course=wolfCourse();next=course.next();phase='play';hp=3;distance=coins=combo=maxCombo=bonus=last=inv=shield=magnet=0;jumpAge=-1;lane=1;help.hidden=choice.hidden=result.hidden=start.hidden=true;controls.hidden=false;start.disabled=again.disabled=false;refresh();jumpBtn.focus({preventScroll:true});raf=requestAnimationFrame(tick);}
+ function move(d){if(phase==='play')lane=Math.max(0,Math.min(2,lane+d));}
+ function jump(){if(phase==='play'&&jumpAge<0)jumpAge=0;}
+ function addRow(r){r.nodes=[];r.entries=[];r.blocks.forEach((kind,l)=>{if(!kind)return;const entry=pick(obstacles),node=make(track,'div','wr-entity wr-'+kind);pic(node,entry,'');r.entries[l]=entry;r.nodes.push({node,lane:l,kind});});if(r.reward){const q=r.reward,node=make(track,'div','wr-entity wr-reward wr-'+q.kind);if(q.kind==='heal'&&heals.length)pic(node,pick(heals),'');else node.textContent={coin:'G',shield:'🛡️',magnet:'🧲',heal:'＋'}[q.kind];r.nodes.push({node,lane:q.lane,kind:q.kind});}for(const n of r.nodes)n.node.style.left=laneX[n.lane]+'%';rows.push(r);}
+ function finish(won,entry){phase='done';cancelAnimationFrame(raf);controls.hidden=true;choice.hidden=false;result.hidden=false;rankingHost.hidden=false;const score=points(),record=score>bestPoints;best=Math.max(best,distance);bestPoints=Math.max(bestPoints,score);if(won)clears++;try{localStorage.setItem('cf3-wolf-race-v2',JSON.stringify({distance:best,points:bestPoints,clears}));}catch{}resultTitle.textContent=won?'CLEAR！':'GAME OVER';resultTitle.classList.toggle('win',won);resultScore.textContent=score+' 点 ／ '+Math.floor(distance)+' m'+(record?'　新記録！':'');cause.replaceChildren();if(entry){pic(cause,entry,'');const info=make(cause,'div');make(info,'strong','',entry.name);make(info,'p','',comments[entry.name]||entry.name+'にぶつかってしまいました。');}else make(cause,'p','','鬼畜コースを完走！ ここまで来るとは……ウルフも驚いています。');make(cause,'small','','金貨 '+coins+'枚・最大コンボ '+maxCombo);refresh();ranking?.finish(score);again.focus({preventScroll:true});}
+ function tick(now){if(phase!=='play')return;if(!panel.isConnected){phase='closed';return;}if(document.hidden){last=now;raf=requestAnimationFrame(tick);return;}if(!last)last=now;const dt=Math.min(.04,(now-last)/1000);last=now;distance=Math.min(goal,distance+course.speed(distance)*dt);inv=Math.max(0,inv-dt);shield=Math.max(0,shield-dt);magnet=Math.max(0,magnet-dt);if(jumpAge>=0){jumpAge+=dt;if(jumpAge>=.56)jumpAge=-1;}while(next&&next.at-distance<=look){addRow(next);next=course.next();}
+ for(const r of rows){if(!r.done&&r.at<=distance){r.done=true;const kind=r.blocks[lane],air=jumpAge>=.10&&jumpAge<=.46,hit=kind==='high'||(kind==='low'&&!air);if(hit&&shield<=0&&inv<=0){hp--;combo=0;inv=.45;if(!hp){distance=Math.min(distance,r.at);finish(false,r.entries[lane]);return;}}else if(!hit){combo++;maxCombo=Math.max(maxCombo,combo);bonus+=5*mult();}const q=r.reward;if(q&&(q.lane===lane||(q.kind==='coin'&&magnet>0))&&(!hit||shield>0)){if(q.kind==='heal')hp=Math.min(3,hp+1);else if(q.kind==='shield')shield=3;else if(q.kind==='magnet')magnet=5;else{coins++;bonus+=20*mult();}}for(const n of r.nodes)n.node.remove();}else if(!r.done){const y=82-(r.at-distance)/look*86;for(const n of r.nodes)n.node.style.top=(y+(n.kind==='coin'?-4:0))+'%';}}
+ rows=rows.filter(r=>!r.done);refresh();if(distance>=goal){finish(true);return;}raf=requestAnimationFrame(tick);}
+ const control=(b,fn)=>{b.addEventListener('pointerdown',e=>{if(e.button===0){e.preventDefault();fn();}});b.addEventListener('click',e=>{if(e.detail===0)fn();});};control(left,()=>move(-1));control(right,()=>move(1));control(jumpBtn,jump);
+ let touch=null;track.addEventListener('pointerdown',e=>{if(phase!=='play'||!e.isPrimary)return;touch={x:e.clientX,y:e.clientY,id:e.pointerId};track.setPointerCapture(e.pointerId);});track.addEventListener('pointerup',e=>{if(!touch||touch.id!==e.pointerId)return;const dx=e.clientX-touch.x,dy=e.clientY-touch.y;touch=null;if(Math.abs(dx)>24&&Math.abs(dx)>Math.abs(dy))move(Math.sign(dx));else jump();});track.addEventListener('pointercancel',()=>touch=null);panel.addEventListener('keydown',e=>{if(phase!=='play'||e.repeat)return;if(['ArrowLeft','ArrowRight','ArrowUp',' '].includes(e.key)){e.preventDefault();if(e.key==='ArrowLeft')move(-1);else if(e.key==='ArrowRight')move(1);else jump();}});start.onclick=again.onclick=begin;
  }
 };

@@ -4,9 +4,9 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "27fd98c230774479bd71fbd13789dbf59d005615",
+    "cf3.html": "92878f4bf448d502a294a57a0669bc7359819438",
     "cf3-search-readings.js": "15129dd7b7059b7f53e513357ea195246279fa7d",
-    "wolf-race.js": "bd4ae10cbfb5177e0638215c2297c014ba85bc54",
+    "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -124,7 +124,9 @@
     "cf3-inventory-dec83-images.js": "5707e01fa2e2214cc055a37e4c44c673ca19e009",
     "cf3-inventory-dec86-images.js": "fd5d814c2ab27244841e8977c3a432b906e8c56e",
     "cf3-inventory-dec87-images.js": "3a5f035a96e362163873b8c03de8ba0729a61807",
-    "fishing-challenge.js": "4f969d21e6f58cb37cdcb4538a86f359964737b4"
+    "fishing-challenge.js": "d1fa2decf6654f6f44f292074208bbb119f2ae01",
+    "cf3-minigame-ranking.js": "04ea1c8f69c5dffc710634a53c5cffd873c455fc",
+    "_worker.js": "d1ec9d200361c6357ae5169e91e0d654e39e71c8"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],

@@ -326,11 +326,40 @@ async function poyoAPI(req,env,path){
   return json({rows:results});
 }
 
+async function miniGameAPI(req,env,path){
+  const route=path.match(/^\/api\/minigames\/(wolf|fishing)(\/start)?$/);
+  if(!route)return fail('見つかりません。',404);
+  const game=route[1], db=env.DB;
+  if(route[2]){
+    if(req.method!=='POST')return fail('見つかりません。',404);
+    const id=Date.now()+'.'+crypto.randomUUID();
+    return json({token:id+'.'+await sessionDigest('minigame:'+game+':'+id,env)});
+  }
+  if(!['GET','POST'].includes(req.method))return fail('見つかりません。',404);
+  await db.prepare('CREATE TABLE IF NOT EXISTS minigame_scores (game TEXT NOT NULL,id TEXT NOT NULL,name TEXT NOT NULL,score INTEGER NOT NULL,submitted INTEGER NOT NULL,PRIMARY KEY(game,id))').run();
+  if(req.method==='POST'){
+    let b;try{b=await readJSON(req);}catch{return fail('入力を確認してください。');}
+    const name=typeof b?.name==='string'?normalize(b.name):'';
+    if(!name||name.length>16||invalidText(name)||/[\u0000-\u001f]/u.test(name))return fail('ニックネームは連絡先を含めず16文字以内で入力してください。');
+    if(!Number.isInteger(b.score)||b.score<0||b.score>(game==='wolf'?10000:1000))return fail('記録を確認できませんでした。');
+    const parts=typeof b.token==='string'&&b.token.match(/^(\d{13})\.([a-f0-9-]{36})\.([a-f0-9]{64})$/);
+    if(!parts)return fail('もう一度遊んでください。');
+    const id=parts[1]+'.'+parts[2],age=Date.now()-Number(parts[1]);
+    const minAge=game==='wolf'?Math.max(1000,Math.ceil(b.score*2.2)):Math.max(1000,b.score*3500);
+    if(age<minAge||age>86400000||await sessionDigest('minigame:'+game+':'+id,env)!==parts[3])return fail('もう一度遊んでください。');
+    if(!(await rate(req,env,'minigame-'+game+'-score',45)).allowed)return fail('少し時間をおいてください。',429);
+    await db.prepare('INSERT OR IGNORE INTO minigame_scores(game,id,name,score,submitted) VALUES(?,?,?,?,?)').bind(game,id,name,b.score,Date.now()).run();
+  }
+  const {results}=await db.prepare('SELECT name,score FROM minigame_scores WHERE game=? ORDER BY score DESC,submitted ASC,id ASC LIMIT 3').bind(game).all();
+  return json({rows:results});
+}
+
 async function api(req,env,url){
   if(!configured(env))return fail('コメント機能の設定を確認中です。',503);
   const path=url.pathname,method=req.method;
   if(method==='POST'&&req.headers.get('Origin')!==url.origin)return fail('アクセス元が正しくありません。',403);
   if(path.startsWith('/api/poyo'))return poyoAPI(req,env,path);
+  if(path.startsWith('/api/minigames/'))return miniGameAPI(req,env,path);
   if(path==='/api/contributions'||path.startsWith('/api/contributions/')||path==='/api/admin/contributions'||path.startsWith('/api/admin/contributions/'))return contributionAPI(req,env,url);
   if(path==='/api/comments'&&method==='GET'){
     const page=url.searchParams.get('page')||'';
