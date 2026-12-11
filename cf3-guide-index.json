@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "11ca9320364f86ef3344e2d503c308e7b195fa6f",
+    "cf3.html": "a0046f92cbfd633366dddfe06510b22ff0469948",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
@@ -3807,6 +3807,11 @@
             "source": "IMG_6733.png",
             "runs": 1,
             "experience": 127365
+          },
+          {
+            "source": "IMG_6917.png",
+            "runs": 1,
+            "experience": 110996
           }
         ],
         "materialObservations": [
@@ -3841,9 +3846,19 @@
               "material-confirmed-川魚": 1
             },
             "materialsComplete": true
+          },
+          {
+            "source": "IMG_6917.png",
+            "runs": 1,
+            "materialCounts": {
+              "r8": 4,
+              "material-confirmed-葦": 2,
+              "r14": 1
+            },
+            "materialsComplete": true
           }
         ],
-        "experiencePerRun": 134597
+        "experiencePerRun": 128697
       },
       {
         "id": "stage-vineyard-slope",
@@ -11495,8 +11510,14 @@
               "見た目用",
               "魅力 +1",
               "運 +1"
+            ],
+            "observedRaces": [
+              "竜人"
             ]
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6920.png"
         ]
       },
       {
@@ -11863,11 +11884,15 @@
             "level": 100,
             "element": null,
             "effects": [
-              "売れない"
+              "売れない",
+              "エルフの一式"
             ]
           }
         ],
-        "royalGachaRate": "3.30%"
+        "royalGachaRate": "3.30%",
+        "equipmentObservationSources": [
+          "IMG_6921.png"
+        ]
       },
       {
         "id": "observed-equipment-毛皮のブーツ",
@@ -11880,13 +11905,18 @@
             "stat": "守り +34",
             "level": 100,
             "element": null,
-            "effects": [],
+            "effects": [
+              "バイキングの一式"
+            ],
             "observedRaces": [
               "星の民"
             ]
           }
         ],
-        "royalGachaRate": "3.30%"
+        "royalGachaRate": "3.30%",
+        "equipmentObservationSources": [
+          "IMG_6922.png"
+        ]
       },
       {
         "id": "observed-equipment-オーバーオールY",
@@ -12698,11 +12728,16 @@
             "slot": "頭",
             "stat": "守り +34",
             "level": 100,
-            "effects": []
+            "effects": [
+              "エルフの一式"
+            ]
           }
         ],
         "image": true,
-        "royalGachaRate": "3.30%"
+        "royalGachaRate": "3.30%",
+        "equipmentObservationSources": [
+          "IMG_6921.png"
+        ]
       },
       {
         "id": "royal-fantasy-16",
@@ -12791,11 +12826,16 @@
             "slot": "体",
             "stat": "守り +69",
             "level": 100,
-            "effects": []
+            "effects": [
+              "バイキングの一式"
+            ]
           }
         ],
         "image": true,
-        "royalGachaRate": "3.30%"
+        "royalGachaRate": "3.30%",
+        "equipmentObservationSources": [
+          "IMG_6922.png"
+        ]
       },
       {
         "id": "royal-fantasy-23",
@@ -12866,11 +12906,16 @@
             "slot": "体",
             "stat": "守り +69",
             "level": 100,
-            "effects": []
+            "effects": [
+              "魔法少女の一式"
+            ]
           }
         ],
         "image": true,
-        "royalGachaRate": "3.30%"
+        "royalGachaRate": "3.30%",
+        "equipmentObservationSources": [
+          "IMG_6923.png"
+        ]
       },
       {
         "id": "royal-fantasy-28",
@@ -12911,14 +12956,19 @@
             "slot": "盾",
             "stat": "守り +34",
             "level": 100,
-            "effects": [],
+            "effects": [
+              "魔法少女の一式"
+            ],
             "observedRaces": [
               "魔法族"
             ]
           }
         ],
         "image": true,
-        "royalGachaRate": "3.30%"
+        "royalGachaRate": "3.30%",
+        "equipmentObservationSources": [
+          "IMG_6923.png"
+        ]
       },
       {
         "id": "royal-fantasy-31",
@@ -19905,6 +19955,51 @@
         "equipmentObservationSources": [
           "IMG_6914.png"
         ]
+      },
+      {
+        "id": "observed-equipment-めだこオフショル",
+        "name": "めだこオフショル",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "＋",
+            "slot": "体",
+            "stat": "守り +18",
+            "level": 104,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6916.png"
+        ],
+        "imageSource": "IMG_6916.png"
+      },
+      {
+        "id": "observed-equipment-ゲロッグナックルβ",
+        "name": "ゲロッグナックルβ",
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "＋",
+            "slot": "盾",
+            "stat": "守り +10",
+            "level": 116,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ],
+            "observedRaces": [
+              "巨人族"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6920.png"
+        ],
+        "imageSource": "IMG_6920.png"
       }
     ],
     "facility": [
@@ -22918,7 +23013,7 @@
         "level": 1,
         "strength": 123,
         "limitLevel": 54,
-        "statSource": "IMG_6544.png",
+        "statSource": "IMG_6918.png",
         "image": true,
         "evolution": false,
         "fusion": false,
@@ -22928,7 +23023,9 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "battle": "剣",
+        "skill": "なし"
       },
       {
         "id": "pet-stage-m63",
@@ -23597,7 +23694,13 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 112,
+        "limitLevel": 50,
+        "battle": "剣",
+        "skill": "なし",
+        "statSource": "IMG_6919.webp"
       },
       {
         "id": "pet-confirmed-extra-m-3-10",
@@ -25634,6 +25737,10 @@
     ],
     "cf3-inventory-dec91-images.js": [
       "クリッドリング"
+    ],
+    "cf3-inventory-dec92-images.js": [
+      "めだこオフショル",
+      "ゲロッグナックルβ"
     ]
   },
   "fishingDescriptions": {
@@ -25697,6 +25804,21 @@
       "pieces": 2,
       "effect": "かたい敵にも効く",
       "source": "IMG_6517(1).png"
+    },
+    "エルフの一式": {
+      "pieces": 2,
+      "effect": "根性",
+      "source": "IMG_6921.png"
+    },
+    "バイキングの一式": {
+      "pieces": 2,
+      "effect": "守り",
+      "source": "IMG_6922.png"
+    },
+    "魔法少女の一式": {
+      "pieces": 2,
+      "effect": "かたい敵にも効く",
+      "source": "IMG_6923.png"
     }
   },
   "petGuideNotes": [
