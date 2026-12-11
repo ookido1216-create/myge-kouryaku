@@ -3892,6 +3892,13 @@ function renderEquipmentLevelSearch(level){
  root.append(results);
 }
 const searchInput=document.getElementById('q');
+function searchGameKey(value){
+ const key=normalizeSearch(value).replace(/\s+/g,'');
+ if(['ぽよ','poyo'].includes(key))return 'ぽよ';
+ if(['釣り','釣','つり','tsuri','turi','fishing'].includes(key))return '釣り';
+ if(['うるふ','urufu','wolf'].includes(key))return 'ウルフ';
+ return null;
+}
 function appendSearchGame(query){
  if(query!=='ぽよ'&&query!=='釣り'&&query!=='ウルフ')return;
  const panel=el('div','','search-play');
@@ -3942,7 +3949,8 @@ function renderSearch(query){
  summary.setAttribute('role','status');
  root.append(summary);
  if(hits.length){const results=el('div','','links');for(const {item} of hits){const a=link(item);if(d.items.includes(item)||d.monsters.includes(item)||d.pets.includes(item)){a.addEventListener('click',()=>window.CF3Analytics?.event('search_result_open',{entry_name:item.name}));}if(d.items.includes(item)&&hits.some(other=>other.item!==item&&other.item.name===item.name&&d.monsters.includes(other.item))){a.append(el('small','装備','search-kind'));}results.append(a);}root.append(results);}else root.append(el('p','該当する情報はありません。'));
- if(query.trim()==='ぽよ'||query.trim()==='釣り'||query.trim()==='ウルフ')appendSearchGame(query.trim());
+ const gameKey=searchGameKey(query);
+ if(gameKey)appendSearchGame(gameKey);
 }
 window.addEventListener('hashchange',render);
 document.getElementById('search').addEventListener('submit',event=>{
