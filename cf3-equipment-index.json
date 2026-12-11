@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "fbc63d4bcb96e0a5790b3eecf913d14050323495",
+    "cf3.html": "27fd98c230774479bd71fbd13789dbf59d005615",
     "cf3-search-readings.js": "15129dd7b7059b7f53e513357ea195246279fa7d",
     "wolf-race.js": "bd4ae10cbfb5177e0638215c2297c014ba85bc54",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -150,7 +150,9 @@
     },
     {
       "name": "Gシャークナイフ",
-      "stages": [],
+      "stages": [
+        "湖の小島"
+      ],
       "variants": [
         {
           "variant": "通常",
@@ -159,10 +161,16 @@
           "level": 116,
           "element": null,
           "effects": [],
-          "observedRaces": []
+          "observedRaces": [
+            "お菓子族"
+          ]
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_6934(1).png",
+        "IMG_6935(1).png"
+      ]
     },
     {
       "name": "Sメイドバンド",
@@ -6222,7 +6230,9 @@
     },
     {
       "name": "ポーネスリボン",
-      "stages": [],
+      "stages": [
+        "湖の小島"
+      ],
       "variants": [
         {
           "variant": "＋",
@@ -6235,9 +6245,26 @@
             "運 +2"
           ],
           "observedRaces": []
+        },
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +9",
+          "level": 116,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "運 +2"
+          ],
+          "observedRaces": []
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6934(1).png",
+        "IMG_6935(1).png"
+      ]
     },
     {
       "name": "ほか羽根飾り",
@@ -14577,7 +14604,9 @@
     },
     {
       "name": "ゲロッグナックルβ",
-      "stages": [],
+      "stages": [
+        "湖の小島"
+      ],
       "variants": [
         {
           "variant": "＋",
@@ -14596,7 +14625,116 @@
       "appearanceOnly": true,
       "imageRegistered": false,
       "observationSources": [
-        "IMG_6920.png"
+        "IMG_6920.png",
+        "IMG_6935(1).png"
+      ]
+    },
+    {
+      "name": "ゲロッグアロー",
+      "stages": [
+        "湖の小島"
+      ],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（弓）",
+          "stat": "強さ 47",
+          "level": 116,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6932(1).png",
+        "IMG_6935(1).png"
+      ]
+    },
+    {
+      "name": "原始の竿",
+      "stages": [
+        "湖の小島"
+      ],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（剣）",
+          "stat": "強さ 47",
+          "level": 116,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "運 +1"
+          ],
+          "observedRaces": [
+            "竜人"
+          ]
+        }
+      ],
+      "imageRegistered": false,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6932(1).png",
+        "IMG_6935(1).png"
+      ]
+    },
+    {
+      "name": "めだこツイン",
+      "stages": [
+        "湖の小島"
+      ],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +9",
+          "level": 116,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": [
+            "雪の民"
+          ]
+        }
+      ],
+      "imageRegistered": false,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6932(1).png",
+        "IMG_6935(1).png"
+      ]
+    },
+    {
+      "name": "ケロンハット",
+      "stages": [
+        "湖の小島"
+      ],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +9",
+          "level": 116,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "魅力 +1"
+          ],
+          "observedRaces": [
+            "招き猫族"
+          ]
+        }
+      ],
+      "imageRegistered": false,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_6933(1).png",
+        "IMG_6935(1).png"
       ]
     }
   ],
@@ -14611,7 +14749,17 @@
       "クリッドリング"
     ],
     "cf3-inventory-dec92-images.js": [
-      "めだこオフショル",
+      "めだこオフショル"
+    ],
+    "cf3-inventory-dec93-images.js": [
+      "ヒゲナマズ",
+      "ライギョ",
+      "ユキナマズ",
+      "コオリゴイ",
+      "ゲロッグアロー",
+      "原始の竿",
+      "めだこツイン",
+      "ケロンハット",
       "ゲロッグナックルβ"
     ]
   },

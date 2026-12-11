@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "fbc63d4bcb96e0a5790b3eecf913d14050323495",
+    "cf3.html": "27fd98c230774479bd71fbd13789dbf59d005615",
     "cf3-search-readings.js": "15129dd7b7059b7f53e513357ea195246279fa7d",
     "wolf-race.js": "bd4ae10cbfb5177e0638215c2297c014ba85bc54",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -3784,7 +3784,15 @@
           "lake-island-m-4",
           "lake-island-m-5"
         ],
-        "items": [],
+        "items": [
+          "observed-equipment-ゲロッグアロー",
+          "observed-equipment-原始の竿",
+          "observed-equipment-めだこツイン",
+          "observed-equipment-ケロンハット",
+          "observed-equipment-ポーネスリボン",
+          "observed-equipment-Gシャークナイフ",
+          "observed-equipment-ゲロッグナックルβ"
+        ],
         "materials": [
           "r8",
           "r14",
@@ -3793,7 +3801,6 @@
           "material-confirmed-葦"
         ],
         "pending": true,
-        "itemTotalUnknown": true,
         "experienceObservations": [
           {
             "source": "IMG_6563.png",
@@ -3860,7 +3867,8 @@
             "materialsComplete": true
           }
         ],
-        "experiencePerRun": 128697
+        "experiencePerRun": 128697,
+        "itemTotal": 30
       },
       {
         "id": "stage-vineyard-slope",
@@ -12186,8 +12194,15 @@
             "stat": "強さ 95",
             "level": 116,
             "element": null,
-            "effects": []
+            "effects": [],
+            "observedRaces": [
+              "お菓子族"
+            ]
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6934(1).png",
+          "IMG_6935(1).png"
         ]
       },
       {
@@ -14287,9 +14302,26 @@
               "見た目用",
               "運 +2"
             ]
+          },
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +9",
+            "level": 116,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "運 +2"
+            ],
+            "observedRaces": []
           }
         ],
-        "image": true
+        "image": true,
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_6934(1).png",
+          "IMG_6935(1).png"
+        ]
       },
       {
         "id": "observed-equipment-岩竜の剣",
@@ -19999,9 +20031,138 @@
           }
         ],
         "equipmentObservationSources": [
-          "IMG_6920.png"
+          "IMG_6920.png",
+          "IMG_6935(1).png"
         ],
-        "imageSource": "IMG_6920.png"
+        "imageSource": "IMG_6935(1).png"
+      },
+      {
+        "id": "observed-equipment-ゲロッグアロー",
+        "name": "ゲロッグアロー",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 47",
+            "level": 116,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_6932(1).png",
+          "IMG_6935(1).png"
+        ],
+        "imageSource": "IMG_6932(1).png"
+      },
+      {
+        "id": "observed-equipment-原始の竿",
+        "name": "原始の竿",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 47",
+            "level": 116,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "運 +1"
+            ],
+            "observedRaces": [
+              "竜人"
+            ]
+          }
+        ],
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_6932(1).png",
+          "IMG_6935(1).png"
+        ],
+        "imageSource": "IMG_6932(1).png"
+      },
+      {
+        "id": "observed-equipment-めだこツイン",
+        "name": "めだこツイン",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +9",
+            "level": 116,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ],
+            "observedRaces": [
+              "雪の民"
+            ]
+          }
+        ],
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_6932(1).png",
+          "IMG_6935(1).png"
+        ],
+        "imageSource": "IMG_6932(1).png"
+      },
+      {
+        "id": "observed-equipment-ケロンハット",
+        "name": "ケロンハット",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +9",
+            "level": 116,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ],
+            "observedRaces": [
+              "招き猫族"
+            ]
+          }
+        ],
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_6933(1).png",
+          "IMG_6935(1).png"
+        ],
+        "imageSource": "IMG_6933(1).png"
+      },
+      {
+        "id": "cooked-fish-ヒゲナマズ",
+        "name": "焼きヒゲナマズ",
+        "category": "魚系",
+        "fishRecovery": 400,
+        "detail": "ヒゲナマズを焼いて作れる回復アイテム。体力＋400。"
+      },
+      {
+        "id": "cooked-fish-ライギョ",
+        "name": "焼きライギョ",
+        "category": "魚系",
+        "fishRecovery": 400,
+        "detail": "ライギョを焼いて作れる回復アイテム。体力＋400。"
+      },
+      {
+        "id": "cooked-fish-ユキナマズ",
+        "name": "焼きユキナマズ",
+        "category": "魚系",
+        "fishRecovery": 960,
+        "detail": "ユキナマズを焼いて作れる回復アイテム。体力＋960。"
+      },
+      {
+        "id": "cooked-fish-コオリゴイ",
+        "name": "焼きコオリゴイ",
+        "category": "魚系",
+        "fishRecovery": 960,
+        "detail": "コオリゴイを焼いて作れる回復アイテム。体力＋960。"
       }
     ],
     "facility": [
@@ -25557,6 +25718,14 @@
         [
           "アサモヤメダカ",
           "朝"
+        ],
+        [
+          "ヒゲナマズ",
+          "夜"
+        ],
+        [
+          "ライギョ",
+          "夕"
         ]
       ]
     ],
@@ -25608,6 +25777,14 @@
           "ホシイワナ",
           "夜",
           true
+        ],
+        [
+          "ユキナマズ",
+          "夜"
+        ],
+        [
+          "コオリゴイ",
+          "昼夜"
         ]
       ]
     ],
@@ -25741,7 +25918,17 @@
       "クリッドリング"
     ],
     "cf3-inventory-dec92-images.js": [
-      "めだこオフショル",
+      "めだこオフショル"
+    ],
+    "cf3-inventory-dec93-images.js": [
+      "ヒゲナマズ",
+      "ライギョ",
+      "ユキナマズ",
+      "コオリゴイ",
+      "ゲロッグアロー",
+      "原始の竿",
+      "めだこツイン",
+      "ケロンハット",
       "ゲロッグナックルβ"
     ]
   },
@@ -25768,7 +25955,11 @@
     "サバ": "背中のしまもようが目じるし",
     "アジ": "堤防の足もとに群れて来る",
     "メジナ": "堤防の岩のまわりに多い、黒っぽい魚",
-    "クロソイ": "夕方から夜に、灯りの下に来る"
+    "クロソイ": "夕方から夜に、灯りの下に来る",
+    "ヒゲナマズ": "夜、長いひげで獲物をさがす",
+    "ライギョ": "夕方、蓮の葉のかげで待ちぶせする",
+    "ユキナマズ": "雪のように白い、夜のナマズ",
+    "コオリゴイ": "氷の下でゆっくり泳ぐ、白いコイ"
   },
   "fishingImageRegistered": {
     "花びらメダカ": true,
@@ -25793,7 +25984,11 @@
     "サバ": true,
     "アジ": true,
     "メジナ": true,
-    "クロソイ": true
+    "クロソイ": true,
+    "ヒゲナマズ": false,
+    "ライギョ": false,
+    "ユキナマズ": false,
+    "コオリゴイ": false
   },
   "equipmentRaceBonus": {
     "condition": "「〜向け」が付いた装備を該当する種族に装備させる",
@@ -26087,6 +26282,28 @@
         ]
       ],
       "source": "IMG_0122(1).png"
+    }
+  },
+  "fishingInformationCredits": {
+    "ヒゲナマズ": {
+      "name": "あきおうさん",
+      "scope": "魚の名称・説明・釣れる時間帯・画像",
+      "source": "IMG_6930(1).jpeg"
+    },
+    "ライギョ": {
+      "name": "あきおうさん",
+      "scope": "魚の名称・説明・釣れる時間帯・画像",
+      "source": "IMG_6930(1).jpeg"
+    },
+    "ユキナマズ": {
+      "name": "あきおうさん",
+      "scope": "魚の名称・説明・釣れる時間帯・画像",
+      "source": "IMG_6931(1).jpeg"
+    },
+    "コオリゴイ": {
+      "name": "あきおうさん",
+      "scope": "魚の名称・説明・釣れる時間帯・画像",
+      "source": "IMG_6931(1).jpeg"
     }
   }
 }
