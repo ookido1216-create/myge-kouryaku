@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "ee5b5cb76b60446f50578d5c9ba4508bc663502b",
+    "cf3.html": "bba2ae4d639f8db75e0c6c77437c6e46e211d601",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -132,7 +132,8 @@
     "_worker.js": "d1ec9d200361c6357ae5169e91e0d654e39e71c8",
     "cf3-inventory-dec95-images.js": "b6ca203c2500476ef0becc3daa5a6b9fca507fd0",
     "cf3-inventory-dec96-images.js": "76c969d1db1aae487cd3d6ccdbe04ea388778a21",
-    "cf3-inventory-dec97-images.js": "1ebb179b5c9e640b075b1a5dd46f5df1345e58db"
+    "cf3-inventory-dec97-images.js": "1ebb179b5c9e640b075b1a5dd46f5df1345e58db",
+    "cf3-inventory-dec98-images.js": "dd0fae9f643ba0e81622acee603180e30545fe25"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4046,7 +4047,7 @@
         "limitedTime": true,
         "eventPeriodNote": "クリスマスの期間限定ステージ（詳しい開催期間は未確認）",
         "eventObservedSource": "2026-12-12 利用者報告・IMG_6941.webp～IMG_6945.png",
-        "battlesPerRun": 10,
+        "battlesPerRun": 6,
         "monsters": [
           "christmas-village-m-0",
           "christmas-village-m-1",
@@ -4058,11 +4059,42 @@
         "items": [
           "observed-equipment-もみの木の銀帽子",
           "observed-equipment-もみの木の銀ブーツ",
-          "observed-equipment-ブッシュドノエルα"
+          "observed-equipment-ブッシュドノエルα",
+          "observed-equipment-ハンドツリーβ",
+          "observed-equipment-聖夜の白樺円盾"
         ],
-        "materials": [],
+        "materials": [
+          "r6",
+          "r12",
+          "material-confirmed-金の鈴",
+          "r8",
+          "r17"
+        ],
         "itemTotal": 11,
-        "pending": true
+        "pending": true,
+        "battlesPerRunSource": "IMG_6956.png（10周・60戦）",
+        "experiencePerRun": 2502.6,
+        "experienceObservations": [
+          {
+            "source": "IMG_6956.png",
+            "runs": 10,
+            "experience": 25026
+          }
+        ],
+        "materialObservations": [
+          {
+            "source": "IMG_6956.png",
+            "runs": 10,
+            "materialCounts": {
+              "r6": 29,
+              "r12": 9,
+              "material-confirmed-金の鈴": 16,
+              "r8": 4,
+              "r17": 6
+            },
+            "materialsComplete": true
+          }
+        ]
       }
     ],
     "monsters": [
@@ -20356,6 +20388,57 @@
         ],
         "imageSource": "IMG_6951.png",
         "image": true
+      },
+      {
+        "id": "observed-equipment-ハンドツリーβ",
+        "name": "ハンドツリーβ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +4",
+            "level": 33,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_6955(1).png"
+        ],
+        "imageSource": "IMG_6955(1).png",
+        "image": true
+      },
+      {
+        "id": "observed-equipment-聖夜の白樺円盾",
+        "name": "聖夜の白樺円盾",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +10",
+            "level": 36,
+            "element": null,
+            "effects": [],
+            "observedRaces": [
+              "星の民"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6955(1).png"
+        ],
+        "imageSource": "IMG_6955(1).png",
+        "searchReadings": [
+          "せいやのしらかばえんたて",
+          "せいやのしらかばえんだて",
+          "せいやのしらかばまるたて"
+        ],
+        "image": true
       }
     ],
     "facility": [
@@ -21701,6 +21784,16 @@
         "dropStageOnly": true,
         "detail": "古いぶどう酒の剣の作成に使用する素材です。",
         "observationSource": "IMG_6914.png（鍛冶屋の必要素材）"
+      },
+      {
+        "id": "material-confirmed-金の鈴",
+        "name": "金の鈴",
+        "imageSource": "IMG_6956.png",
+        "searchReadings": [
+          "きんのすず",
+          "かねのすず"
+        ],
+        "image": true
       }
     ],
     "pets": [
