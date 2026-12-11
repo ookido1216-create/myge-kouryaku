@@ -3,8 +3,8 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "12ed6553e075ebd53037f40f7921e96893b3e75a",
-    "cf3-search-readings.js": "15129dd7b7059b7f53e513357ea195246279fa7d",
+    "cf3.html": "2f74296203a086b02618e2be8ad3a85ad7aac14d",
+    "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
@@ -4036,6 +4036,26 @@
             "materialsComplete": true
           }
         ]
+      },
+      {
+        "id": "stage-christmas-village",
+        "name": "雪の降る聖夜の村",
+        "limitedTime": true,
+        "eventPeriodNote": "クリスマスの期間限定ステージ（詳しい開催期間は未確認）",
+        "eventObservedSource": "2026-12-12 利用者報告・IMG_6941.webp～IMG_6945.png",
+        "battlesPerRun": 10,
+        "monsters": [
+          "christmas-village-m-0",
+          "christmas-village-m-1",
+          "christmas-village-m-2",
+          "christmas-village-m-3",
+          "christmas-village-m-4",
+          "christmas-village-m-5"
+        ],
+        "items": [],
+        "materials": [],
+        "itemTotal": 11,
+        "pending": true
       }
     ],
     "monsters": [
@@ -5769,6 +5789,42 @@
             "scope": "魔物名"
           }
         ]
+      },
+      {
+        "id": "christmas-village-m-0",
+        "name": "突撃プレトナカイ",
+        "detail": "種族：獣。",
+        "imageSource": "IMG_6944.png"
+      },
+      {
+        "id": "christmas-village-m-1",
+        "name": "X’masうさぶ",
+        "imageNeedsCleanReplacement": true,
+        "imageSource": "IMG_6944.png"
+      },
+      {
+        "id": "christmas-village-m-2",
+        "name": "X’masうさほ",
+        "imageNeedsCleanReplacement": true,
+        "imageSource": "IMG_6944.png"
+      },
+      {
+        "id": "christmas-village-m-3",
+        "name": "突撃トナカイ",
+        "imageNeedsCleanReplacement": true,
+        "imageSource": "IMG_6944.png"
+      },
+      {
+        "id": "christmas-village-m-4",
+        "name": "プレゼントラップ",
+        "imageNeedsCleanReplacement": true,
+        "imageSource": "IMG_6944.png"
+      },
+      {
+        "id": "christmas-village-m-5",
+        "name": "トナカイン",
+        "imageNeedsCleanReplacement": true,
+        "imageSource": "IMG_6944.png"
       }
     ],
     "items": [
@@ -25889,6 +25945,24 @@
       ],
       null,
       "クリア時点で訪問を確認"
+    ],
+    [
+      "ゆきだるまサンタ",
+      "雪の降る聖夜の村",
+      [],
+      null,
+      "を周回中に訪問を確認（聖夜のころ限定。詳しい条件は未確認）",
+      {
+        "sealMonsters": [
+          "突撃プレトナカイ",
+          "X’masうさぶ",
+          "X’masうさほ",
+          "突撃トナカイ",
+          "プレゼントラップ"
+        ],
+        "imageSource": "IMG_6941.webp",
+        "source": "IMG_6941.webp・IMG_6943.webp"
+      }
     ]
   ],
   "guild": {
@@ -25952,6 +26026,15 @@
       "めだこツイン",
       "ケロンハット",
       "ゲロッグナックルβ"
+    ],
+    "cf3-inventory-dec95-images.js": [
+      "突撃プレトナカイ",
+      "X’masうさぶ",
+      "X’masうさほ",
+      "突撃トナカイ",
+      "プレゼントラップ",
+      "トナカイン",
+      "ゆきだるまサンタ"
     ]
   },
   "fishingDescriptions": {
