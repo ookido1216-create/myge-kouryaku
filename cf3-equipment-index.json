@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "2f74296203a086b02618e2be8ad3a85ad7aac14d",
+    "cf3.html": "26855d775d4e86184e7ba07c2287ec188ffc63e3",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -127,7 +127,8 @@
     "fishing-challenge.js": "d1fa2decf6654f6f44f292074208bbb119f2ae01",
     "cf3-minigame-ranking.js": "04ea1c8f69c5dffc710634a53c5cffd873c455fc",
     "_worker.js": "d1ec9d200361c6357ae5169e91e0d654e39e71c8",
-    "cf3-inventory-dec95-images.js": "b6ca203c2500476ef0becc3daa5a6b9fca507fd0"
+    "cf3-inventory-dec95-images.js": "b6ca203c2500476ef0becc3daa5a6b9fca507fd0",
+    "cf3-inventory-dec96-images.js": "76c969d1db1aae487cd3d6ccdbe04ea388778a21"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -796,8 +797,24 @@
       "stages": [
         "きのこの森"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +4",
+          "level": 10,
+          "element": "風",
+          "effects": [
+            "エルフの一式",
+            "鬼から守る"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_6947.png"
+      ]
     },
     {
       "name": "エルフの鎧",
@@ -12573,8 +12590,21 @@
       "stages": [
         "琥珀の木立"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +14",
+          "level": 57,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_6947.png"
+      ]
     },
     {
       "name": "氷牙弓",
@@ -14755,6 +14785,27 @@
       "observationSources": [
         "IMG_6933(1).png",
         "IMG_6935(1).png"
+      ]
+    },
+    {
+      "name": "もみの木の銀帽子",
+      "stages": [
+        "雪の降る聖夜の村"
+      ],
+      "variants": [
+        {
+          "variant": "＋",
+          "slot": "頭",
+          "stat": "守り +11",
+          "level": 36,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_6947.png"
       ]
     }
   ],
