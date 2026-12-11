@@ -126,7 +126,8 @@
     "cf3-inventory-dec87-images.js": "3a5f035a96e362163873b8c03de8ba0729a61807",
     "fishing-challenge.js": "d1fa2decf6654f6f44f292074208bbb119f2ae01",
     "cf3-minigame-ranking.js": "04ea1c8f69c5dffc710634a53c5cffd873c455fc",
-    "_worker.js": "d1ec9d200361c6357ae5169e91e0d654e39e71c8"
+    "_worker.js": "d1ec9d200361c6357ae5169e91e0d654e39e71c8",
+    "cf3-inventory-dec95-images.js": "b6ca203c2500476ef0becc3daa5a6b9fca507fd0"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],

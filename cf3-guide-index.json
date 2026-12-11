@@ -129,7 +129,8 @@
     "cf3-inventory-dec89-images.js": "b6b585094cbe156a9a5e47b6e59ae975cf43bf42",
     "fishing-challenge.js": "d1fa2decf6654f6f44f292074208bbb119f2ae01",
     "cf3-minigame-ranking.js": "04ea1c8f69c5dffc710634a53c5cffd873c455fc",
-    "_worker.js": "d1ec9d200361c6357ae5169e91e0d654e39e71c8"
+    "_worker.js": "d1ec9d200361c6357ae5169e91e0d654e39e71c8",
+    "cf3-inventory-dec95-images.js": "b6ca203c2500476ef0becc3daa5a6b9fca507fd0"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -5794,37 +5795,43 @@
         "id": "christmas-village-m-0",
         "name": "突撃プレトナカイ",
         "detail": "種族：獣。",
-        "imageSource": "IMG_6944.png"
+        "imageSource": "IMG_6944.png",
+        "image": true
       },
       {
         "id": "christmas-village-m-1",
         "name": "X’masうさぶ",
         "imageNeedsCleanReplacement": true,
-        "imageSource": "IMG_6944.png"
+        "imageSource": "IMG_6944.png",
+        "image": true
       },
       {
         "id": "christmas-village-m-2",
         "name": "X’masうさほ",
         "imageNeedsCleanReplacement": true,
-        "imageSource": "IMG_6944.png"
+        "imageSource": "IMG_6944.png",
+        "image": true
       },
       {
         "id": "christmas-village-m-3",
         "name": "突撃トナカイ",
         "imageNeedsCleanReplacement": true,
-        "imageSource": "IMG_6944.png"
+        "imageSource": "IMG_6944.png",
+        "image": true
       },
       {
         "id": "christmas-village-m-4",
         "name": "プレゼントラップ",
         "imageNeedsCleanReplacement": true,
-        "imageSource": "IMG_6944.png"
+        "imageSource": "IMG_6944.png",
+        "image": true
       },
       {
         "id": "christmas-village-m-5",
         "name": "トナカイン",
         "imageNeedsCleanReplacement": true,
-        "imageSource": "IMG_6944.png"
+        "imageSource": "IMG_6944.png",
+        "image": true
       }
     ],
     "items": [
@@ -25961,7 +25968,8 @@
           "プレゼントラップ"
         ],
         "imageSource": "IMG_6941.webp",
-        "source": "IMG_6941.webp・IMG_6943.webp"
+        "source": "IMG_6941.webp・IMG_6943.webp",
+        "imageRegistered": true
       }
     ]
   ],
@@ -26026,15 +26034,6 @@
       "めだこツイン",
       "ケロンハット",
       "ゲロッグナックルβ"
-    ],
-    "cf3-inventory-dec95-images.js": [
-      "突撃プレトナカイ",
-      "X’masうさぶ",
-      "X’masうさほ",
-      "突撃トナカイ",
-      "プレゼントラップ",
-      "トナカイン",
-      "ゆきだるまサンタ"
     ]
   },
   "fishingDescriptions": {
