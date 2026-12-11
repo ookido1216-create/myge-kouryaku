@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "92878f4bf448d502a294a57a0669bc7359819438",
+    "cf3.html": "a937e5b90000bbfa3198b4945f6e65eb6128f1e7",
     "cf3-search-readings.js": "15129dd7b7059b7f53e513357ea195246279fa7d",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -3793,7 +3793,8 @@
           "observed-equipment-ケロンハット",
           "observed-equipment-ポーネスリボン",
           "observed-equipment-Gシャークナイフ",
-          "observed-equipment-ゲロッグナックルβ"
+          "observed-equipment-ゲロッグナックルβ",
+          "observed-equipment-湖の精霊樹弓"
         ],
         "materials": [
           "r8",
@@ -12234,7 +12235,22 @@
             "level": 120,
             "element": null,
             "effects": []
+          },
+          {
+            "variant": "＋",
+            "slot": "武器（弓）",
+            "stat": "強さ 106",
+            "level": 120,
+            "element": null,
+            "effects": [],
+            "observedRaces": [
+              "魔法族"
+            ]
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6937.png",
+          "IMG_6938.png"
         ]
       },
       {
@@ -25926,7 +25942,9 @@
       "ヒゲナマズ",
       "ライギョ",
       "ユキナマズ",
-      "コオリゴイ",
+      "コオリゴイ"
+    ],
+    "cf3-inventory-dec94-images.js": [
       "ゲロッグアロー",
       "原始の竿",
       "めだこツイン",
