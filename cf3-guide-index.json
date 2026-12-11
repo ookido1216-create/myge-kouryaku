@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "26855d775d4e86184e7ba07c2287ec188ffc63e3",
+    "cf3.html": "ee5b5cb76b60446f50578d5c9ba4508bc663502b",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -131,7 +131,8 @@
     "cf3-minigame-ranking.js": "04ea1c8f69c5dffc710634a53c5cffd873c455fc",
     "_worker.js": "d1ec9d200361c6357ae5169e91e0d654e39e71c8",
     "cf3-inventory-dec95-images.js": "b6ca203c2500476ef0becc3daa5a6b9fca507fd0",
-    "cf3-inventory-dec96-images.js": "76c969d1db1aae487cd3d6ccdbe04ea388778a21"
+    "cf3-inventory-dec96-images.js": "76c969d1db1aae487cd3d6ccdbe04ea388778a21",
+    "cf3-inventory-dec97-images.js": "1ebb179b5c9e640b075b1a5dd46f5df1345e58db"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4055,7 +4056,9 @@
           "christmas-village-m-5"
         ],
         "items": [
-          "observed-equipment-もみの木の銀帽子"
+          "observed-equipment-もみの木の銀帽子",
+          "observed-equipment-もみの木の銀ブーツ",
+          "observed-equipment-ブッシュドノエルα"
         ],
         "materials": [],
         "itemTotal": 11,
@@ -9745,7 +9748,10 @@
               1
             ]
           ]
-        }
+        },
+        "image": true,
+        "imageSource": "IMG_6951.png",
+        "recoveryIconInImage": true
       },
       {
         "id": "observed-recipe-8",
@@ -20303,6 +20309,53 @@
           "もみのきのぎんぼうし"
         ],
         "image": true
+      },
+      {
+        "id": "observed-equipment-もみの木の銀ブーツ",
+        "name": "もみの木の銀ブーツ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +10",
+            "level": 36,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6951.png"
+        ],
+        "imageSource": "IMG_6951.png",
+        "searchReadings": [
+          "もみのきのぎんぶーつ"
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-ブッシュドノエルα",
+        "name": "ブッシュドノエルα",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（杖）",
+            "stat": "強さ 14",
+            "level": 33,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_6951.png"
+        ],
+        "imageSource": "IMG_6951.png",
+        "image": true
       }
     ],
     "facility": [
@@ -24826,6 +24879,21 @@
         "statSource": "IMG_0128.png",
         "recruitDetailsUnconfirmed": true,
         "image": true
+      },
+      {
+        "id": "pet-observed-びー",
+        "name": "びー",
+        "level": 1,
+        "strength": 237,
+        "limitLevel": 98,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "statSource": "IMG_6953.png",
+        "imageSource": "IMG_6953.png",
+        "image": true,
+        "petImage": true
       }
     ],
     "petFusionRecipes": [
@@ -24896,8 +24964,10 @@
       {
         "materials": [
           "浜クモ",
-          null
-        ]
+          "レイサカッター"
+        ],
+        "minLevel": 15,
+        "source": "IMG_6952.png"
       },
       {
         "materials": [
@@ -24971,7 +25041,9 @@
           "フォレストウルフ"
         ],
         "result": "オオカミおとこ",
-        "source": "2026-12-06 利用者報告"
+        "source": "2026-12-06 利用者報告",
+        "minLevel": 25,
+        "levelSource": "IMG_6952.png"
       },
       {
         "materials": [
@@ -24987,6 +25059,22 @@
             "scope": "Lv15以上でのユッキーの合成レシピ"
           }
         ]
+      },
+      {
+        "materials": [
+          "スワン",
+          "カワセミ"
+        ],
+        "minLevel": 15,
+        "source": "IMG_6952.png"
+      },
+      {
+        "materials": [
+          "グレイウルフ",
+          "ウルフ"
+        ],
+        "minLevel": 15,
+        "source": "IMG_6952.png"
       }
     ]
   },
