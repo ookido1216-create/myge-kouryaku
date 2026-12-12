@@ -568,7 +568,7 @@ window.CF3.pets = [
 
 window.CF3.petFusionRecipes = [
   { materials: ['大関くま', '大関パンダ'], result: '大関さる', minLevel: 25 },
-  { materials: ['でかぽよ', 'ももぽよ母'], minLevel: 25 },
+  { materials: ['でかぽよ', 'ももぽよ母'], result: '美白ぽよ', minLevel: 25 },
   { materials: ['ぴのこ', null] },
   { materials: [null, 'レッドファウン'] },
   { materials: ['ゴブリン', null] },
