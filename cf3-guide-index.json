@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "43b1c6ff1330e0149131da3cc89aa9f6b3fdc9da",
+    "cf3.html": "0c22d3ac2635f45a4552fcab90df35c12d6eca63",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -135,7 +135,8 @@
     "cf3-inventory-dec97-images.js": "1ebb179b5c9e640b075b1a5dd46f5df1345e58db",
     "cf3-inventory-dec98-images.js": "dd0fae9f643ba0e81622acee603180e30545fe25",
     "cf3-inventory-dec99-images.js": "36bfe90f802ced5cfbcab846a0a06f38389997e8",
-    "cf3-inventory-dec100-images.js": "056e65ba152950583fa17dfc727f00076faf0da2"
+    "cf3-inventory-dec100-images.js": "056e65ba152950583fa17dfc727f00076faf0da2",
+    "cf3-inventory-dec101-images.js": "74932ad4cf0081ef461805278e07b64c43ff2705"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -1696,7 +1697,8 @@
           "r17",
           "material-confirmed-はちみつ",
           "material-confirmed-蜜ろう",
-          "material-confirmed-琥珀"
+          "material-confirmed-琥珀",
+          "observed-recipe-queen-mark"
         ],
         "pending": true,
         "experiencePerRun": 8827.05,
@@ -8050,8 +8052,14 @@
             "element": "火",
             "effects": [
               "機から守る"
+            ],
+            "observedRaces": [
+              "妖精族"
             ]
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_0134.png"
         ]
       },
       {
@@ -20618,6 +20626,33 @@
           "せいやのぎんいとがいとう"
         ],
         "image": true
+      },
+      {
+        "id": "observed-equipment-ももいろブーツ",
+        "name": "ももいろブーツ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +3",
+            "level": 33,
+            "element": "水",
+            "effects": [
+              "見た目用",
+              "死から守る",
+              "魅力 +1"
+            ],
+            "observedRaces": [
+              "魔法族"
+            ]
+          }
+        ],
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_0134.png"
+        ],
+        "imageSource": "IMG_0134.png",
+        "image": true
       }
     ],
     "facility": [
@@ -20994,7 +21029,7 @@
       {
         "id": "facility-observed-5",
         "name": "養蜂の巣箱",
-        "detail": "ロイヤルゼリーを作成できる。",
+        "detail": "ロイヤルゼリーを作成できます。街にいる間は体力の回復が早くなります。",
         "conditions": [],
         "image": true,
         "upgrades": [
@@ -21041,7 +21076,7 @@
           {
             "id": "observed-recipe-queen-mark",
             "name": "女王のしるし",
-            "count": null
+            "count": 1
           },
           {
             "id": "r4",
@@ -21058,7 +21093,10 @@
             "name": "蜜ろう",
             "count": 9
           }
-        ]
+        ],
+        "population": 6,
+        "buildSeconds": 123,
+        "buildSource": "IMG_0139.png"
       },
       {
         "id": "facility-observed-6",
@@ -21293,7 +21331,31 @@
         "facilityUnlockStages": [
           "s13"
         ],
-        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。"
+        "facilityUnlockConditionNote": "解放の詳しい条件は検証中です。",
+        "population": 5,
+        "materials": [
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 9
+          },
+          {
+            "id": "r20",
+            "name": "麦",
+            "count": 9
+          },
+          {
+            "id": "r22",
+            "name": "羊毛",
+            "count": 5
+          },
+          {
+            "name": "金貨",
+            "count": 4000
+          }
+        ],
+        "buildSeconds": 93,
+        "buildSource": "IMG_0135.png"
       },
       {
         "id": "race-facility-妖精の花かご",
@@ -21336,7 +21398,34 @@
         "facilityUnlockEvidence": "IMG_0114.png：花蜜の小道のぬし・ペアやどかり撃破後、妖精の花かごの設計図を発見。",
         "population": 5,
         "buildSeconds": 95,
-        "buildSource": "IMG_0115(1).png"
+        "buildSource": "IMG_0115(1).png",
+        "recruitMaterials": [
+          {
+            "id": "r9",
+            "name": "木の実",
+            "count": 5
+          },
+          {
+            "id": "r6",
+            "name": "毛皮",
+            "count": 1
+          }
+        ],
+        "recruitSource": "IMG_0136.png",
+        "companionAppearances": [
+          {
+            "name": "妖精族1",
+            "image": true
+          },
+          {
+            "name": "妖精族2",
+            "image": true
+          },
+          {
+            "name": "妖精族3",
+            "image": true
+          }
+        ]
       },
       {
         "id": "race-facility-うさぎの家",
@@ -22002,7 +22091,8 @@
             "name": "真夜中さん",
             "scope": "養蜂の巣箱の建設素材"
           }
-        ]
+        ],
+        "dropSource": "2026-12-12 利用者のミツバチの巣箱でのレアドロップ確認報告"
       },
       {
         "id": "material-confirmed-茶葉",

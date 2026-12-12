@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "43b1c6ff1330e0149131da3cc89aa9f6b3fdc9da",
+    "cf3.html": "0c22d3ac2635f45a4552fcab90df35c12d6eca63",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -132,7 +132,8 @@
     "cf3-inventory-dec97-images.js": "1ebb179b5c9e640b075b1a5dd46f5df1345e58db",
     "cf3-inventory-dec98-images.js": "dd0fae9f643ba0e81622acee603180e30545fe25",
     "cf3-inventory-dec99-images.js": "36bfe90f802ced5cfbcab846a0a06f38389997e8",
-    "cf3-inventory-dec100-images.js": "056e65ba152950583fa17dfc727f00076faf0da2"
+    "cf3-inventory-dec100-images.js": "056e65ba152950583fa17dfc727f00076faf0da2",
+    "cf3-inventory-dec101-images.js": "74932ad4cf0081ef461805278e07b64c43ff2705"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -3433,10 +3434,15 @@
           "effects": [
             "機から守る"
           ],
-          "observedRaces": []
+          "observedRaces": [
+            "妖精族"
+          ]
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_0134.png"
+      ]
     },
     {
       "name": "ススキ",
@@ -15038,6 +15044,32 @@
       "imageRegistered": true,
       "observationSources": [
         "IMG_6963.png"
+      ]
+    },
+    {
+      "name": "ももいろブーツ",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +3",
+          "level": 33,
+          "element": "水",
+          "effects": [
+            "見た目用",
+            "死から守る",
+            "魅力 +1"
+          ],
+          "observedRaces": [
+            "魔法族"
+          ]
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_0134.png"
       ]
     }
   ],
