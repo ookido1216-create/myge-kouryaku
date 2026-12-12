@@ -28,7 +28,7 @@
       if (!item.id || !item.name || /^未確認(?:アイテム|装備|武器)/.test(item.name.trim())) continue;
       const stages = [...new Set(dropStages.get(item.id)||[])];
       const permanentSources = item.permanentGachaSources || [];
-      const facilityLevel = item.royalGachaRate ? 100 : (item.costumeGachaLevel || item.gachaLevel || null);
+      const facilityLevel = item.palaceGachaRate ? 150 : item.royalGachaRate ? 100 : (item.costumeGachaLevel || item.gachaLevel || null);
       const gachaLevel = [facilityLevel,...permanentSources.map(s=>s.level)].filter(Boolean).sort((a,b)=>a-b)[0] || null;
       const gachaSourceLabels = [...(facilityLevel ? ['福引き館（Lv'+facilityLevel+'〜）'] : []),...permanentSources.map(s=>s.name+'（Lv'+s.level+'〜'+(s.seasonal?'・'+s.confirmedMonth.replace('-','年')+'月確認':'')+'）')];
       const acquisition = [item.acquisition,item.observedRecipe?.facility ? item.observedRecipe.facility+'で作成' : null]

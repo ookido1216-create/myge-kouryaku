@@ -4,10 +4,10 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "c6e1ecc31f36da3e6be047cd2679f58ed411cf23",
+    "cf3.html": "9164e2f20c802225500b5f08320727ca35108497",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
-    "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
+    "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
     "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -15111,6 +15111,600 @@
         "IMG_6971.png・匿名 No.21",
         "IMG_6991(1).webp（実画面）"
       ]
+    },
+    {
+      "name": "女王の王冠",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +49",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "魅力 +3",
+            "運 +3",
+            "女王の一式",
+            "魅惑"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "1.00%",
+      "palaceGachaJackpot": true
+    },
+    {
+      "name": "近衛兵の高帽子",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "近衛兵の一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "近衛兵の赤い上着",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +91",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "近衛兵の一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "近衛兵の長ぐつ",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "近衛兵の一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "儀式の剣",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（剣）",
+          "stat": "強さ 159",
+          "level": 150,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "王冠紋の赤い盾",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "近衛兵の一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "近衛兵の金メダル",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "アクセサリー",
+          "stat": "体力 +140",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "守り"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "女王のガウン",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +91",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "女王の一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "女王の紫の靴",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "女王の一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "女王の王しゃく",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（杖）",
+          "stat": "強さ 159",
+          "level": 150,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "王家の紋の盾",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "女王の一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "女王の宝石ペンダント",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "アクセサリー",
+          "stat": "体力 +140",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "かたい敵にも効く"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "銀の三日月ティアラ",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "月の女神の一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "月の女神のドレス",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +91",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "月の女神の一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "月の女神のサンダル",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "月の女神の一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "三日月の銀弓",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（弓）",
+          "stat": "強さ 159",
+          "level": 150,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "満月の銀盾",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "月の女神の一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "星の首かざり",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "アクセサリー",
+          "stat": "体力 +140",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "ぬしに強い"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "ドワーフの鉄かぶと",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "ドワーフの一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "ドワーフの革よろい",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +91",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "ドワーフの一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "ドワーフの鉄ブーツ",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "ドワーフの一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "ドワーフの両刃斧",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（斧）",
+          "stat": "強さ 159",
+          "level": 150,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "山紋の鉄盾",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "ドワーフの一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "金のジョッキのチャーム",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "アクセサリー",
+          "stat": "体力 +140",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "飛ぶ敵に強い"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "ユニコーンの角カチューシャ",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "ユニコーンの一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "虹色たてがみのドレス",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +91",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "ユニコーンの一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "金のひづめブーツ",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "ユニコーンの一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "虹の弓",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（弓）",
+          "stat": "強さ 159",
+          "level": 150,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "虹の盾",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +45",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "ユニコーンの一式"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "金の角のペンダント",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "アクセサリー",
+          "stat": "体力 +140",
+          "level": 150,
+          "element": null,
+          "effects": [
+            "会心"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "gachaLevel": 150,
+      "palaceGachaRate": "3.41%"
     }
   ],
   "pendingImageFiles": {
@@ -15138,6 +15732,38 @@
       "めだこツイン",
       "ケロンハット",
       "ゲロッグナックルβ"
+    ],
+    "cf3-inventory-dec108-images.js": [
+      "女王の王冠",
+      "近衛兵の高帽子",
+      "近衛兵の赤い上着",
+      "近衛兵の長ぐつ",
+      "儀式の剣",
+      "王冠紋の赤い盾",
+      "近衛兵の金メダル",
+      "女王のガウン",
+      "女王の紫の靴",
+      "女王の王しゃく",
+      "王家の紋の盾",
+      "女王の宝石ペンダント",
+      "銀の三日月ティアラ",
+      "月の女神のドレス",
+      "月の女神のサンダル",
+      "三日月の銀弓",
+      "満月の銀盾",
+      "星の首かざり",
+      "ドワーフの鉄かぶと",
+      "ドワーフの革よろい",
+      "ドワーフの鉄ブーツ",
+      "ドワーフの両刃斧",
+      "山紋の鉄盾",
+      "金のジョッキのチャーム",
+      "ユニコーンの角カチューシャ",
+      "虹色たてがみのドレス",
+      "金のひづめブーツ",
+      "虹の弓",
+      "虹の盾",
+      "金の角のペンダント"
     ]
   },
   "equipmentRaceBonus": {

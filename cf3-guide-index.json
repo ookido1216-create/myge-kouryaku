@@ -3,10 +3,10 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "c6e1ecc31f36da3e6be047cd2679f58ed411cf23",
+    "cf3.html": "9164e2f20c802225500b5f08320727ca35108497",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
-    "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
+    "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
     "cf3-data.js": "a9bac745da18798a564422eb906f039187d05565",
     "cf3-inventory-dec7-images.js": "5b82476e8aa4e12dfbb294e250b7932ab3dd22f9",
     "cf3-equipment-archive-0.js": "b22c41442a56fb6d87d97e99b0f4b77570b34a4c",
@@ -20926,6 +20926,750 @@
         ],
         "image": false,
         "rewardSource": "2026-12-12 匿名の攻略情報提供 No.21（IMG_6971.png）・利用者の実画面（IMG_6991(1).webp）"
+      },
+      {
+        "id": "palace-gacha-1",
+        "name": "女王の王冠",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +49",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "魅力 +3",
+              "運 +3",
+              "女王の一式",
+              "魅惑"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "1.00%",
+        "palaceGachaJackpot": true,
+        "searchReadings": [
+          "じょおうのおうかん"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7002.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-2",
+        "name": "近衛兵の高帽子",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "近衛兵の一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "このえへいのたかぼうし"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7002.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-3",
+        "name": "近衛兵の赤い上着",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +91",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "近衛兵の一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "このえへいのあかいうわぎ"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7002.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-4",
+        "name": "近衛兵の長ぐつ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "近衛兵の一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "このえへいのながぐつ"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7002.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-5",
+        "name": "儀式の剣",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 159",
+            "level": 150,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "ぎしきのつるぎ"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7002.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-6",
+        "name": "王冠紋の赤い盾",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "近衛兵の一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "おうかんもんのあかいたて"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7002.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-7",
+        "name": "近衛兵の金メダル",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "アクセサリー",
+            "stat": "体力 +140",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "守り"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "このえへいのきんめだる"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7002.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-8",
+        "name": "女王のガウン",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +91",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "女王の一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "じょおうのがうん"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7002.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-9",
+        "name": "女王の紫の靴",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "女王の一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "じょおうのむらさきのくつ"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7002.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-10",
+        "name": "女王の王しゃく",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（杖）",
+            "stat": "強さ 159",
+            "level": 150,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "じょおうのおうしゃく"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7003.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-11",
+        "name": "王家の紋の盾",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "女王の一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "おうけのもんのたて"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7003.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-12",
+        "name": "女王の宝石ペンダント",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "アクセサリー",
+            "stat": "体力 +140",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "かたい敵にも効く"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "じょおうのほうせきぺんだんと"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7003.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-13",
+        "name": "銀の三日月ティアラ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "月の女神の一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "ぎんのみかづきてぃあら"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7003.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-14",
+        "name": "月の女神のドレス",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +91",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "月の女神の一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "つきのめがみのどれす"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7003.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-15",
+        "name": "月の女神のサンダル",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "月の女神の一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "つきのめがみのさんだる"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7003.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-16",
+        "name": "三日月の銀弓",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 159",
+            "level": 150,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "みかづきのぎんゆみ"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7003.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-17",
+        "name": "満月の銀盾",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "月の女神の一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "まんげつのぎんたて"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7003.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-18",
+        "name": "星の首かざり",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "アクセサリー",
+            "stat": "体力 +140",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "ぬしに強い"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "ほしのくびかざり"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7003.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-19",
+        "name": "ドワーフの鉄かぶと",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "ドワーフの一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "どわーふのてつかぶと"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7004.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-20",
+        "name": "ドワーフの革よろい",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +91",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "ドワーフの一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "どわーふのかわよろい"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7004.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-21",
+        "name": "ドワーフの鉄ブーツ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "ドワーフの一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "どわーふのてつぶーつ"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7004.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-22",
+        "name": "ドワーフの両刃斧",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（斧）",
+            "stat": "強さ 159",
+            "level": 150,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "どわーふのりょうばおの"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7004.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-23",
+        "name": "山紋の鉄盾",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "ドワーフの一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "やまもんのてつたて"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7004.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-24",
+        "name": "金のジョッキのチャーム",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "アクセサリー",
+            "stat": "体力 +140",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "飛ぶ敵に強い"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "きんのじょっきのちゃーむ"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7004.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-25",
+        "name": "ユニコーンの角カチューシャ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "ユニコーンの一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "ゆにこーんのつのかちゅーしゃ"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7004.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-26",
+        "name": "虹色たてがみのドレス",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +91",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "ユニコーンの一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "にじいろたてがみのどれす"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7004.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-27",
+        "name": "金のひづめブーツ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "ユニコーンの一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "きんのひづめぶーつ"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7004.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-28",
+        "name": "虹の弓",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 159",
+            "level": 150,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "にじのゆみ"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7005.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-29",
+        "name": "虹の盾",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +45",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "ユニコーンの一式"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "にじのたて"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7005.png"
+        ],
+        "image": false
+      },
+      {
+        "id": "palace-gacha-30",
+        "name": "金の角のペンダント",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "アクセサリー",
+            "stat": "体力 +140",
+            "level": 150,
+            "element": null,
+            "effects": [
+              "会心"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "palaceGachaRate": "3.41%",
+        "searchReadings": [
+          "きんのつののぺんだんと"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7005.png"
+        ],
+        "image": false
       }
     ],
     "facility": [
@@ -22088,6 +22832,42 @@
           "IMG_6848.png",
           "IMG_6849.png"
         ]
+      },
+      {
+        "id": "facility-palace-gacha",
+        "name": "王宮の福引き館",
+        "category": "特別な建物",
+        "detail": "王宮の衣装や武器が当たる福引きの館。はじめの1回は無料。",
+        "conditions": [
+          "Lv150から建設可能"
+        ],
+        "materials": [
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 35
+          },
+          {
+            "id": "material-confirmed-葦",
+            "name": "葦",
+            "count": 35
+          },
+          {
+            "id": "material-confirmed-川魚",
+            "name": "川魚",
+            "count": 20
+          }
+        ],
+        "buildSeconds": 2100,
+        "facilityListGroup": "新しい機能・アクションが増える施設",
+        "buildSource": "IMG_6998.png・利用者のLv150解放確認",
+        "searchReadings": [
+          "おうきゅうのふくびきかん"
+        ],
+        "lotteryTotal": 30,
+        "lotteryFirstFree": true,
+        "lotteryElevenCostCP": 5000,
+        "image": false
       }
     ],
     "materials": [
@@ -28246,6 +29026,39 @@
       "めだこツイン",
       "ケロンハット",
       "ゲロッグナックルβ"
+    ],
+    "cf3-inventory-dec108-images.js": [
+      "王宮の福引き館",
+      "女王の王冠",
+      "近衛兵の高帽子",
+      "近衛兵の赤い上着",
+      "近衛兵の長ぐつ",
+      "儀式の剣",
+      "王冠紋の赤い盾",
+      "近衛兵の金メダル",
+      "女王のガウン",
+      "女王の紫の靴",
+      "女王の王しゃく",
+      "王家の紋の盾",
+      "女王の宝石ペンダント",
+      "銀の三日月ティアラ",
+      "月の女神のドレス",
+      "月の女神のサンダル",
+      "三日月の銀弓",
+      "満月の銀盾",
+      "星の首かざり",
+      "ドワーフの鉄かぶと",
+      "ドワーフの革よろい",
+      "ドワーフの鉄ブーツ",
+      "ドワーフの両刃斧",
+      "山紋の鉄盾",
+      "金のジョッキのチャーム",
+      "ユニコーンの角カチューシャ",
+      "虹色たてがみのドレス",
+      "金のひづめブーツ",
+      "虹の弓",
+      "虹の盾",
+      "金の角のペンダント"
     ]
   },
   "fishingDescriptions": {
