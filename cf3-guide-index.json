@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "724b06d7c4addfc45d5807bc17fef29d3242222c",
+    "cf3.html": "a035ec9ff2c10f95c9c223de6c56e9720746ba44",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -138,7 +138,8 @@
     "cf3-inventory-dec100-images.js": "056e65ba152950583fa17dfc727f00076faf0da2",
     "cf3-inventory-dec101-images.js": "74932ad4cf0081ef461805278e07b64c43ff2705",
     "cf3-inventory-dec102-images.js": "55988ef7e665bce12bb70de3728bc2946611fc98",
-    "cf3-inventory-dec103-images.js": "8fb926c35f7e20a3fcb216f372ba4fb7b5f8a76e"
+    "cf3-inventory-dec103-images.js": "8fb926c35f7e20a3fcb216f372ba4fb7b5f8a76e",
+    "cf3-inventory-dec104-images.js": "bf96d9d059b8f065ddfedae8005d7df0c7b19809"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4142,7 +4143,11 @@
         "name": "真夜中の聖夜の村",
         "limitedTime": true,
         "eventPeriodNote": "クリスマスの期間限定関連ステージ（開催期間・詳細は未確認）",
-        "monsters": [],
+        "monsters": [
+          "midnight-christmas-village-m-0",
+          "midnight-christmas-village-m-1",
+          "midnight-christmas-village-m-2"
+        ],
         "items": [],
         "materials": [],
         "pending": true,
@@ -5911,8 +5916,7 @@
       {
         "id": "christmas-village-m-3",
         "name": "突撃トナカイ",
-        "imageNeedsCleanReplacement": true,
-        "imageSource": "IMG_6944.png",
+        "imageSource": "IMG_6981.png",
         "image": true
       },
       {
@@ -5928,6 +5932,33 @@
         "imageNeedsCleanReplacement": true,
         "imageSource": "IMG_6944.png",
         "image": true
+      },
+      {
+        "id": "midnight-christmas-village-m-0",
+        "name": "夜のX’masうさほ",
+        "searchReadings": [
+          "よるのくりすますうさほ"
+        ],
+        "image": true,
+        "imageSource": "IMG_6977(1).png"
+      },
+      {
+        "id": "midnight-christmas-village-m-1",
+        "name": "夜のX’masうさぶ",
+        "searchReadings": [
+          "よるのくりすますうさぶ"
+        ],
+        "image": true,
+        "imageSource": "IMG_6979(1).png"
+      },
+      {
+        "id": "midnight-christmas-village-m-2",
+        "name": "夜の突撃プレトナカイ",
+        "searchReadings": [
+          "よるのとつげきぷれとなかい"
+        ],
+        "image": true,
+        "imageSource": "IMG_6980(1).png"
       }
     ],
     "items": [
@@ -25565,6 +25596,77 @@
             "scope": "水のぞうさんの合成レシピ"
           }
         ]
+      },
+      {
+        "id": "pet-stage-midnight-christmas-village-m-0",
+        "name": "夜のX’masうさほ",
+        "level": 1,
+        "strength": 273,
+        "limitLevel": 100,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "imageSource": "IMG_6977(1).png",
+        "image": true,
+        "searchReadings": [
+          "よるのくりすますうさほ"
+        ],
+        "directRecruitConfirmed": true,
+        "recruitDetailsUnconfirmed": true
+      },
+      {
+        "id": "pet-stage-midnight-christmas-village-m-1",
+        "name": "夜のX’masうさぶ",
+        "level": 1,
+        "strength": 205,
+        "limitLevel": 100,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "imageSource": "IMG_6979(1).png",
+        "image": true,
+        "searchReadings": [
+          "よるのくりすますうさぶ"
+        ],
+        "directRecruitConfirmed": true,
+        "recruitDetailsUnconfirmed": true
+      },
+      {
+        "id": "pet-stage-midnight-christmas-village-m-2",
+        "name": "夜の突撃プレトナカイ",
+        "level": 1,
+        "strength": 252,
+        "limitLevel": 100,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "imageSource": "IMG_6980(1).png",
+        "image": true,
+        "searchReadings": [
+          "よるのとつげきぷれとなかい"
+        ],
+        "directRecruitConfirmed": true,
+        "recruitDetailsUnconfirmed": true
+      },
+      {
+        "id": "pet-stage-christmas-village-m-3",
+        "name": "突撃トナカイ",
+        "level": 1,
+        "strength": 67,
+        "limitLevel": 34,
+        "battle": "剣",
+        "skill": "かたい敵にも効く",
+        "evolution": false,
+        "fusion": true,
+        "imageSource": "IMG_6981.png",
+        "image": true,
+        "searchReadings": [
+          "とつげきとなかい"
+        ],
+        "directRecruitUnconfirmed": true
       }
     ],
     "petFusionRecipes": [
