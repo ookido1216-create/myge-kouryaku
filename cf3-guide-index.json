@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "c07600ed1295932a159a0584eeb48d39e1a228bb",
+    "cf3.html": "c6e1ecc31f36da3e6be047cd2679f58ed411cf23",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -4154,7 +4154,7 @@
         "itemTotal": 11,
         "pending": true,
         "battlesPerRunSource": "IMG_6956.png（10周・60戦）",
-        "experiencePerRun": 2478.15,
+        "experiencePerRun": 2462.8,
         "experienceObservations": [
           {
             "source": "IMG_6956.png",
@@ -4165,6 +4165,11 @@
             "source": "IMG_6954(1).webp",
             "runs": 10,
             "experience": 24537
+          },
+          {
+            "source": "IMG_6997.png",
+            "runs": 10,
+            "experience": 24321
           }
         ],
         "materialObservations": [
@@ -4191,9 +4196,21 @@
               "r8": 4
             },
             "materialsComplete": true
+          },
+          {
+            "source": "IMG_6997.png",
+            "runs": 10,
+            "materialCounts": {
+              "r17": 5,
+              "r12": 13,
+              "r6": 25,
+              "material-confirmed-金の鈴": 13,
+              "r8": 5
+            },
+            "materialsComplete": true
           }
         ],
-        "previousExperiencePerRun": 2502.6,
+        "previousExperiencePerRun": 2478.15,
         "itemListSource": "IMG_6970.png（11/11）"
       },
       {
@@ -4210,7 +4227,13 @@
           "midnight-christmas-village-m-5"
         ],
         "items": [],
-        "materials": [],
+        "materials": [
+          "r8",
+          "r6",
+          "r12",
+          "material-confirmed-金の鈴",
+          "r17"
+        ],
         "pending": true,
         "mapUnlockItemId": "item-midnight-christmas-village-map",
         "mapUnlockLevel": 100,
@@ -4221,7 +4244,31 @@
         "monsterListSource": "IMG_6993.png（6/6）",
         "itemTotal": 12,
         "itemTotalSource": "IMG_6992.png（0/12）",
-        "mapUnlockConfirmed": true
+        "mapUnlockConfirmed": true,
+        "battlesPerRun": 6,
+        "battlesPerRunSource": "IMG_6996.webp（5周・30戦）",
+        "experienceObservations": [
+          {
+            "source": "IMG_6996.webp",
+            "runs": 5,
+            "experience": 301478
+          }
+        ],
+        "materialObservations": [
+          {
+            "source": "IMG_6996.webp",
+            "runs": 5,
+            "materialCounts": {
+              "r8": 2,
+              "r6": 12,
+              "r12": 6,
+              "material-confirmed-金の鈴": 12,
+              "r17": 1
+            },
+            "materialsComplete": true
+          }
+        ],
+        "experiencePerRun": 60295.6
       }
     ],
     "monsters": [
