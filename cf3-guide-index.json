@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "2f88de930a73632a7c12a792cb8784aa299707b2",
+    "cf3.html": "724b06d7c4addfc45d5807bc17fef29d3242222c",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -22287,7 +22287,7 @@
             "scope": "ビーからLv17で進化"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "女王ビーと緑ハチっこの合成条件"
           }
         ],
@@ -22497,7 +22497,7 @@
             "scope": "進化の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "スカイファウンの合成レシピ"
           }
         ]
@@ -22866,7 +22866,7 @@
         "image": true,
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "ニャンキーの合成レシピ"
           }
         ]
@@ -22900,7 +22900,7 @@
         "image": true,
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "パンプハットの合成レシピ"
           }
         ]
@@ -23668,7 +23668,7 @@
             "scope": "進化の可否・合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "水のぞうさんの合成レシピ"
           }
         ]
@@ -23709,7 +23709,7 @@
             "scope": "進化の可否・合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "水のぞうさんの合成レシピ"
           }
         ]
@@ -23732,7 +23732,7 @@
             "scope": "進化の可否・合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "蜜柑チワワの合成レシピ"
           }
         ]
@@ -24004,7 +24004,7 @@
             "scope": "進化の可否・合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "カラフリの合成レシピ"
           }
         ]
@@ -24026,7 +24026,7 @@
             "scope": "進化の可否・合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "カラフリの合成レシピ"
           }
         ],
@@ -24068,7 +24068,7 @@
             "scope": "パンプンPからLv24で進化・かぼちゃ畑での直接入手・Lv35でパンへ進化"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "パンプハットの合成レシピ"
           }
         ],
@@ -24195,7 +24195,7 @@
             "scope": "進化の可否・合成の可否・Lv19でグリーンファウンへ進化"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "スカイファウンの合成レシピ"
           }
         ],
@@ -24288,7 +24288,7 @@
             "scope": "進化の可否・合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "Lv1の性能"
           }
         ],
@@ -24632,11 +24632,11 @@
             "scope": "進化の可否・合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "蜜柑チワワの合成レシピ"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "女王ビーと緑ハチっこの合成条件"
           }
         ],
@@ -24958,11 +24958,11 @@
             "scope": "進化の可否・合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "Lv1の性能"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "カラフリの合成レシピ"
           }
         ],
@@ -24970,7 +24970,8 @@
         "strength": 81,
         "limitLevel": 30,
         "statSource": "IMG_6975.jpeg",
-        "image": true
+        "image": true,
+        "imageSource": "IMG_6972.jpeg"
       },
       {
         "id": "pet-shared-ファイアビートル",
@@ -25483,14 +25484,15 @@
         "image": true,
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "Lv1の性能・進化と合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "スカイファウンの合成レシピ"
           }
-        ]
+        ],
+        "imageSource": "IMG_6972.jpeg"
       },
       {
         "id": "pet-fusion-ニャンキー",
@@ -25498,10 +25500,11 @@
         "image": true,
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "ニャンキーの合成レシピ"
           }
-        ]
+        ],
+        "imageSource": "IMG_6972.jpeg"
       },
       {
         "id": "pet-fusion-パンプハット",
@@ -25509,10 +25512,11 @@
         "image": true,
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "パンプハットの合成レシピ"
           }
-        ]
+        ],
+        "imageSource": "IMG_6973.jpeg"
       },
       {
         "id": "pet-confirmed-extra-m-3-4",
@@ -25521,11 +25525,11 @@
         "fusion": true,
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "蜜柑チワワの合成レシピ"
           }
         ]
@@ -25537,11 +25541,11 @@
         "fusion": true,
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "ニャンキーの合成レシピ"
           }
         ]
@@ -25553,11 +25557,11 @@
         "fusion": true,
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "合成の可否"
           },
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "水のぞうさんの合成レシピ"
           }
         ]
@@ -25719,9 +25723,12 @@
         "result": "カラフリ",
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "カラフリの合成レシピ"
           }
+        ],
+        "previousSources": [
+          "IMG_6952.png"
         ]
       },
       {
@@ -25742,8 +25749,16 @@
         "source": "IMG_6972.jpeg",
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "スカイファウンの合成レシピ"
+          }
+        ],
+        "priorUnresolvedObservations": [
+          {
+            "materials": [
+              null,
+              "レッドファウン"
+            ]
           }
         ]
       },
@@ -25757,8 +25772,16 @@
         "source": "IMG_6972.jpeg",
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "ニャンキーの合成レシピ"
+          }
+        ],
+        "priorUnresolvedObservations": [
+          {
+            "materials": [
+              "ケイブビートル",
+              null
+            ]
           }
         ]
       },
@@ -25772,7 +25795,7 @@
         "source": "IMG_6972.jpeg",
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "蜜柑チワワの合成レシピ"
           }
         ]
@@ -25786,7 +25809,7 @@
         "source": "IMG_6972.jpeg",
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "水のぞうさんの合成レシピ"
           }
         ]
@@ -25801,8 +25824,16 @@
         "source": "IMG_6973.jpeg",
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "パンプハットの合成レシピ"
+          }
+        ],
+        "priorUnresolvedObservations": [
+          {
+            "materials": [
+              null,
+              "かぼちゃおばけ"
+            ]
           }
         ]
       },
@@ -25815,7 +25846,7 @@
         "source": "IMG_6973.jpeg",
         "informationCredits": [
           {
-            "name": "ヨル🐀",
+            "name": "ヨル🐀さん",
             "scope": "合成の組み合わせ・必要Lv"
           }
         ]
