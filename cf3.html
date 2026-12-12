@@ -3593,7 +3593,7 @@ const petGachaPools=[{"id":"pet-gacha-20261212","name":"ペットガチャ","con
   const m=d.monsters.find(x=>x.id===rec.id);if(!m)continue;
   const {imageSource,imageNeedsCleanReplacement,...fields}=rec;Object.assign(m,fields);delete m.stageUnconfirmed;
   if(!m.image&&images[m.name]){m.image=images[m.name];m.imageSource=imageSource;if(imageNeedsCleanReplacement)m.imageNeedsCleanReplacement=true;}
-  for(const pet of d.pets.filter(p=>p.name===m.name)){if(!pet.image&&m.image)pet.image=m.image;if(p.name==='お豆さん'&&!pet.directRecruitConfirmed)pet.directRecruitUnconfirmed=true;}
+  for(const pet of d.pets.filter(p=>p.name===m.name)){if(!pet.image&&m.image)pet.image=m.image;if(pet.name==='お豆さん'&&!pet.directRecruitConfirmed)pet.directRecruitUnconfirmed=true;}
  }
  if(!d.stages.some(s=>s.id===stage.id||s.name===stage.name)){const idx=d.stages.findIndex(s=>s.limitedTime===true);d.stages.splice(idx<0?d.stages.length:idx,0,stage);}
  const observation={"source":"IMG_6995.png","runs":1,"experience":271598,"materialCounts":{"material-confirmed-ぶどう":2,"r6":3,"r8":1,"r11":1},"materialsComplete":true};
