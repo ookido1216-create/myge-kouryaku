@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "c0632fc6db15ef4816c66faed7123b43d1c91712",
+    "cf3.html": "2f88de930a73632a7c12a792cb8784aa299707b2",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -137,7 +137,8 @@
     "cf3-inventory-dec99-images.js": "36bfe90f802ced5cfbcab846a0a06f38389997e8",
     "cf3-inventory-dec100-images.js": "056e65ba152950583fa17dfc727f00076faf0da2",
     "cf3-inventory-dec101-images.js": "74932ad4cf0081ef461805278e07b64c43ff2705",
-    "cf3-inventory-dec102-images.js": "55988ef7e665bce12bb70de3728bc2946611fc98"
+    "cf3-inventory-dec102-images.js": "55988ef7e665bce12bb70de3728bc2946611fc98",
+    "cf3-inventory-dec103-images.js": "8fb926c35f7e20a3fcb216f372ba4fb7b5f8a76e"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4135,6 +4136,23 @@
         ],
         "previousExperiencePerRun": 2502.6,
         "itemListSource": "IMG_6970.png（11/11）"
+      },
+      {
+        "id": "stage-midnight-christmas-village",
+        "name": "真夜中の聖夜の村",
+        "limitedTime": true,
+        "eventPeriodNote": "クリスマスの期間限定関連ステージ（開催期間・詳細は未確認）",
+        "monsters": [],
+        "items": [],
+        "materials": [],
+        "pending": true,
+        "itemTotalUnknown": true,
+        "mapUnlockItemId": "item-midnight-christmas-village-map",
+        "mapUnlockLevel": 100,
+        "mapUnlockSource": "2026-12-12 匿名の攻略情報提供 No.21（IMG_6971.png）",
+        "searchReadings": [
+          "まよなかのせいやのむら"
+        ]
       }
     ],
     "monsters": [
@@ -20682,6 +20700,24 @@
           "もみのきのしらかばたんゆみ"
         ],
         "image": true
+      },
+      {
+        "id": "item-midnight-christmas-village-map",
+        "name": "真夜中の聖夜の村の地図",
+        "detail": "ゆきだるまサンタから入手できる地図。Lv100以上で解放されるとの情報提供がありました。詳しい地図の使用方法は未確認です。",
+        "relatedStages": [
+          "stage-midnight-christmas-village"
+        ],
+        "searchReadings": [
+          "まよなかのせいやのむらのちず"
+        ],
+        "informationCredits": [
+          {
+            "name": "匿名",
+            "scope": "ゆきだるまサンタの報酬・Lv100以上での解放情報"
+          }
+        ],
+        "image": false
       }
     ],
     "facility": [
@@ -22249,6 +22285,10 @@
           {
             "name": "あきおうさん",
             "scope": "ビーからLv17で進化"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "女王ビーと緑ハチっこの合成条件"
           }
         ],
         "directRecruitUnconfirmed": true
@@ -22455,6 +22495,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "スカイファウンの合成レシピ"
           }
         ]
       },
@@ -22819,7 +22863,13 @@
         "evolution": true,
         "fusion": true,
         "petImage": true,
-        "image": true
+        "image": true,
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "ニャンキーの合成レシピ"
+          }
+        ]
       },
       {
         "id": "pet-stage-m31",
@@ -22847,7 +22897,13 @@
         "evolution": false,
         "fusion": true,
         "petImage": true,
-        "image": true
+        "image": true,
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "パンプハットの合成レシピ"
+          }
+        ]
       },
       {
         "id": "pet-komusubi-panda",
@@ -23610,6 +23666,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "水のぞうさんの合成レシピ"
           }
         ]
       },
@@ -23647,6 +23707,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "水のぞうさんの合成レシピ"
           }
         ]
       },
@@ -23666,6 +23730,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "蜜柑チワワの合成レシピ"
           }
         ]
       },
@@ -23716,7 +23784,7 @@
         "level": 35,
         "strength": 534,
         "limitLevel": 116,
-        "statSource": "IMG_6542.png",
+        "statSource": "IMG_6976.webp",
         "image": true,
         "petImage": true,
         "evolution": false,
@@ -23728,7 +23796,9 @@
             "scope": "進化の可否・合成の可否・伝説の白いカエルからLv35で進化"
           }
         ],
-        "evolutionFrom": "pet-lake-island-m-0"
+        "evolutionFrom": "pet-lake-island-m-0",
+        "battle": "剣",
+        "skill": "なし"
       },
       {
         "id": "pet-market-6543-2",
@@ -23932,6 +24002,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "カラフリの合成レシピ"
           }
         ]
       },
@@ -23950,6 +24024,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "カラフリの合成レシピ"
           }
         ],
         "battle": "弓",
@@ -23988,12 +24066,17 @@
           {
             "name": "真夜中さん",
             "scope": "パンプンPからLv24で進化・かぼちゃ畑での直接入手・Lv35でパンへ進化"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "パンプハットの合成レシピ"
           }
         ],
         "directRecruitConfirmed": true,
         "evolution": true,
         "evolutionLevel": 35,
-        "evolutionTo": "pet-evolved-pan"
+        "evolutionTo": "pet-evolved-pan",
+        "fusion": true
       },
       {
         "id": "pet-nobori-gerog",
@@ -24110,6 +24193,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・Lv19でグリーンファウンへ進化"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "スカイファウンの合成レシピ"
           }
         ],
         "evolutionLevel": 19,
@@ -24199,8 +24286,16 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "Lv1の性能"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 72,
+        "limitLevel": 25,
+        "statSource": "IMG_6974.jpeg"
       },
       {
         "id": "pet-m53",
@@ -24535,6 +24630,14 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "蜜柑チワワの合成レシピ"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "女王ビーと緑ハチっこの合成条件"
           }
         ],
         "level": 1,
@@ -24699,7 +24802,8 @@
         "limitLevel": 116,
         "battle": "剣",
         "skill": "なし",
-        "statSource": "IMG_6722.png"
+        "statSource": "IMG_6722.png",
+        "evolutionSource": "2026-12-12 利用者の進化確認・IMG_6976.webp"
       },
       {
         "id": "pet-lake-island-m-1",
@@ -24852,8 +24956,21 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "Lv1の性能"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "カラフリの合成レシピ"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 81,
+        "limitLevel": 30,
+        "statSource": "IMG_6975.jpeg",
+        "image": true
       },
       {
         "id": "pet-shared-ファイアビートル",
@@ -25353,6 +25470,97 @@
         "imageSource": "IMG_6953.png",
         "image": true,
         "petImage": true
+      },
+      {
+        "id": "pet-fusion-スカイファウン",
+        "name": "スカイファウン",
+        "level": 1,
+        "strength": 245,
+        "limitLevel": 106,
+        "evolution": false,
+        "fusion": false,
+        "statSource": "IMG_6974.jpeg",
+        "image": true,
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "Lv1の性能・進化と合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "スカイファウンの合成レシピ"
+          }
+        ]
+      },
+      {
+        "id": "pet-fusion-ニャンキー",
+        "name": "ニャンキー",
+        "image": true,
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "ニャンキーの合成レシピ"
+          }
+        ]
+      },
+      {
+        "id": "pet-fusion-パンプハット",
+        "name": "パンプハット",
+        "image": true,
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "パンプハットの合成レシピ"
+          }
+        ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-3-4",
+        "name": "蜜柑犬",
+        "image": true,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "蜜柑チワワの合成レシピ"
+          }
+        ]
+      },
+      {
+        "id": "pet-honey-m-2-5",
+        "name": "風鈴虫",
+        "image": true,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "ニャンキーの合成レシピ"
+          }
+        ]
+      },
+      {
+        "id": "pet-honey-m-2-10",
+        "name": "ぶよこ(寝)",
+        "image": true,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "合成の可否"
+          },
+          {
+            "name": "ヨル🐀",
+            "scope": "水のぞうさんの合成レシピ"
+          }
+        ]
       }
     ],
     "petFusionRecipes": [
@@ -25375,12 +25583,6 @@
         "materials": [
           "ぴのこ",
           null
-        ]
-      },
-      {
-        "materials": [
-          null,
-          "レッドファウン"
         ]
       },
       {
@@ -25442,12 +25644,6 @@
       },
       {
         "materials": [
-          "ケイブビートル",
-          null
-        ]
-      },
-      {
-        "materials": [
           null,
           "竹槍すいかくん"
         ]
@@ -25468,12 +25664,6 @@
         "materials": [
           null,
           "浜クモ"
-        ]
-      },
-      {
-        "materials": [
-          null,
-          "かぼちゃおばけ"
         ]
       },
       {
@@ -25525,7 +25715,14 @@
           "カワセミ"
         ],
         "minLevel": 15,
-        "source": "IMG_6952.png"
+        "source": "IMG_6972.jpeg",
+        "result": "カラフリ",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "カラフリの合成レシピ"
+          }
+        ]
       },
       {
         "materials": [
@@ -25534,6 +25731,94 @@
         ],
         "minLevel": 15,
         "source": "IMG_6952.png"
+      },
+      {
+        "materials": [
+          "ファウン",
+          "レッドファウン"
+        ],
+        "result": "スカイファウン",
+        "minLevel": 15,
+        "source": "IMG_6972.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "スカイファウンの合成レシピ"
+          }
+        ]
+      },
+      {
+        "materials": [
+          "ケイブビートル",
+          "風鈴虫"
+        ],
+        "result": "ニャンキー",
+        "minLevel": 15,
+        "source": "IMG_6972.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "ニャンキーの合成レシピ"
+          }
+        ]
+      },
+      {
+        "materials": [
+          "蜜柑犬",
+          "緑ハチっこ"
+        ],
+        "result": "蜜柑チワワ",
+        "minLevel": 15,
+        "source": "IMG_6972.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "蜜柑チワワの合成レシピ"
+          }
+        ]
+      },
+      {
+        "materials": [
+          "仲居ねずさん",
+          "ぶよこ(寝)"
+        ],
+        "result": "水のぞうさん",
+        "source": "IMG_6972.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "水のぞうさんの合成レシピ"
+          }
+        ]
+      },
+      {
+        "materials": [
+          "パンプンR",
+          "かぼちゃおばけ"
+        ],
+        "result": "パンプハット",
+        "minLevel": 25,
+        "source": "IMG_6973.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "パンプハットの合成レシピ"
+          }
+        ]
+      },
+      {
+        "materials": [
+          "女王ビー",
+          "緑ハチっこ"
+        ],
+        "minLevel": 25,
+        "source": "IMG_6973.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀",
+            "scope": "合成の組み合わせ・必要Lv"
+          }
+        ]
       }
     ]
   },
@@ -26567,7 +26852,7 @@
       "ゆきだるまサンタ",
       "雪の降る聖夜の村",
       [],
-      null,
+      "真夜中の聖夜の村の地図",
       "を周回中に訪問を確認（聖夜のころ限定。詳しい条件は未確認）",
       {
         "sealMonsters": [
@@ -26579,7 +26864,15 @@
         ],
         "imageSource": "IMG_6941.webp",
         "source": "IMG_6941.webp・IMG_6943.webp",
-        "imageRegistered": true
+        "imageRegistered": true,
+        "rewardMinLevel": 100,
+        "rewardSource": "IMG_6971.png・匿名 No.21",
+        "informationCredits": [
+          {
+            "name": "匿名",
+            "scope": "ゆきだるまサンタの報酬・Lv100以上での解放情報"
+          }
+        ]
       }
     ]
   ],
