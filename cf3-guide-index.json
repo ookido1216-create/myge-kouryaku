@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "3810797b43a3aadc56b0dbc5d8d3cce8afa2563d",
+    "cf3.html": "1d7e152dded0d2f0cedde03bf2a8504094a2b4b0",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -21934,7 +21934,7 @@
           "Lv50から建設可能"
         ],
         "image": true,
-        "facilityListGroup": "新しい機能・アクションが増える施設",
+        "facilityListGroup": "ガチャ施設",
         "materials": [
           {
             "id": "r4",
@@ -22481,7 +22481,7 @@
         ],
         "buildSeconds": 1800,
         "image": true,
-        "facilityListGroup": "新しい機能・アクションが増える施設"
+        "facilityListGroup": "ガチャ施設"
       },
       {
         "id": "facility-event-plaza",
@@ -22860,7 +22860,7 @@
           }
         ],
         "buildSeconds": 2100,
-        "facilityListGroup": "新しい機能・アクションが増える施設",
+        "facilityListGroup": "ガチャ施設",
         "buildSource": "IMG_6998.png・利用者のLv150解放確認",
         "searchReadings": [
           "おうきゅうのふくびきかん"
