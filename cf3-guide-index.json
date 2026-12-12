@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "cdbcf66524e25682cfb447daeed30714fc2e94cc",
+    "cf3.html": "43b1c6ff1330e0149131da3cc89aa9f6b3fdc9da",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -134,7 +134,8 @@
     "cf3-inventory-dec96-images.js": "76c969d1db1aae487cd3d6ccdbe04ea388778a21",
     "cf3-inventory-dec97-images.js": "1ebb179b5c9e640b075b1a5dd46f5df1345e58db",
     "cf3-inventory-dec98-images.js": "dd0fae9f643ba0e81622acee603180e30545fe25",
-    "cf3-inventory-dec99-images.js": "36bfe90f802ced5cfbcab846a0a06f38389997e8"
+    "cf3-inventory-dec99-images.js": "36bfe90f802ced5cfbcab846a0a06f38389997e8",
+    "cf3-inventory-dec100-images.js": "056e65ba152950583fa17dfc727f00076faf0da2"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4075,7 +4076,9 @@
           "observed-equipment-聖夜の白樺円盾",
           "observed-equipment-聖夜の白樺錫杖",
           "observed-equipment-もみの木の銀レイピア",
-          "observed-equipment-ブッシュドノエルβ"
+          "observed-equipment-ブッシュドノエルβ",
+          "observed-equipment-聖夜の銀大槌",
+          "observed-equipment-聖夜の銀糸外套"
         ],
         "materials": [
           "r6",
@@ -12480,9 +12483,13 @@
             "element": "水",
             "effects": [],
             "observedRaces": [
-              "人間"
+              "人間",
+              "ドワーフ"
             ]
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6963.png"
         ]
       },
       {
@@ -20448,12 +20455,15 @@
               "見た目用",
               "魅力 +1"
             ],
-            "observedRaces": []
+            "observedRaces": [
+              "獣人"
+            ]
           }
         ],
         "appearanceOnly": true,
         "equipmentObservationSources": [
-          "IMG_6955(1).png"
+          "IMG_6955(1).png",
+          "IMG_6963.png"
         ],
         "imageSource": "IMG_6955(1).png",
         "image": true
@@ -20555,6 +20565,58 @@
         ],
         "imageSource": "IMG_6960.png",
         "appearanceOnly": true,
+        "image": true
+      },
+      {
+        "id": "observed-equipment-聖夜の銀大槌",
+        "name": "聖夜の銀大槌",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（斧）",
+            "stat": "強さ 39",
+            "level": 36,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6963.png",
+          "IMG_6961.png"
+        ],
+        "imageSource": "IMG_6963.png",
+        "searchReadings": [
+          "せいやのぎんおおづち",
+          "せいやのぎんおおつち",
+          "せいやのぎんだいつい"
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-聖夜の銀糸外套",
+        "name": "聖夜の銀糸外套",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +19",
+            "level": 36,
+            "element": null,
+            "effects": [],
+            "observedRaces": [
+              "翼人族"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6963.png"
+        ],
+        "imageSource": "IMG_6963.png",
+        "searchReadings": [
+          "せいやのぎんしがいとう",
+          "せいやのぎんいとがいとう"
+        ],
         "image": true
       }
     ],
@@ -21025,7 +21087,75 @@
           }
         ],
         "buildSeconds": 1800,
-        "buildSource": "IMG_0118(1).png・IMG_0119(1).png"
+        "buildSource": "IMG_0118(1).png・IMG_0119(1).png",
+        "roomExpansions": [
+          {
+            "from": "8×8",
+            "to": "10×10",
+            "materials": [
+              {
+                "id": "r4",
+                "name": "丸太",
+                "count": 400
+              },
+              {
+                "id": "r5",
+                "name": "石",
+                "count": 400
+              },
+              {
+                "id": "material-confirmed-布",
+                "name": "布",
+                "count": 20
+              }
+            ],
+            "source": "IMG_6297.png"
+          },
+          {
+            "from": "10×10",
+            "to": "12×12",
+            "materials": [
+              {
+                "id": "r4",
+                "name": "丸太",
+                "count": 600
+              },
+              {
+                "id": "r5",
+                "name": "石",
+                "count": 600
+              },
+              {
+                "id": "material-confirmed-布",
+                "name": "布",
+                "count": 30
+              }
+            ],
+            "source": "IMG_6949.png"
+          },
+          {
+            "from": "12×12",
+            "to": "14×14",
+            "materials": [
+              {
+                "id": "r4",
+                "name": "丸太",
+                "count": 800
+              },
+              {
+                "id": "r5",
+                "name": "石",
+                "count": 800
+              },
+              {
+                "id": "material-confirmed-布",
+                "name": "布",
+                "count": 40
+              }
+            ],
+            "source": "IMG_6950.png"
+          }
+        ]
       },
       {
         "id": "race-facility-鉱山小屋",

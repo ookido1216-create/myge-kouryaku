@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "cdbcf66524e25682cfb447daeed30714fc2e94cc",
+    "cf3.html": "43b1c6ff1330e0149131da3cc89aa9f6b3fdc9da",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -131,7 +131,8 @@
     "cf3-inventory-dec96-images.js": "76c969d1db1aae487cd3d6ccdbe04ea388778a21",
     "cf3-inventory-dec97-images.js": "1ebb179b5c9e640b075b1a5dd46f5df1345e58db",
     "cf3-inventory-dec98-images.js": "dd0fae9f643ba0e81622acee603180e30545fe25",
-    "cf3-inventory-dec99-images.js": "36bfe90f802ced5cfbcab846a0a06f38389997e8"
+    "cf3-inventory-dec99-images.js": "36bfe90f802ced5cfbcab846a0a06f38389997e8",
+    "cf3-inventory-dec100-images.js": "056e65ba152950583fa17dfc727f00076faf0da2"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -2254,11 +2255,15 @@
           "element": "水",
           "effects": [],
           "observedRaces": [
-            "人間"
+            "人間",
+            "ドワーフ"
           ]
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_6963.png"
+      ]
     },
     {
       "name": "けろキャップ黄Ⅴ",
@@ -14886,13 +14891,16 @@
             "見た目用",
             "魅力 +1"
           ],
-          "observedRaces": []
+          "observedRaces": [
+            "獣人"
+          ]
         }
       ],
       "imageRegistered": true,
       "appearanceOnly": true,
       "observationSources": [
-        "IMG_6955(1).png"
+        "IMG_6955(1).png",
+        "IMG_6963.png"
       ]
     },
     {
@@ -14985,6 +14993,51 @@
       "appearanceOnly": true,
       "observationSources": [
         "IMG_6960.png"
+      ]
+    },
+    {
+      "name": "聖夜の銀大槌",
+      "stages": [
+        "雪の降る聖夜の村"
+      ],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（斧）",
+          "stat": "強さ 39",
+          "level": 36,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_6963.png",
+        "IMG_6961.png"
+      ]
+    },
+    {
+      "name": "聖夜の銀糸外套",
+      "stages": [
+        "雪の降る聖夜の村"
+      ],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +19",
+          "level": 36,
+          "element": null,
+          "effects": [],
+          "observedRaces": [
+            "翼人族"
+          ]
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_6963.png"
       ]
     }
   ],
