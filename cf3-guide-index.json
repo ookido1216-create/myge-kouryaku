@@ -142,7 +142,8 @@
     "cf3-inventory-dec104-images.js": "bf96d9d059b8f065ddfedae8005d7df0c7b19809",
     "cf3-inventory-dec105-images.js": "0adadd0b70521e3656788753c1af9a91a17b4988",
     "cf3-inventory-dec106-images.js": "c70220419b81ce3eb64ac956f3fc0425aeb04787",
-    "cf3-inventory-dec107-images.js": "def64c2b6fb63eed22560a1272d36602851976b6"
+    "cf3-inventory-dec107-images.js": "def64c2b6fb63eed22560a1272d36602851976b6",
+    "cf3-inventory-dec108-images.js": "744873f1a2c75bf50a9f6acae2a4290c8e0bd956"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -20954,7 +20955,7 @@
         "equipmentObservationSources": [
           "IMG_7002.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-2",
@@ -20979,7 +20980,7 @@
         "equipmentObservationSources": [
           "IMG_7002.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-3",
@@ -21004,7 +21005,7 @@
         "equipmentObservationSources": [
           "IMG_7002.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-4",
@@ -21029,7 +21030,7 @@
         "equipmentObservationSources": [
           "IMG_7002.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-5",
@@ -21052,7 +21053,7 @@
         "equipmentObservationSources": [
           "IMG_7002.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-6",
@@ -21077,7 +21078,7 @@
         "equipmentObservationSources": [
           "IMG_7002.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-7",
@@ -21102,7 +21103,7 @@
         "equipmentObservationSources": [
           "IMG_7002.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-8",
@@ -21127,7 +21128,7 @@
         "equipmentObservationSources": [
           "IMG_7002.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-9",
@@ -21152,7 +21153,7 @@
         "equipmentObservationSources": [
           "IMG_7002.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-10",
@@ -21175,7 +21176,7 @@
         "equipmentObservationSources": [
           "IMG_7003.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-11",
@@ -21200,7 +21201,7 @@
         "equipmentObservationSources": [
           "IMG_7003.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-12",
@@ -21225,7 +21226,7 @@
         "equipmentObservationSources": [
           "IMG_7003.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-13",
@@ -21250,7 +21251,7 @@
         "equipmentObservationSources": [
           "IMG_7003.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-14",
@@ -21275,7 +21276,7 @@
         "equipmentObservationSources": [
           "IMG_7003.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-15",
@@ -21300,7 +21301,7 @@
         "equipmentObservationSources": [
           "IMG_7003.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-16",
@@ -21323,7 +21324,7 @@
         "equipmentObservationSources": [
           "IMG_7003.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-17",
@@ -21348,7 +21349,7 @@
         "equipmentObservationSources": [
           "IMG_7003.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-18",
@@ -21373,7 +21374,7 @@
         "equipmentObservationSources": [
           "IMG_7003.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-19",
@@ -21398,7 +21399,7 @@
         "equipmentObservationSources": [
           "IMG_7004.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-20",
@@ -21423,7 +21424,7 @@
         "equipmentObservationSources": [
           "IMG_7004.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-21",
@@ -21448,7 +21449,7 @@
         "equipmentObservationSources": [
           "IMG_7004.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-22",
@@ -21471,7 +21472,7 @@
         "equipmentObservationSources": [
           "IMG_7004.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-23",
@@ -21496,7 +21497,7 @@
         "equipmentObservationSources": [
           "IMG_7004.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-24",
@@ -21521,7 +21522,7 @@
         "equipmentObservationSources": [
           "IMG_7004.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-25",
@@ -21546,7 +21547,7 @@
         "equipmentObservationSources": [
           "IMG_7004.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-26",
@@ -21571,7 +21572,7 @@
         "equipmentObservationSources": [
           "IMG_7004.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-27",
@@ -21596,7 +21597,7 @@
         "equipmentObservationSources": [
           "IMG_7004.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-28",
@@ -21619,7 +21620,7 @@
         "equipmentObservationSources": [
           "IMG_7005.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-29",
@@ -21644,7 +21645,7 @@
         "equipmentObservationSources": [
           "IMG_7005.png"
         ],
-        "image": false
+        "image": true
       },
       {
         "id": "palace-gacha-30",
@@ -21669,7 +21670,7 @@
         "equipmentObservationSources": [
           "IMG_7005.png"
         ],
-        "image": false
+        "image": true
       }
     ],
     "facility": [
@@ -22867,7 +22868,7 @@
         "lotteryTotal": 30,
         "lotteryFirstFree": true,
         "lotteryElevenCostCP": 5000,
-        "image": false
+        "image": true
       }
     ],
     "materials": [
@@ -29026,39 +29027,6 @@
       "めだこツイン",
       "ケロンハット",
       "ゲロッグナックルβ"
-    ],
-    "cf3-inventory-dec108-images.js": [
-      "王宮の福引き館",
-      "女王の王冠",
-      "近衛兵の高帽子",
-      "近衛兵の赤い上着",
-      "近衛兵の長ぐつ",
-      "儀式の剣",
-      "王冠紋の赤い盾",
-      "近衛兵の金メダル",
-      "女王のガウン",
-      "女王の紫の靴",
-      "女王の王しゃく",
-      "王家の紋の盾",
-      "女王の宝石ペンダント",
-      "銀の三日月ティアラ",
-      "月の女神のドレス",
-      "月の女神のサンダル",
-      "三日月の銀弓",
-      "満月の銀盾",
-      "星の首かざり",
-      "ドワーフの鉄かぶと",
-      "ドワーフの革よろい",
-      "ドワーフの鉄ブーツ",
-      "ドワーフの両刃斧",
-      "山紋の鉄盾",
-      "金のジョッキのチャーム",
-      "ユニコーンの角カチューシャ",
-      "虹色たてがみのドレス",
-      "金のひづめブーツ",
-      "虹の弓",
-      "虹の盾",
-      "金の角のペンダント"
     ]
   },
   "fishingDescriptions": {

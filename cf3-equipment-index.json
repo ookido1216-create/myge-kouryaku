@@ -139,7 +139,8 @@
     "cf3-inventory-dec104-images.js": "bf96d9d059b8f065ddfedae8005d7df0c7b19809",
     "cf3-inventory-dec105-images.js": "0adadd0b70521e3656788753c1af9a91a17b4988",
     "cf3-inventory-dec106-images.js": "c70220419b81ce3eb64ac956f3fc0425aeb04787",
-    "cf3-inventory-dec107-images.js": "def64c2b6fb63eed22560a1272d36602851976b6"
+    "cf3-inventory-dec107-images.js": "def64c2b6fb63eed22560a1272d36602851976b6",
+    "cf3-inventory-dec108-images.js": "744873f1a2c75bf50a9f6acae2a4290c8e0bd956"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -15131,7 +15132,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "1.00%",
       "palaceGachaJackpot": true
@@ -15152,7 +15153,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15172,7 +15173,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15192,7 +15193,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15210,7 +15211,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15230,7 +15231,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15250,7 +15251,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15270,7 +15271,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15290,7 +15291,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15308,7 +15309,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15328,7 +15329,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15348,7 +15349,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15368,7 +15369,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15388,7 +15389,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15408,7 +15409,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15426,7 +15427,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15446,7 +15447,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15466,7 +15467,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15486,7 +15487,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15506,7 +15507,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15526,7 +15527,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15544,7 +15545,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15564,7 +15565,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15584,7 +15585,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15604,7 +15605,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15624,7 +15625,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15644,7 +15645,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15662,7 +15663,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15682,7 +15683,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     },
@@ -15702,7 +15703,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
     }
@@ -15732,38 +15733,6 @@
       "めだこツイン",
       "ケロンハット",
       "ゲロッグナックルβ"
-    ],
-    "cf3-inventory-dec108-images.js": [
-      "女王の王冠",
-      "近衛兵の高帽子",
-      "近衛兵の赤い上着",
-      "近衛兵の長ぐつ",
-      "儀式の剣",
-      "王冠紋の赤い盾",
-      "近衛兵の金メダル",
-      "女王のガウン",
-      "女王の紫の靴",
-      "女王の王しゃく",
-      "王家の紋の盾",
-      "女王の宝石ペンダント",
-      "銀の三日月ティアラ",
-      "月の女神のドレス",
-      "月の女神のサンダル",
-      "三日月の銀弓",
-      "満月の銀盾",
-      "星の首かざり",
-      "ドワーフの鉄かぶと",
-      "ドワーフの革よろい",
-      "ドワーフの鉄ブーツ",
-      "ドワーフの両刃斧",
-      "山紋の鉄盾",
-      "金のジョッキのチャーム",
-      "ユニコーンの角カチューシャ",
-      "虹色たてがみのドレス",
-      "金のひづめブーツ",
-      "虹の弓",
-      "虹の盾",
-      "金の角のペンダント"
     ]
   },
   "equipmentRaceBonus": {
