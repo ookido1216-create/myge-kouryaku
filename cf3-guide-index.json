@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "6c527995d3f30d94494fcfb600327f7d82ed1f06",
+    "cf3.html": "c07600ed1295932a159a0584eeb48d39e1a228bb",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -141,7 +141,8 @@
     "cf3-inventory-dec103-images.js": "8fb926c35f7e20a3fcb216f372ba4fb7b5f8a76e",
     "cf3-inventory-dec104-images.js": "bf96d9d059b8f065ddfedae8005d7df0c7b19809",
     "cf3-inventory-dec105-images.js": "0adadd0b70521e3656788753c1af9a91a17b4988",
-    "cf3-inventory-dec106-images.js": "c70220419b81ce3eb64ac956f3fc0425aeb04787"
+    "cf3-inventory-dec106-images.js": "c70220419b81ce3eb64ac956f3fc0425aeb04787",
+    "cf3-inventory-dec107-images.js": "def64c2b6fb63eed22560a1272d36602851976b6"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4065,6 +4066,57 @@
         ]
       },
       {
+        "id": "stage-vine-labyrinth",
+        "name": "つる草の迷路",
+        "unlockLevel": 150,
+        "unlockLevelSource": "2026-12-12 利用者の解放確認報告・IMG_6995.png",
+        "monsters": [
+          "shared-monster-254",
+          "shared-monster-255",
+          "shared-monster-256",
+          "shared-monster-257",
+          "shared-monster-258",
+          "shared-monster-259",
+          "shared-monster-260"
+        ],
+        "monsterListSource": "IMG_6994.png（7/7）",
+        "items": [],
+        "materials": [
+          "material-confirmed-ぶどう",
+          "r6",
+          "r8",
+          "r11"
+        ],
+        "pending": true,
+        "itemTotalUnknown": true,
+        "battlesPerRun": 7,
+        "battlesPerRunSource": "IMG_6995.png（1周・7戦）",
+        "searchReadings": [
+          "つるくさのめいろ"
+        ],
+        "experiencePerRun": 271598,
+        "experienceObservations": [
+          {
+            "source": "IMG_6995.png",
+            "runs": 1,
+            "experience": 271598
+          }
+        ],
+        "materialObservations": [
+          {
+            "source": "IMG_6995.png",
+            "runs": 1,
+            "materialCounts": {
+              "material-confirmed-ぶどう": 2,
+              "r6": 3,
+              "r8": 1,
+              "r11": 1
+            },
+            "materialsComplete": true
+          }
+        ]
+      },
+      {
         "id": "stage-christmas-village",
         "name": "雪の降る聖夜の村",
         "limitedTime": true,
@@ -5634,33 +5686,42 @@
         "id": "shared-monster-254",
         "name": "ニンジン戦士",
         "referenceStageName": "つる草の迷路",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "detail": "種族：獣。「獣から守る」防具で受ける痛手が減ります。特性：未確認。",
+        "detailSource": "IMG_6994.png",
+        "searchReadings": [
+          "にんじんせんし"
+        ],
+        "imageSource": "IMG_6994.png",
+        "image": true
       },
       {
         "id": "shared-monster-255",
         "name": "抹茶マスカット",
         "referenceStageName": "つる草の迷路",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "まっちゃますかっと"
+        ],
+        "imageSource": "IMG_6994.png",
+        "image": true
       },
       {
         "id": "shared-monster-256",
         "name": "お豆さん",
         "referenceStageName": "つる草の迷路",
-        "stageUnconfirmed": true,
         "image": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
@@ -5668,59 +5729,85 @@
             "name": "あきおうさん",
             "scope": "魔物名"
           }
+        ],
+        "searchReadings": [
+          "おまめさん"
         ]
       },
       {
         "id": "shared-monster-257",
         "name": "うすぃ苺ヨーヨン",
         "referenceStageName": "つる草の迷路",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "うすぃいちごよーよん",
+          "うすいいちごよーよん"
+        ],
+        "imageSource": "IMG_6994.png",
+        "imageNeedsCleanReplacement": true,
+        "image": true
       },
       {
         "id": "shared-monster-258",
         "name": "新撰組ぶた",
         "referenceStageName": "つる草の迷路",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "しんせんぐみぶた"
+        ],
+        "imageSource": "IMG_6994.png",
+        "imageNeedsCleanReplacement": true,
+        "image": true
       },
       {
         "id": "shared-monster-259",
         "name": "討死殿和牛",
         "referenceStageName": "つる草の迷路",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "うちじにどのわぎゅう",
+          "とうしどのわぎゅう"
+        ],
+        "imageSource": "IMG_6994.png",
+        "imageNeedsCleanReplacement": true,
+        "image": true
       },
       {
         "id": "shared-monster-260",
         "name": "末武者和牛",
         "referenceStageName": "つる草の迷路",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "すえむしゃわぎゅう",
+          "まつむしゃわぎゅう"
+        ],
+        "imageSource": "IMG_6994.png",
+        "imageNeedsCleanReplacement": true,
+        "image": true
       },
       {
         "id": "shared-monster-261",
@@ -23850,7 +23937,8 @@
           }
         ],
         "evolutionLevel": 35,
-        "evolutionTo": "pet-market-6542-1"
+        "evolutionTo": "pet-market-6542-1",
+        "directRecruitUnconfirmed": true
       },
       {
         "id": "pet-market-6542-3",
@@ -28425,7 +28513,6 @@
     ],
     "statusConflictsRetained": [],
     "unregisteredStageNames": [
-      "つる草の迷路",
       "収穫の広場",
       "古いしぼり小屋"
     ],
