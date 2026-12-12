@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "e9a458cf41cf8ae6f5c9a40d6f2dedf97cc864a7",
+    "cf3.html": "cdbcf66524e25682cfb447daeed30714fc2e94cc",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -133,7 +133,8 @@
     "cf3-inventory-dec95-images.js": "b6ca203c2500476ef0becc3daa5a6b9fca507fd0",
     "cf3-inventory-dec96-images.js": "76c969d1db1aae487cd3d6ccdbe04ea388778a21",
     "cf3-inventory-dec97-images.js": "1ebb179b5c9e640b075b1a5dd46f5df1345e58db",
-    "cf3-inventory-dec98-images.js": "dd0fae9f643ba0e81622acee603180e30545fe25"
+    "cf3-inventory-dec98-images.js": "dd0fae9f643ba0e81622acee603180e30545fe25",
+    "cf3-inventory-dec99-images.js": "36bfe90f802ced5cfbcab846a0a06f38389997e8"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4071,7 +4072,10 @@
           "observed-equipment-もみの木の銀ブーツ",
           "observed-equipment-ブッシュドノエルα",
           "observed-equipment-ハンドツリーβ",
-          "observed-equipment-聖夜の白樺円盾"
+          "observed-equipment-聖夜の白樺円盾",
+          "observed-equipment-聖夜の白樺錫杖",
+          "observed-equipment-もみの木の銀レイピア",
+          "observed-equipment-ブッシュドノエルβ"
         ],
         "materials": [
           "r6",
@@ -4083,12 +4087,17 @@
         "itemTotal": 11,
         "pending": true,
         "battlesPerRunSource": "IMG_6956.png（10周・60戦）",
-        "experiencePerRun": 2502.6,
+        "experiencePerRun": 2478.15,
         "experienceObservations": [
           {
             "source": "IMG_6956.png",
             "runs": 10,
             "experience": 25026
+          },
+          {
+            "source": "IMG_6954(1).webp",
+            "runs": 10,
+            "experience": 24537
           }
         ],
         "materialObservations": [
@@ -4103,8 +4112,21 @@
               "r17": 6
             },
             "materialsComplete": true
+          },
+          {
+            "source": "IMG_6954(1).webp",
+            "runs": 10,
+            "materialCounts": {
+              "r12": 12,
+              "r17": 5,
+              "r6": 28,
+              "material-confirmed-金の鈴": 16,
+              "r8": 4
+            },
+            "materialsComplete": true
           }
-        ]
+        ],
+        "previousExperiencePerRun": 2502.6
       }
     ],
     "monsters": [
@@ -20341,10 +20363,20 @@
             "element": null,
             "effects": [],
             "observedRaces": []
+          },
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +10",
+            "level": 36,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
           }
         ],
         "equipmentObservationSources": [
-          "IMG_6947.png"
+          "IMG_6947.png",
+          "IMG_6957.png"
         ],
         "imageSource": "IMG_6947.png",
         "searchReadings": [
@@ -20363,11 +20395,14 @@
             "level": 36,
             "element": null,
             "effects": [],
-            "observedRaces": []
+            "observedRaces": [
+              "招き猫族"
+            ]
           }
         ],
         "equipmentObservationSources": [
-          "IMG_6951.png"
+          "IMG_6951.png",
+          "IMG_6958.png"
         ],
         "imageSource": "IMG_6951.png",
         "searchReadings": [
@@ -20448,6 +20483,78 @@
           "せいやのしらかばえんだて",
           "せいやのしらかばまるたて"
         ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-聖夜の白樺錫杖",
+        "name": "聖夜の白樺錫杖",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（杖）",
+            "stat": "強さ 39",
+            "level": 36,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6957.png"
+        ],
+        "imageSource": "IMG_6957.png",
+        "searchReadings": [
+          "せいやのしらかばしゃくじょう"
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-もみの木の銀レイピア",
+        "name": "もみの木の銀レイピア",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（剣）",
+            "stat": "強さ 39",
+            "level": 36,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6958.png"
+        ],
+        "imageSource": "IMG_6958.png",
+        "searchReadings": [
+          "もみのきのぎんれいぴあ"
+        ],
+        "image": true
+      },
+      {
+        "id": "observed-equipment-ブッシュドノエルβ",
+        "name": "ブッシュドノエルβ",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +4",
+            "level": 33,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ],
+            "observedRaces": [
+              "星の民"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6960.png"
+        ],
+        "imageSource": "IMG_6960.png",
+        "appearanceOnly": true,
         "image": true
       }
     ],
