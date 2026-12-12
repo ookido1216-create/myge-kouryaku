@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "322e7e3cfaf9dc1538d19b30791c55bf2f01c11f",
+    "cf3.html": "6c527995d3f30d94494fcfb600327f7d82ed1f06",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -140,7 +140,8 @@
     "cf3-inventory-dec102-images.js": "55988ef7e665bce12bb70de3728bc2946611fc98",
     "cf3-inventory-dec103-images.js": "8fb926c35f7e20a3fcb216f372ba4fb7b5f8a76e",
     "cf3-inventory-dec104-images.js": "bf96d9d059b8f065ddfedae8005d7df0c7b19809",
-    "cf3-inventory-dec105-images.js": "0adadd0b70521e3656788753c1af9a91a17b4988"
+    "cf3-inventory-dec105-images.js": "0adadd0b70521e3656788753c1af9a91a17b4988",
+    "cf3-inventory-dec106-images.js": "c70220419b81ce3eb64ac956f3fc0425aeb04787"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -2783,7 +2784,9 @@
             "materialsComplete": true
           }
         ],
-        "battlesPerRun": 7
+        "battlesPerRun": 7,
+        "itemTotal": 45,
+        "itemTotalSource": "IMG_6992.png"
       },
       {
         "id": "stage-confirmed-18",
@@ -2880,7 +2883,9 @@
             },
             "materialsComplete": true
           }
-        ]
+        ],
+        "itemTotal": 30,
+        "itemTotalSource": "IMG_6992.png"
       },
       {
         "id": "stage-confirmed-19",
@@ -4145,20 +4150,26 @@
         "limitedTime": true,
         "eventPeriodNote": "クリスマスの期間限定関連ステージ（開催期間・詳細は未確認）",
         "monsters": [
-          "midnight-christmas-village-m-0",
+          "midnight-christmas-village-m-2",
           "midnight-christmas-village-m-1",
-          "midnight-christmas-village-m-2"
+          "midnight-christmas-village-m-0",
+          "midnight-christmas-village-m-3",
+          "midnight-christmas-village-m-4",
+          "midnight-christmas-village-m-5"
         ],
         "items": [],
         "materials": [],
         "pending": true,
-        "itemTotalUnknown": true,
         "mapUnlockItemId": "item-midnight-christmas-village-map",
         "mapUnlockLevel": 100,
-        "mapUnlockSource": "2026-12-12 匿名の攻略情報提供 No.21（IMG_6971.png）",
+        "mapUnlockSource": "2026-12-12 匿名の攻略情報提供 No.21（IMG_6971.png）・利用者の実画面（IMG_6991(1).webp）",
         "searchReadings": [
           "まよなかのせいやのむら"
-        ]
+        ],
+        "monsterListSource": "IMG_6993.png（6/6）",
+        "itemTotal": 12,
+        "itemTotalSource": "IMG_6992.png（0/12）",
+        "mapUnlockConfirmed": true
       }
     ],
     "monsters": [
@@ -5959,7 +5970,37 @@
           "よるのとつげきぷれとなかい"
         ],
         "image": true,
-        "imageSource": "IMG_6980(1).png"
+        "imageSource": "IMG_6980(1).png",
+        "detail": "種族：獣／属性：火。弱点：水属性の武器。火属性の防具で受ける痛手を少し軽減でき、「獣から守る」防具で受ける痛手が減ります。特性：未確認。",
+        "detailSource": "IMG_6993.png"
+      },
+      {
+        "id": "midnight-christmas-village-m-3",
+        "name": "夜の突撃トナカイ",
+        "searchReadings": [
+          "よるのとつげきとなかい"
+        ],
+        "imageSource": "IMG_6993.png",
+        "image": true
+      },
+      {
+        "id": "midnight-christmas-village-m-4",
+        "name": "夜のプレゼントラップ",
+        "searchReadings": [
+          "よるのぷれぜんとらっぷ"
+        ],
+        "imageSource": "IMG_6993.png",
+        "image": true
+      },
+      {
+        "id": "midnight-christmas-village-m-5",
+        "name": "夜のトナカイン",
+        "searchReadings": [
+          "よるのとなかいん"
+        ],
+        "imageSource": "IMG_6993.png",
+        "imageNeedsCleanReplacement": true,
+        "image": true
       }
     ],
     "items": [
@@ -20736,7 +20777,7 @@
       {
         "id": "item-midnight-christmas-village-map",
         "name": "真夜中の聖夜の村の地図",
-        "detail": "ゆきだるまサンタから入手できる地図。Lv100以上で解放されるとの情報提供がありました。詳しい地図の使用方法は未確認です。",
+        "detail": "ゆきだるまサンタから、指定の5種類のシールをそろえたシール帳を見せると入手できる地図。ゲーム内の表示では地図の場所はLv100からです。詳しい使用方法は未確認です。",
         "relatedStages": [
           "stage-midnight-christmas-village"
         ],
@@ -20749,7 +20790,8 @@
             "scope": "ゆきだるまサンタの報酬・Lv100以上での解放情報"
           }
         ],
-        "image": false
+        "image": false,
+        "rewardSource": "2026-12-12 匿名の攻略情報提供 No.21（IMG_6971.png）・利用者の実画面（IMG_6991(1).webp）"
       }
     ],
     "facility": [
@@ -27997,13 +28039,14 @@
         "source": "IMG_6941.webp・IMG_6943.webp",
         "imageRegistered": true,
         "rewardMinLevel": 100,
-        "rewardSource": "IMG_6971.png・匿名 No.21",
+        "rewardSource": "IMG_6971.png・匿名 No.21・IMG_6991(1).webp（実画面）",
         "informationCredits": [
           {
             "name": "匿名",
             "scope": "ゆきだるまサンタの報酬・Lv100以上での解放情報"
           }
-        ]
+        ],
+        "rewardLevelConfirmed": true
       }
     ]
   ],
