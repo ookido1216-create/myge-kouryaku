@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "0c22d3ac2635f45a4552fcab90df35c12d6eca63",
+    "cf3.html": "c0632fc6db15ef4816c66faed7123b43d1c91712",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "bd528628254a57d23429c82fea557b976b07c154",
@@ -136,7 +136,8 @@
     "cf3-inventory-dec98-images.js": "dd0fae9f643ba0e81622acee603180e30545fe25",
     "cf3-inventory-dec99-images.js": "36bfe90f802ced5cfbcab846a0a06f38389997e8",
     "cf3-inventory-dec100-images.js": "056e65ba152950583fa17dfc727f00076faf0da2",
-    "cf3-inventory-dec101-images.js": "74932ad4cf0081ef461805278e07b64c43ff2705"
+    "cf3-inventory-dec101-images.js": "74932ad4cf0081ef461805278e07b64c43ff2705",
+    "cf3-inventory-dec102-images.js": "55988ef7e665bce12bb70de3728bc2946611fc98"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4071,16 +4072,17 @@
           "christmas-village-m-5"
         ],
         "items": [
-          "observed-equipment-もみの木の銀帽子",
-          "observed-equipment-もみの木の銀ブーツ",
           "observed-equipment-ブッシュドノエルα",
-          "observed-equipment-ハンドツリーβ",
-          "observed-equipment-聖夜の白樺円盾",
-          "observed-equipment-聖夜の白樺錫杖",
-          "observed-equipment-もみの木の銀レイピア",
           "observed-equipment-ブッシュドノエルβ",
+          "observed-equipment-ハンドツリーβ",
+          "observed-equipment-もみの木の銀レイピア",
           "observed-equipment-聖夜の銀大槌",
-          "observed-equipment-聖夜の銀糸外套"
+          "observed-equipment-もみの木の白樺短弓",
+          "observed-equipment-聖夜の白樺錫杖",
+          "observed-equipment-もみの木の銀帽子",
+          "observed-equipment-聖夜の銀糸外套",
+          "observed-equipment-もみの木の銀ブーツ",
+          "observed-equipment-聖夜の白樺円盾"
         ],
         "materials": [
           "r6",
@@ -4131,7 +4133,8 @@
             "materialsComplete": true
           }
         ],
-        "previousExperiencePerRun": 2502.6
+        "previousExperiencePerRun": 2502.6,
+        "itemListSource": "IMG_6970.png（11/11）"
       }
     ],
     "monsters": [
@@ -20652,6 +20655,32 @@
           "IMG_0134.png"
         ],
         "imageSource": "IMG_0134.png",
+        "image": true
+      },
+      {
+        "id": "observed-equipment-もみの木の白樺短弓",
+        "name": "もみの木の白樺短弓",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 39",
+            "level": 36,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_6969.png",
+          "IMG_6970.png"
+        ],
+        "imageSource": "IMG_6969.png",
+        "searchReadings": [
+          "もみのきのしらかばたんきゅう",
+          "もみのきのしらかばみじかゆみ",
+          "もみのきのしらかばたんゆみ"
+        ],
         "image": true
       }
     ],
