@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "2f2d465fbc60e6f71800d84a1535445770f0eaa9",
+    "cf3.html": "b9405a3c64cd68ad041a7da5e3010886469b9b9e",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -143,7 +143,8 @@
     "cf3-inventory-dec105-images.js": "0adadd0b70521e3656788753c1af9a91a17b4988",
     "cf3-inventory-dec106-images.js": "c70220419b81ce3eb64ac956f3fc0425aeb04787",
     "cf3-inventory-dec107-images.js": "def64c2b6fb63eed22560a1272d36602851976b6",
-    "cf3-inventory-dec108-images.js": "744873f1a2c75bf50a9f6acae2a4290c8e0bd956"
+    "cf3-inventory-dec108-images.js": "744873f1a2c75bf50a9f6acae2a4290c8e0bd956",
+    "cf3-inventory-dec109-images.js": "b2198de212e69171dd53a63d39f75dee8da323df"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -24306,7 +24307,13 @@
         "skill": "会心",
         "evolution": true,
         "fusion": true,
-        "image": true
+        "image": true,
+        "informationCredits": [
+          {
+            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "scope": "ゲロッグパパの合成レシピ・必要Lv"
+          }
+        ]
       },
       {
         "id": "yellow-frog",
@@ -25374,6 +25381,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "scope": "グレイウルフとウルフの合成条件の再確認"
           }
         ],
         "level": 1,
@@ -25395,6 +25406,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "scope": "グレイウルフとウルフの合成条件の再確認"
           }
         ],
         "level": 1,
@@ -26374,7 +26389,14 @@
         "strength": 95,
         "statSource": "IMG_6881.png",
         "limitLevel": 13,
-        "image": true
+        "image": true,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "scope": "ゲロッグパパの合成レシピ・必要Lv"
+          }
+        ]
       },
       {
         "id": "pet-market-戦士ゲロッグ",
@@ -27631,6 +27653,18 @@
         "imageSource": "IMG_6989.png",
         "image": true,
         "petImage": true
+      },
+      {
+        "id": "pet-fusion-ゲロッグパパ",
+        "name": "ゲロッグパパ",
+        "imageSource": "IMG_7018.png",
+        "informationCredits": [
+          {
+            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "scope": "合成レシピ・必要Lv・画像"
+          }
+        ],
+        "image": true
       }
     ],
     "petFusionRecipes": [
@@ -27804,7 +27838,16 @@
           "ウルフ"
         ],
         "minLevel": 15,
-        "source": "IMG_6952.png"
+        "source": "IMG_6952.png",
+        "informationCredits": [
+          {
+            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "scope": "グレイウルフとウルフの合成条件の再確認"
+          }
+        ],
+        "additionalSources": [
+          "IMG_7018.png（2026-12-14・Xでの情報提供）"
+        ]
       },
       {
         "materials": [
@@ -27915,6 +27958,21 @@
           {
             "name": "ヨル🐀さん",
             "scope": "合成の組み合わせ・必要Lv"
+          }
+        ]
+      },
+      {
+        "materials": [
+          "クイーンゲロッグ",
+          "槍ゲロッグ"
+        ],
+        "result": "ゲロッグパパ",
+        "minLevel": 25,
+        "source": "IMG_7018.png（2026-12-14・Xでの情報提供）",
+        "informationCredits": [
+          {
+            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "scope": "ゲロッグパパの合成レシピ・必要Lv"
           }
         ]
       }
