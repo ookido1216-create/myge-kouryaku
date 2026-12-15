@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "a000c3e4b424ef2b96eb4df75d35709030e77a48",
+    "cf3.html": "c7af18bb1b28931766552f130aa440b496e60efc",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -146,7 +146,8 @@
     "cf3-inventory-dec108-images.js": "744873f1a2c75bf50a9f6acae2a4290c8e0bd956",
     "cf3-inventory-dec109-images.js": "b2198de212e69171dd53a63d39f75dee8da323df",
     "cf3-inventory-dec110-images.js": "fce5d3ab7b629d609dcba91e10cd9578484b13db",
-    "cf3-inventory-dec111-images.js": "e739fff0a595f296c9a78e027f695f02e9ae9ad4"
+    "cf3-inventory-dec111-images.js": "e739fff0a595f296c9a78e027f695f02e9ae9ad4",
+    "cf3-inventory-dec112-images.js": "025a2a28931ec581acb568c017a923ec0752b2dc"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -7948,7 +7949,21 @@
             "level": 18,
             "element": null,
             "effects": []
+          },
+          {
+            "variant": "＋",
+            "slot": "武器（杖）",
+            "stat": "強さ 20",
+            "level": 18,
+            "element": null,
+            "effects": [],
+            "observedRaces": [
+              "風の民"
+            ]
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7037.png"
         ]
       },
       {
@@ -22139,6 +22154,32 @@
         "appearanceOnly": true,
         "image": true,
         "imageSource": "IMG_7027.png"
+      },
+      {
+        "id": "observed-equipment-牧人の白樺杖",
+        "name": "牧人の白樺杖",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（杖）",
+            "stat": "強さ 31",
+            "level": 36,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7037.png"
+        ],
+        "searchReadings": [
+          "ぼくじんのしらかばづえ",
+          "ぼくじんのしらかばつえ",
+          "まきびとのしらかばづえ",
+          "まきびとのしらかばつえ"
+        ],
+        "image": true,
+        "imageSource": "IMG_7037.png"
       }
     ],
     "facility": [
@@ -23755,6 +23796,10 @@
           {
             "name": "ヨル🐀さん",
             "scope": "女王ビーと緑ハチっこの合成条件"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "青ハチっこの合成レシピ"
           }
         ],
         "directRecruitUnconfirmed": true
@@ -24125,10 +24170,24 @@
       {
         "id": "p30",
         "name": "みずへび",
-        "level": null,
-        "strength": null,
-        "limitLevel": null,
-        "gachaExclusive": true
+        "level": 1,
+        "strength": 75,
+        "limitLevel": 25,
+        "gachaExclusive": true,
+        "statSource": "IMG_7035.jpeg",
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7035.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "Lv1の性能・進化の可否・合成の可否・画像"
+          }
+        ]
       },
       {
         "id": "p31",
@@ -24585,7 +24644,16 @@
         "image": true,
         "evolutionLevel": 30,
         "evolutionTo": "pet-yellow-mushroom-dog",
-        "statSource": "IMG_6888.png"
+        "statSource": "IMG_6888.png",
+        "directRecruitConfirmed": true,
+        "recruitDetailsUnconfirmed": true,
+        "recruitSource": "2026-12-15 ヨル🐀さんの直接勧誘報告（IMG_7036.png、勧誘画面未提供）",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "きのこの森での直接勧誘確認（報告）"
+          }
+        ]
       },
       {
         "id": "pet-bihaku-poyo",
@@ -25614,6 +25682,10 @@
           {
             "name": "真夜中さん",
             "scope": "Lv15以上でのユッキーの合成レシピ"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "ベルとなかいの合成レシピ"
           }
         ]
       },
@@ -25637,6 +25709,10 @@
           {
             "name": "真夜中さん",
             "scope": "Lv15以上でのユッキーの合成レシピ"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "ベルとなかいの合成レシピ"
           }
         ]
       },
@@ -25656,6 +25732,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "ベルとなかいの合成レシピ"
           }
         ]
       },
@@ -25702,10 +25782,15 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否・ファウンからLv19で進化"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "ドワーフの石切り場での直接勧誘確認（報告）"
           }
         ],
         "evolutionFrom": "pet-m7",
-        "directRecruitUnconfirmed": true
+        "directRecruitConfirmed": true,
+        "recruitSource": "2026-12-15 ヨル🐀さんの直接勧誘報告（IMG_7036.png、勧誘画面未提供）"
       },
       {
         "id": "pet-m27",
@@ -25928,12 +26013,19 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "げんしトンボへのLv20進化"
           }
         ],
         "level": 1,
         "strength": 93,
         "statSource": "IMG_6876.png",
-        "limitLevel": 45
+        "limitLevel": 45,
+        "evolutionTo": "pet-evolved-げんしトンボ",
+        "evolutionLevel": 20,
+        "evolutionSource": "IMG_7033.jpeg（ヨル🐀さん提供）"
       },
       {
         "id": "pet-confirmed-extra-m-2-5",
@@ -25968,6 +26060,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "ワームへのLv25進化"
           }
         ],
         "level": 1,
@@ -25975,7 +26071,10 @@
         "limitLevel": 45,
         "battle": "剣",
         "skill": "なし",
-        "statSource": "IMG_0125.png"
+        "statSource": "IMG_0125.png",
+        "evolutionTo": "pet-evolved-ワーム",
+        "evolutionLevel": 25,
+        "evolutionSource": "IMG_7034.jpeg（ヨル🐀さん提供）"
       },
       {
         "id": "pet-confirmed-extra-m-2-12",
@@ -26134,6 +26233,10 @@
           {
             "name": "ヨル🐀さん",
             "scope": "女王ビーと緑ハチっこの合成条件"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "青ハチっこの合成レシピ"
           }
         ],
         "level": 1,
@@ -26777,7 +26880,16 @@
         "fusion": true,
         "statSource": "IMG_0121(1).png",
         "recruitDetailsUnconfirmed": true,
-        "image": true
+        "image": true,
+        "evolutionTo": "pet-evolved-ヘバリ犬",
+        "evolutionLevel": 25,
+        "evolutionSource": "IMG_7032(1).jpeg（ヨル🐀さん提供）",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "ヘバリ犬へのLv25進化"
+          }
+        ]
       },
       {
         "id": "pet-confirmed-extra-m-2-11",
@@ -28201,6 +28313,141 @@
         "statSource": "IMG_7026.png",
         "recruitDetailsUnconfirmed": true,
         "image": true
+      },
+      {
+        "id": "pet-evolved-ワーム",
+        "name": "ワーム",
+        "level": 25,
+        "strength": 213,
+        "statSource": "IMG_7034.jpeg",
+        "limitLevel": 45,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7034.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "進化時の性能・進化元・進化の可否・合成の可否・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "マシュルワームからLv25で進化"
+          }
+        ],
+        "evolutionFrom": "pet-confirmed-extra-m-2-6"
+      },
+      {
+        "id": "pet-evolved-ヘバリ犬",
+        "name": "ヘバリ犬",
+        "level": 25,
+        "strength": 241,
+        "statSource": "IMG_7032(1).jpeg",
+        "limitLevel": 54,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": true,
+        "searchReadings": [
+          "へばりいぬ",
+          "へばりけん"
+        ],
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7032(1).jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "進化時の性能・進化元・進化の可否・合成の可否・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "うさぶからLv25で進化"
+          }
+        ],
+        "evolutionFrom": "pet-honey-m-1-2"
+      },
+      {
+        "id": "pet-evolved-げんしトンボ",
+        "name": "げんしトンボ",
+        "level": 20,
+        "strength": 154,
+        "statSource": "IMG_7033.jpeg",
+        "limitLevel": 45,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7033.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "進化時の性能・進化元・進化の可否・合成の可否・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "バナナムシからLv20で進化"
+          }
+        ],
+        "evolutionFrom": "pet-confirmed-extra-m-2-4"
+      },
+      {
+        "id": "pet-fusion-青ハチっこ",
+        "name": "青ハチっこ",
+        "level": 1,
+        "strength": 152,
+        "statSource": "IMG_7031(1).jpeg",
+        "limitLevel": 60,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "searchReadings": [
+          "あおはちっこ"
+        ],
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7031(1).jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "Lv1の性能・進化の可否・合成の可否・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "合成レシピ・必要Lv"
+          }
+        ]
+      },
+      {
+        "id": "pet-fusion-ベルとなかい",
+        "name": "ベルとなかい",
+        "level": 1,
+        "strength": 61,
+        "statSource": "IMG_7030.jpeg",
+        "limitLevel": 20,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7030.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "Lv1の性能・進化の可否・合成の可否・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "合成レシピ・必要Lv"
+          }
+        ]
       }
     ],
     "petFusionRecipes": [
@@ -28494,7 +28741,15 @@
           {
             "name": "ヨル🐀さん",
             "scope": "合成の組み合わせ・必要Lv"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "青ハチっこの合成レシピ・必要Lv"
           }
+        ],
+        "result": "青ハチっこ",
+        "additionalSources": [
+          "IMG_7029.jpeg"
         ]
       },
       {
@@ -28509,6 +28764,22 @@
           {
             "name": "匿名",
             "scope": "ゲロッグパパの合成レシピ・必要Lv"
+          }
+        ]
+      },
+      {
+        "materials": [
+          "ゆきたるま",
+          "リトルすのーる",
+          "トナカイ"
+        ],
+        "result": "ベルとなかい",
+        "minLevel": 15,
+        "source": "IMG_7028.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "ベルとなかいの合成レシピ・必要Lv"
           }
         ]
       }
@@ -29609,7 +29880,7 @@
     "stage5GuildLevel": 7,
     "stage5UnlockSource": "IMG_7015.png"
   },
-  "guildSourceBlob": "a000c3e4b424ef2b96eb4df75d35709030e77a48",
+  "guildSourceBlob": "c7af18bb1b28931766552f130aa440b496e60efc",
   "pendingImageFiles": {
     "cf3-inventory-dec84-images.js": [
       "爆裂チェリー",
