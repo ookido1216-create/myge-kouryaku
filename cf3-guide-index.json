@@ -144,7 +144,8 @@
     "cf3-inventory-dec106-images.js": "c70220419b81ce3eb64ac956f3fc0425aeb04787",
     "cf3-inventory-dec107-images.js": "def64c2b6fb63eed22560a1272d36602851976b6",
     "cf3-inventory-dec108-images.js": "744873f1a2c75bf50a9f6acae2a4290c8e0bd956",
-    "cf3-inventory-dec109-images.js": "b2198de212e69171dd53a63d39f75dee8da323df"
+    "cf3-inventory-dec109-images.js": "b2198de212e69171dd53a63d39f75dee8da323df",
+    "cf3-inventory-dec110-images.js": "fce5d3ab7b629d609dcba91e10cd9578484b13db"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -10096,7 +10097,8 @@
           ]
         },
         "recipeIcon": "🧪",
-        "image": false
+        "image": true,
+        "imageSource": "IMG_7025.png"
       },
       {
         "id": "observed-recipe-10",
@@ -21697,7 +21699,8 @@
         "imageSource": "IMG_7023.png",
         "searchReadings": [
           "くりすますてっき"
-        ]
+        ],
+        "image": true
       },
       {
         "id": "observed-equipment-サンタミニパン",
@@ -21721,7 +21724,8 @@
         "imageSource": "IMG_7023.png",
         "searchReadings": [
           "さんたみにぱん"
-        ]
+        ],
+        "image": true
       },
       {
         "id": "observed-equipment-ぽよ頭上",
@@ -21749,7 +21753,8 @@
           "ぽよとうじょう",
           "ぽよあたまうえ"
         ],
-        "appearanceOnly": true
+        "appearanceOnly": true,
+        "image": true
       },
       {
         "id": "observed-equipment-沈黙の狸",
@@ -21775,7 +21780,8 @@
         "searchReadings": [
           "ちんもくのたぬき"
         ],
-        "appearanceOnly": true
+        "appearanceOnly": true,
+        "image": true
       },
       {
         "id": "observed-equipment-ざっくりくん",
@@ -21801,7 +21807,8 @@
         "searchReadings": [
           "ざっくりくん"
         ],
-        "appearanceOnly": true
+        "appearanceOnly": true,
+        "image": true
       },
       {
         "id": "observed-equipment-水玉カッパズボン",
@@ -21823,7 +21830,8 @@
         "imageSource": "IMG_7025.png",
         "searchReadings": [
           "みずたまかっぱずぼん"
-        ]
+        ],
+        "image": true
       },
       {
         "id": "observed-equipment-うさズボン下青",
@@ -21849,7 +21857,8 @@
         "searchReadings": [
           "うさずぼんしたあお",
           "うさずぼんかあお"
-        ]
+        ],
+        "image": true
       }
     ],
     "facility": [
@@ -23788,7 +23797,9 @@
         "statSource": "IMG_7024.png",
         "petObservationSources": [
           "IMG_7024.png"
-        ]
+        ],
+        "image": true,
+        "imageSource": "IMG_7024.png"
       },
       {
         "id": "p27",
@@ -29292,17 +29303,6 @@
       "めだこツイン",
       "ケロンハット",
       "ゲロッグナックルβ"
-    ],
-    "cf3-inventory-dec110-images.js": [
-      "はっぱねずみ",
-      "クリスマステッキ",
-      "サンタミニパン",
-      "ぽよ頭上",
-      "沈黙の狸",
-      "ざっくりくん",
-      "水玉カッパズボン",
-      "うさズボン下青",
-      "お弁当"
     ]
   },
   "fishingDescriptions": {

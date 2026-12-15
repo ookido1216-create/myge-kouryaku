@@ -141,7 +141,8 @@
     "cf3-inventory-dec106-images.js": "c70220419b81ce3eb64ac956f3fc0425aeb04787",
     "cf3-inventory-dec107-images.js": "def64c2b6fb63eed22560a1272d36602851976b6",
     "cf3-inventory-dec108-images.js": "744873f1a2c75bf50a9f6acae2a4290c8e0bd956",
-    "cf3-inventory-dec109-images.js": "b2198de212e69171dd53a63d39f75dee8da323df"
+    "cf3-inventory-dec109-images.js": "b2198de212e69171dd53a63d39f75dee8da323df",
+    "cf3-inventory-dec110-images.js": "fce5d3ab7b629d609dcba91e10cd9578484b13db"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -1208,7 +1209,7 @@
       "name": "お弁当",
       "stages": [],
       "variants": [],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "recipeIcon": "🧪"
     },
     {
@@ -15728,7 +15729,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "observationSources": [
         "IMG_7023.png"
       ]
@@ -15749,7 +15750,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "observationSources": [
         "IMG_7023.png"
       ]
@@ -15771,7 +15772,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "observationSources": [
         "IMG_7023.png"
       ],
@@ -15794,7 +15795,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "observationSources": [
         "IMG_7023.png"
       ],
@@ -15817,7 +15818,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "observationSources": [
         "IMG_7025.png"
       ],
@@ -15837,7 +15838,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "observationSources": [
         "IMG_7025.png"
       ]
@@ -15859,7 +15860,7 @@
           "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "observationSources": [
         "IMG_7025.png"
       ]
@@ -15890,16 +15891,6 @@
       "めだこツイン",
       "ケロンハット",
       "ゲロッグナックルβ"
-    ],
-    "cf3-inventory-dec110-images.js": [
-      "クリスマステッキ",
-      "サンタミニパン",
-      "ぽよ頭上",
-      "沈黙の狸",
-      "ざっくりくん",
-      "水玉カッパズボン",
-      "うさズボン下青",
-      "お弁当"
     ]
   },
   "equipmentRaceBonus": {
