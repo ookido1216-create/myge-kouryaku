@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "82a90a507f73727d39080217ce392ab72221f19c",
+    "cf3.html": "067975fdbd896fa121ffeb58519797b4832227c5",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -148,7 +148,8 @@
     "cf3-inventory-dec110-images.js": "fce5d3ab7b629d609dcba91e10cd9578484b13db",
     "cf3-inventory-dec111-images.js": "e739fff0a595f296c9a78e027f695f02e9ae9ad4",
     "cf3-inventory-dec112-images.js": "025a2a28931ec581acb568c017a923ec0752b2dc",
-    "cf3-inventory-dec113-images.js": "43b74af776ffc18b9f05b395cbb2c527bf9d812f"
+    "cf3-inventory-dec113-images.js": "43b74af776ffc18b9f05b395cbb2c527bf9d812f",
+    "cf3-inventory-dec114-images.js": "a2c4dccef50da6cc8dea1b721c97b98c996df13f"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -9016,7 +9017,22 @@
         "name": "モーミルク",
         "detail": "見た目用。性能・個別のドロップ条件は未確認。",
         "image": true,
-        "appearanceOnly": true
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 13",
+            "level": 29,
+            "element": "水",
+            "effects": [
+              "見た目用"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7041.png"
+        ]
       },
       {
         "id": "i191",
@@ -22234,6 +22250,30 @@
         ],
         "image": true,
         "imageSource": "IMG_7037.png"
+      },
+      {
+        "id": "observed-equipment-夜のトナカイずきん",
+        "name": "夜のトナカイずきん",
+        "image": true,
+        "imageSource": "IMG_7041.png",
+        "searchReadings": [
+          "よるのとなかいずきん"
+        ],
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +8",
+            "level": 100,
+            "element": null,
+            "effects": [
+              "魅力 +2"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7041.png"
+        ]
       }
     ],
     "facility": [
