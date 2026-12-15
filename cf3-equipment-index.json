@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "c7af18bb1b28931766552f130aa440b496e60efc",
+    "cf3.html": "82a90a507f73727d39080217ce392ab72221f19c",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -144,7 +144,8 @@
     "cf3-inventory-dec109-images.js": "b2198de212e69171dd53a63d39f75dee8da323df",
     "cf3-inventory-dec110-images.js": "fce5d3ab7b629d609dcba91e10cd9578484b13db",
     "cf3-inventory-dec111-images.js": "e739fff0a595f296c9a78e027f695f02e9ae9ad4",
-    "cf3-inventory-dec112-images.js": "025a2a28931ec581acb568c017a923ec0752b2dc"
+    "cf3-inventory-dec112-images.js": "025a2a28931ec581acb568c017a923ec0752b2dc",
+    "cf3-inventory-dec113-images.js": "43b74af776ffc18b9f05b395cbb2c527bf9d812f"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -6105,9 +6106,26 @@
       "stages": [
         "風車の丘"
       ],
-      "variants": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +5",
+          "level": 29,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": [
+            "カエル族"
+          ]
+        }
+      ],
       "imageRegistered": true,
-      "appearanceOnly": true
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_7040.png"
+      ]
     },
     {
       "name": "ベアハンドα",
@@ -14054,11 +14072,23 @@
             "魅力 +1"
           ],
           "observedRaces": []
+        },
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +8",
+          "level": 29,
+          "element": null,
+          "effects": [
+            "魅力 +1"
+          ],
+          "observedRaces": []
         }
       ],
       "imageRegistered": true,
       "observationSources": [
-        "IMG_0103.png"
+        "IMG_0103.png",
+        "IMG_7040.png"
       ]
     },
     {
@@ -16129,6 +16159,38 @@
       "imageRegistered": true,
       "observationSources": [
         "IMG_7037.png"
+      ]
+    },
+    {
+      "name": "スカルソード",
+      "stages": [
+        "古い遺跡"
+      ],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（剣）",
+          "stat": "強さ 19",
+          "level": 19,
+          "element": "火",
+          "effects": [],
+          "observedRaces": []
+        },
+        {
+          "variant": "＋",
+          "slot": "武器（剣）",
+          "stat": "強さ 21",
+          "level": 19,
+          "element": "火",
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_7038.png",
+        "IMG_7039.png",
+        "IMG_7040.png"
       ]
     }
   ],
