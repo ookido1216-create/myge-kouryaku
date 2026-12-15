@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "7fec55fa40a524f21bc2bdad6fd79a96effd0827",
+    "cf3.html": "7577228fb0234fbe11ce225b0e7b1951490b4ff8",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -15581,14 +15581,18 @@
           "level": 150,
           "element": null,
           "effects": [
-            "飛ぶ敵に強い"
+            "飛ぶ敵に強い",
+            "売れない"
           ],
           "observedRaces": []
         }
       ],
       "imageRegistered": true,
       "gachaLevel": 150,
-      "palaceGachaRate": "3.41%"
+      "palaceGachaRate": "3.41%",
+      "observationSources": [
+        "IMG_7023.png"
+      ]
     },
     {
       "name": "ユニコーンの角カチューシャ",
@@ -15707,6 +15711,158 @@
       "imageRegistered": true,
       "gachaLevel": 150,
       "palaceGachaRate": "3.41%"
+    },
+    {
+      "name": "クリスマステッキ",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "＋",
+          "slot": "武器（杖）",
+          "stat": "強さ 93",
+          "level": 105,
+          "element": null,
+          "effects": [
+            "運 +1"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "observationSources": [
+        "IMG_7023.png"
+      ]
+    },
+    {
+      "name": "サンタミニパン",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +25",
+          "level": 103,
+          "element": "土",
+          "effects": [
+            "魅力 +1"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "observationSources": [
+        "IMG_7023.png"
+      ]
+    },
+    {
+      "name": "ぽよ頭上",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "＋",
+          "slot": "頭",
+          "stat": "守り +6",
+          "level": 54,
+          "element": "水",
+          "effects": [
+            "見た目用",
+            "運 +1"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "observationSources": [
+        "IMG_7023.png"
+      ],
+      "appearanceOnly": true
+    },
+    {
+      "name": "沈黙の狸",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +6",
+          "level": 74,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "うさぎ族向け"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "observationSources": [
+        "IMG_7023.png"
+      ],
+      "appearanceOnly": true
+    },
+    {
+      "name": "ざっくりくん",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +4",
+          "level": 41,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "花の民向け"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "observationSources": [
+        "IMG_7025.png"
+      ],
+      "appearanceOnly": true
+    },
+    {
+      "name": "水玉カッパズボン",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +24",
+          "level": 104,
+          "element": "水",
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "observationSources": [
+        "IMG_7025.png"
+      ]
+    },
+    {
+      "name": "うさズボン下青",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +26",
+          "level": 111,
+          "element": null,
+          "effects": [
+            "魚から守る",
+            "魅力 +1"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": false,
+      "observationSources": [
+        "IMG_7025.png"
+      ]
     }
   ],
   "pendingImageFiles": {
@@ -15734,6 +15890,16 @@
       "めだこツイン",
       "ケロンハット",
       "ゲロッグナックルβ"
+    ],
+    "cf3-inventory-dec110-images.js": [
+      "クリスマステッキ",
+      "サンタミニパン",
+      "ぽよ頭上",
+      "沈黙の狸",
+      "ざっくりくん",
+      "水玉カッパズボン",
+      "うさズボン下青",
+      "お弁当"
     ]
   },
   "equipmentRaceBonus": {
