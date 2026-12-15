@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "b9405a3c64cd68ad041a7da5e3010886469b9b9e",
+    "cf3.html": "7fec55fa40a524f21bc2bdad6fd79a96effd0827",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -24310,7 +24310,7 @@
         "image": true,
         "informationCredits": [
           {
-            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "name": "匿名",
             "scope": "ゲロッグパパの合成レシピ・必要Lv"
           }
         ]
@@ -25383,7 +25383,7 @@
             "scope": "進化の可否・合成の可否"
           },
           {
-            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "name": "匿名",
             "scope": "グレイウルフとウルフの合成条件の再確認"
           }
         ],
@@ -25408,7 +25408,7 @@
             "scope": "進化の可否・合成の可否"
           },
           {
-            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "name": "匿名",
             "scope": "グレイウルフとウルフの合成条件の再確認"
           }
         ],
@@ -26393,7 +26393,7 @@
         "fusion": true,
         "informationCredits": [
           {
-            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "name": "匿名",
             "scope": "ゲロッグパパの合成レシピ・必要Lv"
           }
         ]
@@ -27660,7 +27660,7 @@
         "imageSource": "IMG_7018.png",
         "informationCredits": [
           {
-            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "name": "匿名",
             "scope": "合成レシピ・必要Lv・画像"
           }
         ],
@@ -27841,7 +27841,7 @@
         "source": "IMG_6952.png",
         "informationCredits": [
           {
-            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "name": "匿名",
             "scope": "グレイウルフとウルフの合成条件の再確認"
           }
         ],
@@ -27971,7 +27971,7 @@
         "source": "IMG_7018.png（2026-12-14・Xでの情報提供）",
         "informationCredits": [
           {
-            "name": "鬼天竺鼠【カピバラ】🐍さん",
+            "name": "匿名",
             "scope": "ゲロッグパパの合成レシピ・必要Lv"
           }
         ]

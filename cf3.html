@@ -3632,15 +3632,15 @@ function palaceGachaInfo(b){appendLotteryGroup(b,150,palaceGachaName,'全30種�
 }
 // 2026-12-14 Xでの情報提供：合成条件とゲロッグパパ（IMG_7018.png）。
 {
- const wolfNames=["グレイウルフ","ウルフ"],frogNames=["クイーンゲロッグ","槍ゲロッグ"],wolfCredit={"name":"鬼天竺鼠【カピバラ】🐍さん","scope":"グレイウルフとウルフの合成条件の再確認"},frogCredit={"name":"鬼天竺鼠【カピバラ】🐍さん","scope":"ゲロッグパパの合成レシピ・必要Lv"},source="IMG_7018.png（2026-12-14・Xでの情報提供）";
+ const wolfNames=["グレイウルフ","ウルフ"],frogNames=["クイーンゲロッグ","槍ゲロッグ"],wolfCredit={"name":"匿名","scope":"グレイウルフとウルフの合成条件の再確認"},frogCredit={"name":"匿名","scope":"ゲロッグパパの合成レシピ・必要Lv"},source="IMG_7018.png（2026-12-14・Xでの情報提供）";
  const samePair=(r,ns)=>r.materials.length===ns.length&&ns.every(n=>r.materials.includes(n));
  const addCredit=(obj,c)=>{if(!(obj.informationCredits||[]).some(x=>x.name===c.name&&x.scope===c.scope))(obj.informationCredits||=[]).push(c);};
  const wolf=petFusionRecipes.find(r=>samePair(r,wolfNames));
  if(wolf){addCredit(wolf,wolfCredit);wolf.additionalSources=[...new Set([...(wolf.additionalSources||[]),source])];}
- const recipe={"materials":["クイーンゲロッグ","槍ゲロッグ"],"result":"ゲロッグパパ","minLevel":25,"source":"IMG_7018.png（2026-12-14・Xでの情報提供）","informationCredits":[{"name":"鬼天竺鼠【カピバラ】🐍さん","scope":"ゲロッグパパの合成レシピ・必要Lv"}]};
+ const recipe={"materials":["クイーンゲロッグ","槍ゲロッグ"],"result":"ゲロッグパパ","minLevel":25,"source":"IMG_7018.png（2026-12-14・Xでの情報提供）","informationCredits":[{"name":"匿名","scope":"ゲロッグパパの合成レシピ・必要Lv"}]};
  if(!petFusionRecipes.some(r=>samePair(r,frogNames)))petFusionRecipes.push(recipe);
  for(const n of [...wolfNames,...frogNames]){const p=d.pets.find(p=>p.name===n);if(p){p.fusion=true;addCredit(p,wolfNames.includes(n)?wolfCredit:frogCredit);}}
- const record={"id":"pet-fusion-ゲロッグパパ","name":"ゲロッグパパ","imageSource":"IMG_7018.png","informationCredits":[{"name":"鬼天竺鼠【カピバラ】🐍さん","scope":"合成レシピ・必要Lv・画像"}]};
+ const record={"id":"pet-fusion-ゲロッグパパ","name":"ゲロッグパパ","imageSource":"IMG_7018.png","informationCredits":[{"name":"匿名","scope":"合成レシピ・必要Lv・画像"}]};
  let p=d.pets.find(p=>p.name===record.name);
  if(!p){p=record;d.pets.push(p);}
  const image=window.CF3InventoryDec109Images?.[p.name];
