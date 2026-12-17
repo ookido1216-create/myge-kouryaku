@@ -49,6 +49,10 @@ nav{display:flex;gap:8px;flex-wrap:wrap}nav a,.pill{display:inline-block;backgro
 .myge-guide-ad{width:calc(100% - 30px);max-width:950px;margin:24px auto}
 .myge-guide-ad:empty{display:none}
 .myge-guide-ad-top{margin-bottom:32px}
+.myge-inline-ad{box-sizing:border-box;width:100%;max-width:100%;min-width:0;min-height:90px;margin:28px auto;clear:both;text-align:center}
+.myge-inline-ad:empty{display:block}
+.myge-inline-ad:has(ins[data-ad-status="unfilled"]){display:none}
+.myge-play-mode .myge-inline-ad{display:none!important}
 .myge-play-mode #search,.myge-play-mode .guide-nav,.myge-play-mode main>.notice,.myge-play-mode #myge-comments{display:none!important}
 .myge-play-back{display:inline-block;margin:0 0 14px;padding:8px 12px}
 .myge-game-launch{margin-bottom:150px}
@@ -4263,7 +4267,66 @@ function mountPageCorrections(key,parent,before){
  }
  refresh();
 }
+// Additional in-content advertising. Use the existing responsive horizontal
+// AdSense unit and request at most two extra slots per genuine page view.
+// Keep navigation-only search results and the separate play page unchanged.
+let mygeInlineAdObserver;
+function mountMygeInlineAds(body,key){
+ if(mygePlayMode)return;
+ const anchors=[];
+ const stage=d.stages.find(s=>s.id===key);
+ if(stage){
+  const entry=body.querySelector(':scope > section.entry');
+  const items=entry&&Array.from(entry.querySelectorAll(':scope > details.stage-item-list')).find(box=>box.querySelector('summary')?.textContent.startsWith('入手可能アイテム'));
+  const knownItems=d.items.filter(item=>(stage.items||[]).includes(item.id)&&!isUnidentifiedItem(item)&&!/^(?:不明|未確認|未判明|未発見|未知|\?+|？+)/.test(item.name||''));
+  if(items&&(stage.monsters||[]).length>=4&&(knownItems.length+(stage.materials||[]).length)>=8)anchors.push({element:items,before:true});
+ }else if(key==='equipment'||key==='pets'){
+  const sections=Array.from(body.querySelectorAll(':scope > section.entry'));
+  for(const section of sections){
+   const groups=Array.from(section.querySelectorAll(':scope > details.stage-item-list')).filter(box=>key==='pets'?box.querySelector('.pet-grid'):box.querySelector('.links'));
+   // Leave several non-ad groups before, between and after placements.
+   if(groups.length>=10)anchors.push({element:groups[5]});
+   if(groups.length>=19)anchors.push({element:groups[13]});
+   if(anchors.length>=2)break;
+  }
+ }else if(key==='beginner'||key==='tips'){
+  const cards=Array.from(body.querySelectorAll(':scope > section.entry')).filter(card=>/^\d+\./.test(card.querySelector('h2')?.textContent||''));
+  for(let i=2;i<cards.length-1;i+=3)anchors.push({element:cards[i]});
+ }
+ const places=anchors.slice(0,2).map(({element,before})=>{
+  const place=document.createElement('aside');
+  place.className='myge-guide-ad myge-inline-ad';
+  place.setAttribute('aria-label','広告');
+  if(before)element.before(place);else element.after(place);
+  return place;
+ });
+ if(!places.length)return;
+ function loadPlace(place){
+  if(!place.isConnected||place.children.length||mygePlayMode||!place.getClientRects().length||place.clientWidth<120)return;
+  const unit=document.createElement('ins');
+  unit.className='adsbygoogle';unit.style.display='block';
+  unit.dataset.adClient='ca-pub-3367742609539901';
+  unit.dataset.adSlot='8254096084';
+  unit.dataset.adFormat='horizontal';
+  unit.dataset.fullWidthResponsive='true';
+  place.append(unit);
+  try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}
+  catch(error){place.remove();console.warn('Guide inline ad unavailable',error);}
+ }
+ if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>{
+   for(const entry of entries){
+    if(!entry.isIntersecting||!entry.target.isConnected||!entry.target.getClientRects().length||entry.target.clientWidth<120)continue;
+    observer.unobserve(entry.target);
+    loadPlace(entry.target);
+   }
+  },{rootMargin:'180px 0px'});
+  mygeInlineAdObserver=observer;
+  places.forEach(place=>observer.observe(place));
+ }else places.forEach(loadPlace);
+}
 function render(){
+ mygeInlineAdObserver?.disconnect();
  clearTimeout(pageCorrectionTimer);
  const page=readPageKey();
  const [sectionKey]=page.split('~monster~');
@@ -4298,6 +4361,7 @@ function render(){
  });
  if(d.stages.some(s=>s.id===key))actions.append(jump);else actions.append(toggle,jump);
  root.append(actions,status,body);
+ mountMygeInlineAds(body,key);
  mountPageCorrections(key,root,actions);
  if(d.stages.some(s=>s.id===key)){
   const menu=el('section','','entry stage-switcher');
