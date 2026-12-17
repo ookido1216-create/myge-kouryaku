@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "f8bad94c0c65de10bdf118e15021e29463b3416a",
+    "cf3.html": "4c86ef601eab6b2059cd3408387eedcd5bd201b6",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -150,7 +150,8 @@
     "cf3-inventory-dec112-images.js": "025a2a28931ec581acb568c017a923ec0752b2dc",
     "cf3-inventory-dec113-images.js": "43b74af776ffc18b9f05b395cbb2c527bf9d812f",
     "cf3-inventory-dec114-images.js": "a2c4dccef50da6cc8dea1b721c97b98c996df13f",
-    "cf3-inventory-dec115-images.js": "cb51252c435d9dc4c2fd399149750679a56e0a04"
+    "cf3-inventory-dec115-images.js": "cb51252c435d9dc4c2fd399149750679a56e0a04",
+    "cf3-inventory-dec116-images.js": "1a5eb0447d6fef127d8dd0c6888ff53a2e71a14c"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -3938,7 +3939,6 @@
           "material-confirmed-ぶどう"
         ],
         "pending": true,
-        "itemTotalUnknown": true,
         "experienceObservations": [
           {
             "source": "IMG_6795.png",
@@ -3993,7 +3993,9 @@
             "materialsComplete": true
           }
         ],
-        "battlesPerRun": 7
+        "battlesPerRun": 7,
+        "itemTotal": 30,
+        "itemTotalSource": "IMG_7064.png"
       },
       {
         "id": "stage-fruit-valley",
@@ -4019,7 +4021,6 @@
           "r8"
         ],
         "pending": true,
-        "itemTotalUnknown": true,
         "experienceObservations": [
           {
             "source": "IMG_6859.png",
@@ -4073,7 +4074,44 @@
             },
             "materialsComplete": true
           }
-        ]
+        ],
+        "itemTotal": 29,
+        "itemTotalSource": "IMG_7064.png"
+      },
+      {
+        "id": "stage-tea-terraces",
+        "name": "お茶の段々畑",
+        "unlockFacilityId": "facility-teahouse",
+        "unlockFacilitySource": "2026-12-18 利用者の茶屋建設後の解放確認報告",
+        "monsters": [
+          "tea-terraces-monster-0",
+          "tea-terraces-monster-1",
+          "tea-terraces-monster-2",
+          "tea-terraces-monster-3",
+          "tea-terraces-monster-4"
+        ],
+        "monsterListSource": "IMG_7063.png（5/5）",
+        "items": [],
+        "materials": [
+          "material-confirmed-ぶどう",
+          "r2"
+        ],
+        "pending": true,
+        "itemTotal": 28,
+        "itemTotalSource": "IMG_7064.png",
+        "searchReadings": [
+          "おちゃのだんだんばたけ"
+        ],
+        "bossMonsterId": "tea-terraces-monster-4",
+        "bossDefeatObservation": {
+          "source": "IMG_7061.png",
+          "experienceShownPerMember": 46760,
+          "materialCounts": {
+            "material-confirmed-ぶどう": 1,
+            "r2": 1
+          },
+          "sourceNote": "ぬし撃破後のクリア画面で確認した数値。周回実績には算入しない。"
+        }
       },
       {
         "id": "stage-vine-labyrinth",
@@ -4098,7 +4136,6 @@
           "r11"
         ],
         "pending": true,
-        "itemTotalUnknown": true,
         "battlesPerRun": 7,
         "battlesPerRunSource": "IMG_6995.png（1周・7戦）",
         "searchReadings": [
@@ -4124,7 +4161,9 @@
             },
             "materialsComplete": true
           }
-        ]
+        ],
+        "itemTotal": 26,
+        "itemTotalSource": "IMG_7064.png"
       },
       {
         "id": "stage-harvest-plaza",
@@ -4149,7 +4188,6 @@
           "r8"
         ],
         "pending": true,
-        "itemTotalUnknown": true,
         "battlesPerRun": 7,
         "battlesPerRunSource": "IMG_7056.png（1周・7戦）",
         "searchReadings": [
@@ -4175,7 +4213,9 @@
             },
             "materialsComplete": true
           }
-        ]
+        ],
+        "itemTotal": 29,
+        "itemTotalSource": "IMG_7064.png"
       },
       {
         "id": "stage-christmas-village",
@@ -6247,6 +6287,57 @@
         "imageSource": "IMG_6993.png",
         "imageNeedsCleanReplacement": true,
         "image": true
+      },
+      {
+        "id": "tea-terraces-monster-0",
+        "name": "栗のぼり",
+        "detail": "種族：精／属性：火。弱点：水属性の武器。火の防具で受ける痛手が少し減り、「精から守る」防具でも受ける痛手が減ります。",
+        "detailSource": "IMG_7063.png",
+        "searchReadings": [
+          "くりのぼり"
+        ],
+        "image": true,
+        "imageSource": "IMG_7063.png"
+      },
+      {
+        "id": "tea-terraces-monster-1",
+        "name": "モー牛乳",
+        "searchReadings": [
+          "もーぎゅうにゅう"
+        ],
+        "image": true,
+        "imageSource": "IMG_7063.png",
+        "imageNeedsCleanReplacement": true
+      },
+      {
+        "id": "tea-terraces-monster-2",
+        "name": "モーモー牛車",
+        "searchReadings": [
+          "もーもーぎゅうしゃ"
+        ],
+        "image": true,
+        "imageSource": "IMG_7063.png",
+        "imageNeedsCleanReplacement": true
+      },
+      {
+        "id": "tea-terraces-monster-3",
+        "name": "ラブタヌ",
+        "searchReadings": [
+          "らぶたぬ"
+        ],
+        "image": true,
+        "imageSource": "IMG_7063.png",
+        "imageNeedsCleanReplacement": true
+      },
+      {
+        "id": "tea-terraces-monster-4",
+        "name": "６連ブドウあめ",
+        "searchReadings": [
+          "ろくれんぶどうあめ",
+          "6れんぶどうあめ"
+        ],
+        "image": true,
+        "imageSource": "IMG_7063.png"
       }
     ],
     "items": [
@@ -22540,6 +22631,32 @@
         "equipmentObservationSources": [
           "IMG_7052.png"
         ]
+      },
+      {
+        "id": "observed-recipe-teahouse-awakening-tea",
+        "name": "目のさめるお茶",
+        "observedRecipe": {
+          "facility": "茶屋",
+          "name": "目のさめるお茶",
+          "effect": "経験 少し多く（10戦）",
+          "ingredients": [
+            [
+              "ぶどう",
+              3
+            ],
+            [
+              "茶葉",
+              3
+            ]
+          ]
+        },
+        "itemGroup": "薬・回復アイテム",
+        "searchReadings": [
+          "めのさめるおちゃ"
+        ],
+        "imageSource": "IMG_7060.png",
+        "recipeSource": "IMG_7060.png",
+        "image": true
       }
     ],
     "facility": [
@@ -23781,6 +23898,68 @@
         "buildSource": "IMG_7057.png",
         "searchReadings": [
           "ちゃや"
+        ],
+        "recoveryAmountObserved": 262,
+        "recoveryAmountSource": "2026-12-18 利用者の建設後の回復量確認報告",
+        "upgrades": [
+          {
+            "level": 1,
+            "materials": [
+              {
+                "id": "material-confirmed-ぶどう",
+                "name": "ぶどう",
+                "count": 1680
+              },
+              {
+                "id": "material-confirmed-茶葉",
+                "name": "茶葉",
+                "count": 880
+              }
+            ],
+            "effect": "街にいる間の体力回復がさらに早くなります。",
+            "source": "IMG_7060.png"
+          }
+        ]
+      },
+      {
+        "id": "race-facility-flower-greenhouse",
+        "name": "花の民の温室",
+        "category": "仲間",
+        "detail": "花の民がやってきて、1人仲間にできる施設です。",
+        "population": 6,
+        "materials": [
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 15
+          },
+          {
+            "id": "material-confirmed-ぶどう",
+            "name": "ぶどう",
+            "count": 15
+          },
+          {
+            "id": "material-confirmed-茶葉",
+            "name": "茶葉",
+            "count": 8
+          },
+          {
+            "name": "金貨",
+            "count": 40000
+          }
+        ],
+        "buildSeconds": 103,
+        "facilityListGroup": "仲間を増やす施設",
+        "conditions": [],
+        "facilityUnlockStages": [
+          "stage-tea-terraces"
+        ],
+        "facilityUnlockStageText": "でぬし撃破時に解放を確認しました。",
+        "facilityUnlockConditionNote": "ぬし・６連ブドウあめ撃破時に設計図の発見を確認しました。必ず解放されるかは未確認です。",
+        "facilityUnlockEvidence": "IMG_7061.png：お茶の段々畑のぬし・６連ブドウあめ撃破後、花の民の温室の設計図を発見。",
+        "buildSource": "IMG_7062.png",
+        "searchReadings": [
+          "はなのたみのおんしつ"
         ]
       }
     ],
@@ -29237,6 +29416,12 @@
       "カエルの雨やどり",
       "剣",
       "守り"
+    ],
+    [
+      "花の民",
+      "花の民の温室",
+      "未確認",
+      "未確認"
     ]
   ],
   "observedRecipes": [
@@ -29943,6 +30128,21 @@
         [
           "ぶどう",
           92
+        ]
+      ]
+    },
+    {
+      "facility": "茶屋",
+      "name": "目のさめるお茶",
+      "effect": "経験 少し多く（10戦）",
+      "ingredients": [
+        [
+          "ぶどう",
+          3
+        ],
+        [
+          "茶葉",
+          3
         ]
       ]
     }

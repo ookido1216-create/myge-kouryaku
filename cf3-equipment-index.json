@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "f8bad94c0c65de10bdf118e15021e29463b3416a",
+    "cf3.html": "4c86ef601eab6b2059cd3408387eedcd5bd201b6",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -147,7 +147,8 @@
     "cf3-inventory-dec112-images.js": "025a2a28931ec581acb568c017a923ec0752b2dc",
     "cf3-inventory-dec113-images.js": "43b74af776ffc18b9f05b395cbb2c527bf9d812f",
     "cf3-inventory-dec114-images.js": "a2c4dccef50da6cc8dea1b721c97b98c996df13f",
-    "cf3-inventory-dec115-images.js": "cb51252c435d9dc4c2fd399149750679a56e0a04"
+    "cf3-inventory-dec115-images.js": "cb51252c435d9dc4c2fd399149750679a56e0a04",
+    "cf3-inventory-dec116-images.js": "1a5eb0447d6fef127d8dd0c6888ff53a2e71a14c"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -16385,6 +16386,12 @@
       "observationSources": [
         "IMG_7052.png"
       ]
+    },
+    {
+      "name": "目のさめるお茶",
+      "stages": [],
+      "variants": [],
+      "imageRegistered": true
     }
   ],
   "pendingImageFiles": {
