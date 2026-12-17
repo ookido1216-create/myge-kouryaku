@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "bf3d6f3c43bbd6c7dc2699bb867011370df55fe2",
+    "cf3.html": "54422082afd94f36ef3fd4786939548ea17d5a46",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -23900,8 +23900,6 @@
         "searchReadings": [
           "ちゃや"
         ],
-        "recoveryAmountObserved": 262,
-        "recoveryAmountSource": "2026-12-18 利用者の建設後の回復量確認報告",
         "upgrades": [
           {
             "level": 1,
@@ -23923,7 +23921,9 @@
         ],
         "image": true,
         "imageSource": "IMG_7065.png",
-        "imageNeedsBrightReplacement": true
+        "imageNeedsBrightReplacement": true,
+        "recoveryPerMinuteObserved": 262,
+        "recoveryPerMinuteSource": "2026-12-18 利用者の建設後の1分あたりの回復量確認報告"
       },
       {
         "id": "race-facility-flower-greenhouse",
