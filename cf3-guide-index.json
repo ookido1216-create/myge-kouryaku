@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "4c86ef601eab6b2059cd3408387eedcd5bd201b6",
+    "cf3.html": "bf3d6f3c43bbd6c7dc2699bb867011370df55fe2",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -151,7 +151,8 @@
     "cf3-inventory-dec113-images.js": "43b74af776ffc18b9f05b395cbb2c527bf9d812f",
     "cf3-inventory-dec114-images.js": "a2c4dccef50da6cc8dea1b721c97b98c996df13f",
     "cf3-inventory-dec115-images.js": "cb51252c435d9dc4c2fd399149750679a56e0a04",
-    "cf3-inventory-dec116-images.js": "1a5eb0447d6fef127d8dd0c6888ff53a2e71a14c"
+    "cf3-inventory-dec116-images.js": "1a5eb0447d6fef127d8dd0c6888ff53a2e71a14c",
+    "cf3-inventory-dec117-images.js": "0a06f204453d7205a20a7f0b88d5e57ca906cea0"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -23919,7 +23920,10 @@
             "effect": "街にいる間の体力回復がさらに早くなります。",
             "source": "IMG_7060.png"
           }
-        ]
+        ],
+        "image": true,
+        "imageSource": "IMG_7065.png",
+        "imageNeedsBrightReplacement": true
       },
       {
         "id": "race-facility-flower-greenhouse",
@@ -30978,5 +30982,6 @@
         "ファイアジャージ下"
       ]
     }
-  ]
+  ],
+  "rareDropStageListingRule": "レアドロップ品の詳細は「ドロップを確認できたステージ一覧」と表示し、掲載済みのステージ以外でもドロップする可能性があると明記する。未確認のステージを入手不可と断定しない。"
 }
