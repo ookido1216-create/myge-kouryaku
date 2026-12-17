@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "d862d12b8f34ac397ecace810be68143f14d0dc6",
+    "cf3.html": "f8bad94c0c65de10bdf118e15021e29463b3416a",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -143,13 +143,14 @@
     "cf3-inventory-dec105-images.js": "0adadd0b70521e3656788753c1af9a91a17b4988",
     "cf3-inventory-dec106-images.js": "c70220419b81ce3eb64ac956f3fc0425aeb04787",
     "cf3-inventory-dec107-images.js": "def64c2b6fb63eed22560a1272d36602851976b6",
-    "cf3-inventory-dec108-images.js": "744873f1a2c75bf50a9f6acae2a4290c8e0bd956",
+    "cf3-inventory-dec108-images.js": "f46cf7fbb9977bc0d26119ec8ae923379f38bbd6",
     "cf3-inventory-dec109-images.js": "b2198de212e69171dd53a63d39f75dee8da323df",
     "cf3-inventory-dec110-images.js": "fce5d3ab7b629d609dcba91e10cd9578484b13db",
     "cf3-inventory-dec111-images.js": "e739fff0a595f296c9a78e027f695f02e9ae9ad4",
     "cf3-inventory-dec112-images.js": "025a2a28931ec581acb568c017a923ec0752b2dc",
     "cf3-inventory-dec113-images.js": "43b74af776ffc18b9f05b395cbb2c527bf9d812f",
-    "cf3-inventory-dec114-images.js": "a2c4dccef50da6cc8dea1b721c97b98c996df13f"
+    "cf3-inventory-dec114-images.js": "a2c4dccef50da6cc8dea1b721c97b98c996df13f",
+    "cf3-inventory-dec115-images.js": "cb51252c435d9dc4c2fd399149750679a56e0a04"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4126,6 +4127,57 @@
         ]
       },
       {
+        "id": "stage-harvest-plaza",
+        "name": "収穫の広場",
+        "unlockLevelObserved": 160,
+        "unlockLevelObservedSource": "2026-12-18 利用者の解放確認報告・IMG_7056.png",
+        "monsters": [
+          "shared-monster-261",
+          "shared-monster-262",
+          "shared-monster-263",
+          "shared-monster-264",
+          "shared-monster-265",
+          "shared-monster-266",
+          "shared-monster-267"
+        ],
+        "monsterListSource": "IMG_7055.png（7/7）",
+        "items": [],
+        "materials": [
+          "r17",
+          "material-confirmed-茶の苗",
+          "r12",
+          "r8"
+        ],
+        "pending": true,
+        "itemTotalUnknown": true,
+        "battlesPerRun": 7,
+        "battlesPerRunSource": "IMG_7056.png（1周・7戦）",
+        "searchReadings": [
+          "しゅうかくのひろば"
+        ],
+        "experienceObservations": [
+          {
+            "source": "IMG_7056.png",
+            "runs": 1,
+            "experience": 349658
+          }
+        ],
+        "experiencePerRun": 349658,
+        "materialObservations": [
+          {
+            "source": "IMG_7056.png",
+            "runs": 1,
+            "materialCounts": {
+              "r17": 3,
+              "material-confirmed-茶の苗": 1,
+              "r12": 2,
+              "r8": 2
+            },
+            "materialsComplete": true
+          }
+        ]
+      },
+      {
         "id": "stage-christmas-village",
         "name": "雪の降る聖夜の村",
         "limitedTime": true,
@@ -5887,92 +5939,126 @@
         "id": "shared-monster-261",
         "name": "リンゴあめ",
         "referenceStageName": "収穫の広場",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "りんごあめ"
+        ],
+        "detail": "種族：精。「精から守る」防具で受ける痛手が減ります。特性：未確認。",
+        "detailSource": "IMG_7055.png",
+        "image": true,
+        "imageSource": "IMG_7055.png"
       },
       {
         "id": "shared-monster-262",
         "name": "パイナポー",
         "referenceStageName": "収穫の広場",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "ぱいなぽー"
+        ],
+        "image": true,
+        "imageSource": "IMG_7055.png",
+        "imageNeedsCleanReplacement": true
       },
       {
         "id": "shared-monster-263",
         "name": "赤ワイン",
         "referenceStageName": "収穫の広場",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "あかわいん"
+        ],
+        "image": true,
+        "imageSource": "IMG_7055.png"
       },
       {
         "id": "shared-monster-264",
         "name": "いちご牛にゅ",
         "referenceStageName": "収穫の広場",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "いちごぎゅうにゅ"
+        ],
+        "image": true,
+        "imageSource": "IMG_7055.png",
+        "imageNeedsCleanReplacement": true
       },
       {
         "id": "shared-monster-265",
         "name": "ファイアクリオ",
         "referenceStageName": "収穫の広場",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "ふぁいあくりお"
+        ],
+        "image": true,
+        "imageSource": "IMG_7055.png"
       },
       {
         "id": "shared-monster-266",
         "name": "ウォータメロロン",
         "referenceStageName": "収穫の広場",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "うぉーためろろん"
+        ],
+        "image": true,
+        "imageSource": "IMG_7055.png",
+        "imageNeedsCleanReplacement": true
       },
       {
         "id": "shared-monster-267",
         "name": "ビビリぶた",
         "referenceStageName": "収穫の広場",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "びびりぶた"
+        ],
+        "image": true,
+        "imageSource": "IMG_7055.png",
+        "imageNeedsCleanReplacement": true
       },
       {
         "id": "shared-monster-268",
@@ -7228,7 +7314,23 @@
         "id": "i75",
         "name": "エルフの弓",
         "detail": "性能・個別のドロップ条件は未確認。",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "武器（弓）",
+            "stat": "強さ 10",
+            "level": 10,
+            "element": null,
+            "effects": [],
+            "observedRaces": [
+              "かぼちゃ族"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7051.png"
+        ]
       },
       {
         "id": "i76",
@@ -11163,7 +11265,21 @@
       {
         "id": "confirmed-extra-e-0-4",
         "name": "風車の白樺大盾",
-        "image": true
+        "image": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +11",
+            "level": 42,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7051.png"
+        ]
       },
       {
         "id": "confirmed-extra-e-0-5",
@@ -11227,7 +11343,23 @@
         "id": "confirmed-extra-e-0-8",
         "name": "オーバーオールG",
         "image": true,
-        "appearanceOnly": true
+        "appearanceOnly": true,
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "足",
+            "stat": "守り +4",
+            "level": 37,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7051.png"
+        ]
       },
       {
         "id": "confirmed-extra-e-0-9",
@@ -11685,7 +11817,25 @@
         "name": "おっとりフェアドール",
         "image": true,
         "appearanceOnly": true,
-        "detail": "見た目用。性能は未確認。"
+        "detail": "見た目用。性能は未確認。",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +4",
+            "level": 49,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ],
+            "observedRaces": [
+              "獣人"
+            ]
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7052.png"
+        ]
       },
       {
         "id": "confirmed-extra-e-3-13",
@@ -11759,6 +11909,9 @@
             "effects": [
               "見た目用",
               "魅力 +1"
+            ],
+            "observedRaces": [
+              "カエル族"
             ]
           },
           {
@@ -11773,7 +11926,10 @@
             ]
           }
         ],
-        "appearanceOnly": true
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_7052.png"
+        ]
       },
       {
         "id": "confirmed-extra-e-3-18",
@@ -20478,9 +20634,11 @@
           }
         ],
         "equipmentObservationSources": [
-          "IMG_6883.png"
+          "IMG_6883.png",
+          "IMG_7052.png"
         ],
-        "imageSource": "IMG_6883.png"
+        "imageSource": "IMG_7052.png",
+        "image": true
       },
       {
         "id": "observed-equipment-クリッドリング",
@@ -22276,6 +22434,112 @@
         "equipmentObservationSources": [
           "IMG_7041.png"
         ]
+      },
+      {
+        "id": "observed-equipment-ベルのランタン",
+        "name": "ベルのランタン",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "盾",
+            "stat": "守り +8",
+            "level": 100,
+            "element": null,
+            "effects": [
+              "運 +2"
+            ],
+            "observedRaces": [
+              "お菓子族"
+            ]
+          }
+        ],
+        "searchReadings": [
+          "べるのらんたん"
+        ],
+        "image": true,
+        "imageSource": "IMG_7051.png",
+        "equipmentObservationSources": [
+          "IMG_7051.png"
+        ]
+      },
+      {
+        "id": "observed-equipment-カンガルーヘッド",
+        "name": "カンガルーヘッド",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +3",
+            "level": 29,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "appearanceOnly": true,
+        "searchReadings": [
+          "かんがるーへっど"
+        ],
+        "image": true,
+        "imageSource": "IMG_7051.png",
+        "equipmentObservationSources": [
+          "IMG_7051.png"
+        ]
+      },
+      {
+        "id": "observed-equipment-牧人の銀糸額当て",
+        "name": "牧人の銀糸額当て",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +10",
+            "level": 38,
+            "element": null,
+            "effects": [],
+            "observedRaces": []
+          }
+        ],
+        "searchReadings": [
+          "ぼくじんのぎんしひたいあて",
+          "まきびとのぎんしひたいあて",
+          "ぼくじんのぎんいとひたいあて",
+          "まきびとのぎんいとひたいあて"
+        ],
+        "image": true,
+        "imageSource": "IMG_7052.png",
+        "equipmentObservationSources": [
+          "IMG_7052.png"
+        ]
+      },
+      {
+        "id": "observed-equipment-かんざし桃",
+        "name": "かんざし桃",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +6",
+            "level": 74,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "appearanceOnly": true,
+        "searchReadings": [
+          "かんざしもも"
+        ],
+        "image": true,
+        "imageSource": "IMG_7052.png",
+        "equipmentObservationSources": [
+          "IMG_7052.png"
+        ]
       }
     ],
     "facility": [
@@ -23483,6 +23747,41 @@
         "lotteryFirstFree": true,
         "lotteryElevenCostCP": 5000,
         "image": true
+      },
+      {
+        "id": "facility-teahouse",
+        "name": "茶屋",
+        "category": "特別な建物",
+        "detail": "経験が増える品を作る施設です。街にいる間は体力の回復も早くなります。",
+        "population": 7,
+        "materials": [
+          {
+            "id": "material-confirmed-茶の苗",
+            "name": "茶の苗",
+            "count": 1
+          },
+          {
+            "id": "r4",
+            "name": "丸太",
+            "count": 21
+          },
+          {
+            "id": "material-confirmed-ぶどう",
+            "name": "ぶどう",
+            "count": 21
+          },
+          {
+            "id": "material-confirmed-茶葉",
+            "name": "茶葉",
+            "count": 11
+          }
+        ],
+        "buildSeconds": 127,
+        "facilityListGroup": "アイテムを作る施設",
+        "buildSource": "IMG_7057.png",
+        "searchReadings": [
+          "ちゃや"
+        ]
       }
     ],
     "materials": [
@@ -23799,6 +24098,16 @@
           "かねのすず"
         ],
         "image": true
+      },
+      {
+        "id": "material-confirmed-茶の苗",
+        "name": "茶の苗",
+        "detail": "茶屋の建設に使用するレアドロップ素材です。",
+        "dropStageOnly": true,
+        "dropSource": "IMG_7056.png・2026-12-18 利用者のレアドロップ確認報告",
+        "searchReadings": [
+          "ちゃのなえ"
+        ]
       }
     ],
     "pets": [
@@ -29994,7 +30303,6 @@
       "ぶどうのミスリル刀"
     ],
     "cf3-inventory-dec90-images.js": [
-      "マリアのコルセット",
       "笹だんご"
     ],
     "cf3-inventory-dec91-images.js": [

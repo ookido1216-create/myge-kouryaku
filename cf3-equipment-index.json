@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "d862d12b8f34ac397ecace810be68143f14d0dc6",
+    "cf3.html": "f8bad94c0c65de10bdf118e15021e29463b3416a",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -140,13 +140,14 @@
     "cf3-inventory-dec105-images.js": "0adadd0b70521e3656788753c1af9a91a17b4988",
     "cf3-inventory-dec106-images.js": "c70220419b81ce3eb64ac956f3fc0425aeb04787",
     "cf3-inventory-dec107-images.js": "def64c2b6fb63eed22560a1272d36602851976b6",
-    "cf3-inventory-dec108-images.js": "744873f1a2c75bf50a9f6acae2a4290c8e0bd956",
+    "cf3-inventory-dec108-images.js": "f46cf7fbb9977bc0d26119ec8ae923379f38bbd6",
     "cf3-inventory-dec109-images.js": "b2198de212e69171dd53a63d39f75dee8da323df",
     "cf3-inventory-dec110-images.js": "fce5d3ab7b629d609dcba91e10cd9578484b13db",
     "cf3-inventory-dec111-images.js": "e739fff0a595f296c9a78e027f695f02e9ae9ad4",
     "cf3-inventory-dec112-images.js": "025a2a28931ec581acb568c017a923ec0752b2dc",
     "cf3-inventory-dec113-images.js": "43b74af776ffc18b9f05b395cbb2c527bf9d812f",
-    "cf3-inventory-dec114-images.js": "a2c4dccef50da6cc8dea1b721c97b98c996df13f"
+    "cf3-inventory-dec114-images.js": "a2c4dccef50da6cc8dea1b721c97b98c996df13f",
+    "cf3-inventory-dec115-images.js": "cb51252c435d9dc4c2fd399149750679a56e0a04"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -864,8 +865,23 @@
       "stages": [
         "きのこの森"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "武器（弓）",
+          "stat": "強さ 10",
+          "level": 10,
+          "element": null,
+          "effects": [],
+          "observedRaces": [
+            "かぼちゃ族"
+          ]
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_7051.png"
+      ]
     },
     {
       "name": "エンゼルゼリー",
@@ -931,9 +947,24 @@
       "stages": [
         "粉ひきの谷"
       ],
-      "variants": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "足",
+          "stat": "守り +4",
+          "level": 37,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
       "imageRegistered": true,
-      "appearanceOnly": true
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_7051.png"
+      ]
     },
     {
       "name": "オーバーオールY",
@@ -1007,9 +1038,26 @@
       "stages": [
         "ミツバチの巣箱"
       ],
-      "variants": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +4",
+          "level": 49,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": [
+            "獣人"
+          ]
+        }
+      ],
       "imageRegistered": true,
-      "appearanceOnly": true
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_7052.png"
+      ]
     },
     {
       "name": "お壱の間着",
@@ -7237,7 +7285,9 @@
             "見た目用",
             "魅力 +1"
           ],
-          "observedRaces": []
+          "observedRaces": [
+            "カエル族"
+          ]
         },
         {
           "variant": "＋",
@@ -7253,7 +7303,10 @@
         }
       ],
       "imageRegistered": true,
-      "appearanceOnly": true
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_7052.png"
+      ]
     },
     {
       "name": "レッドぽんぽんα",
@@ -12947,8 +13000,21 @@
       "stages": [
         "粉ひきの谷"
       ],
-      "variants": [],
-      "imageRegistered": true
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +11",
+          "level": 42,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_7051.png"
+      ]
     },
     {
       "name": "編ブーツグレー",
@@ -14676,13 +14742,16 @@
           "element": null,
           "effects": [
             "見た目用"
-          ]
+          ],
+          "observedRaces": []
         }
       ],
-      "imageRegistered": false,
+      "imageRegistered": true,
       "observationSources": [
-        "IMG_6883.png"
-      ]
+        "IMG_6883.png",
+        "IMG_7052.png"
+      ],
+      "appearanceOnly": true
     },
     {
       "name": "クリッドリング",
@@ -16229,14 +16298,98 @@
       "observationSources": [
         "IMG_7041.png"
       ]
+    },
+    {
+      "name": "ベルのランタン",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "盾",
+          "stat": "守り +8",
+          "level": 100,
+          "element": null,
+          "effects": [
+            "運 +2"
+          ],
+          "observedRaces": [
+            "お菓子族"
+          ]
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_7051.png"
+      ]
+    },
+    {
+      "name": "カンガルーヘッド",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +3",
+          "level": 29,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_7051.png"
+      ]
+    },
+    {
+      "name": "牧人の銀糸額当て",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +10",
+          "level": 38,
+          "element": null,
+          "effects": [],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_7052.png"
+      ]
+    },
+    {
+      "name": "かんざし桃",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +6",
+          "level": 74,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "魅力 +1"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_7052.png"
+      ]
     }
   ],
   "pendingImageFiles": {
     "cf3-inventory-dec85-images.js": [
       "ぶどうのミスリル刀"
-    ],
-    "cf3-inventory-dec90-images.js": [
-      "マリアのコルセット"
     ],
     "cf3-inventory-dec91-images.js": [
       "クリッドリング"
