@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "66e598f9d970d1ebb0d8913241e92a074adfb616",
+    "cf3.html": "35cdce5b169c3e68927e2a79c217f0d2051fb9c1",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -150,7 +150,8 @@
     "cf3-inventory-dec115-images.js": "cb51252c435d9dc4c2fd399149750679a56e0a04",
     "cf3-inventory-dec116-images.js": "1a5eb0447d6fef127d8dd0c6888ff53a2e71a14c",
     "cf3-inventory-dec117-images.js": "0a06f204453d7205a20a7f0b88d5e57ca906cea0",
-    "cf3-inventory-dec118-images.js": "f640e4eed71ba036e5d7edcec4566942e93ec383"
+    "cf3-inventory-dec118-images.js": "f640e4eed71ba036e5d7edcec4566942e93ec383",
+    "cf3-inventory-dec119-images.js": "d100accd538ad612e81600708b32903ef9dc113f"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -16394,6 +16395,27 @@
       "stages": [],
       "variants": [],
       "imageRegistered": true
+    },
+    {
+      "name": "琥珀の金首飾り",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "アクセサリー",
+          "stat": "体力 +76",
+          "level": 54,
+          "element": null,
+          "effects": [
+            "根性"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_7068.png"
+      ]
     }
   ],
   "pendingImageFiles": {
