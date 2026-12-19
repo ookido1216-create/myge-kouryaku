@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "66e598f9d970d1ebb0d8913241e92a074adfb616",
+    "cf3.html": "35cdce5b169c3e68927e2a79c217f0d2051fb9c1",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -153,7 +153,8 @@
     "cf3-inventory-dec115-images.js": "cb51252c435d9dc4c2fd399149750679a56e0a04",
     "cf3-inventory-dec116-images.js": "1a5eb0447d6fef127d8dd0c6888ff53a2e71a14c",
     "cf3-inventory-dec117-images.js": "0a06f204453d7205a20a7f0b88d5e57ca906cea0",
-    "cf3-inventory-dec118-images.js": "f640e4eed71ba036e5d7edcec4566942e93ec383"
+    "cf3-inventory-dec118-images.js": "f640e4eed71ba036e5d7edcec4566942e93ec383",
+    "cf3-inventory-dec119-images.js": "d100accd538ad612e81600708b32903ef9dc113f"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -22659,6 +22660,31 @@
         "imageSource": "IMG_7060.png",
         "recipeSource": "IMG_7060.png",
         "image": true
+      },
+      {
+        "id": "observed-equipment-琥珀の金首飾り",
+        "name": "琥珀の金首飾り",
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "アクセサリー",
+            "stat": "体力 +76",
+            "level": 54,
+            "element": null,
+            "effects": [
+              "根性"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "searchReadings": [
+          "こはくのきんくびかざり"
+        ],
+        "equipmentObservationSources": [
+          "IMG_7068.png"
+        ],
+        "image": true,
+        "imageSource": "IMG_7068.png"
       }
     ],
     "facility": [
@@ -23921,8 +23947,7 @@
           }
         ],
         "image": true,
-        "imageSource": "IMG_7065.png",
-        "imageNeedsBrightReplacement": true,
+        "imageSource": "IMG_7069.png",
         "recoveryPerMinuteObserved": 262,
         "recoveryPerMinuteSource": "2026-12-18 利用者の建設後の1分あたりの回復量確認報告"
       },
@@ -26048,7 +26073,10 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "battle": "剣",
+        "skill": "なし",
+        "detailSource": "IMG_7067.png"
       },
       {
         "id": "pet-stage-honey-m-1-3",
@@ -27374,10 +27402,24 @@
           {
             "name": "真夜中さん",
             "scope": "合成レシピ・必要Lv・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "Lv1の性能・進化の可否・合成の可否・画像"
           }
         ],
         "image": true,
-        "imageNeedsCleanReplacement": true
+        "level": 1,
+        "strength": 32,
+        "statSource": "IMG_7076.jpeg",
+        "limitLevel": 20,
+        "battle": "杖",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "detailSource": "IMG_7076.jpeg",
+        "petImage": true,
+        "imageSource": "IMG_7076.jpeg"
       },
       {
         "id": "pet-evolved-pan",
@@ -29265,6 +29307,20 @@
             "scope": "葉すいかくんの合成レシピ"
           }
         ]
+      },
+      {
+        "id": "pet-confirmed-extra-m-1-2",
+        "name": "ライバル鬼",
+        "level": 1,
+        "strength": 113,
+        "statSource": "IMG_7066.png",
+        "limitLevel": 41,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "detailSource": "IMG_7066.png",
+        "image": true
       }
     ],
     "petFusionRecipes": [
