@@ -3862,7 +3862,7 @@ for(const rec of spec.equipment){let item=d.items.find(x=>x.name===rec.name);if(
 (function apply119(d,images,spec){
  for(const rec of spec.pets){
   let p=d.pets.find(x=>x.name===rec.name);
-  if(!p){p={id:rec.id,name:rec.name};d.pets.push(p);}
+  if(!p){p={id:rec.id,name:rec.name,directRecruitUnconfirmed:true};d.pets.push(p);}
   if(p.level!==1||p.strength!==rec.strength||!p.statSource)Object.assign(p,{level:1,strength:rec.strength,statSource:rec.source});
   Object.assign(p,{limitLevel:rec.limitLevel,battle:rec.battle,skill:"なし",evolution:false,fusion:false,detailSource:rec.source});
   if(rec.credit){
