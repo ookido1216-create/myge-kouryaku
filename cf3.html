@@ -3452,6 +3452,8 @@ for(const record of [{"id": "pet-lake-island-m-2", "name": "シュウマイカ�
  if(stage){stage.battlesPerRun=6;stage.battlesPerRunSource='IMG_6956.png（10周・60戦）';}
  applyStageRunObservations('雪の降る聖夜の村',observations);
 }
+// 2026-12-19：たけのこ畑はLv79時点で解放を確認（正確な解放Lvは未確認）。
+{const stage=d.stages.find(s=>s.id==='stage-confirmed-14');if(stage){stage.unlockLevelObserved=79;stage.unlockLevelObservedSource="2026-12-19 利用者の解放確認報告";}}
 // 2026-12-17：笹の谷はLv75時点で解放を確認（正確な解放Lvは未確認）。
 {const stage=d.stages.find(s=>s.id==='stage-confirmed-13');if(stage){stage.unlockLevelObserved=75;stage.unlockLevelObservedSource="2026-12-17 利用者の解放確認報告";}}
 // 2026-12-12：竹やぶの小道の追加解放確認。最も早い確認Lv71を維持。
