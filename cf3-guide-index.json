@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "00f53970d1174a16817dd0358683dc558c73f82b",
+    "cf3.html": "66e598f9d970d1ebb0d8913241e92a074adfb616",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -152,7 +152,8 @@
     "cf3-inventory-dec114-images.js": "a2c4dccef50da6cc8dea1b721c97b98c996df13f",
     "cf3-inventory-dec115-images.js": "cb51252c435d9dc4c2fd399149750679a56e0a04",
     "cf3-inventory-dec116-images.js": "1a5eb0447d6fef127d8dd0c6888ff53a2e71a14c",
-    "cf3-inventory-dec117-images.js": "0a06f204453d7205a20a7f0b88d5e57ca906cea0"
+    "cf3-inventory-dec117-images.js": "0a06f204453d7205a20a7f0b88d5e57ca906cea0",
+    "cf3-inventory-dec118-images.js": "f640e4eed71ba036e5d7edcec4566942e93ec383"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -25204,6 +25205,12 @@
             "strength": 58,
             "source": "IMG_6397.png"
           }
+        ],
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "葉すいかくんの合成レシピ"
+          }
         ]
       },
       {
@@ -25636,10 +25643,17 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "ママコアラ弁当へのLv20進化"
           }
         ],
         "battle": "剣",
-        "skill": "なし"
+        "skill": "なし",
+        "evolutionTo": "pet-evolved-ママコアラ弁当",
+        "evolutionLevel": 20,
+        "evolutionSource": "IMG_7077.jpeg（ヨル🐀さん提供）"
       },
       {
         "id": "pet-stage-honey-m-2-0",
@@ -26095,6 +26109,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "クモンキーの合成レシピ"
           }
         ]
       },
@@ -26329,8 +26347,15 @@
           {
             "name": "ヨル🐀さん",
             "scope": "ベルとなかいの合成レシピ"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "ねず布袋尊へのLv35進化"
           }
-        ]
+        ],
+        "evolutionTo": "pet-evolved-ねず布袋尊",
+        "evolutionLevel": 35,
+        "evolutionSource": "IMG_7078.jpeg（ヨル🐀さん提供）"
       },
       {
         "id": "pet-stage-m40",
@@ -26430,6 +26455,10 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "マミーの合成レシピ"
           }
         ],
         "image": true,
@@ -27135,8 +27164,26 @@
           {
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "Lv1の性能・進化の可否・合成の可否・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "合成レシピ・必要Lv"
           }
-        ]
+        ],
+        "level": 1,
+        "strength": 70,
+        "statSource": "IMG_7073.jpeg",
+        "limitLevel": 23,
+        "battle": "剣",
+        "skill": "なし",
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7073.jpeg",
+        "fusionAcquisitionConfirmed": true
       },
       {
         "id": "pet-shared-カラフリ",
@@ -27457,9 +27504,14 @@
           {
             "name": "匿名",
             "scope": "古い遺跡での直接入手"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "マミーの合成レシピ"
           }
         ],
-        "image": true
+        "image": true,
+        "fusion": true
       },
       {
         "id": "pet-honey-m-1-2",
@@ -27563,7 +27615,17 @@
         "strength": 84,
         "statSource": "IMG_6881.png",
         "limitLevel": 35,
-        "image": true
+        "image": true,
+        "evolution": true,
+        "evolutionTo": "pet-evolved-アロハ焼豚",
+        "evolutionLevel": 20,
+        "evolutionSource": "IMG_7079.jpeg（ヨル🐀さん提供）",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "アロハ焼豚へのLv20進化"
+          }
+        ]
       },
       {
         "id": "pet-market-オニャンマ",
@@ -28959,6 +29021,10 @@
           {
             "name": "ヨル🐀さん",
             "scope": "うさぶからLv25で進化"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "クモンキーの合成レシピ"
           }
         ],
         "evolutionFrom": "pet-honey-m-1-2"
@@ -29039,6 +29105,164 @@
           {
             "name": "ヨル🐀さん",
             "scope": "合成レシピ・必要Lv"
+          }
+        ]
+      },
+      {
+        "id": "pet-fusion-クモンキー",
+        "name": "クモンキー",
+        "level": 1,
+        "strength": 314,
+        "statSource": "IMG_7071.jpeg",
+        "limitLevel": 155,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": true,
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7071.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "Lv1の性能・進化の可否・合成の可否・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "合成レシピ・必要Lv"
+          }
+        ],
+        "fusionAcquisitionConfirmed": true
+      },
+      {
+        "id": "pet-fusion-葉すいかくん",
+        "name": "葉すいかくん",
+        "level": 1,
+        "strength": 79,
+        "statSource": "IMG_7075.jpeg",
+        "limitLevel": 93,
+        "battle": "杖",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "searchReadings": [
+          "はすいかくん"
+        ],
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7075.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "Lv1の性能・進化の可否・合成の可否・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "合成レシピ・必要Lv"
+          }
+        ],
+        "fusionAcquisitionConfirmed": true
+      },
+      {
+        "id": "pet-evolved-ママコアラ弁当",
+        "name": "ママコアラ弁当",
+        "level": 20,
+        "strength": 331,
+        "statSource": "IMG_7077.jpeg",
+        "limitLevel": 74,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": true,
+        "searchReadings": [
+          "ままこあらべんとう"
+        ],
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7077.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "進化時の性能・進化元・進化の可否・合成の可否・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "ママコアラからLv20で進化"
+          }
+        ],
+        "evolutionFrom": "pet-stage-bamboo-m-1-1",
+        "directRecruitUnconfirmed": true
+      },
+      {
+        "id": "pet-evolved-ねず布袋尊",
+        "name": "ねず布袋尊",
+        "level": 35,
+        "strength": 97,
+        "statSource": "IMG_7078.jpeg",
+        "limitLevel": 16,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": true,
+        "searchReadings": [
+          "ねずほていそん"
+        ],
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7078.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "進化時の性能・進化元・進化の可否・合成の可否・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "トナカイからLv35で進化"
+          }
+        ],
+        "evolutionFrom": "pet-stage-m39",
+        "directRecruitUnconfirmed": true
+      },
+      {
+        "id": "pet-evolved-アロハ焼豚",
+        "name": "アロハ焼豚",
+        "level": 20,
+        "strength": 136,
+        "statSource": "IMG_7079.jpeg",
+        "limitLevel": 35,
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": true,
+        "searchReadings": [
+          "あろはやきぶた",
+          "あろはちゃーしゅー"
+        ],
+        "petImage": true,
+        "image": true,
+        "imageSource": "IMG_7079.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "進化時の性能・進化元・進化の可否・合成の可否・画像"
+          },
+          {
+            "name": "ヨル🐀さん",
+            "scope": "アロハぶーぶーからLv20で進化"
+          }
+        ],
+        "evolutionFrom": "pet-mayoi-monster-0",
+        "directRecruitUnconfirmed": true
+      },
+      {
+        "id": "pet-stage-honey-m-2-12",
+        "name": "ステッキィ",
+        "image": true,
+        "fusion": true,
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "葉すいかくんの合成レシピ"
           }
         ]
       }
@@ -29125,8 +29349,17 @@
       },
       {
         "materials": [
-          null,
+          "ステッキィ",
           "竹槍すいかくん"
+        ],
+        "result": "葉すいかくん",
+        "minLevel": 15,
+        "source": "IMG_7074.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "葉すいかくんの合成レシピ・必要Lv"
+          }
         ]
       },
       {
@@ -29373,6 +29606,36 @@
           {
             "name": "ヨル🐀さん",
             "scope": "ベルとなかいの合成レシピ・必要Lv"
+          }
+        ]
+      },
+      {
+        "materials": [
+          "ヘバリ犬",
+          "牛タン"
+        ],
+        "result": "クモンキー",
+        "minLevel": 25,
+        "source": "IMG_7070.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "クモンキーの合成レシピ・必要Lv"
+          }
+        ]
+      },
+      {
+        "materials": [
+          "ミイラ",
+          "スカルヘッド"
+        ],
+        "result": "マミー",
+        "minLevel": 15,
+        "source": "IMG_7072.jpeg",
+        "informationCredits": [
+          {
+            "name": "ヨル🐀さん",
+            "scope": "マミーの合成レシピ・必要Lv"
           }
         ]
       }
