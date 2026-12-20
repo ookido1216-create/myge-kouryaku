@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "3445bb1fee0525a6b4015903921d16d8c31e6c65",
+    "cf3.html": "0fb975bb5047279ac9f047c08a75e3fb1a1a671e",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -155,7 +155,8 @@
     "cf3-inventory-dec117-images.js": "0a06f204453d7205a20a7f0b88d5e57ca906cea0",
     "cf3-inventory-dec118-images.js": "f640e4eed71ba036e5d7edcec4566942e93ec383",
     "cf3-inventory-dec119-images.js": "d100accd538ad612e81600708b32903ef9dc113f",
-    "cf3-inventory-dec120-images.js": "7d300769284188c91ab6fe1719004c6e032c9733"
+    "cf3-inventory-dec120-images.js": "7d300769284188c91ab6fe1719004c6e032c9733",
+    "cf3-inventory-dec121-images.js": "f194314e56638224a96ed7e352c767eef5cec8ea"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -5996,8 +5997,7 @@
           "すえむしゃわぎゅう",
           "まつむしゃわぎゅう"
         ],
-        "imageSource": "IMG_6994.png",
-        "imageNeedsCleanReplacement": true,
+        "imageSource": "IMG_7084.png",
         "image": true
       },
       {
@@ -30952,6 +30952,17 @@
         "imageRegistered": true,
         "source": "IMG_7015.png",
         "guildLevelObserved": 6
+      },
+      {
+        "stage": 4,
+        "monsterId": "shared-monster-260",
+        "name": "末武者和牛",
+        "maxHp": 204750,
+        "rewardGold": 70,
+        "attemptsPerDay": 1,
+        "imageRegistered": true,
+        "source": "IMG_7084.png",
+        "guildLevelObserved": 8
       }
     ],
     "nextStage": "討伐した翌週",
@@ -30959,9 +30970,13 @@
     "stage4GuildLevel": null,
     "stage4UnlockCondition": "不明",
     "stage5GuildLevel": 7,
-    "stage5UnlockSource": "IMG_7015.png"
+    "stage5UnlockSource": "IMG_7015.png",
+    "stage6GuildLevel": 10,
+    "stage6UnlockSource": "IMG_7084.png",
+    "stage4GuildLevelObserved": 8,
+    "stage4ObservedSource": "IMG_7084.png"
   },
-  "guildSourceBlob": "c7af18bb1b28931766552f130aa440b496e60efc",
+  "guildSourceBlob": "0fb975bb5047279ac9f047c08a75e3fb1a1a671e",
   "pendingImageFiles": {
     "cf3-inventory-dec84-images.js": [
       "爆裂チェリー",
