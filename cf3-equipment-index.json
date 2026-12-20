@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "1e34766f05cd585abe9deb4f9519c7eb426f2025",
+    "cf3.html": "3445bb1fee0525a6b4015903921d16d8c31e6c65",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -151,7 +151,8 @@
     "cf3-inventory-dec116-images.js": "1a5eb0447d6fef127d8dd0c6888ff53a2e71a14c",
     "cf3-inventory-dec117-images.js": "0a06f204453d7205a20a7f0b88d5e57ca906cea0",
     "cf3-inventory-dec118-images.js": "f640e4eed71ba036e5d7edcec4566942e93ec383",
-    "cf3-inventory-dec119-images.js": "d100accd538ad612e81600708b32903ef9dc113f"
+    "cf3-inventory-dec119-images.js": "d100accd538ad612e81600708b32903ef9dc113f",
+    "cf3-inventory-dec120-images.js": "7d300769284188c91ab6fe1719004c6e032c9733"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
@@ -904,10 +905,25 @@
             "魅力 +1"
           ],
           "observedRaces": []
+        },
+        {
+          "variant": "＋",
+          "slot": "武器（斧）",
+          "stat": "強さ 23",
+          "level": 49,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "魅力 +1"
+          ],
+          "observedRaces": []
         }
       ],
       "imageRegistered": true,
-      "appearanceOnly": true
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_7081.png"
+      ]
     },
     {
       "name": "おいもスティックα",
@@ -6904,9 +6920,24 @@
             "魅力 +1"
           ],
           "observedRaces": []
+        },
+        {
+          "variant": "★",
+          "slot": "頭",
+          "stat": "守り +5",
+          "level": 25,
+          "element": null,
+          "effects": [
+            "見た目用",
+            "魅力 +1"
+          ],
+          "observedRaces": []
         }
       ],
-      "imageRegistered": true
+      "imageRegistered": true,
+      "observationSources": [
+        "IMG_7080.png"
+      ]
     },
     {
       "name": "もみじスーツ",
@@ -13123,11 +13154,16 @@
             "茸から守る",
             "魅力 +1"
           ],
-          "observedRaces": []
+          "observedRaces": [
+            "妖精族"
+          ]
         }
       ],
       "imageRegistered": true,
-      "appearanceOnly": true
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_7080.png"
+      ]
     },
     {
       "name": "冒険者の靴",
@@ -16415,6 +16451,74 @@
       "imageRegistered": true,
       "observationSources": [
         "IMG_7068.png"
+      ]
+    },
+    {
+      "name": "水玉ヘッド",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +8",
+          "level": 99,
+          "element": "火",
+          "effects": [
+            "見た目用",
+            "魅力 +1"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_7080.png"
+      ]
+    },
+    {
+      "name": "ぴよよ池",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "体",
+          "stat": "守り +15",
+          "level": 99,
+          "element": "水",
+          "effects": [
+            "見た目用",
+            "魅力 +1"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_7081.png"
+      ]
+    },
+    {
+      "name": "けろサマーキャップ黄",
+      "stages": [],
+      "variants": [
+        {
+          "variant": "通常",
+          "slot": "頭",
+          "stat": "守り +8",
+          "level": 104,
+          "element": null,
+          "effects": [
+            "見た目用"
+          ],
+          "observedRaces": []
+        }
+      ],
+      "imageRegistered": true,
+      "appearanceOnly": true,
+      "observationSources": [
+        "IMG_7081.png"
       ]
     }
   ],
