@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "1e34766f05cd585abe9deb4f9519c7eb426f2025",
+    "cf3.html": "3445bb1fee0525a6b4015903921d16d8c31e6c65",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -154,7 +154,8 @@
     "cf3-inventory-dec116-images.js": "1a5eb0447d6fef127d8dd0c6888ff53a2e71a14c",
     "cf3-inventory-dec117-images.js": "0a06f204453d7205a20a7f0b88d5e57ca906cea0",
     "cf3-inventory-dec118-images.js": "f640e4eed71ba036e5d7edcec4566942e93ec383",
-    "cf3-inventory-dec119-images.js": "d100accd538ad612e81600708b32903ef9dc113f"
+    "cf3-inventory-dec119-images.js": "d100accd538ad612e81600708b32903ef9dc113f",
+    "cf3-inventory-dec120-images.js": "7d300769284188c91ab6fe1719004c6e032c9733"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4190,7 +4191,9 @@
           "r17",
           "material-confirmed-茶の苗",
           "r12",
-          "r8"
+          "r8",
+          "material-confirmed-ぶどう",
+          "r6"
         ],
         "pending": true,
         "battlesPerRun": 7,
@@ -4203,9 +4206,14 @@
             "source": "IMG_7056.png",
             "runs": 1,
             "experience": 349658
+          },
+          {
+            "source": "IMG_7082.webp",
+            "runs": 1,
+            "experience": 346290
           }
         ],
-        "experiencePerRun": 349658,
+        "experiencePerRun": 347974,
         "materialObservations": [
           {
             "source": "IMG_7056.png",
@@ -4217,10 +4225,22 @@
               "r8": 2
             },
             "materialsComplete": true
+          },
+          {
+            "source": "IMG_7082.webp",
+            "runs": 1,
+            "materialCounts": {
+              "r17": 1,
+              "material-confirmed-ぶどう": 2,
+              "r8": 3,
+              "r6": 2
+            },
+            "materialsComplete": true
           }
         ],
         "itemTotal": 29,
-        "itemTotalSource": "IMG_7064.png"
+        "itemTotalSource": "IMG_7064.png",
+        "previousExperiencePerRun": 349658
       },
       {
         "id": "stage-christmas-village",
@@ -11821,10 +11841,16 @@
               "見た目用",
               "茸から守る",
               "魅力 +1"
+            ],
+            "observedRaces": [
+              "妖精族"
             ]
           }
         ],
-        "appearanceOnly": true
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_7080.png"
+        ]
       },
       {
         "id": "confirmed-extra-e-3-8",
@@ -11904,9 +11930,24 @@
               "見た目用",
               "魅力 +1"
             ]
+          },
+          {
+            "variant": "＋",
+            "slot": "武器（斧）",
+            "stat": "強さ 23",
+            "level": 49,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ],
+            "observedRaces": []
           }
         ],
-        "appearanceOnly": true
+        "appearanceOnly": true,
+        "equipmentObservationSources": [
+          "IMG_7081.png"
+        ]
       },
       {
         "id": "confirmed-extra-e-3-11",
@@ -16669,7 +16710,22 @@
               "見た目用",
               "魅力 +1"
             ]
+          },
+          {
+            "variant": "★",
+            "slot": "頭",
+            "stat": "守り +5",
+            "level": 25,
+            "element": null,
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ],
+            "observedRaces": []
           }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7080.png"
         ]
       },
       {
@@ -22687,6 +22743,87 @@
         ],
         "image": true,
         "imageSource": "IMG_7068.png"
+      },
+      {
+        "id": "observed-equipment-水玉ヘッド",
+        "name": "水玉ヘッド",
+        "appearanceOnly": true,
+        "searchReadings": [
+          "みずたまへっど"
+        ],
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +8",
+            "level": 99,
+            "element": "火",
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7080.png"
+        ],
+        "image": true,
+        "imageSource": "IMG_7080.png"
+      },
+      {
+        "id": "observed-equipment-ぴよよ池",
+        "name": "ぴよよ池",
+        "appearanceOnly": true,
+        "searchReadings": [
+          "ぴよよいけ"
+        ],
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "体",
+            "stat": "守り +15",
+            "level": 99,
+            "element": "水",
+            "effects": [
+              "見た目用",
+              "魅力 +1"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7081.png"
+        ],
+        "image": true,
+        "imageSource": "IMG_7081.png"
+      },
+      {
+        "id": "observed-equipment-けろサマーキャップ黄",
+        "name": "けろサマーキャップ黄",
+        "appearanceOnly": true,
+        "searchReadings": [
+          "けろさまーきゃっぷき",
+          "けろさまーきゃっぷきいろ"
+        ],
+        "equipmentVariants": [
+          {
+            "variant": "通常",
+            "slot": "頭",
+            "stat": "守り +8",
+            "level": 104,
+            "element": null,
+            "effects": [
+              "見た目用"
+            ],
+            "observedRaces": []
+          }
+        ],
+        "equipmentObservationSources": [
+          "IMG_7081.png"
+        ],
+        "image": true,
+        "imageSource": "IMG_7081.png"
       }
     ],
     "facility": [
@@ -24937,10 +25074,18 @@
       {
         "id": "p41",
         "name": "すなぎつね",
-        "level": null,
-        "strength": null,
-        "limitLevel": null,
-        "gachaExclusive": true
+        "level": 1,
+        "strength": 218,
+        "limitLevel": 85,
+        "gachaExclusive": true,
+        "statSource": "IMG_0140.png",
+        "battle": "剣",
+        "skill": "なし",
+        "evolution": false,
+        "fusion": false,
+        "detailSource": "IMG_0140.png",
+        "image": true,
+        "imageSource": "IMG_0140.png"
       },
       {
         "id": "p42",
