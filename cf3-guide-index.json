@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "0fb975bb5047279ac9f047c08a75e3fb1a1a671e",
+    "cf3.html": "9850d5589b3e28013a6b6efdd9a4f9a8a00e115a",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -156,7 +156,8 @@
     "cf3-inventory-dec118-images.js": "f640e4eed71ba036e5d7edcec4566942e93ec383",
     "cf3-inventory-dec119-images.js": "d100accd538ad612e81600708b32903ef9dc113f",
     "cf3-inventory-dec120-images.js": "7d300769284188c91ab6fe1719004c6e032c9733",
-    "cf3-inventory-dec121-images.js": "f194314e56638224a96ed7e352c767eef5cec8ea"
+    "cf3-inventory-dec121-images.js": "f194314e56638224a96ed7e352c767eef5cec8ea",
+    "cf3-inventory-dec122-images.js": "77517d356eed27a5b9b884edeba59ddd3701404c"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4244,6 +4245,30 @@
         "previousExperiencePerRun": 349658
       },
       {
+        "id": "stage-old-press-hut",
+        "name": "古いしぼり小屋",
+        "unlockLevelObserved": 170,
+        "unlockLevelObservedSource": "2026-12-23 利用者の解放確認報告・IMG_7097.png",
+        "monsters": [
+          "shared-monster-268",
+          "shared-monster-270",
+          "shared-monster-271",
+          "shared-monster-272",
+          "shared-monster-273",
+          "shared-monster-274"
+        ],
+        "monsterTotal": 7,
+        "monsterListSource": "IMG_7097.png（6/7）",
+        "items": [],
+        "materials": [],
+        "pending": true,
+        "itemTotalUnknown": true,
+        "searchReadings": [
+          "ふるいしぼりごや",
+          "ふるいしぼりこや"
+        ]
+      },
+      {
         "id": "stage-christmas-village",
         "name": "雪の降る聖夜の村",
         "limitedTime": true,
@@ -6129,14 +6154,20 @@
         "id": "shared-monster-268",
         "name": "チェリッシュ",
         "referenceStageName": "古いしぼり小屋",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "detail": "種族：精／属性：火。弱点：水属性の武器。火属性の防具で受ける痛手が少し減り、「精から守る」防具で受ける痛手が減ります。",
+        "detailSource": "IMG_7097.png",
+        "searchReadings": [
+          "ちぇりっしゅ"
+        ],
+        "image": true,
+        "imageSource": "IMG_7097.png"
       },
       {
         "id": "shared-monster-269",
@@ -6155,66 +6186,94 @@
         "id": "shared-monster-270",
         "name": "豆鬼緑",
         "referenceStageName": "古いしぼり小屋",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "まめおにみどり",
+          "まめおにりょく"
+        ],
+        "image": true,
+        "imageSource": "IMG_7097.png",
+        "imageNeedsCleanReplacement": true
       },
       {
         "id": "shared-monster-271",
         "name": "ミカンスキー",
         "referenceStageName": "古いしぼり小屋",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "みかんすきー"
+        ],
+        "image": true,
+        "imageSource": "IMG_7097.png",
+        "imageNeedsCleanReplacement": true
       },
       {
         "id": "shared-monster-272",
         "name": "バナナウッキー緑",
         "referenceStageName": "古いしぼり小屋",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "ばななうっきーみどり",
+          "ばななうっきーりょく"
+        ],
+        "image": true,
+        "imageSource": "IMG_7097.png",
+        "imageNeedsCleanReplacement": true
       },
       {
         "id": "shared-monster-273",
         "name": "オレはメロンマン",
         "referenceStageName": "古いしぼり小屋",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "おれはめろんまん"
+        ],
+        "image": true,
+        "imageSource": "IMG_7097.png",
+        "imageNeedsCleanReplacement": true
       },
       {
         "id": "shared-monster-274",
         "name": "ラヴ姫りんご",
         "referenceStageName": "古いしぼり小屋",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "らゔひめりんご",
+          "らぶひめりんご"
+        ],
+        "image": true,
+        "imageSource": "IMG_7097.png",
+        "imageNeedsCleanReplacement": true
       },
       {
         "id": "christmas-village-m-0",
@@ -27327,7 +27386,8 @@
             "name": "あきおうさん",
             "scope": "進化の可否・合成の可否"
           }
-        ]
+        ],
+        "image": true
       },
       {
         "id": "pet-shared-マミー",
