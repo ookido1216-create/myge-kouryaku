@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "9850d5589b3e28013a6b6efdd9a4f9a8a00e115a",
+    "cf3.html": "f74e5c7572776da8a40a7bddfa054967cdb23a24",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -154,7 +154,8 @@
     "cf3-inventory-dec119-images.js": "d100accd538ad612e81600708b32903ef9dc113f",
     "cf3-inventory-dec120-images.js": "7d300769284188c91ab6fe1719004c6e032c9733",
     "cf3-inventory-dec121-images.js": "f194314e56638224a96ed7e352c767eef5cec8ea",
-    "cf3-inventory-dec122-images.js": "77517d356eed27a5b9b884edeba59ddd3701404c"
+    "cf3-inventory-dec122-images.js": "77517d356eed27a5b9b884edeba59ddd3701404c",
+    "cf3-inventory-dec123-images.js": "717fd8b6e4c319febd554da86378c0020f119323"
   },
   "coverage": "現行の main の外部スクリプトと初期化処理から抽出した確認済み名称。画像nullは未確認。画像falseは未登録または専用画像なし。pendingImageFiles はアップロード待ち。装備以外の既存アイテムも含む。",
   "unreadImageFiles": [],
