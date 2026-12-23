@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "9850d5589b3e28013a6b6efdd9a4f9a8a00e115a",
+    "cf3.html": "f74e5c7572776da8a40a7bddfa054967cdb23a24",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -157,7 +157,8 @@
     "cf3-inventory-dec119-images.js": "d100accd538ad612e81600708b32903ef9dc113f",
     "cf3-inventory-dec120-images.js": "7d300769284188c91ab6fe1719004c6e032c9733",
     "cf3-inventory-dec121-images.js": "f194314e56638224a96ed7e352c767eef5cec8ea",
-    "cf3-inventory-dec122-images.js": "77517d356eed27a5b9b884edeba59ddd3701404c"
+    "cf3-inventory-dec122-images.js": "77517d356eed27a5b9b884edeba59ddd3701404c",
+    "cf3-inventory-dec123-images.js": "717fd8b6e4c319febd554da86378c0020f119323"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4251,6 +4252,7 @@
         "unlockLevelObservedSource": "2026-12-23 利用者の解放確認報告・IMG_7097.png",
         "monsters": [
           "shared-monster-268",
+          "shared-monster-269",
           "shared-monster-270",
           "shared-monster-271",
           "shared-monster-272",
@@ -4258,14 +4260,59 @@
           "shared-monster-274"
         ],
         "monsterTotal": 7,
-        "monsterListSource": "IMG_7097.png（6/7）",
+        "monsterListSource": "IMG_7101.png（7/7）",
         "items": [],
-        "materials": [],
+        "materials": [
+          "r15",
+          "material-confirmed-茶葉",
+          "material-confirmed-ぶどう",
+          "r6",
+          "r8"
+        ],
         "pending": true,
         "itemTotalUnknown": true,
         "searchReadings": [
           "ふるいしぼりごや",
           "ふるいしぼりこや"
+        ],
+        "battlesPerRun": 7,
+        "battlesPerRunSource": "IMG_7098.png・IMG_7100.png（各1周・7戦）",
+        "experiencePerRun": 424795.5,
+        "experienceObservations": [
+          {
+            "source": "IMG_7098.png",
+            "runs": 1,
+            "experience": 400185
+          },
+          {
+            "source": "IMG_7100.png",
+            "runs": 1,
+            "experience": 449406
+          }
+        ],
+        "materialObservations": [
+          {
+            "source": "IMG_7098.png",
+            "runs": 1,
+            "materialCounts": {
+              "r15": 1,
+              "material-confirmed-茶葉": 1,
+              "material-confirmed-ぶどう": 2,
+              "r6": 1,
+              "r8": 1
+            },
+            "materialsComplete": true
+          },
+          {
+            "source": "IMG_7100.png",
+            "runs": 1,
+            "materialCounts": {
+              "r6": 1,
+              "r8": 4,
+              "material-confirmed-茶葉": 1
+            },
+            "materialsComplete": true
+          }
         ]
       },
       {
@@ -6173,14 +6220,19 @@
         "id": "shared-monster-269",
         "name": "大豆くん",
         "referenceStageName": "古いしぼり小屋",
-        "stageUnconfirmed": true,
         "sharedReference": "チビ3.xlsx（2026-12-06・あきおうさん）",
         "informationCredits": [
           {
             "name": "あきおうさん",
             "scope": "魔物名"
           }
-        ]
+        ],
+        "searchReadings": [
+          "だいずくん"
+        ],
+        "image": true,
+        "imageSource": "IMG_7101.png",
+        "imageNeedsCleanReplacement": true
       },
       {
         "id": "shared-monster-270",
