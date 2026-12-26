@@ -4,7 +4,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "f74e5c7572776da8a40a7bddfa054967cdb23a24",
+    "cf3.html": "88c3fa435f7543a35d9a0ffdee6c5b4b87b61e88",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -8014,6 +8014,17 @@
         }
       ],
       "imageRegistered": true
+    },
+    {
+      "name": "花ぽよステッキ",
+      "stages": [
+        "きのこの森"
+      ],
+      "variants": [],
+      "imageRegistered": false,
+      "observationSources": [
+        "匿名コメント No.26（2026-12-25、IMG_7126.png）"
+      ]
     },
     {
       "name": "花束",
