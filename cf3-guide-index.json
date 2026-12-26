@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "f74e5c7572776da8a40a7bddfa054967cdb23a24",
+    "cf3.html": "88c3fa435f7543a35d9a0ffdee6c5b4b87b61e88",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -7770,8 +7770,18 @@
       },
       {
         "id": "i88",
-        "name": "未確認アイテム（きのこの森）",
-        "detail": "きのこの森の全18種のうち残り1種。名称・性能・入手条件は未確認。"
+        "name": "花ぽよステッキ",
+        "detail": "きのこの森で入手できるアイテムとして情報提供あり。性能・個別のドロップ条件は未確認。",
+        "searchReadings": [
+          "はなぽよすてっき"
+        ],
+        "informationCredits": [
+          {
+            "name": "匿名",
+            "scope": "名称・きのこの森での入手情報"
+          }
+        ],
+        "identificationSource": "匿名コメント No.26（2026-12-25、IMG_7126.png）"
       },
       {
         "id": "i89",
@@ -29581,6 +29591,26 @@
         "detailSource": "IMG_7066.png",
         "image": true,
         "directRecruitUnconfirmed": true
+      },
+      {
+        "id": "pet-stage-m18",
+        "name": "鉄モグラ",
+        "level": null,
+        "strength": null,
+        "limitLevel": null,
+        "directRecruitConfirmed": true,
+        "recruitDetailsUnconfirmed": true,
+        "recruitSource": "匿名コメント No.27（2026-12-25、IMG_7125.png）",
+        "searchReadings": [
+          "てつもぐら"
+        ],
+        "informationCredits": [
+          {
+            "name": "匿名",
+            "scope": "古い坑道で仲間にできること"
+          }
+        ],
+        "image": true
       }
     ],
     "petFusionRecipes": [
@@ -30983,7 +31013,17 @@
         "備前長船",
         "笹露の秘薬"
       ],
-      null
+      "竹灯籠",
+      null,
+      {
+        "rewardSource": "コメント No.25（2026-12-24、IMG_7127.png）",
+        "informationCredits": [
+          {
+            "name": "真夜中さん",
+            "scope": "小結パンダの報酬"
+          }
+        ]
+      }
     ],
     [
       "河童",
