@@ -3947,6 +3947,13 @@ for(const rec of spec.equipment){let item=d.items.find(x=>x.name===rec.name);if(
  for(const o of [{"source":"IMG_7098.png","runs":1,"experience":400185,"materialCounts":{"r15":1,"material-confirmed-茶葉":1,"material-confirmed-ぶどう":2,"r6":1,"r8":1},"materialsComplete":true},{"source":"IMG_7100.png","runs":1,"experience":449406,"materialCounts":{"r6":1,"r8":4,"material-confirmed-茶葉":1},"materialsComplete":true}])if(!observations.some(old=>old.source===o.source))observations.push(o);
  applyStageRunObservations(s.name,observations);
 }
+// 2026-12-27 コメント No.26・27：既存魔物・仮登録アイテムの補完。
+{
+ const m=d.monsters.find(x=>x.id==="m18"&&x.name==="鉄モグラ");
+ if(m&&!d.pets.some(x=>x.name===m.name))d.pets.push({...{"id":"pet-stage-m18","name":"鉄モグラ","level":null,"strength":null,"limitLevel":null,"directRecruitConfirmed":true,"recruitDetailsUnconfirmed":true,"recruitSource":"匿名コメント No.27（2026-12-25、IMG_7125.png）","searchReadings":["てつもぐら"],"informationCredits":[{"name":"匿名","scope":"古い坑道で仲間にできること"}]},image:m.image});
+ const item=d.items.find(x=>x.id==="i88"&&x.name==="未確認アイテム（きのこの森）");
+ if(item)Object.assign(item,{"name":"花ぽよステッキ","detail":"きのこの森で入手できるアイテムとして情報提供あり。性能・個別のドロップ条件は未確認。","searchReadings":["はなぽよすてっき"],"informationCredits":[{"name":"匿名","scope":"名称・きのこの森での入手情報"}],"identificationSource":"匿名コメント No.26（2026-12-25、IMG_7126.png）"});
+}
 function renderUnfoundCompanionRaces(switcher){
  const known=new Set(companionRaces.map(([race])=>race)), races=new Set();
  for(const item of d.items){
@@ -4195,7 +4202,7 @@ function readPageKey(){
  try{return decodeURIComponent(fragment)||'stages';}
  catch{return fragment||'stages';}
 }
-const visitors=[['黄ハチっ子','ミツバチの巣箱',['蜂蜜','フラワードレス'],'蜜ろうのキャンドル台'],['小結パンダ','竹やぶの小道',['備前長船','笹露の秘薬'],null],['河童','小舟の入江',['ゲロッグシールド','ケロンレインコート'],'ほたるかご'],["祭ぶた","果樹の谷",["ぶどうのミスリル刀","熟成ぶどうの霊薬"],null,"クリア時点で訪問を確認"],["ゆきだるまサンタ","雪の降る聖夜の村",[],"真夜中の聖夜の村の地図","を周回中に訪問を確認（聖夜のころ限定。詳しい条件は未確認）",{"sealMonsters":["突撃プレトナカイ","X’masうさぶ","X’masうさほ","突撃トナカイ","プレゼントラップ"],"imageSource":"IMG_6941.webp","source":"IMG_6941.webp・IMG_6943.webp","rewardMinLevel":100,"rewardSource":"IMG_6971.png・匿名 No.21・IMG_6991(1).webp（実画面）","rewardLevelConfirmed":true,"informationCredits":[{"name":"匿名","scope":"ゆきだるまサンタの報酬・Lv100以上での解放情報"}]}]];
+const visitors=[['黄ハチっ子','ミツバチの巣箱',['蜂蜜','フラワードレス'],'蜜ろうのキャンドル台'],["小結パンダ","竹やぶの小道",["備前長船","笹露の秘薬"],"竹灯籠",null,{"rewardSource":"コメント No.25（2026-12-24、IMG_7127.png）","informationCredits":[{"name":"真夜中さん","scope":"小結パンダの報酬"}]}],['河童','小舟の入江',['ゲロッグシールド','ケロンレインコート'],'ほたるかご'],["祭ぶた","果樹の谷",["ぶどうのミスリル刀","熟成ぶどうの霊薬"],null,"クリア時点で訪問を確認"],["ゆきだるまサンタ","雪の降る聖夜の村",[],"真夜中の聖夜の村の地図","を周回中に訪問を確認（聖夜のころ限定。詳しい条件は未確認）",{"sealMonsters":["突撃プレトナカイ","X’masうさぶ","X’masうさほ","突撃トナカイ","プレゼントラップ"],"imageSource":"IMG_6941.webp","source":"IMG_6941.webp・IMG_6943.webp","rewardMinLevel":100,"rewardSource":"IMG_6971.png・匿名 No.21・IMG_6991(1).webp（実画面）","rewardLevelConfirmed":true,"informationCredits":[{"name":"匿名","scope":"ゆきだるまサンタの報酬・Lv100以上での解放情報"}]}]];
 // ギルド試練：2段の情報を2026-12-08の画面で確認。4段の解放条件は不明。
 const guildTrials=[{"stage":1,"monsterId":"m73","name":"デリバリコウノトリ","maxHp":60510,"rewardGold":40,"attemptsPerDay":1,"imageRegistered":true},{"stage":2,"monsterId":"honey-m-2-14","name":"チビとら","maxHp":97950,"rewardGold":50,"attemptsPerDay":1,"imageRegistered":true,"source":"IMG_6758.png"},{"stage":3,"monsterId":"inlet-m-6","name":"大槍イカ","maxHp":142440,"rewardGold":60,"attemptsPerDay":1,"imageRegistered":true,"source":"IMG_7015.png","guildLevelObserved":6},{"stage":4,"monsterId":"shared-monster-260","name":"末武者和牛","maxHp":204750,"rewardGold":70,"attemptsPerDay":1,"imageRegistered":true,"source":"IMG_7084.png","guildLevelObserved":8}];
 function guildBossImage(trial){return window.CF3GuildImages?.[trial.name]||d.monsters.find(m=>m.id===trial.monsterId)?.image;}
