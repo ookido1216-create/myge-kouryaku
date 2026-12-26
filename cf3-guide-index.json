@@ -3,7 +3,7 @@
   "sourceBlobs": {
     "cf3-analytics.js": "c535fabb704a17628a13cc2074436edb5824c9a3",
     "cf3-fortune.js": "b48814c8b17fba36dfc0b0d494411ae8aa5ec251",
-    "cf3.html": "88c3fa435f7543a35d9a0ffdee6c5b4b87b61e88",
+    "cf3.html": "5ebe314048b7f6397fea25d477542194a9f5f8f0",
     "cf3-search-readings.js": "ebcc73855384ec32f15b806773b329fd5b4db037",
     "wolf-race.js": "7f5e1331fd123941ce2834bd85da333ebda44792",
     "cf3-recommend.js": "4cbc8ac3255bd0203593e10dc1fe2869a4382185",
@@ -158,7 +158,8 @@
     "cf3-inventory-dec120-images.js": "7d300769284188c91ab6fe1719004c6e032c9733",
     "cf3-inventory-dec121-images.js": "f194314e56638224a96ed7e352c767eef5cec8ea",
     "cf3-inventory-dec122-images.js": "77517d356eed27a5b9b884edeba59ddd3701404c",
-    "cf3-inventory-dec123-images.js": "717fd8b6e4c319febd554da86378c0020f119323"
+    "cf3-inventory-dec123-images.js": "717fd8b6e4c319febd554da86378c0020f119323",
+    "cf3-inventory-dec124-images.js": "65b244580d7b73c74cb6494a563e258c16a26637"
   },
   "notes": "現行の main の外部スクリプトと初期化処理から抽出。画像本体は true に置換。未確認画像は未登録と断定しない。pendingImageFiles はユーザーのアップロード待ち（未登録）を示す。",
   "failedSources": [],
@@ -4316,6 +4317,30 @@
         ]
       },
       {
+        "id": "stage-lighthouse-cape",
+        "name": "灯台の岬",
+        "unlockLevelObserved": 180,
+        "unlockLevelObservedSource": "2026-12-27 利用者の仲間Lv180時点の解放確認報告・IMG_7129.png",
+        "monsters": [
+          "lighthouse-cape-monster-1",
+          "lighthouse-cape-monster-2",
+          "lighthouse-cape-monster-3",
+          "lighthouse-cape-monster-4",
+          "lighthouse-cape-monster-5",
+          "lighthouse-cape-monster-6",
+          "lighthouse-cape-monster-7"
+        ],
+        "monsterTotal": 7,
+        "monsterListSource": "IMG_7129.png（7/7）",
+        "items": [],
+        "materials": [],
+        "pending": true,
+        "itemTotalUnknown": true,
+        "searchReadings": [
+          "とうだいのみさき"
+        ]
+      },
+      {
         "id": "stage-christmas-village",
         "name": "雪の降る聖夜の村",
         "limitedTime": true,
@@ -6474,6 +6499,77 @@
         ],
         "image": true,
         "imageSource": "IMG_7063.png"
+      },
+      {
+        "id": "lighthouse-cape-monster-1",
+        "name": "おそうじタコ",
+        "searchReadings": [
+          "おそうじたこ"
+        ],
+        "imageSource": "IMG_7129.png",
+        "detail": "種族：魚。「魚から守る」防具で受ける痛手が減ります。属性・その他の情報は未確認。",
+        "detailSource": "IMG_7129.png",
+        "image": true
+      },
+      {
+        "id": "lighthouse-cape-monster-2",
+        "name": "おそうじイカ",
+        "searchReadings": [
+          "おそうじいか"
+        ],
+        "imageSource": "IMG_7129.png",
+        "imageNeedsCleanReplacement": true,
+        "image": true
+      },
+      {
+        "id": "lighthouse-cape-monster-3",
+        "name": "黄スイミー",
+        "searchReadings": [
+          "きすいみー"
+        ],
+        "imageSource": "IMG_7129.png",
+        "imageNeedsCleanReplacement": true,
+        "image": true
+      },
+      {
+        "id": "lighthouse-cape-monster-4",
+        "name": "泡ガニ",
+        "searchReadings": [
+          "あわがに"
+        ],
+        "imageSource": "IMG_7129.png",
+        "imageNeedsCleanReplacement": true,
+        "image": true
+      },
+      {
+        "id": "lighthouse-cape-monster-5",
+        "name": "鎌ひとで",
+        "searchReadings": [
+          "かまひとで"
+        ],
+        "imageSource": "IMG_7129.png",
+        "imageNeedsCleanReplacement": true,
+        "image": true
+      },
+      {
+        "id": "lighthouse-cape-monster-6",
+        "name": "レッドヤドリンコ",
+        "searchReadings": [
+          "れっどやどりんこ"
+        ],
+        "imageSource": "IMG_7129.png",
+        "imageNeedsCleanReplacement": true,
+        "image": true
+      },
+      {
+        "id": "lighthouse-cape-monster-7",
+        "name": "黄ペリカン",
+        "searchReadings": [
+          "きぺりかん"
+        ],
+        "imageSource": "IMG_7129.png",
+        "imageNeedsCleanReplacement": true,
+        "image": true
       }
     ],
     "items": [
