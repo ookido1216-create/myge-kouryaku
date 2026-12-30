@@ -627,6 +627,7 @@ for(const data of [
     "skill": "なし",
     "evolution": false,
     "fusion": true,
+    "searchReadings": ["いぬぐるみがえる"],
     "petImage": true
   },
   {
@@ -639,6 +640,7 @@ for(const data of [
     "skill": "なし",
     "evolution": false,
     "fusion": false,
+    "searchReadings": ["てんそーどないと"],
     "petImage": true
   }
 ];if(img){p.image=img;p.petImage=img;}}
