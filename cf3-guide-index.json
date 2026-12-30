@@ -29,7 +29,7 @@
     "cf3-inlet-images.js": "4401b9e6d2b287ec38425f6263884a31c02b6e35",
     "cf3-material-monster-fix.js": "052251ce62ddcca7dcca0a25b6983787f5a1ec9e",
     "cf3-pet-dec-images.js": "ec4becce6621b4dd252606da2eb6a0a55286251e",
-    "cf3-pets.js": "a21b9be14adddac72cfcd9efbca110a1f2523726",
+    "cf3-pets.js": "dc3d610c1d21f6e7d0c7395a325c66c250961699",
     "cf3-observed-equipment.js": "fea3a6634414e3f22a840aff9d99b47257ff63ac",
     "cf3-market-extra-images.js": "fa04027b3970c5a507e939796e264d93d33caf8c",
     "cf3-shepherd-images.js": "c4d5df6ed9fa7ec08ba7256620b5a057cda71c8e",
@@ -29735,7 +29735,10 @@
         "evolution": false,
         "fusion": true,
         "petImage": true,
-        "image": true
+        "image": true,
+        "searchReadings": [
+          "いぬぐるみがえる"
+        ]
       },
       {
         "id": "pet-confirmed-extra-てんソードナイト",
@@ -29748,7 +29751,10 @@
         "evolution": false,
         "fusion": false,
         "petImage": true,
-        "image": true
+        "image": true,
+        "searchReadings": [
+          "てんそーどないと"
+        ]
       }
     ],
     "petFusionRecipes": [
