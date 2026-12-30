@@ -335,7 +335,9 @@ window.CF3.pets = [
     "evolution": false,
     "fusion": false,
     "petImage": true,
-    "gachaExclusive": true
+    "gachaExclusive": true,
+    "statSource": "IMG_7157.jpeg",
+    "imageSource": "IMG_7157.jpeg"
   },
   {
     "id": "p03",
@@ -628,7 +630,9 @@ for(const data of [
     "evolution": false,
     "fusion": true,
     "searchReadings": ["いぬぐるみがえる"],
-    "petImage": true
+    "petImage": true,
+    "statSource": "IMG_7162.jpeg",
+    "imageSource": "IMG_7162.jpeg"
   },
   {
     "id": "pet-confirmed-extra-てんソードナイト",
@@ -641,7 +645,9 @@ for(const data of [
     "evolution": false,
     "fusion": false,
     "searchReadings": ["てんそーどないと"],
-    "petImage": true
+    "petImage": true,
+    "statSource": "IMG_7161.jpeg",
+    "imageSource": "IMG_7161.jpeg"
   }
 ];if(img){p.image=img;p.petImage=img;}}
 
